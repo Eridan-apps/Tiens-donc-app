@@ -1,5 +1,5 @@
 {
- "version": 29974839,
+ "version": 29974840,
  "facts": [
   {
    "id": "danse",
@@ -4179,6 +4179,173 @@
    "quote": [
     "au Maroc sur environ",
     "km en six étapes"
+   ]
+  },
+  {
+   "id": "bogues",
+   "date": "",
+   "title": "1,60 mètre et joueur de NBA",
+   "text": "Muggsy Bogues est le plus petit joueur de l'histoire du championnat américain de basket.",
+   "url": "https://fr.wikipedia.org/wiki/Muggsy_Bogues",
+   "theme": "sport",
+   "quote": [
+    "C'est le plus petit",
+    "NBA, avec 1,60 m"
+   ]
+  },
+  {
+   "id": "ostermeyer",
+   "date": "1948",
+   "title": "Pianiste et double championne olympique",
+   "text": "La Française Micheline Ostermeyer gagne deux médailles d'or et une de bronze aux Jeux de Londres. Elle joue aussi du piano.",
+   "url": "https://fr.wikipedia.org/wiki/Micheline_Ostermeyer",
+   "theme": "sport",
+   "quote": [
+    "Lors des Jeux olympiques",
+    "et une de bronze"
+   ]
+  },
+  {
+   "id": "milon",
+   "date": "",
+   "title": "Vainqueur parce que personne n'est venu",
+   "text": "Le lutteur grec Milon de Crotone gagne un jour faute d'adversaire. Les Grecs appelaient cela une « victoire sans poussière ».",
+   "url": "https://fr.wikipedia.org/wiki/Milon_de_Crotone",
+   "theme": "sport",
+   "quote": [
+    "aucun adversaire ne se",
+    "« victoire sans poussière"
+   ]
+  },
+  {
+   "id": "lenglen",
+   "date": "",
+   "title": "181 victoires d'affilée au tennis",
+   "text": "C'est la série de la Française Suzanne Lenglen, surnommée « la Divine ». Un court de Roland-Garros porte son nom.",
+   "url": "https://fr.wikipedia.org/wiki/Suzanne_Lenglen",
+   "theme": "sport",
+   "quote": [
+    "Le deuxième court principal",
+    "Roland-Garros porte son nom"
+   ]
+  },
+  {
+   "id": "fontaine",
+   "date": "1958",
+   "title": "13 buts en une seule Coupe du monde",
+   "text": "Le Français Just Fontaine les marque en Suède, où la France atteint la demi-finale.",
+   "url": "https://fr.wikipedia.org/wiki/Just_Fontaine",
+   "theme": "sport",
+   "quote": [
+    "la Coupe du monde",
+    "la France est demi-finaliste"
+   ]
+  },
+  {
+   "id": "yachine",
+   "date": "1963",
+   "title": "Le seul gardien de but Ballon d'or",
+   "text": "Lev Yachine jouait tout en noir pour l'URSS. On l'appelait « l'Araignée noire ».",
+   "url": "https://fr.wikipedia.org/wiki/Lev_Yachine",
+   "theme": "sport",
+   "quote": [
+    "il est le seul",
+    "est attribué en 1963"
+   ]
+  },
+  {
+   "id": "olympie",
+   "date": "",
+   "title": "Des Jeux olympiques pendant plus de mille ans",
+   "text": "Ceux de l'Antiquité ont lieu tous les quatre ans, en l'honneur de Zeus. La tradition place les premiers en 776 avant J.-C.",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_antiques",
+   "theme": "sport",
+   "quote": [
+    "en l'honneur de Zeus",
+    "plus de mille ans"
+   ]
+  },
+  {
+   "id": "paume",
+   "date": "",
+   "title": "Le tennis s'est d'abord joué à la main",
+   "text": "Son ancêtre, le jeu de paume, se jouait à main nue ou avec un gant. La raquette n'est arrivée qu'ensuite.",
+   "url": "https://fr.wikipedia.org/wiki/Jeu_de_paume",
+   "theme": "sport",
+   "quote": [
+    "D'abord pratiqué à main",
+    "Il est l'ancêtre direct"
+   ]
+  },
+  {
+   "id": "poing",
+   "date": "1968",
+   "title": "Un poing levé sur le podium",
+   "text": "À Mexico, les Américains Tommie Smith et John Carlos protestent ainsi contre les discriminations envers les Noirs. Le troisième homme, blanc, porte un badge pour les soutenir.",
+   "url": "https://fr.wikipedia.org/wiki/Tommie_Smith",
+   "theme": "sport",
+   "quote": [
+    "en signe de soutien,",
+    "blanc, porte un badge"
+   ]
+  },
+  {
+   "id": "vendee",
+   "date": "",
+   "title": "Autour du monde, seul et sans escale",
+   "text": "Le Vendée Globe part et arrive aux Sables-d'Olonne. Le record est de 64 jours, mais les plus lents peuvent mettre plus de 150 jours.",
+   "url": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Globe",
+   "theme": "sport",
+   "quote": [
+    "Les concurrents les plus",
+    "plus de 150 jours"
+   ]
+  },
+  {
+   "id": "tabei",
+   "date": "1975",
+   "title": "La première femme au sommet de l'Everest",
+   "text": "C'est l'alpiniste japonaise Junko Tabei, le 16 mai 1975, à 35 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Junko_Tabei",
+   "theme": "sport",
+   "quote": [
+    "Elle fut la première",
+    "le 16 mai 1975"
+   ]
+  },
+  {
+   "id": "hillary",
+   "date": "",
+   "title": "Le pôle Nord, le pôle Sud et l'Everest",
+   "text": "Edmund Hillary est la première personne à avoir atteint les trois. Il était néo-zélandais.",
+   "url": "https://fr.wikipedia.org/wiki/Edmund_Hillary",
+   "theme": "sport",
+   "quote": [
+    "la première personne à",
+    "le sommet de l'Everest"
+   ]
+  },
+  {
+   "id": "rudolph",
+   "date": "1960",
+   "title": "Trois médailles d'or en sprint à Rome",
+   "text": "À 20 ans, l'Américaine Wilma Rudolph gagne le 100 mètres, le 200 mètres et le relais.",
+   "url": "https://fr.wikipedia.org/wiki/Wilma_Rudolph",
+   "theme": "sport",
+   "quote": [
+    "triple médaille d'or des",
+    "200 mètres et relais"
+   ]
+  },
+  {
+   "id": "longo",
+   "date": "",
+   "title": "38 records du monde à vélo",
+   "text": "La cycliste Jeannie Longo a aussi participé aux Jeux olympiques de 1984 à 2008.",
+   "url": "https://fr.wikipedia.org/wiki/Jeannie_Longo",
+   "theme": "sport",
+   "quote": [
+    "aux Jeux olympiques de 1984 à 2008"
    ]
   },
   {
