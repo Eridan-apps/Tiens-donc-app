@@ -1,5 +1,5 @@
 {
- "version": 29974833,
+ "version": 29974839,
  "facts": [
   {
    "id": "danse",
@@ -4039,6 +4039,149 @@
    ]
   },
   {
+   "id": "jo1900",
+   "date": "1900",
+   "title": "Des athlètes olympiques sans le savoir",
+   "text": "À Paris, les épreuves font partie de l'Exposition universelle et ne sont pas annoncées comme des Jeux olympiques. Certains athlètes ne l'ont jamais su.",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_de_1900",
+   "theme": "sport",
+   "quote": [
+    "de nombreux athlètes ignoreront,",
+    "disputé des Jeux olympiques"
+   ]
+  },
+  {
+   "id": "mondial30",
+   "date": "1930",
+   "title": "Une équipe rate son bateau pour la Coupe du monde",
+   "text": "L'Égypte manque le départ et doit renoncer au tout premier Mondial, en Uruguay. Pour les Européens, l'aller seul prend deux semaines de bateau.",
+   "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1930",
+   "theme": "sport",
+   "quote": [
+    "enfin l'Égypte, qui débutera",
+    "avoir manqué son bateau"
+   ]
+  },
+  {
+   "id": "laurent",
+   "date": "1930",
+   "title": "Le premier but en Coupe du monde est français",
+   "text": "Lucien Laurent le marque contre le Mexique. Seules treize équipes participent à ce premier Mondial.",
+   "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1930",
+   "theme": "sport",
+   "quote": [
+    "Le premier but de",
+    "le Français Lucien Laurent"
+   ]
+  },
+  {
+   "id": "merckx",
+   "date": "",
+   "title": "625 courses gagnées par un seul cycliste",
+   "text": "Le Belge Eddy Merckx était surnommé « le Cannibale ». Il a aussi remporté cinq fois le Tour de France.",
+   "url": "https://fr.wikipedia.org/wiki/Eddy_Merckx",
+   "theme": "sport",
+   "quote": [
+    "Il remporte 625 courses"
+   ]
+  },
+  {
+   "id": "phelps",
+   "date": "",
+   "title": "28 médailles olympiques pour un seul homme",
+   "text": "Le nageur américain Michael Phelps en a gagné 23 en or. En 2008, il remporte les huit épreuves auxquelles il participe.",
+   "url": "https://fr.wikipedia.org/wiki/Michael_Phelps",
+   "theme": "sport",
+   "quote": [
+    "il remporte les huit",
+    "épreuves auxquelles il participe"
+   ]
+  },
+  {
+   "id": "badminton",
+   "date": "",
+   "title": "Le badminton porte le nom d'un château",
+   "text": "Il a été codifié à Badminton House, en Angleterre. Son volant est si léger qu'il pèse à peine 5 grammes.",
+   "url": "https://fr.wikipedia.org/wiki/Badminton",
+   "theme": "sport",
+   "quote": [
+    "nommé d'après le château",
+    "il a été codifié"
+   ]
+  },
+  {
+   "id": "riner",
+   "date": "",
+   "title": "154 combats gagnés d'affilée",
+   "text": "C'est la série du judoka français Teddy Riner. Il avait commencé le judo à 5 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Teddy_Riner",
+   "theme": "sport",
+   "quote": [
+    "Il s'initie au judo",
+    "l'âge de 5 ans"
+   ]
+  },
+  {
+   "id": "bonaly",
+   "date": "",
+   "title": "Un salto arrière, réception sur un pied",
+   "text": "Cette figure de patinage porte le nom de celle qui l'a créée : la Française Surya Bonaly.",
+   "url": "https://fr.wikipedia.org/wiki/Surya_Bonaly",
+   "theme": "sport",
+   "quote": [
+    "le salto arrière (ou",
+    "nom, le « Bonaly"
+   ]
+  },
+  {
+   "id": "hakasport",
+   "date": "1905",
+   "title": "Le haka n'a pas été inventé pour le rugby",
+   "text": "C'est une danse rituelle des Maoris, pratiquée lors de cérémonies ou de conflits. Les All Blacks la font avant leurs matchs depuis 1905.",
+   "url": "https://fr.wikipedia.org/wiki/Haka",
+   "theme": "sport",
+   "quote": [
+    "une danse chantée rituelle",
+    "Maoris lors de conflits"
+   ]
+  },
+  {
+   "id": "biathlon",
+   "date": "",
+   "title": "Skier vite, puis viser calmement",
+   "text": "Le biathlon mélange ski de fond et tir à la carabine. Il est d'origine militaire et figure aux Jeux olympiques depuis 1960.",
+   "url": "https://fr.wikipedia.org/wiki/Biathlon",
+   "theme": "sport",
+   "quote": [
+    "associe le ski de",
+    "la carabine. D'origine militaire"
+   ]
+  },
+  {
+   "id": "judo",
+   "date": "1882",
+   "title": "Judo veut dire « voie de la souplesse »",
+   "text": "Le Japonais Jigorō Kanō le crée après avoir retiré les techniques dangereuses d'anciens arts martiaux.",
+   "url": "https://fr.wikipedia.org/wiki/Judo",
+   "theme": "sport",
+   "quote": [
+    "Kanō écarta toute technique",
+    "anciennes écoles d'arts martiaux"
+   ]
+  },
+  {
+   "id": "sables",
+   "date": "",
+   "title": "250 km à pied dans le désert",
+   "text": "Le Marathon des Sables se court au Maroc en six étapes. Les participants doivent transporter toute leur nourriture.",
+   "url": "https://fr.wikipedia.org/wiki/Marathon_des_Sables",
+   "theme": "sport",
+   "quote": [
+    "au Maroc sur environ",
+    "km en six étapes"
+   ]
+  },
+  {
    "id": "cascade",
    "date": "",
    "title": "La plus grande chute d'eau est sous la mer",
@@ -5501,6 +5644,175 @@
    },
    "quote": [
     "padded paddling pool filled with cold gravy"
+   ]
+  },
+  {
+   "id": "gestring",
+   "date": "1936",
+   "title": "Championne olympique à 13 ans",
+   "text": "L'Américaine Marjorie Gestring gagne le concours de plongeon des Jeux de Berlin. C'est la plus jeune à avoir gagné une épreuve individuelle.",
+   "url": "https://www.guinnessworldrecords.com/world-records/youngest-olympic-gold-medallist-individual-discipline",
+   "theme": "sport",
+   "photo": "Marjorie Gestring",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "springboard diving title at",
+    "13 yr 268 days"
+   ]
+  },
+  {
+   "id": "rouges36",
+   "date": "2011",
+   "title": "36 cartons rouges dans un seul match",
+   "text": "En Argentine, une bagarre générale éclate dans un match de cinquième division. L'arbitre expulse tout le monde, remplaçants compris.",
+   "url": "https://www.guinnessworldrecords.com/world-records/64281-most-red-cards-in-a-football-match",
+   "theme": "sport",
+   "photo": "Carton rouge",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "11 onfield players and",
+    "substitutes) were sent off"
+   ]
+  },
+  {
+   "id": "fromage",
+   "date": "",
+   "title": "Ils dévalent une colline derrière un fromage",
+   "text": "En Angleterre, on court après un fromage de 3,6 kg lancé dans une pente très raide. La plus ancienne trace écrite de cette course date de 1836.",
+   "url": "https://www.guinnessworldrecords.com/world-records/755460-longest-running-cheese-rolling-race",
+   "theme": "sport",
+   "photo": "Cooper's Hill Cheese-Rolling and Wake",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "in pursuit of the 8-lb (3.6-kg) double-gloucester"
+   ]
+  },
+  {
+   "id": "fleche",
+   "date": "1673",
+   "title": "Un trophée disputé depuis 1673",
+   "text": "C'est une flèche en argent, remise au vainqueur d'un concours de tir à l'arc anglais. L'original est au musée, le gagnant emporte une copie.",
+   "url": "https://www.guinnessworldrecords.com/world-records/411356-oldest-sports-trophy",
+   "theme": "sport",
+   "photo": "Tir à l'arc",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "take home a replica",
+    "of the silver arrow"
+   ]
+  },
+  {
+   "id": "suni",
+   "date": "2007",
+   "title": "Un marathon couru dans l'espace",
+   "text": "L'astronaute Sunita Williams participe au marathon de Boston depuis la Station spatiale, attachée à un tapis roulant. Pendant sa course, elle fait au moins deux fois le tour de la Terre.",
+   "url": "https://www.guinnessworldrecords.com/world-records/fastest-time-to-complete-a-marathon-in-orbit",
+   "theme": "sport",
+   "photo": "Sunita Williams",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "the 111th Boston Marathon",
+    "on 16 April 2007"
+   ]
+  },
+  {
+   "id": "pele",
+   "date": "1958",
+   "title": "Pelé marque en Coupe du monde à 17 ans",
+   "text": "Il est le plus jeune buteur de l'histoire de la compétition. Son but est inscrit contre le pays de Galles, en Suède.",
+   "url": "https://www.guinnessworldrecords.com/world-records/74305-youngest-goalscorer-in-a-football-soccer-fifa-world-cup",
+   "theme": "sport",
+   "photo": "Pelé",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "Pelé, aged 17 yrs",
+    "on 19 June 1958"
+   ]
+  },
+  {
+   "id": "pourtales",
+   "date": "1900",
+   "title": "Première championne olympique, à la voile",
+   "text": "Hélène de Pourtalès gagne pour la Suisse avec son mari et son neveu, à Meulan, près de Paris. Ces Jeux sont les premiers ouverts aux femmes.",
+   "url": "https://www.guinnessworldrecords.com/world-records/first-olympic-champion-female",
+   "theme": "sport",
+   "photo": "Hélène de Pourtalès",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "The 1900 Olympics were",
+    "were allowed to compete"
+   ]
+  },
+  {
+   "id": "hiver",
+   "date": "1924",
+   "title": "Les premiers Jeux d'hiver sont français",
+   "text": "Ils ont lieu à Chamonix et ne comptent que 16 épreuves. On y voit 247 hommes, et seulement 11 femmes.",
+   "url": "https://www.guinnessworldrecords.com/world-records/first-winter-olympic-games",
+   "theme": "sport",
+   "photo": "Jeux olympiques d'hiver de 1924",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "a total of 247",
+    "across just 16 events"
+   ]
+  },
+  {
+   "id": "miura",
+   "date": "2013",
+   "title": "Au sommet de l'Everest à 80 ans",
+   "text": "Le Japonais Yuichiro Miura l'atteint après deux opérations du cœur. Incapable de redescendre seul jusqu'en bas, il finit en hélicoptère.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/8/japanese-skier-went-on-incredible-journey-to-become-oldest-man-to-climb-everest-757622",
+   "theme": "sport",
+   "photo": "Yuichiro Miura",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "He was 80 years",
+    "on 23 May 2013"
+   ]
+  },
+  {
+   "id": "vieille",
+   "date": "1904",
+   "title": "L'or olympique, sans aucun adversaire",
+   "text": "Aux Jeux de Saint-Louis, une seule équipe féminine s'inscrit au tir à l'arc. Eliza Pollock devient ainsi championne à 63 ans.",
+   "url": "https://www.guinnessworldrecords.com/world-records/692420-oldest-olympic-gold-medallist-female",
+   "theme": "sport",
+   "photo": "Tir à l'arc aux Jeux olympiques de 1904",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "aged 63 years 333",
+    "Olympics in St Louis"
    ]
   }
  ]
