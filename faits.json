@@ -1,5 +1,5 @@
 {
- "version": 29974822,
+ "version": 29974833,
  "facts": [
   {
    "id": "danse",
@@ -1457,6 +1457,126 @@
    ]
   },
   {
+   "id": "vivaldi",
+   "date": "",
+   "title": "Vivaldi était prêtre, et roux",
+   "text": "D'où son surnom de « Prêtre roux ». Il se vantait de composer un concerto plus vite qu'un copiste ne pouvait le recopier.",
+   "url": "https://fr.wikipedia.org/wiki/Antonio_Vivaldi",
+   "theme": "arts",
+   "quote": [
+    "il se targuait de",
+    "ne pouvait le transcrire"
+   ]
+  },
+  {
+   "id": "saisons",
+   "date": "",
+   "title": "Les Quatre Saisons ont été oubliées",
+   "text": "L'œuvre de Vivaldi, publiée en 1725, n'est redécouverte qu'au milieu du XXe siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Les_Quatre_Saisons",
+   "theme": "arts",
+   "quote": [
+    "Depuis sa redécouverte au",
+    "milieu du XXe siècle"
+   ]
+  },
+  {
+   "id": "bohemian",
+   "date": "1975",
+   "title": "Un tube de Queen sans refrain",
+   "text": "« Bohemian Rhapsody », écrite par Freddie Mercury, passe de l'opéra au hard rock en six parties. Il s'en est vendu environ 15 millions.",
+   "url": "https://fr.wikipedia.org/wiki/Bohemian_Rhapsody",
+   "theme": "arts",
+   "quote": [
+    "découpée en six parties,",
+    "est dépourvue de refrain"
+   ]
+  },
+  {
+   "id": "starwars",
+   "date": "1977",
+   "title": "Star Wars a commencé par le milieu",
+   "text": "Le premier film sorti est l'épisode IV. Les épisodes I, II et III n'arrivent au cinéma qu'à partir de 1999.",
+   "url": "https://fr.wikipedia.org/wiki/Star_Wars",
+   "theme": "arts",
+   "quote": [
+    "Les épisodes IV, V",
+    "I, II et III"
+   ]
+  },
+  {
+   "id": "gaulois",
+   "date": "1959",
+   "title": "Astérix naît dans un journal",
+   "text": "René Goscinny et Albert Uderzo le créent pour le premier numéro de « Pilote ». La série comptait 41 albums fin 2025.",
+   "url": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix",
+   "theme": "arts",
+   "quote": [
+    "créée le 29 octobre",
+    "du journal français Pilote"
+   ]
+  },
+  {
+   "id": "toystory",
+   "date": "1995",
+   "title": "Le premier long métrage de Pixar",
+   "text": "« Toy Story » est le premier long métrage du studio en images de synthèse. Il rapporte près de 362 millions de dollars.",
+   "url": "https://fr.wikipedia.org/wiki/Toy_Story",
+   "theme": "arts",
+   "quote": [
+    "il est le premier",
+    "synthèse des studios Pixar"
+   ]
+  },
+  {
+   "id": "sixtine",
+   "date": "",
+   "title": "On élit les papes sous un plafond de Michel-Ange",
+   "text": "Les cardinaux votent dans la chapelle Sixtine, au Vatican. Michel-Ange a peint sa voûte entre 1508 et 1512.",
+   "url": "https://fr.wikipedia.org/wiki/Chapelle_Sixtine",
+   "theme": "arts",
+   "quote": [
+    "les cardinaux réunis en",
+    "élisent le nouveau pape"
+   ]
+  },
+  {
+   "id": "atomium",
+   "date": "1958",
+   "title": "Un atome de fer géant à Bruxelles ?",
+   "text": "Pas tout à fait : l'Atomium représente la structure d'un cristal de fer, agrandie 165 milliards de fois.",
+   "url": "https://fr.wikipedia.org/wiki/Atomium",
+   "theme": "arts",
+   "quote": [
+    "construit à l'occasion de",
+    "165 milliards de fois"
+   ]
+  },
+  {
+   "id": "menines",
+   "date": "1656",
+   "title": "Le peintre s'est glissé dans son tableau",
+   "text": "Dans « Les Ménines », Vélasquez se montre en train de peindre. Le roi et la reine n'apparaissent que dans un miroir, au fond.",
+   "url": "https://fr.wikipedia.org/wiki/Les_M%C3%A9nines",
+   "theme": "arts",
+   "quote": [
+    "Un miroir à l'arrière",
+    "et de la reine"
+   ]
+  },
+  {
+   "id": "penseur",
+   "date": "",
+   "title": "Le Penseur s'appelait d'abord Le Poète",
+   "text": "Rodin le crée en 1880 pour décorer une porte monumentale, La Porte de l'Enfer. Il devient ensuite une œuvre à part entière.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Penseur",
+   "theme": "arts",
+   "quote": [
+    "initialement créée à Paris",
+    "de l'Enfer de Rodin"
+   ]
+  },
+  {
    "id": "antarctique",
    "date": "",
    "title": "Un continent sous 1,6 km de glace",
@@ -1819,6 +1939,102 @@
    ]
   },
   {
+   "id": "krakatoa",
+   "date": "",
+   "title": "Le volcan qui a eu un enfant",
+   "text": "Le Krakatoa explose en 1883. Au XXe siècle, une nouvelle île sort au même endroit : Anak Krakatau, « l'enfant du Krakatoa ».",
+   "url": "https://fr.wikipedia.org/wiki/Krakatoa",
+   "theme": "geographie",
+   "quote": [
+    "le volcan donne naissance",
+    "(« enfant du Krakatoa"
+   ]
+  },
+  {
+   "id": "tambora",
+   "date": "1815",
+   "title": "Un volcan perd près de 1 500 mètres d'un coup",
+   "text": "Le Tambora, en Indonésie, passe d'environ 4 300 à 2 850 mètres. C'est l'éruption la plus violente des temps historiques.",
+   "url": "https://fr.wikipedia.org/wiki/Tambora",
+   "theme": "geographie",
+   "quote": [
+    "Il culmine à 2",
+    "avant l'éruption de 1815"
+   ]
+  },
+  {
+   "id": "bigben",
+   "date": "",
+   "title": "Big Ben n'est pas le nom de la tour",
+   "text": "C'est le surnom de sa cloche de 13,7 tonnes. La tour s'appelle officiellement Elizabeth Tower depuis 2012.",
+   "url": "https://fr.wikipedia.org/wiki/Big_Ben",
+   "theme": "geographie",
+   "quote": [
+    "étant le surnom de",
+    "se trouvant au sommet"
+   ]
+  },
+  {
+   "id": "islande",
+   "date": "",
+   "title": "Une île entre deux plaques de la Terre",
+   "text": "L'Islande est posée là où se rejoignent la plaque nord-américaine et la plaque eurasienne. Elle doit à cette position ses nombreux volcans.",
+   "url": "https://fr.wikipedia.org/wiki/Islande",
+   "theme": "geographie",
+   "quote": [
+    "la dorsale médio-atlantique séparant",
+    "une intense activité volcanique"
+   ]
+  },
+  {
+   "id": "gibraltar",
+   "date": "",
+   "title": "14,3 km entre l'Espagne et le Maroc",
+   "text": "Le détroit de Gibraltar est le seul passage maritime naturel entre l'Atlantique et la Méditerranée.",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Gibraltar",
+   "theme": "geographie",
+   "quote": [
+    "le seul passage maritime",
+    "et la mer Méditerranée"
+   ]
+  },
+  {
+   "id": "danube",
+   "date": "",
+   "title": "Quatre capitales sur un même fleuve",
+   "text": "Le Danube baigne Vienne, Bratislava, Budapest et Belgrade. Il traverse ou longe dix pays.",
+   "url": "https://fr.wikipedia.org/wiki/Danube",
+   "theme": "geographie",
+   "quote": [
+    "baigne plusieurs capitales de",
+    "Bratislava, Budapest et Belgrade"
+   ]
+  },
+  {
+   "id": "saintmarin",
+   "date": "",
+   "title": "La plus ancienne république du monde",
+   "text": "Saint-Marin est un tout petit État entouré par l'Italie, d'environ 34 000 habitants. C'est la république qui dure depuis le plus longtemps sans interruption.",
+   "url": "https://fr.wikipedia.org/wiki/Saint-Marin",
+   "theme": "geographie",
+   "quote": [
+    "la plus ancienne république",
+    "manière continue jusqu'à aujourd'hui"
+   ]
+  },
+  {
+   "id": "montblanc",
+   "date": "",
+   "title": "Le mont Blanc n'a pas une hauteur fixe",
+   "text": "Son sommet est couvert d'une crête de neige dont l'épaisseur varie. Des géomètres montent donc le mesurer tous les deux ans.",
+   "url": "https://fr.wikipedia.org/wiki/Mont_Blanc",
+   "theme": "geographie",
+   "quote": [
+    "liée aux variations d'épaisseur",
+    "tous les deux ans"
+   ]
+  },
+  {
    "id": "zanzibar",
    "date": "1896",
    "title": "Une guerre de 38 minutes",
@@ -2090,6 +2306,173 @@
    "quote": [
     "ensevelie à l'automne 79",
     "d'une éruption du Vésuve"
+   ]
+  },
+  {
+   "id": "centans",
+   "date": "",
+   "title": "La guerre de Cent Ans a duré 116 ans",
+   "text": "Elle va de 1337 à 1453, avec de longues trêves. Son nom ne lui a été donné qu'au XIXe siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans",
+   "theme": "histoire",
+   "quote": [
+    "une construction historiographique établie au XIXe siècle"
+   ]
+  },
+  {
+   "id": "magellan",
+   "date": "1521",
+   "title": "Magellan n'a pas fini son tour du monde",
+   "text": "Il est tué aux Philippines. C'est son lieutenant, Juan Sebastián Elcano, qui ramène le navire à Séville.",
+   "url": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan",
+   "theme": "histoire",
+   "quote": [
+    "les îles Philippines où,",
+    "combat en avril 1521"
+   ]
+  },
+  {
+   "id": "toutankh",
+   "date": "",
+   "title": "Un pharaon de 9 ans",
+   "text": "Toutânkhamon monte sur le trône encore enfant et meurt vers 18 ans. Il doit sa célébrité à sa tombe et à son trésor, découverts en 1922.",
+   "url": "https://fr.wikipedia.org/wiki/Tout%C3%A2nkhamon",
+   "theme": "histoire",
+   "quote": [
+    "Il doit sa célébrité",
+    "le 4 novembre 1922"
+   ]
+  },
+  {
+   "id": "phare",
+   "date": "",
+   "title": "Un phare en service pendant presque 1 700 ans",
+   "text": "Celui d'Alexandrie, en Égypte, mesurait au moins 100 mètres. Des tremblements de terre en sont venus à bout au XIVe siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Phare_d%27Alexandrie",
+   "theme": "histoire",
+   "quote": [
+    "l'édifice reste en fonction",
+    "des tremblements de terre"
+   ]
+  },
+  {
+   "id": "taj",
+   "date": "1631",
+   "title": "Le Taj Mahal est un tombeau",
+   "text": "L'empereur Shâh Jahân le fait construire pour son épouse, morte à la naissance de leur quatorzième enfant.",
+   "url": "https://fr.wikipedia.org/wiki/Taj_Mahal",
+   "theme": "histoire",
+   "quote": [
+    "C'est un mausolée de",
+    "mémoire de son épouse"
+   ]
+  },
+  {
+   "id": "pirate",
+   "date": "",
+   "title": "Une cheffe pirate à la tête de 300 jonques",
+   "text": "Au début du XIXe siècle, Ching Shih commande des dizaines de milliers de pirates en mer de Chine. Elle finit par faire entrer ses équipages dans l'administration.",
+   "url": "https://fr.wikipedia.org/wiki/Ching_Shih",
+   "theme": "histoire",
+   "quote": [
+    "Elle commande plus de",
+    "et 40 000 pirates"
+   ]
+  },
+  {
+   "id": "sansete",
+   "date": "1816",
+   "title": "L'année sans été",
+   "text": "Un volcan indonésien, le Tambora, a explosé en 1815. L'année suivante, le soleil se montre à peine en Europe et les récoltes pourrissent.",
+   "url": "https://fr.wikipedia.org/wiki/Ann%C3%A9e_sans_%C3%A9t%C3%A9",
+   "theme": "histoire",
+   "quote": [
+    "les pommes de terre",
+    "à même le sol"
+   ]
+  },
+  {
+   "id": "otzi",
+   "date": "1991",
+   "title": "Un homme de 5 000 ans sort d'un glacier",
+   "text": "Ötzi est découvert par hasard dans les Alpes, à 3 210 mètres d'altitude. L'enquête a montré que cet homme avait été tué.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%96tzi",
+   "theme": "histoire",
+   "quote": [
+    "découvert fortuitement le 19",
+    "3 210 mètres d'altitude"
+   ]
+  },
+  {
+   "id": "jenkins",
+   "date": "1739",
+   "title": "Une guerre nommée d'après une oreille",
+   "text": "La guerre de l'oreille de Jenkins oppose la Grande-Bretagne et l'Espagne, surtout dans les Caraïbes. À la fin, retour à la case départ.",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_de_l%27oreille_de_Jenkins",
+   "theme": "histoire",
+   "quote": [
+    "de 1739 à 1748,",
+    "de Grande-Bretagne et d’Espagne"
+   ]
+  },
+  {
+   "id": "angkor",
+   "date": "",
+   "title": "Un temple dessiné sur un drapeau",
+   "text": "Angkor Vat figure sur le drapeau du Cambodge. Ce temple du XIIe siècle a d'abord été hindou, puis bouddhiste.",
+   "url": "https://fr.wikipedia.org/wiki/Angkor_Vat",
+   "theme": "histoire",
+   "quote": [
+    "Il a progressivement été",
+    "transformé en temple bouddhiste"
+   ]
+  },
+  {
+   "id": "prohibition",
+   "date": "1920",
+   "title": "Treize ans sans alcool aux États-Unis",
+   "text": "En fabriquer ou en vendre est interdit jusqu'en 1933. La consommation baisse les premières années, puis l'effet s'inverse.",
+   "url": "https://fr.wikipedia.org/wiki/Prohibition",
+   "theme": "histoire",
+   "quote": [
+    "cet effet est immédiatement",
+    "suivi d'un résultat inverse"
+   ]
+  },
+  {
+   "id": "hatchep",
+   "date": "",
+   "title": "Une femme pharaon",
+   "text": "Hatchepsout monte sur le trône d'Égypte vers 1479 avant J.-C. Elle règne en même temps que Thoutmôsis III, le fils de son époux.",
+   "url": "https://fr.wikipedia.org/wiki/Hatchepsout",
+   "theme": "histoire",
+   "quote": [
+    "monte sur le trône",
+    "fils de son époux"
+   ]
+  },
+  {
+   "id": "biblio",
+   "date": "",
+   "title": "Un zoo à la bibliothèque",
+   "text": "Celle d'Alexandrie avait aussi un observatoire et des jardins. On ignore encore pourquoi elle a disparu.",
+   "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_d%27Alexandrie",
+   "theme": "histoire",
+   "quote": [
+    "un observatoire astronomique, des",
+    "et même un zoo"
+   ]
+  },
+  {
+   "id": "atlantropa",
+   "date": "",
+   "title": "Il voulait faire baisser la Méditerranée",
+   "text": "Dans les années 1920, l'architecte allemand Herman Sörgel imagine des barrages géants, dont un à Gibraltar, pour créer de nouvelles terres.",
+   "url": "https://fr.wikipedia.org/wiki/Atlantropa",
+   "theme": "histoire",
+   "quote": [
+    "comme le détroit de",
+    "créer de nouvelles terres"
    ]
   },
   {
@@ -2596,6 +2979,138 @@
    ]
   },
   {
+   "id": "emeu",
+   "date": "",
+   "title": "L'émeu court à 58 km/h",
+   "text": "Il ne vole pas, mais peut atteindre deux mètres de haut. Seules les autruches sont plus grandes que lui.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89meu_d%27Australie",
+   "theme": "nature",
+   "quote": [
+    "Pouvant atteindre deux mètres",
+    "derrière les deux autruches"
+   ]
+  },
+  {
+   "id": "elena",
+   "date": "",
+   "title": "Le plus petit oiseau pèse moins de 2 grammes",
+   "text": "C'est le mâle du colibri d'Elena, qui vit à Cuba. Il mesure 5 à 6 centimètres.",
+   "url": "https://fr.wikipedia.org/wiki/Colibri_d%27Elena",
+   "theme": "nature",
+   "quote": [
+    "une longueur totale de",
+    "de tous les oiseaux"
+   ]
+  },
+  {
+   "id": "loutre",
+   "date": "",
+   "title": "La loutre de mer sait se servir d'outils",
+   "text": "Elle prend des pierres pour décrocher ses proies ou casser leurs coquilles. Peu de mammifères utilisent des outils.",
+   "url": "https://fr.wikipedia.org/wiki/Enhydra_lutris",
+   "theme": "nature",
+   "quote": [
+    "l'utilisation de pierres pour",
+    "à utiliser des outils"
+   ]
+  },
+  {
+   "id": "fennec",
+   "date": "",
+   "title": "De grandes oreilles contre la chaleur",
+   "text": "Le fennec s'en sert pour se rafraîchir et pour repérer ses proies. C'est aussi la plus petite espèce sauvage de la famille des chiens.",
+   "url": "https://fr.wikipedia.org/wiki/Fennec",
+   "theme": "nature",
+   "quote": [
+    "ses grandes oreilles utilisées",
+    "proies et la thermorégulation"
+   ]
+  },
+  {
+   "id": "girafe",
+   "date": "",
+   "title": "La girafe s'est appelée « chameau-panthère »",
+   "text": "C'est le sens de son ancien nom, camélopard : chameau pour le long cou, panthère pour les taches.",
+   "url": "https://fr.wikipedia.org/wiki/Girafe",
+   "theme": "nature",
+   "quote": [
+    "anciennement appelé camélopard, du",
+    "en raison des taches"
+   ]
+  },
+  {
+   "id": "hippo",
+   "date": "",
+   "title": "L'hippopotame est un cousin des baleines",
+   "text": "La famille des hippopotames est la plus proche de celle des cétacés. Elle ne compte plus que deux espèces.",
+   "url": "https://fr.wikipedia.org/wiki/Hippopotamidae",
+   "theme": "nature",
+   "quote": [
+    "Les Hippopotamidae sont le",
+    "groupe frère des cétacés"
+   ]
+  },
+  {
+   "id": "picvert",
+   "date": "",
+   "title": "Un pic qui mange surtout par terre",
+   "text": "Le pic vert descend au sol chercher des fourmis, qu'il attrape avec sa langue longue et collante. Son cri ressemble à un ricanement.",
+   "url": "https://fr.wikipedia.org/wiki/Pic_vert",
+   "theme": "nature",
+   "quote": [
+    "vient souvent au sol",
+    "langue longue et collante"
+   ]
+  },
+  {
+   "id": "kakapo",
+   "date": "",
+   "title": "Le seul perroquet qui ne vole pas",
+   "text": "Le kakapo vit la nuit, en Nouvelle-Zélande. C'est aussi le plus lourd de tous les perroquets.",
+   "url": "https://fr.wikipedia.org/wiki/Strigops_kakapo",
+   "theme": "nature",
+   "quote": [
+    "c'est le seul perroquet",
+    "et le plus lourd"
+   ]
+  },
+  {
+   "id": "bombardier",
+   "date": "",
+   "title": "Un insecte qui tire un liquide bouillant",
+   "text": "Le coléoptère bombardier mélange deux produits dans son abdomen et vise ses ennemis. Avalé par un crapaud, il peut se faire recracher vivant.",
+   "url": "https://fr.wikipedia.org/wiki/Col%C3%A9opt%C3%A8re_bombardier",
+   "theme": "nature",
+   "quote": [
+    "la capacité de projeter",
+    "liquide corrosif en ébullition"
+   ]
+  },
+  {
+   "id": "welwitschia",
+   "date": "",
+   "title": "Deux feuilles pour plus de mille ans",
+   "text": "La welwitschia n'a que deux grandes feuilles, qui poussent toute sa vie. Certaines plantes ont entre 1 000 et 2 000 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Welwitschia_mirabilis",
+   "theme": "nature",
+   "quote": [
+    "constituée de deux grandes",
+    "croissent de façon indéfinie"
+   ]
+  },
+  {
+   "id": "ginkgo",
+   "date": "",
+   "title": "Un arbre seul au monde",
+   "text": "Le ginkgo est le dernier survivant d'une lignée apparue il y a plus de 270 millions d'années. Il a passé les glaciations dans le sud de la Chine.",
+   "url": "https://fr.wikipedia.org/wiki/Ginkgo_biloba",
+   "theme": "nature",
+   "quote": [
+    "dans quelques rares refuges",
+    "Sud de la Chine"
+   ]
+  },
+  {
    "id": "lovelace",
    "date": "",
    "title": "La première programmeuse, avant l'ordinateur",
@@ -3077,6 +3592,138 @@
    "quote": [
     "dans les domaines de",
     "théologie et de l'alchimie"
+   ]
+  },
+  {
+   "id": "mains",
+   "date": "",
+   "title": "Il conseillait de se laver les mains, on l'a rejeté",
+   "text": "Au XIXe siècle, le médecin Ignace Semmelweis montre que ce geste sauve des femmes après l'accouchement. Ses confrères refusent de le croire.",
+   "url": "https://fr.wikipedia.org/wiki/Ignace_Philippe_Semmelweis",
+   "theme": "sciences",
+   "quote": [
+    "le lavage des mains",
+    "par la fièvre puerpérale"
+   ]
+  },
+  {
+   "id": "lamarr",
+   "date": "",
+   "title": "Une star de cinéma derrière une idée du sans-fil",
+   "text": "Hedy Lamarr invente avec un compositeur un moyen de coder des transmissions. Le principe sert aujourd'hui aux téléphones portables.",
+   "url": "https://fr.wikipedia.org/wiki/Hedy_Lamarr",
+   "theme": "sciences",
+   "quote": [
+    "en inventant avec le",
+    "de coder des transmissions"
+   ]
+  },
+  {
+   "id": "terechkova",
+   "date": "1963",
+   "title": "Une femme seule dans l'espace",
+   "text": "Valentina Terechkova est la première à y aller. En près de trois jours, elle fait 48 fois le tour de la Terre.",
+   "url": "https://fr.wikipedia.org/wiki/Valentina_Terechkova",
+   "theme": "sciences",
+   "quote": [
+    "la première femme à",
+    "le 16 juin 1963"
+   ]
+  },
+  {
+   "id": "dolly",
+   "date": "1996",
+   "title": "Dolly, la brebis clonée",
+   "text": "C'est le premier mammifère cloné à partir d'une cellule adulte. Elle est née en Écosse et a vécu un peu plus de six ans.",
+   "url": "https://fr.wikipedia.org/wiki/Dolly_(brebis)",
+   "theme": "sciences",
+   "quote": [
+    "le premier clone de",
+    "de cellule somatique adulte"
+   ]
+  },
+  {
+   "id": "europe",
+   "date": "",
+   "title": "Un océan caché sous la glace d'une lune ?",
+   "text": "Europe, une lune de Jupiter, a la surface la plus lisse connue. Des indices suggèrent dessous un océan d'environ 100 km de profondeur.",
+   "url": "https://fr.wikipedia.org/wiki/Europe_(lune)",
+   "theme": "sciences",
+   "quote": [
+    "Europe possède la surface",
+    "les objets célestes connus"
+   ]
+  },
+  {
+   "id": "titan",
+   "date": "",
+   "title": "Une lune où il pleut du méthane",
+   "text": "Titan tourne autour de Saturne. C'est la seule lune connue avec une atmosphère dense, et on y a découvert des lacs d'hydrocarbures.",
+   "url": "https://fr.wikipedia.org/wiki/Titan_(lune)",
+   "theme": "sciences",
+   "quote": [
+    "seul satellite connu à",
+    "posséder une atmosphère dense"
+   ]
+  },
+  {
+   "id": "olympus",
+   "date": "",
+   "title": "Un volcan de plus de 21 km de haut",
+   "text": "Olympus Mons se trouve sur Mars. C'est l'un des plus hauts reliefs connus du Système solaire.",
+   "url": "https://fr.wikipedia.org/wiki/Olympus_Mons",
+   "theme": "sciences",
+   "quote": [
+    "C'est l'un des plus",
+    "à 21 229 mètres"
+   ]
+  },
+  {
+   "id": "jupiter",
+   "date": "",
+   "title": "Une planète plus grosse que toutes les autres réunies",
+   "text": "C'est Jupiter, environ onze fois plus large que la Terre. Et elle tourne sur elle-même en moins de dix heures.",
+   "url": "https://fr.wikipedia.org/wiki/Jupiter_(plan%C3%A8te)",
+   "theme": "sciences",
+   "quote": [
+    "période de rotation estimée",
+    "9 h 55 min"
+   ]
+  },
+  {
+   "id": "johnson",
+   "date": "",
+   "title": "Des « ordinateurs » en chair et en os",
+   "text": "C'était le surnom des mathématiciennes de la NASA. L'une d'elles, Katherine Johnson, a calculé des trajectoires pour les premiers astronautes américains.",
+   "url": "https://fr.wikipedia.org/wiki/Katherine_Johnson",
+   "theme": "sciences",
+   "quote": [
+    "elle fait partie des",
+    "et vérifient les trajectoires"
+   ]
+  },
+  {
+   "id": "rouge",
+   "date": "",
+   "title": "Mars est rouge comme la rouille",
+   "text": "Sa couleur vient de l'oxyde de fer à sa surface. Elle l'a fait associer à la guerre dès l'Antiquité.",
+   "url": "https://fr.wikipedia.org/wiki/Mars_(plan%C3%A8te)",
+   "theme": "sciences",
+   "quote": [
+    "sa couleur rouge, due",
+    "la guerre depuis l'Antiquité"
+   ]
+  },
+  {
+   "id": "neptune",
+   "date": "1846",
+   "title": "Une planète trouvée par le calcul",
+   "text": "Le Français Urbain Le Verrier calcule où doit se trouver Neptune. Un astronome la repère à un degré seulement de l'endroit prévu.",
+   "url": "https://fr.wikipedia.org/wiki/Neptune_(plan%C3%A8te)",
+   "theme": "sciences",
+   "quote": [
+    "Grâce aux calculs de",
+    "le 23 septembre 1846"
    ]
   },
   {
@@ -3714,6 +4361,278 @@
    ]
   },
   {
+   "id": "iguazu",
+   "date": "",
+   "title": "2 700 mètres de chutes d'eau à la frontière",
+   "text": "Les chutes d'Iguazú, entre l'Argentine et le Brésil, forment un demi-cercle haut de 80 mètres, divisé en multiples cascades.",
+   "url": "https://whc.unesco.org/fr/list/303",
+   "theme": "geographie",
+   "photo": "Chutes d'Iguazú",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "Haute de 80 m",
+    "l’Argentine et le Brésil"
+   ]
+  },
+  {
+   "id": "zambeze",
+   "date": "",
+   "title": "Des chutes dont la brume se voit à 20 km",
+   "text": "Aux chutes Victoria, le Zambèze, large de plus de 2 km, plonge dans des gorges et soulève une brume irisée.",
+   "url": "https://whc.unesco.org/fr/list/509",
+   "theme": "geographie",
+   "photo": "Chutes Victoria",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "Le Zambèze, large de",
+    "km à cet endroit"
+   ]
+  },
+  {
+   "id": "geants",
+   "date": "",
+   "title": "40 000 colonnes de pierre au bord de la mer",
+   "text": "Des légendes y voient le chemin de géants entre l'Irlande du Nord et l'Écosse. La Chaussée des Géants est en fait née de volcans.",
+   "url": "https://whc.unesco.org/fr/list/369",
+   "theme": "geographie",
+   "photo": "Chaussée des Géants",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "des légendes où des",
+    "la mer jusqu'en Écosse"
+   ]
+  },
+  {
+   "id": "aldabra",
+   "date": "",
+   "title": "Une île avec 152 000 tortues géantes",
+   "text": "L'atoll d'Aldabra est si difficile d'accès qu'il est resté à l'abri des humains. C'est la plus grande population de tortues géantes au monde.",
+   "url": "https://whc.unesco.org/fr/list/185",
+   "theme": "geographie",
+   "photo": "Aldabra",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "quelque 152 000 tortues",
+    "mondiale de ce reptile"
+   ]
+  },
+  {
+   "id": "socotra",
+   "date": "",
+   "title": "Des escargots introuvables ailleurs",
+   "text": "Sur l'archipel de Socotra, dans l'océan Indien, 95 % des espèces d'escargots terrestres et 90 % des reptiles n'existent nulle part ailleurs.",
+   "url": "https://whc.unesco.org/fr/list/1263",
+   "theme": "geographie",
+   "photo": "Socotra",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "90% of its reptile",
+    "else in the world"
+   ]
+  },
+  {
+   "id": "canaima",
+   "date": "",
+   "title": "La plus haute chute d'eau à l'air libre",
+   "text": "Elle tombe de près de 1 000 mètres au Venezuela, dans un parc couvert à 65 % de montagnes plates comme des tables.",
+   "url": "https://whc.unesco.org/fr/list/701",
+   "theme": "geographie",
+   "photo": "Salto Ángel",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "la chute d'eau la",
+    "à 1 000 m"
+   ]
+  },
+  {
+   "id": "canyon",
+   "date": "",
+   "title": "2 milliards d'années en tranches",
+   "text": "Le Grand Canyon, creusé par le fleuve Colorado sur près de 1 500 mètres de profondeur, montre l'histoire de la Terre couche par couche.",
+   "url": "https://whc.unesco.org/fr/list/75",
+   "theme": "geographie",
+   "photo": "Grand Canyon",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "Sculpté par le Colorado,",
+    "500 m de profondeur"
+   ]
+  },
+  {
+   "id": "darwin",
+   "date": "1835",
+   "title": "Les îles qui ont inspiré Darwin",
+   "text": "Aux Galápagos, à 1 000 km du continent, il observe des iguanes, des tortues géantes et des pinsons. Sa théorie de l'évolution s'en inspirera.",
+   "url": "https://whc.unesco.org/fr/list/1",
+   "theme": "geographie",
+   "photo": "Îles Galápagos",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "the land iguana, the",
+    "his visit in 1835"
+   ]
+  },
+  {
+   "id": "bouts",
+   "date": "",
+   "title": "Les « sept mers » ont changé plusieurs fois",
+   "text": "Pour les Grecs, la liste comptait la mer Noire et la mer Rouge. Plus tard, on y a mis l'Atlantique, le Pacifique ou les Caraïbes.",
+   "url": "https://oceanservice.noaa.gov/facts/sevenseas.html",
+   "theme": "geographie",
+   "photo": "Sept mers",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "the Seven Seas were",
+    "Red, and Caspian seas"
+   ]
+  },
+  {
+   "id": "hier",
+   "date": "",
+   "title": "Une ligne pour revenir à hier",
+   "text": "En traversant la ligne de changement de date vers l'est, on recule d'un jour. Elle zigzague pour contourner des frontières.",
+   "url": "https://oceanservice.noaa.gov/facts/international-date-line.html",
+   "theme": "geographie",
+   "photo": "Ligne de changement de date",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Cross to the west",
+    "“gone back in time.\""
+   ]
+  },
+  {
+   "id": "eau",
+   "date": "",
+   "title": "97 % de l'eau de la Terre est dans l'océan",
+   "text": "Environ 2 % est gelée dans les glaciers et les calottes. Une infime partie flotte dans l'air, sous forme de vapeur.",
+   "url": "https://oceanservice.noaa.gov/facts/oceanwater.html",
+   "theme": "geographie",
+   "photo": "Hydrosphère",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "about 97 percent of",
+    "found in our ocean"
+   ]
+  },
+  {
+   "id": "bikini",
+   "date": "1946",
+   "title": "67 essais nucléaires sur une île du Pacifique",
+   "text": "Les États-Unis les réalisent sur l'atoll de Bikini jusqu'en 1958, après avoir déplacé les habitants.",
+   "url": "https://whc.unesco.org/fr/list/1339",
+   "theme": "histoire",
+   "photo": "Atoll de Bikini",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "After the displacement of",
+    "from 1946 to 1958"
+   ]
+  },
+  {
+   "id": "potosi",
+   "date": "",
+   "title": "Une ville-usine au XVIe siècle",
+   "text": "À Potosí, en Bolivie, on extrait l'argent avec des moulins à eau. L'endroit est alors considéré comme le plus grand complexe industriel du monde.",
+   "url": "https://whc.unesco.org/fr/list/420",
+   "theme": "histoire",
+   "photo": "Potosí",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "considéré au XVIe siècle",
+    "de moulins à eau"
+   ]
+  },
+  {
+   "id": "petra",
+   "date": "",
+   "title": "Une ville à moitié taillée dans la roche",
+   "text": "Pétra, en Jordanie, se trouve entre la mer Rouge et la mer Morte. C'était un carrefour des caravanes dans l'Antiquité.",
+   "url": "https://whc.unesco.org/fr/list/326",
+   "theme": "histoire",
+   "photo": "Pétra",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "située entre la mer",
+    "et la mer Morte"
+   ]
+  },
+  {
+   "id": "muraille",
+   "date": "",
+   "title": "La Grande Muraille a d'abord été recollée",
+   "text": "Vers 220 avant J.-C., l'empereur Qin Shi Huang fait relier des bouts de fortifications qui existaient déjà. Les travaux continuent jusqu'aux Ming.",
+   "url": "https://whc.unesco.org/fr/list/438",
+   "theme": "histoire",
+   "photo": "Grande Muraille",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "réunir des tronçons de",
+    "un système défensif cohérent"
+   ]
+  },
+  {
+   "id": "cappadoce",
+   "date": "",
+   "title": "Des villes entières sous la terre",
+   "text": "En Cappadoce, en Turquie, la roche abrite des maisons, des églises et même des villes souterraines. Les plus anciennes traces datent du IVe siècle.",
+   "url": "https://whc.unesco.org/fr/list/357",
+   "theme": "histoire",
+   "photo": "Cappadoce",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "des villages troglodytiques et",
+    "remontent au IVe siècle"
+   ]
+  },
+  {
    "id": "monarque",
    "date": "",
    "title": "Quatre générations pour un aller-retour",
@@ -3994,6 +4913,327 @@
    },
    "quote": [
     "year-round Arctic dweller may live 200-plus years"
+   ]
+  },
+  {
+   "id": "vampire",
+   "date": "",
+   "title": "Le « vampire de l'enfer » ne boit pas de sang",
+   "text": "C'est le sens du nom savant de cet animal des profondeurs. En cas de danger, il lance un nuage de mucus lumineux.",
+   "url": "https://oceanservice.noaa.gov/facts/vampire-squid-fish.html",
+   "theme": "nature",
+   "photo": "Vampyroteuthis infernalis",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "squirts a copious cloud",
+    "of sticky, bioluminescent mucus"
+   ]
+  },
+  {
+   "id": "concombre",
+   "date": "",
+   "title": "Il expulse ses organes pour se défendre",
+   "text": "Certains concombres de mer éjectent une partie de leurs entrailles sur leurs ennemis. Elles repoussent rapidement.",
+   "url": "https://oceanservice.noaa.gov/facts/seacuke.html",
+   "theme": "nature",
+   "photo": "Holothurie",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "shoot some of their",
+    "parts are quickly regenerated"
+   ]
+  },
+  {
+   "id": "eponge",
+   "date": "",
+   "title": "Un couple enfermé à vie dans une éponge",
+   "text": "Deux petits crustacés s'installent dans cette éponge de verre, grandissent, puis ne peuvent plus en sortir. Leurs petits, eux, s'échappent.",
+   "url": "https://oceanservice.noaa.gov/facts/glass-sponge.html",
+   "theme": "nature",
+   "photo": "Euplectella aspergillum",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "a male and a",
+    "lives inside the sponge"
+   ]
+  },
+  {
+   "id": "sapin",
+   "date": "",
+   "title": "Un ver en forme de sapin de Noël",
+   "text": "Il vit accroché au corail et déploie deux couronnes colorées. Il s'en sert pour respirer et pour attraper son repas.",
+   "url": "https://oceanservice.noaa.gov/facts/xmas-tree.html",
+   "theme": "nature",
+   "photo": "Spirobranchus giganteus",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "The common name for",
+    "derived from their appearance"
+   ]
+  },
+  {
+   "id": "cuboz",
+   "date": "",
+   "title": "L'animal marin le plus venimeux est une méduse",
+   "text": "C'est la cuboméduse d'Australie, selon la NOAA. Ses tentacules mesurent jusqu'à 3 mètres, et contrairement à la plupart des méduses, elle sait nager.",
+   "url": "https://oceanservice.noaa.gov/facts/box-jellyfish.html",
+   "theme": "nature",
+   "photo": "Chironex fleckeri",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "bootlace-like tentacles up to 10 feet long"
+   ]
+  },
+  {
+   "id": "graisse",
+   "date": "",
+   "title": "La tortue verte doit son nom à sa graisse",
+   "text": "Adulte, elle ne mange que des plantes et des algues. C'est sans doute ce régime qui donne à sa graisse une couleur verdâtre.",
+   "url": "https://oceanservice.noaa.gov/facts/green-turtle.html",
+   "theme": "nature",
+   "photo": "Tortue verte",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "they eat only plants",
+    "them their greenish-colored fat"
+   ]
+  },
+  {
+   "id": "nautile",
+   "date": "",
+   "title": "Il se déplace en avalant et recrachant de l'eau",
+   "text": "Le nautile avance par propulsion. Sa coquille à compartiments le fait monter ou descendre, un peu comme un sous-marin.",
+   "url": "https://oceanservice.noaa.gov/facts/nautilus.html",
+   "theme": "nature",
+   "photo": "Nautilidae",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "function like the ballast",
+    "tanks of a submarine"
+   ]
+  },
+  {
+   "id": "oxygene",
+   "date": "",
+   "title": "La moitié de l'oxygène produit vient de l'océan",
+   "text": "Il est surtout fabriqué par le plancton. Une seule espèce de bactérie, invisible à l'œil nu, en produirait jusqu'à 20 %.",
+   "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+   "theme": "nature",
+   "photo": "Phytoplancton",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "this little bacteria produces",
+    "in our entire biosphere"
+   ]
+  },
+  {
+   "id": "requinbaleine",
+   "date": "",
+   "title": "Le plus gros requin mange du plancton",
+   "text": "Le requin-baleine peut atteindre 12 mètres. Il filtre l'eau avec une bouche d'un mètre de large, et il est plutôt docile.",
+   "url": "https://oceanservice.noaa.gov/facts/bigfish.html",
+   "theme": "nature",
+   "photo": "Requin-baleine",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Whale sharks may grow",
+    "up to 40 feet"
+   ]
+  },
+  {
+   "id": "lamproie",
+   "date": "",
+   "title": "Un poisson à la bouche en ventouse",
+   "text": "La lamproie marine s'accroche aux autres poissons avec ses dents pointues, puis se nourrit de leur sang. Elle n'a pas d'écailles.",
+   "url": "https://oceanservice.noaa.gov/facts/sea-lamprey.html",
+   "theme": "nature",
+   "photo": "Lamproie marine",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "so it can feed",
+    "blood and body fluids"
+   ]
+  },
+  {
+   "id": "balane",
+   "date": "",
+   "title": "Une des colles les plus fortes de la nature",
+   "text": "Les balanes, de petits crustacés, s'en servent pour se fixer aux rochers, aux bateaux et même aux baleines. Des chercheurs veulent la copier.",
+   "url": "https://oceanservice.noaa.gov/facts/barnacles.html",
+   "theme": "nature",
+   "photo": "Balane",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "researchers are trying to",
+    "can be used commercially"
+   ]
+  },
+  {
+   "id": "baudroie",
+   "date": "",
+   "title": "Il fusionne avec sa femelle pour la vie",
+   "text": "Chez certaines baudroies abyssales, le mâle fait quelques centimètres et la femelle un mètre. Il s'accroche à elle et vit de son sang.",
+   "url": "https://www.nhm.ac.uk/discover/life-in-earths-most-extreme-environments.html",
+   "theme": "nature",
+   "photo": "Ceratiidae",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "the males are just",
+    "reach around one metre"
+   ]
+  },
+  {
+   "id": "marin",
+   "date": "",
+   "title": "Des serpents de mer qui boivent la pluie",
+   "text": "Quand il pleut sur l'océan, l'eau douce flotte un moment à la surface. Ces serpents montent la boire.",
+   "url": "https://www.nhm.ac.uk/discover/life-in-earths-most-extreme-environments.html",
+   "theme": "nature",
+   "photo": "Hydrophiinae",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "the freshwater forms a",
+    "freshwater that’s on top"
+   ]
+  },
+  {
+   "id": "clones",
+   "date": "",
+   "title": "Un serpent dont l'espèce n'a que des femelles",
+   "text": "Ce minuscule serpent fouisseur se reproduit sans mâle. Il a fait le tour du monde caché dans des pots de fleurs.",
+   "url": "https://www.nhm.ac.uk/discover/life-in-earths-most-extreme-environments.html",
+   "theme": "nature",
+   "photo": "Indotyphlops braminus",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "an incredible dispersal around",
+    "us moving potted plants"
+   ]
+  },
+  {
+   "id": "tetues",
+   "date": "",
+   "title": "Les bébés tortues sortent tous en même temps",
+   "text": "Éclore et courir vers la mer ensemble les aide à déborder les oiseaux, les renards et les chiens qui les attendent.",
+   "url": "https://oceanservice.noaa.gov/facts/turtle-hatch.html",
+   "theme": "nature",
+   "photo": "Tortue marine",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Hatching and moving to",
+    "critters overwhelm waiting predators"
+   ]
+  },
+  {
+   "id": "kea",
+   "date": "",
+   "title": "Un perroquet qui vit en montagne",
+   "text": "Le kéa habite en Nouvelle-Zélande. Selon l'Unesco, c'est le seul perroquet alpin du monde.",
+   "url": "https://whc.unesco.org/fr/list/551",
+   "theme": "nature",
+   "photo": "Nestor kéa",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "unique perroquet alpin du monde"
+   ]
+  },
+  {
+   "id": "bloop",
+   "date": "1997",
+   "title": "Un bruit géant et mystérieux dans l'océan",
+   "text": "Des micros sous-marins l'enregistrent à plus de 3 000 km de distance. En 2005, on trouve le coupable : un iceberg qui se détache d'un glacier.",
+   "url": "https://oceanservice.noaa.gov/facts/bloop.html",
+   "theme": "sciences",
+   "photo": "Bloop",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "in 2005. The Bloop",
+    "from an Antarctic glacier"
+   ]
+  },
+  {
+   "id": "radiodurans",
+   "date": "",
+   "title": "Une des bactéries les plus coriaces",
+   "text": "Deinococcus radiodurans résiste à des doses de rayons mortelles pour presque tout le vivant. Son secret : elle répare très bien son ADN.",
+   "url": "https://www.nhm.ac.uk/discover/life-in-earths-most-extreme-environments.html",
+   "theme": "sciences",
+   "photo": "Deinococcus radiodurans",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "would kill most forms",
+    "of life, including humans"
+   ]
+  },
+  {
+   "id": "stromato",
+   "date": "",
+   "title": "Des « cailloux » bâtis par des êtres vivants",
+   "text": "Les stromatolites sont des monticules bâtis par des colonies d'algues. Elles comptent parmi les plus anciennes formes de vie sur Terre.",
+   "url": "https://whc.unesco.org/fr/list/578",
+   "theme": "sciences",
+   "photo": "Stromatolithe",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "ses stromatolites, colonies d’algues",
+    "de vie sur terre"
    ]
   },
   {
