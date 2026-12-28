@@ -1,5 +1,5 @@
 {
- "version": 29974840,
+ "version": 29974841,
  "facts": [
   {
    "id": "danse",
@@ -4346,6 +4346,114 @@
    "theme": "sport",
    "quote": [
     "aux Jeux olympiques de 1984 à 2008"
+   ]
+  },
+  {
+   "id": "muses",
+   "date": "1912",
+   "title": "Des médailles olympiques pour des poèmes",
+   "text": "De 1912 à 1948, les Jeux récompensaient aussi l'architecture, la littérature, la musique, la peinture et la sculpture, si l'œuvre parlait de sport.",
+   "url": "https://fr.wikipedia.org/wiki/Comp%C3%A9titions_artistiques_aux_Jeux_olympiques",
+   "theme": "sport",
+   "quote": [
+    "pour des œuvres d'art",
+    "lien avec le sport"
+   ]
+  },
+  {
+   "id": "calcio",
+   "date": "",
+   "title": "27 joueurs par équipe, et presque aucune règle",
+   "text": "Le calcio florentin mêle jeu de balle et lutte. Né à la Renaissance, il oppose encore chaque année quatre quartiers de Florence.",
+   "url": "https://fr.wikipedia.org/wiki/Calcio_florentin",
+   "theme": "sport",
+   "quote": [
+    "Une compétition opposant quatre",
+    "quartiers de la ville"
+   ]
+  },
+  {
+   "id": "apnee",
+   "date": "",
+   "title": "Du hockey au fond d'une piscine",
+   "text": "Le hockey subaquatique se joue en équipe et en apnée. On l'appelle aussi « octopush ».",
+   "url": "https://fr.wikipedia.org/wiki/Hockey_subaquatique",
+   "theme": "sport",
+   "quote": [
+    "un sport d'équipe qui",
+    "au fond d'une piscine"
+   ]
+  },
+  {
+   "id": "kabaddi",
+   "date": "",
+   "title": "Un sport où il faut retenir son souffle",
+   "text": "Au kabaddi, l'attaquant devait répéter le mot « kabaddi » dans le camp adverse, de façon à ne pas pouvoir reprendre son souffle.",
+   "url": "https://fr.wikipedia.org/wiki/Kabaddi",
+   "theme": "sport",
+   "quote": [
+    "devait scander le mot",
+    "pas reprendre son souffle"
+   ]
+  },
+  {
+   "id": "petanque",
+   "date": "",
+   "title": "Pétanque veut dire « pieds plantés »",
+   "text": "Le mot vient du provençal. Le jeu descend d'un autre jeu de boules, le jeu provençal.",
+   "url": "https://fr.wikipedia.org/wiki/P%C3%A9tanque",
+   "theme": "sport",
+   "quote": [
+    "du provençal : pèd,",
+    "et tanca, « planté"
+   ]
+  },
+  {
+   "id": "roubaix",
+   "date": "",
+   "title": "Paris-Roubaix ne part pas de Paris",
+   "text": "Depuis 1977, la course cycliste s'élance de Compiègne, dans l'Oise. Connue pour ses pavés, elle est surnommée « l'enfer du Nord ».",
+   "url": "https://fr.wikipedia.org/wiki/Paris-Roubaix",
+   "theme": "sport",
+   "quote": [
+    "Depuis 1966, elle ne",
+    "de la région parisienne"
+   ]
+  },
+  {
+   "id": "garin",
+   "date": "1903",
+   "title": "Un ancien ramoneur gagne le premier Tour de France",
+   "text": "Né en Italie, Maurice Garin vient travailler en France à 14 ans. Il reste en tête du classement du début à la fin.",
+   "url": "https://fr.wikipedia.org/wiki/Maurice_Garin",
+   "theme": "sport",
+   "quote": [
+    "il conserve la première",
+    "de bout en bout"
+   ]
+  },
+  {
+   "id": "golf",
+   "date": "2016",
+   "title": "Le golf revient aux Jeux après 112 ans",
+   "text": "Il avait été joué à Paris en 1900 et à Saint-Louis en 1904, avant de disparaître du programme.",
+   "url": "https://fr.wikipedia.org/wiki/Golf",
+   "theme": "sport",
+   "quote": [
+    "le sport disparaît du",
+    "Jeux olympiques de Rio"
+   ]
+  },
+  {
+   "id": "bossaball",
+   "date": "2004",
+   "title": "Du volley avec un trampoline de chaque côté",
+   "text": "Le bossaball, inventé en Belgique, se joue sur un terrain gonflable. Il emprunte aussi au football et à la gymnastique.",
+   "url": "https://fr.wikipedia.org/wiki/Bossaball",
+   "theme": "sport",
+   "quote": [
+    "chaque côté a un",
+    "centre d'une surface gonflable"
    ]
   },
   {
