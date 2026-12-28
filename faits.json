@@ -1,5 +1,5 @@
 {
- "version": 29974782,
+ "version": 29974822,
  "facts": [
   {
    "id": "danse",
@@ -1350,6 +1350,113 @@
    ]
   },
   {
+   "id": "cube",
+   "date": "1974",
+   "title": "Il n'y a pas de cube au centre du Rubik's Cube",
+   "text": "Le casse-tête du Hongrois Ernő Rubik montre 26 éléments. Au milieu se cache un système d'axes, qui permet de tout faire tourner.",
+   "url": "https://fr.wikipedia.org/wiki/Rubik%27s_Cube",
+   "theme": "arts",
+   "quote": [
+    "Un système d'axes, dont",
+    "au centre du cube"
+   ]
+  },
+  {
+   "id": "louvre",
+   "date": "",
+   "title": "Le Louvre n'expose que 7 % de ses œuvres",
+   "text": "En 2019, le musée en conservait plus de 500 000, pour un peu plus de 36 000 exposées.",
+   "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_du_Louvre",
+   "theme": "arts",
+   "quote": [
+    "En 2019, le Louvre",
+    "36 000 sont exposées"
+   ]
+  },
+  {
+   "id": "parasite",
+   "date": "2020",
+   "title": "Un film coréen bouscule les Oscars",
+   "text": "« Parasite », de Bong Joon-ho, est le premier film non anglophone à recevoir l'Oscar du meilleur film.",
+   "url": "https://fr.wikipedia.org/wiki/Oscars_du_cin%C3%A9ma",
+   "theme": "arts",
+   "quote": [
+    "En 2020, Parasite de",
+    "long métrage non anglophone"
+   ]
+  },
+  {
+   "id": "psychose",
+   "date": "1998",
+   "title": "Un film refait plan par plan",
+   "text": "Gus Van Sant tourne une nouvelle version de « Psychose », sorti en 1960, en suivant l'original d'Alfred Hitchcock plan pour plan.",
+   "url": "https://fr.wikipedia.org/wiki/Psychose_(film)",
+   "theme": "arts",
+   "quote": [
+    "En 1998, Gus Van",
+    "remake, plan pour plan"
+   ]
+  },
+  {
+   "id": "chaplin",
+   "date": "",
+   "title": "Charlie Chaplin monte sur scène à 5 ans",
+   "text": "Il grandit dans la misère, avec un père absent et une mère plusieurs fois hospitalisée. En 1918, il est l'une des personnes les plus connues au monde.",
+   "url": "https://fr.wikipedia.org/wiki/Charlie_Chaplin",
+   "theme": "arts",
+   "quote": [
+    "À l'âge de 5",
+    "première apparition sur scène"
+   ]
+  },
+  {
+   "id": "tintin",
+   "date": "",
+   "title": "Hergé ne s'appelait pas Hergé",
+   "text": "Le créateur de Tintin s'appelait Georges Remi. Ses albums s'étaient vendus à 270 millions d'exemplaires en 2019.",
+   "url": "https://fr.wikipedia.org/wiki/Les_Aventures_de_Tintin",
+   "theme": "arts",
+   "quote": [
+    "Hergé, de son vrai nom Georges Remi"
+   ]
+  },
+  {
+   "id": "sydney",
+   "date": "1973",
+   "title": "Un voilier ou un coquillage ?",
+   "text": "Chacun voit ce qu'il veut dans l'opéra de Sydney, imaginé par le Danois Jørn Utzon et inauguré par la reine Élisabeth II.",
+   "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_de_Sydney",
+   "theme": "arts",
+   "quote": [
+    "qui ressemble à un",
+    "le Danois Jørn Utzon"
+   ]
+  },
+  {
+   "id": "hugo",
+   "date": "",
+   "title": "Victor Hugo a laissé près de 4 000 dessins",
+   "text": "L'auteur des Misérables dessinait surtout à l'encre. À sa mort, en 1885, plus de deux millions de personnes viennent lui rendre hommage.",
+   "url": "https://fr.wikipedia.org/wiki/Victor_Hugo",
+   "theme": "arts",
+   "quote": [
+    "plus de deux millions",
+    "pour lui rendre hommage"
+   ]
+  },
+  {
+   "id": "potter",
+   "date": "",
+   "title": "La série de livres la plus vendue de l'histoire",
+   "text": "Début 2018, Harry Potter dépassait les 500 millions d'exemplaires, en 80 langues. Le premier tome était sorti en 1997.",
+   "url": "https://fr.wikipedia.org/wiki/Harry_Potter",
+   "theme": "arts",
+   "quote": [
+    "En février 2018, ils",
+    "l'histoire de la littérature"
+   ]
+  },
+  {
    "id": "antarctique",
    "date": "",
    "title": "Un continent sous 1,6 km de glace",
@@ -1616,6 +1723,102 @@
    ]
   },
   {
+   "id": "sahara",
+   "date": "",
+   "title": "Le Sahara n'est pas surtout du sable",
+   "text": "Le sable ne couvre que 20 % de sa superficie. Le reste est principalement fait de roche.",
+   "url": "https://fr.wikipedia.org/wiki/Sahara",
+   "theme": "geographie",
+   "quote": [
+    "Le désert de sable",
+    "constitués de surfaces rocheuses"
+   ]
+  },
+  {
+   "id": "kiribati",
+   "date": "",
+   "title": "Un pays minuscule, une mer immense",
+   "text": "Les Kiribati n'ont que 811 km² de terres, mais leurs îles sont si dispersées qu'ils revendiquent 3,5 millions de km² d'océan.",
+   "url": "https://fr.wikipedia.org/wiki/Kiribati",
+   "theme": "geographie",
+   "quote": [
+    "l'un des plus petits",
+    "3 550 000 km2"
+   ]
+  },
+  {
+   "id": "tristan",
+   "date": "",
+   "title": "L'île habitée la plus isolée du monde",
+   "text": "Pas d'aéroport à Tristan da Cunha : il faut environ une semaine de bateau depuis l'Afrique du Sud. La terre la plus proche est à 2 418 km.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_Tristan_da_Cunha",
+   "theme": "geographie",
+   "quote": [
+    "Des traversées de six",
+    "au départ du Cap"
+   ]
+  },
+  {
+   "id": "paques",
+   "date": "1722",
+   "title": "Un navigateur y accoste le jour de Pâques",
+   "text": "C'est le Néerlandais Jakob Roggeveen qui visite l'île de Pâques, célèbre pour ses statues géantes. On y compte 1 042 moaï.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_P%C3%A2ques",
+   "theme": "geographie",
+   "quote": [
+    "Visitée par le navigateur",
+    "1722, jour de Pâques"
+   ]
+  },
+  {
+   "id": "monaco",
+   "date": "",
+   "title": "Le pays le plus densément peuplé du monde",
+   "text": "Monaco ne fait que 2,08 km², en partie gagnés sur la mer. On y compte plus de 18 000 habitants au kilomètre carré.",
+   "url": "https://fr.wikipedia.org/wiki/Monaco",
+   "theme": "geographie",
+   "quote": [
+    "Avec 18 822 habitants",
+    "kilomètre carré en 2025"
+   ]
+  },
+  {
+   "id": "nil",
+   "date": "",
+   "title": "L'Égypte s'appelait « la terre noire »",
+   "text": "Son nom antique, Kemet, vient du limon noir que la crue du Nil déposait chaque été sur les rives et qui permettait de cultiver.",
+   "url": "https://fr.wikipedia.org/wiki/Nil",
+   "theme": "geographie",
+   "quote": [
+    "le nom antique de",
+    "« la terre noire"
+   ]
+  },
+  {
+   "id": "titicaca",
+   "date": "",
+   "title": "De gros bateaux à 3 812 mètres d'altitude",
+   "text": "Entre le Pérou et la Bolivie, le Titicaca est le plus haut lac du monde où naviguent de grands navires commerciaux.",
+   "url": "https://fr.wikipedia.org/wiki/Lac_Titicaca",
+   "theme": "geographie",
+   "quote": [
+    "le plus haut lac",
+    ": 3 812 m"
+   ]
+  },
+  {
+   "id": "tuvalu",
+   "date": "",
+   "title": "Un pays que la mer pourrait rendre inhabitable",
+   "text": "Tuvalu est fait de neuf atolls du Pacifique. Avec la montée des eaux, il pourrait être le premier État sans territoire habitable, d'ici 2050.",
+   "url": "https://fr.wikipedia.org/wiki/Tuvalu",
+   "theme": "geographie",
+   "quote": [
+    "Tuvalu pourrait être d'ici",
+    "État sans territoire habitable"
+   ]
+  },
+  {
    "id": "zanzibar",
    "date": "1896",
    "title": "Une guerre de 38 minutes",
@@ -1803,6 +2006,90 @@
    "quote": [
     "faisant traverser le Rubicon",
     "légions que Jules César"
+   ]
+  },
+  {
+   "id": "marseillaise",
+   "date": "1792",
+   "title": "La Marseillaise est née à Strasbourg",
+   "text": "Rouget de Lisle l'écrit en une nuit, sous le titre « Chant de guerre pour l'armée du Rhin ».",
+   "url": "https://fr.wikipedia.org/wiki/La_Marseillaise",
+   "theme": "histoire",
+   "quote": [
+    "sous le titre de",
+    "25 au 26 avril"
+   ]
+  },
+  {
+   "id": "amundsen",
+   "date": "1911",
+   "title": "Il annonce le pôle Nord et part au pôle Sud",
+   "text": "Roald Amundsen fait semblant de préparer un voyage vers le nord. Le 14 décembre 1911, il est le premier à atteindre le pôle Sud.",
+   "url": "https://fr.wikipedia.org/wiki/Roald_Amundsen",
+   "theme": "histoire",
+   "quote": [
+    "Faisant semblant de se",
+    "départ pour le Sud"
+   ]
+  },
+  {
+   "id": "cleopatre",
+   "date": "",
+   "title": "Cléopâtre a épousé deux de ses frères",
+   "text": "Elle règne sur l'Égypte avec Ptolémée XIII, puis Ptolémée XIV. Elle est aussi la compagne de Jules César, puis de Marc Antoine.",
+   "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII",
+   "theme": "histoire",
+   "quote": [
+    "la compagne de Jules",
+    "puis de Marc Antoine"
+   ]
+  },
+  {
+   "id": "wojtek",
+   "date": "",
+   "title": "Un ours dans l'armée polonaise",
+   "text": "Wojtek, un ours brun de Syrie né en 1942, accompagne l'armée polonaise pendant la Seconde Guerre mondiale. Il meurt en 1963.",
+   "url": "https://fr.wikipedia.org/wiki/Wojtek",
+   "theme": "histoire",
+   "quote": [
+    "né en 1942 et",
+    "la Seconde Guerre mondiale"
+   ]
+  },
+  {
+   "id": "essex",
+   "date": "1820",
+   "title": "Un cachalot coule un baleinier",
+   "text": "L'Essex, un navire américain qui chassait la baleine, est attaqué et envoyé par le fond par un cachalot de 25 mètres.",
+   "url": "https://fr.wikipedia.org/wiki/Grand_cachalot",
+   "theme": "histoire",
+   "quote": [
+    "d'un cachalot de 25",
+    "américain Essex en 1820"
+   ]
+  },
+  {
+   "id": "mur",
+   "date": "1989",
+   "title": "Le mur de Berlin s'ouvre en une nuit",
+   "text": "Apprenant par les médias que le passage est permis, des Berlinois de l'Est forcent sans violence l'ouverture. Le Mur était là depuis 1961.",
+   "url": "https://fr.wikipedia.org/wiki/Chute_du_mur_de_Berlin",
+   "theme": "histoire",
+   "quote": [
+    "dans la nuit du",
+    "au 13 août 1961"
+   ]
+  },
+  {
+   "id": "pompei",
+   "date": "79",
+   "title": "Pompéi, sauvée par ce qui l'a détruite",
+   "text": "L'éruption du Vésuve l'enterre sous plusieurs mètres de matériaux, ce qui la protège des pillages. On la retrouve dans un état remarquable.",
+   "url": "https://fr.wikipedia.org/wiki/Pomp%C3%A9i",
+   "theme": "histoire",
+   "quote": [
+    "ensevelie à l'automne 79",
+    "d'une éruption du Vésuve"
    ]
   },
   {
@@ -2165,6 +2452,150 @@
    ]
   },
   {
+   "id": "cachalot",
+   "date": "",
+   "title": "L'animal le plus bruyant du monde",
+   "text": "Les clics du cachalot sont les sons les plus forts produits par un animal. Ils lui servent à communiquer et à se repérer entre congénères.",
+   "url": "https://fr.wikipedia.org/wiki/Grand_cachalot",
+   "theme": "nature",
+   "quote": [
+    "Ses vocalisations en cliquetis",
+    "produits par un animal"
+   ]
+  },
+  {
+   "id": "bambou",
+   "date": "",
+   "title": "Des bambous de 2 cm, d'autres de 30 m",
+   "text": "Il existe environ 1 000 espèces de bambous. La plus petite ne dépasse pas 2 centimètres de haut. Toutes font partie des graminées, comme le blé.",
+   "url": "https://fr.wikipedia.org/wiki/Bambou",
+   "theme": "nature",
+   "quote": [
+    "On en connaît environ",
+    "1 à 2 cm"
+   ]
+  },
+  {
+   "id": "thylacine",
+   "date": "",
+   "title": "Un « tigre » avec une poche",
+   "text": "Le tigre de Tasmanie n'était ni un tigre ni un loup, mais un marsupial au pelage tigré. L'espèce est considérée comme éteinte depuis 1936.",
+   "url": "https://fr.wikipedia.org/wiki/Thylacine",
+   "theme": "nature",
+   "quote": [
+    "au pelage tigré. Ce",
+    "l'ordre placentaire des Carnivora"
+   ]
+  },
+  {
+   "id": "archeo",
+   "date": "",
+   "title": "Un dinosaure à plumes, longtemps pris pour un oiseau",
+   "text": "L'archéoptéryx, long de moins de 60 cm, est le premier fossile découvert avec des plumes bien conservées. Sa place exacte reste discutée.",
+   "url": "https://fr.wikipedia.org/wiki/Archaeopteryx",
+   "theme": "nature",
+   "quote": [
+    "le tout premier fossile",
+    "le plus ancien oiseau"
+   ]
+  },
+  {
+   "id": "bacterie",
+   "date": "",
+   "title": "Certaines bactéries se voient à l'œil nu",
+   "text": "On les appelle bactéries géantes. Et dans ton corps, il y a à peu près autant de bactéries que de cellules.",
+   "url": "https://fr.wikipedia.org/wiki/Bact%C3%A9rie",
+   "theme": "nature",
+   "quote": [
+    "d'ordre comparable à la",
+    "cellules qui le constituent"
+   ]
+  },
+  {
+   "id": "fourmi",
+   "date": "",
+   "title": "Des colonies de centaines de millions de fourmis",
+   "text": "Une fourmilière va de quelques dizaines à plusieurs millions d'individus. Certaines espèces forment en plus des supercolonies géantes.",
+   "url": "https://fr.wikipedia.org/wiki/Fourmi",
+   "theme": "nature",
+   "quote": [
+    "comportant de quelques dizaines",
+    "d'individus à plusieurs millions"
+   ]
+  },
+  {
+   "id": "coelacanthe",
+   "date": "1938",
+   "title": "Un poisson qui a peu changé en 350 millions d'années",
+   "text": "Le premier cœlacanthe recensé est pêché en 1938 au large de l'Afrique. Il porte encore le vestige d'un poumon, hérité de ses ancêtres.",
+   "url": "https://fr.wikipedia.org/wiki/Coelacanthiformes",
+   "theme": "nature",
+   "quote": [
+    "a été pêché le",
+    "côte est-africaine en 1938"
+   ]
+  },
+  {
+   "id": "koala",
+   "date": "",
+   "title": "Le koala est le dernier de sa famille",
+   "text": "C'est le seul survivant des Phascolarctidés. Il ne mange que les feuilles de certaines espèces d'eucalyptus.",
+   "url": "https://fr.wikipedia.org/wiki/Koala",
+   "theme": "nature",
+   "quote": [
+    "le seul représentant encore",
+    "la famille des Phascolarctidés"
+   ]
+  },
+  {
+   "id": "kangourou",
+   "date": "",
+   "title": "Le kangourou s'appuie sur sa queue",
+   "text": "Au repos, elle lui sert de trépied. Quand il saute, elle devient un balancier.",
+   "url": "https://fr.wikipedia.org/wiki/Kangourou",
+   "theme": "nature",
+   "quote": [
+    "La queue du kangourou",
+    "balancier quand il saute"
+   ]
+  },
+  {
+   "id": "baobab",
+   "date": "",
+   "title": "À Madagascar, le baobab est la « mère de la forêt »",
+   "text": "C'est le sens de son nom malgache, « reny ala ». L'arbre peut mesurer jusqu'à 40 mètres de haut et vivre très vieux.",
+   "url": "https://fr.wikipedia.org/wiki/Adansonia",
+   "theme": "nature",
+   "quote": [
+    "cet arbre est appelé",
+    "mère de la forêt"
+   ]
+  },
+  {
+   "id": "especes",
+   "date": "",
+   "title": "Il n'existe pas deux, mais trois espèces d'éléphants",
+   "text": "L'éléphant d'Afrique en cachait deux : celui de la savane et celui de la forêt. La troisième espèce vit en Asie.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant",
+   "theme": "nature",
+   "quote": [
+    "autrefois regroupés sous la",
+    "espèce d'« éléphant d'Afrique"
+   ]
+  },
+  {
+   "id": "ceratops",
+   "date": "",
+   "title": "Des cousins du tricératops longs d'un mètre",
+   "text": "Dans cette famille de dinosaures, on passe d'un animal de 23 kg à des géants de plus de 9 mètres et 5 tonnes.",
+   "url": "https://fr.wikipedia.org/wiki/Ceratopsia",
+   "theme": "nature",
+   "quote": [
+    "de 1 mètre de",
+    "et 5 400 kg"
+   ]
+  },
+  {
    "id": "lovelace",
    "date": "",
    "title": "La première programmeuse, avant l'ordinateur",
@@ -2493,6 +2924,162 @@
    ]
   },
   {
+   "id": "voyager",
+   "date": "2026",
+   "title": "Une sonde à un jour-lumière de la Terre",
+   "text": "Lancée en 1977, Voyager 1 est le premier objet humain à dépasser cette distance : ses signaux mettent 24 heures à nous arriver.",
+   "url": "https://fr.wikipedia.org/wiki/Voyager_1",
+   "theme": "sciences",
+   "quote": [
+    "Le 18 novembre 2026,",
+    "une distance d'un jour-lumière"
+   ]
+  },
+  {
+   "id": "mpemba",
+   "date": "1963",
+   "title": "L'eau chaude gèlerait parfois plus vite que la froide",
+   "text": "Un élève tanzanien, Erasto Mpemba, attire l'attention sur ce paradoxe. L'effet n'est pas systématique : il n'apparaît que sous certaines conditions.",
+   "url": "https://fr.wikipedia.org/wiki/Effet_Mpemba",
+   "theme": "sciences",
+   "quote": [
+    "a été redécouvert en",
+    "élève tanzanien, Erasto Mpemba"
+   ]
+  },
+  {
+   "id": "placebo",
+   "date": "",
+   "title": "Placebo veut dire « je plairai »",
+   "text": "Le mot vient du latin. Son contraire existe aussi : l'effet nocebo, « je nuirai », quand une substance inerte a un effet désagréable.",
+   "url": "https://fr.wikipedia.org/wiki/Effet_placebo",
+   "theme": "sciences",
+   "quote": [
+    "c'est l'effet nocebo (du",
+    ": « je nuirai"
+   ]
+  },
+  {
+   "id": "foudre",
+   "date": "",
+   "title": "La foudre en boule reste un mystère",
+   "text": "C'est une forme rare de foudre dont la nature est inconnue. La foudre, elle, frappe aussi sur d'autres planètes, comme Jupiter et Saturne.",
+   "url": "https://fr.wikipedia.org/wiki/Foudre",
+   "theme": "sciences",
+   "quote": [
+    "La foudre se produit",
+    "particulier Jupiter et Saturne"
+   ]
+  },
+  {
+   "id": "pluton",
+   "date": "2006",
+   "title": "Pluton n'est plus une planète",
+   "text": "Découverte en 1930, elle a été la neuvième planète jusqu'à ce que les astronomes en revoient la définition. C'est depuis une planète naine.",
+   "url": "https://fr.wikipedia.org/wiki/Pluton_(plan%C3%A8te_naine)",
+   "theme": "sciences",
+   "quote": [
+    "Clyde Tombaugh en 1930,",
+    "comme la neuvième planète"
+   ]
+  },
+  {
+   "id": "hubble",
+   "date": "1990",
+   "title": "Le télescope Hubble voyait mal",
+   "text": "Peu après son lancement, on découvre un grave défaut optique. Une mission de la navette spatiale va le corriger en orbite, en 1993.",
+   "url": "https://fr.wikipedia.org/wiki/Hubble_(t%C3%A9lescope_spatial)",
+   "theme": "sciences",
+   "quote": [
+    "La première de ces",
+    "profit pour corriger l'anomalie"
+   ]
+  },
+  {
+   "id": "tcheliabinsk",
+   "date": "2013",
+   "title": "Un rocher d'au moins 6 000 tonnes explose dans le ciel",
+   "text": "Son onde de choc fait des dégâts importants à Tcheliabinsk, en Russie. Un fragment d'environ 600 kg est retrouvé presque intact dans un lac gelé.",
+   "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9ore_de_Tcheliabinsk",
+   "theme": "sciences",
+   "quote": [
+    "d’une masse estimée de",
+    "à 20 000 tonnes"
+   ]
+  },
+  {
+   "id": "tesla",
+   "date": "",
+   "title": "Des inventions de Tesla attribuées à Edison",
+   "text": "Nikola Tesla a déposé quelque 300 brevets, pour 125 inventions. Beaucoup seront attribuées à tort à Thomas Edison, avec qui il avait travaillé.",
+   "url": "https://fr.wikipedia.org/wiki/Nikola_Tesla",
+   "theme": "sciences",
+   "quote": [
+    "quelque 300 brevets couvrant",
+    "à tort à Edison"
+   ]
+  },
+  {
+   "id": "gamma",
+   "date": "1967",
+   "title": "Des éclairs géants découverts par accident",
+   "text": "Les sursauts gamma semblent être les événements les plus lumineux de l'Univers après le Big Bang. On en observe environ un par jour, venus d'autres galaxies.",
+   "url": "https://fr.wikipedia.org/wiki/Sursaut_gamma",
+   "theme": "sciences",
+   "quote": [
+    "au rythme moyen d'un",
+    "sources dans d'autres galaxies"
+   ]
+  },
+  {
+   "id": "iss",
+   "date": "",
+   "title": "L'espace est habité sans interruption depuis 2000",
+   "text": "La Station spatiale internationale n'a jamais été vide depuis. Avec 109 mètres d'envergure, c'est le plus grand objet construit dans l'espace.",
+   "url": "https://fr.wikipedia.org/wiki/Station_spatiale_internationale",
+   "theme": "sciences",
+   "quote": [
+    "le plus grand objet",
+    "jamais construit dans l'espace"
+   ]
+  },
+  {
+   "id": "lhc",
+   "date": "",
+   "title": "Une machine de 27 km sous la frontière franco-suisse",
+   "text": "Le LHC est l'accélérateur de particules le plus puissant jamais construit. Il occupe le tunnel circulaire de son prédécesseur.",
+   "url": "https://fr.wikipedia.org/wiki/Grand_collisionneur_de_hadrons",
+   "theme": "sciences",
+   "quote": [
+    "dans le tunnel circulaire",
+    "longueur) de son prédécesseur"
+   ]
+  },
+  {
+   "id": "higgs",
+   "date": "2012",
+   "title": "Une particule attendue pendant 48 ans",
+   "text": "L'existence du boson de Higgs est proposée en 1964. Il faut attendre 2012 et le LHC, un accélérateur géant, pour la confirmer.",
+   "url": "https://fr.wikipedia.org/wiki/Boson_de_Higgs",
+   "theme": "sciences",
+   "quote": [
+    "Son existence est postulée",
+    "manière expérimentale en 2012"
+   ]
+  },
+  {
+   "id": "newton",
+   "date": "",
+   "title": "Newton était aussi alchimiste",
+   "text": "Le père de la loi de la gravitation universelle a mené des recherches en alchimie et en théologie, en plus des mathématiques et de la physique.",
+   "url": "https://fr.wikipedia.org/wiki/Isaac_Newton",
+   "theme": "sciences",
+   "quote": [
+    "dans les domaines de",
+    "théologie et de l'alchimie"
+   ]
+  },
+  {
    "id": "chessboxing",
    "date": "",
    "title": "Un sport qui mélange échecs et boxe",
@@ -2730,6 +3317,78 @@
    "quote": [
     "le premier athlète à",
     "moins de quatre minutes"
+   ]
+  },
+  {
+   "id": "ali",
+   "date": "1967",
+   "title": "Privé de boxe pour avoir refusé la guerre",
+   "text": "Mohamed Ali refuse d'être enrôlé pour le Viêt Nam. Il perd son titre mondial et sa licence de boxe pendant près de quatre ans.",
+   "url": "https://fr.wikipedia.org/wiki/Mohamed_Ali",
+   "theme": "sport",
+   "quote": [
+    "dépossédé de son titre",
+    "près de quatre ans"
+   ]
+  },
+  {
+   "id": "owens",
+   "date": "1935",
+   "title": "Un saut que personne n'égale pendant 25 ans",
+   "text": "Jesse Owens bondit à 8,13 mètres en longueur. L'année suivante, il gagne quatre médailles d'or aux Jeux de Berlin.",
+   "url": "https://fr.wikipedia.org/wiki/Jesse_Owens",
+   "theme": "sport",
+   "quote": [
+    "sa performance de 8,13",
+    "d'un quart de siècle"
+   ]
+  },
+  {
+   "id": "bernard",
+   "date": "2009",
+   "title": "Un record de France, mais pas du monde",
+   "text": "Alain Bernard est le premier à nager le 100 m en moins de 47 secondes. Son temps n'est pas homologué comme record du monde, mais compte en France.",
+   "url": "https://fr.wikipedia.org/wiki/Alain_Bernard",
+   "theme": "sport",
+   "quote": [
+    "le premier nageur de",
+    "moins de 47 s"
+   ]
+  },
+  {
+   "id": "bikila",
+   "date": "1960",
+   "title": "Premier médaillé olympique éthiopien",
+   "text": "Abebe Bikila gagne le marathon des Jeux de 1960. Quatre ans plus tard, il recommence.",
+   "url": "https://fr.wikipedia.org/wiki/Abebe_Bikila",
+   "theme": "sport",
+   "quote": [
+    "Premier médaillé olympique éthiopien,",
+    "de 1960 et 1964"
+   ]
+  },
+  {
+   "id": "rimet",
+   "date": "1970",
+   "title": "Trois victoires, et la Coupe est à toi",
+   "text": "Champion pour la troisième fois, le Brésil reçoit définitivement la Coupe Jules Rimet. Un nouveau trophée est mis en jeu dès l'édition suivante.",
+   "url": "https://fr.wikipedia.org/wiki/Troph%C3%A9e_de_la_Coupe_du_monde_de_football",
+   "theme": "sport",
+   "quote": [
+    "la Coupe Jules Rimet",
+    "ses trois premières victoires"
+   ]
+  },
+  {
+   "id": "sumo",
+   "date": "",
+   "title": "Au sumo, deux façons de perdre",
+   "text": "Il ne faut ni sortir du cercle, ni toucher le sol avec autre chose que la plante des pieds.",
+   "url": "https://fr.wikipedia.org/wiki/Sumo",
+   "theme": "sport",
+   "quote": [
+    "les lutteurs ne doivent",
+    "la plante des pieds"
    ]
   },
   {
