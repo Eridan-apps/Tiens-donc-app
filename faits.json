@@ -1,0 +1,3574 @@
+{
+ "version": 29974758,
+ "facts": [
+  {
+   "id": "danse",
+   "date": "1518",
+   "title": "L'épidémie de danse de Strasbourg",
+   "text": "Plusieurs dizaines d'habitants se mettent à danser dans les rues sans pouvoir s'arrêter, et la ville finit par interdire la danse en public jusqu'à la fin de l'été.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518",
+   "theme": "histoire",
+   "quote": [
+    "danser en public est",
+    "fin de l'été 1518"
+   ]
+  },
+  {
+   "id": "ardents",
+   "date": "1393",
+   "title": "Le bal qui prend feu",
+   "text": "Le roi Charles VI et cinq compagnons se déguisent en « sauvages » enduits de poix : une torche les enflamme, quatre meurent, et le roi est sauvé par la robe de sa tante.",
+   "url": "https://fr.wikipedia.org/wiki/Bal_des_ardents",
+   "theme": "histoire",
+   "quote": [
+    "le roi et cinq",
+    "autres de ses compagnons"
+   ]
+  },
+  {
+   "id": "joconde",
+   "date": "1911",
+   "title": "La Joconde disparaît du Louvre",
+   "text": "Un vitrier italien la vole et la cache deux ans dans sa chambre parisienne, pendant que les visiteurs viennent plus nombreux qu'avant pour regarder l'emplacement vide.",
+   "url": "https://fr.wikipedia.org/wiki/Vol_de_La_Joconde",
+   "theme": "arts",
+   "quote": [
+    "pendant deux ans dans",
+    "sa chambre à Paris"
+   ],
+   "also": {
+    "name": "le Louvre",
+    "url": "https://api-www.louvre.fr/sites/default/files/2021-11/Transcription%20textuelle%20Joconde.pdf",
+    "language": "fr",
+    "read": true
+   }
+  },
+  {
+   "id": "jean1",
+   "date": "1316",
+   "title": "Un roi de France de cinq jours",
+   "text": "Proclamé roi dès sa naissance, Jean Ier meurt cinq jours plus tard : il est le seul roi de France à avoir régné de sa naissance à sa mort.",
+   "url": "https://fr.wikipedia.org/wiki/Jean_Ier_le_Posthume",
+   "theme": "histoire",
+   "quote": [
+    "le seul roi de",
+    "naissance à sa mort"
+   ]
+  },
+  {
+   "id": "faure",
+   "date": "1899",
+   "title": "Mort d'un président à l'Élysée",
+   "text": "Félix Faure est pris d'un malaise fatal alors qu'il se trouve avec sa maîtresse, Marguerite Steinheil. Il reste le seul président de la République mort dans le palais.",
+   "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Faure",
+   "theme": "histoire",
+   "quote": [
+    "il est le seul",
+    "dans le palais présidentiel"
+   ]
+  },
+  {
+   "id": "eon",
+   "date": "1810",
+   "title": "Le secret du chevalier d'Éon",
+   "text": "Cet espion français a vécu 49 ans habillé en homme, puis 32 ans en femme. À sa mort, à Londres, un chirurgien conclut devant témoins qu'il était de sexe masculin.",
+   "url": "https://fr.wikipedia.org/wiki/Charles_d%27%C3%89on_de_Beaumont",
+   "theme": "histoire",
+   "quote": [
+    "en homme pendant quarante-neuf",
+    "femme pendant trente-deux ans"
+   ]
+  },
+  {
+   "id": "villers",
+   "date": "1539",
+   "title": "Une loi de François Ier toujours en vigueur",
+   "text": "L'ordonnance de Villers-Cotterêts est le plus ancien texte de loi encore en vigueur en France : ses articles sur la langue utilisée par la justice n'ont jamais été abrogés.",
+   "url": "https://fr.wikipedia.org/wiki/Ordonnance_de_Villers-Cotter%C3%AAts",
+   "theme": "histoire",
+   "quote": [
+    "le plus ancien texte",
+    "en vigueur en France"
+   ],
+   "also": {
+    "name": "Vie publique",
+    "url": "https://www.vie-publique.fr/eclairage/286522-letat-et-la-langue-francaise-unifier-reguler-proteger",
+    "language": "fr",
+    "read": false
+   }
+  },
+  {
+   "id": "vatel",
+   "date": "1671",
+   "title": "Mort pour du poisson en retard",
+   "text": "Vatel est maître d'hôtel d'une fête donnée pour Louis XIV à Chantilly. Croyant que le poisson n'arrivera pas, il se tue... au moment où la livraison approche du château, raconte Mme de Sévigné.",
+   "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Vatel",
+   "theme": "histoire",
+   "quote": [
+    "24 avril 1671 à Chantilly"
+   ]
+  },
+  {
+   "id": "charles8",
+   "date": "1498",
+   "title": "Un roi se cogne à une porte et meurt",
+   "text": "En allant voir une partie de jeu de paume au château d'Amboise, Charles VIII se cogne la tête contre une porte basse. Il meurt quelques heures plus tard, à 27 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Charles_VIII_(roi_de_France)",
+   "theme": "histoire",
+   "quote": [
+    "un linteau de pierre d'une porte basse"
+   ],
+   "also": {
+    "name": "le château d'Amboise",
+    "url": "https://www.chateau-amboise.com/en/the-strange-death-of-charles-viii-at-amboise/",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "louis3",
+   "date": "882",
+   "title": "Louis III, victime d'une course-poursuite",
+   "text": "Selon une chronique, ce roi d'environ 18 ans poursuivait une jeune fille à cheval, pour s'amuser, quand il heurta le linteau d'une porte.",
+   "url": "https://fr.wikipedia.org/wiki/Louis_III_(roi_des_Francs)",
+   "theme": "histoire",
+   "quote": [
+    "5 août 882, âgé d'environ 18 ans"
+   ]
+  },
+  {
+   "id": "taxis",
+   "date": "1914",
+   "title": "Les taxis de la Marne ont fait payer la course",
+   "text": "Réquisitionnés pour conduire des soldats vers le front, les taxis parisiens sont payés au compteur, comme pour n'importe quel client. Total : 70 102 francs.",
+   "url": "https://fr.wikipedia.org/wiki/Taxis_de_la_Marne",
+   "theme": "histoire",
+   "quote": [
+    "portées au compteur, comme",
+    "n'importe quelle autre course"
+   ]
+  },
+  {
+   "id": "guillotine",
+   "date": "1977",
+   "title": "La dernière exécution en France",
+   "text": "Hamida Djandoubi, condamné pour meurtre, est guillotiné à Marseille le 10 septembre 1977. Personne n'a été exécuté sur le sol français depuis.",
+   "url": "https://fr.wikipedia.org/wiki/Hamida_Djandoubi",
+   "theme": "histoire",
+   "quote": [
+    "dernier condamné à mort",
+    "sur le sol français"
+   ]
+  },
+  {
+   "id": "helder",
+   "date": "1795",
+   "title": "Des cavaliers capturent une flotte",
+   "text": "La mer gèle au nord d'Amsterdam et immobilise les navires hollandais : les hussards français avancent sur la glace et obtiennent leur reddition.",
+   "url": "https://fr.wikipedia.org/wiki/Capture_de_la_flotte_hollandaise_au_Helder",
+   "theme": "histoire",
+   "quote": [
+    "La glace ne céda",
+    "navires hollandais se rendirent"
+   ]
+  },
+  {
+   "id": "elephants",
+   "date": "1870",
+   "title": "Paris mange ses éléphants",
+   "text": "Pendant le siège de la ville par les Prussiens, Castor et Pollux, deux éléphants de zoo, sont abattus et vendus en boucherie. La trompe était un morceau de choix.",
+   "url": "https://fr.wikipedia.org/wiki/Castor_et_Pollux_(%C3%A9l%C3%A9phants)",
+   "theme": "histoire",
+   "quote": [
+    "abattus et consommés lors",
+    "du siège de Paris"
+   ]
+  },
+  {
+   "id": "poubelle",
+   "date": "1883",
+   "title": "Monsieur Poubelle donne son nom à la poubelle",
+   "text": "Le préfet Eugène Poubelle oblige les propriétaires parisiens à fournir des récipients à couvercle pour les déchets. Son nom leur est resté.",
+   "url": "https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Poubelle",
+   "theme": "histoire",
+   "quote": [
+    "ces récipients ont progressivement",
+    "été appelés des poubelles"
+   ]
+  },
+  {
+   "id": "patisseries",
+   "date": "1838",
+   "title": "La guerre des Pâtisseries",
+   "text": "La France bloque le port mexicain de Veracruz pour obtenir des indemnités. Parmi les plaignants : un pâtissier français dont la boutique avait été pillée.",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_des_P%C3%A2tisseries",
+   "theme": "histoire",
+   "quote": [
+    "un pâtissier dont la",
+    "boutique avait été pillée"
+   ]
+  },
+  {
+   "id": "truie",
+   "date": "1386",
+   "title": "Une truie condamnée à mort",
+   "text": "À Falaise, en Normandie, un juge condamne une truie qui a mortellement blessé un enfant. Elle est pendue, habillée d'une veste et de gants blancs.",
+   "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_d%27animaux",
+   "theme": "histoire",
+   "quote": [
+    "En 1386, un juge",
+    "Falaise condamne une truie"
+   ]
+  },
+  {
+   "id": "tuiles",
+   "date": "1788",
+   "title": "À Grenoble, l'émeute pleut des toits",
+   "text": "Un an avant la Révolution, des habitants montés sur les toits bombardent les soldats du roi avec des tuiles. On l'appelle la journée des Tuiles.",
+   "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_des_Tuiles",
+   "theme": "histoire",
+   "quote": [
+    "à coup de tuiles",
+    "pierres jetées des toits"
+   ]
+  },
+  {
+   "id": "nouvelan",
+   "date": "1564",
+   "title": "L'année commence enfin le 1er janvier",
+   "text": "Selon les diocèses, l'année débutait à Noël, le 1er mars, le 25 mars ou à Pâques. Charles IX tranche avec l'édit de Roussillon.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Roussillon",
+   "theme": "histoire",
+   "quote": [
+    "soit le 1er mars",
+    "ou encore à Pâques"
+   ]
+  },
+  {
+   "id": "tour1904",
+   "date": "1904",
+   "title": "Le Tour de France disqualifie ses quatre premiers",
+   "text": "Quatre mois après l'arrivée, plusieurs cyclistes sont disqualifiés, dont tous les vainqueurs d'étape. Henri Cornet récupère la victoire.",
+   "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1904",
+   "theme": "sport",
+   "quote": [
+    "les quatre premiers du",
+    "vainqueurs d'étape, sont disqualifiés"
+   ],
+   "also": {
+    "name": "Guinness World Records",
+    "url": "https://www.guinnessworldrecords.com/world-records/youngest-tour-de-france-winner",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "barret",
+   "date": "1766",
+   "title": "Elle embarque déguisée en homme",
+   "text": "Jeanne Barret se fait passer pour un valet nommé Jean et rejoint l'expédition de Bougainville. Elle deviendra la première femme à faire le tour du monde.",
+   "url": "https://fr.wikipedia.org/wiki/Jeanne_Barret",
+   "theme": "histoire",
+   "quote": [
+    "la première femme à",
+    "le tour du monde"
+   ]
+  },
+  {
+   "id": "reichelt",
+   "date": "1912",
+   "title": "Le tailleur qui sauta de la tour Eiffel",
+   "text": "Franz Reichelt teste le costume-parachute qu'il a fabriqué en se jetant du premier étage. Il se tue, à 33 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Franz_Reichelt",
+   "theme": "histoire",
+   "quote": [
+    "en sautant du premier",
+    "de la tour Eiffel"
+   ],
+   "also": {
+    "name": "le site de la tour Eiffel",
+    "url": "https://www.toureiffel.paris/fr/actualites/histoire-et-culture/une-tour-qui-inspire-les-plus-grands-exploits",
+    "language": "fr",
+    "read": false
+   }
+  },
+  {
+   "id": "petomane",
+   "date": "1890",
+   "title": "Le Pétomane au Moulin-Rouge",
+   "text": "Joseph Pujol fait carrière en lâchant des gaz à volonté, jusqu'à jouer « Au clair de la lune ». Ses recettes peuvent dépasser le double de celles de Sarah Bernhardt.",
+   "url": "https://fr.wikipedia.org/wiki/Le_P%C3%A9tomane",
+   "theme": "arts",
+   "quote": [
+    "plus du double de Sarah Bernhardt"
+   ]
+  },
+  {
+   "id": "minitel",
+   "date": "1980",
+   "title": "Le Minitel, avant Internet",
+   "text": "Le Minitel, exploité dès juillet 1980, préfigure les services du futur Internet. Il ne s'éteint que le 30 juin 2012.",
+   "url": "https://fr.wikipedia.org/wiki/Minitel",
+   "theme": "sciences",
+   "quote": [
+    "entre juillet 1980 et",
+    "le 30 juin 2012"
+   ]
+  },
+  {
+   "id": "gevaudan",
+   "date": "1764",
+   "title": "La bête du Gévaudan",
+   "text": "Pendant trois ans, un ou plusieurs animaux tuent des dizaines de personnes en Lozère et alentour. Les journaux, en mal de ventes, en font un feuilleton.",
+   "url": "https://fr.wikipedia.org/wiki/B%C3%AAte_du_G%C3%A9vaudan",
+   "theme": "histoire",
+   "quote": [
+    "30 juin 1764 et",
+    "le 19 juin 1767"
+   ]
+  },
+  {
+   "id": "collier",
+   "date": "1785",
+   "title": "L'affaire du collier de la reine",
+   "text": "Une noble sans fortune fait croire au cardinal de Rohan que Marie-Antoinette veut un collier hors de prix. Il l'achète, le bijou disparaît, et la reine n'y est pour rien.",
+   "url": "https://fr.wikipedia.org/wiki/Affaire_du_collier_de_la_reine",
+   "theme": "histoire",
+   "quote": [
+    "Marie-Antoinette n’est pour rien dans cette affaire"
+   ]
+  },
+  {
+   "id": "troyes",
+   "date": "1420",
+   "title": "Quand la France se donne un héritier anglais",
+   "text": "Par le traité de Troyes, Charles VI reconnaît le roi d'Angleterre Henri V comme son héritier légitime, au lieu de son propre fils.",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Troyes",
+   "theme": "histoire",
+   "quote": [
+    "faisant du premier l'héritier légitime du second"
+   ]
+  },
+  {
+   "id": "trente",
+   "date": "1351",
+   "title": "Une bataille à 30 contre 30",
+   "text": "En pleine guerre de Succession de Bretagne, deux capitaines rivaux organisent un combat entre trente champions de chaque camp. Il ne changera rien à la guerre.",
+   "url": "https://fr.wikipedia.org/wiki/Combat_des_Trente",
+   "theme": "histoire",
+   "quote": [
+    "entre trente partisans de chaque prétendant"
+   ]
+  },
+  {
+   "id": "calendrier",
+   "date": "1793",
+   "title": "La Révolution change le calendrier",
+   "text": "La semaine de sept jours est remplacée par une « décade » de dix jours, et l'an I démarre au lendemain de l'abolition de la monarchie.",
+   "url": "https://fr.wikipedia.org/wiki/Calendrier_r%C3%A9publicain",
+   "theme": "histoire",
+   "quote": [
+    "la semaine (sept jours)",
+    "la décade (dix jours"
+   ]
+  },
+  {
+   "id": "marvingt",
+   "date": "1909",
+   "title": "La « fiancée du danger » traverse la Manche",
+   "text": "Alpiniste, cycliste, nageuse et aviatrice, Marie Marvingt est la première femme à franchir la Manche par les airs du continent vers l'Angleterre.",
+   "url": "https://fr.wikipedia.org/wiki/Marie_Marvingt",
+   "theme": "histoire",
+   "quote": [
+    "la première à traverser",
+    "vers l'Angleterre en 1909"
+   ]
+  },
+  {
+   "id": "eiffel",
+   "date": "1889",
+   "title": "La tour Eiffel devait être provisoire",
+   "text": "Construite pour l'Exposition universelle, elle devait être démontée en 1909. Son utilité militaire l'a sauvée.",
+   "url": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
+   "theme": "histoire",
+   "quote": [],
+   "also": {
+    "name": "le site de la tour Eiffel",
+    "url": "https://www.toureiffel.paris/fr/le-monument/tour-eiffel-et-sciences",
+    "language": "fr",
+    "read": false
+   }
+  },
+  {
+   "id": "nicaise",
+   "date": "1800",
+   "title": "Une bombe pour Bonaparte",
+   "text": "La veille de Noël, des royalistes font exploser un tonneau de poudre caché sur une charrette, sur le trajet de Bonaparte vers l'Opéra. L'attentat échoue.",
+   "url": "https://fr.wikipedia.org/wiki/Attentat_de_la_rue_Saint-Nicaise",
+   "theme": "histoire",
+   "quote": [
+    "quand il se rend à l’Opéra"
+   ]
+  },
+  {
+   "id": "charles6",
+   "date": "1392",
+   "title": "Un roi attaque ses propres hommes",
+   "text": "En traversant la forêt du Mans avec son armée, Charles VI est pris d'une première crise de démence et se jette sur sa propre troupe.",
+   "url": "https://fr.wikipedia.org/wiki/Charles_VI_(roi_de_France)",
+   "theme": "histoire",
+   "quote": [
+    "il attaque ses hommes",
+    "la forêt du Mans"
+   ]
+  },
+  {
+   "id": "henri2",
+   "date": "1559",
+   "title": "Un tournoi fatal à Henri II",
+   "text": "Lors d'une joute à Paris, la lance de Montgommery, capitaine de sa propre garde, frappe le roi à l'œil. Il meurt dix jours plus tard.",
+   "url": "https://fr.wikipedia.org/wiki/Henri_II_(roi_de_France)",
+   "theme": "histoire",
+   "quote": [
+    "Il en meurt dix jours plus tard"
+   ]
+  },
+  {
+   "id": "lyon",
+   "date": "1796",
+   "title": "Le courrier de Lyon ne passera pas",
+   "text": "Cinq hommes attaquent la malle-poste Paris-Lyon et tuent les deux postillons. Joseph Lesurques est exécuté : on y verra longtemps une erreur judiciaire.",
+   "url": "https://fr.wikipedia.org/wiki/Affaire_du_courrier_de_Lyon",
+   "theme": "histoire",
+   "quote": [
+    "longtemps considéré comme une",
+    "l'exécution de Joseph Lesurques"
+   ]
+  },
+  {
+   "id": "pain",
+   "date": "1951",
+   "title": "Le mystère du pain maudit",
+   "text": "À Pont-Saint-Esprit, une intoxication fait au moins cinq morts et envoie cinquante personnes en hôpital psychiatrique. La justice met en cause une farine avariée.",
+   "url": "https://fr.wikipedia.org/wiki/Affaire_du_pain_maudit",
+   "theme": "histoire",
+   "quote": [
+    "cinquante personnes étant internées",
+    "dans des hôpitaux psychiatriques"
+   ]
+  },
+  {
+   "id": "asterix",
+   "date": "1965",
+   "title": "Un satellite nommé Astérix",
+   "text": "C'est le premier satellite français. Avec lui, la France devient la troisième puissance à lancer un satellite avec sa propre fusée.",
+   "url": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix_(satellite)",
+   "theme": "sciences",
+   "quote": [
+    "la troisième puissance à",
+    "avec un lanceur national"
+   ],
+   "also": {
+    "name": "le CNES",
+    "url": "https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-diamant-asterix",
+    "language": "fr",
+    "read": true
+   }
+  },
+  {
+   "id": "clamart",
+   "date": "1962",
+   "title": "De Gaulle échappe à la mort au Petit-Clamart",
+   "text": "Un commando mené par le lieutenant-colonel Bastien-Thiry tente de tuer le président. Nom de l'opération : Charlotte Corday.",
+   "url": "https://fr.wikipedia.org/wiki/Attentat_du_Petit-Clamart",
+   "theme": "histoire",
+   "quote": [
+    "dirigée par le lieutenant-colonel Jean Bastien-Thiry"
+   ]
+  },
+  {
+   "id": "canard",
+   "date": "1739",
+   "title": "Le canard robot qui fait semblant de digérer",
+   "text": "Vaucanson présente un canard automate qui semble digérer et déféquer. Sa digestion est généralement considérée comme un trucage.",
+   "url": "https://fr.wikipedia.org/wiki/Canard_de_Vaucanson",
+   "theme": "sciences",
+   "quote": [
+    "généralement considérée comme étant le produit d'expédients"
+   ]
+  },
+  {
+   "id": "crue",
+   "date": "1910",
+   "title": "Les députés vont travailler en barque",
+   "text": "Paris est inondé : la Seine monte à 8,62 mètres au pont d'Austerlitz et le Zouave du pont de l'Alma a de l'eau jusqu'aux épaules.",
+   "url": "https://fr.wikipedia.org/wiki/Crue_de_la_Seine_de_1910",
+   "theme": "histoire",
+   "quote": [
+    "28 janvier, la Seine",
+    "maximal de 8,62 mètres"
+   ]
+  },
+  {
+   "id": "felicette",
+   "date": "1963",
+   "title": "Une chatte française dans l'espace",
+   "text": "Félicette décolle du Sahara à bord d'une fusée Véronique et revient vivante 13 minutes plus tard. C'est le seul chat à avoir survécu à un vol spatial.",
+   "url": "https://fr.wikipedia.org/wiki/F%C3%A9licette",
+   "theme": "sciences",
+   "quote": [
+    "le seul chat à",
+    "à un vol spatial"
+   ]
+  },
+  {
+   "id": "froid",
+   "date": "1709",
+   "title": "Le grand hiver qui affame la France",
+   "text": "Le froid s'abat brutalement le jour de l'Épiphanie. Les oliviers du Sud sont presque tous détruits, les blés gèlent et la famine suit.",
+   "url": "https://fr.wikipedia.org/wiki/Grand_hiver_de_1709",
+   "theme": "histoire",
+   "quote": [
+    "brutalement le jour de l'Épiphanie 1709"
+   ]
+  },
+  {
+   "id": "lascaux",
+   "date": "1963",
+   "title": "Lascaux ferme ses portes",
+   "text": "Redécouverte en 1940 et ouverte au public en 1948, la grotte s'abîme et des champignons apparaissent. Seuls les scientifiques peuvent désormais y entrer.",
+   "url": "https://fr.wikipedia.org/wiki/Grotte_de_Lascaux",
+   "theme": "histoire",
+   "quote": [
+    "Redécouverte en 1940 et",
+    "au public en 1948"
+   ],
+   "also": {
+    "name": "le site de Lascaux",
+    "url": "https://lascaux.fr/fr/histoire-de-lascaux/",
+    "language": "fr",
+    "read": true
+   }
+  },
+  {
+   "id": "landru",
+   "date": "1922",
+   "title": "La fin du « Barbe-Bleue de Gambais »",
+   "text": "C'est le surnom de Landru, l'un des plus célèbres tueurs en série français. Il est décapité à Versailles.",
+   "url": "https://fr.wikipedia.org/wiki/Henri_D%C3%A9sir%C3%A9_Landru",
+   "theme": "histoire",
+   "quote": [
+    "mort décapité le 25",
+    "février 1922 à Versailles"
+   ]
+  },
+  {
+   "id": "manche",
+   "date": "1785",
+   "title": "La Manche traversée... en ballon",
+   "text": "Plus d'un siècle avant l'avion de Blériot, l'aéronaute Jean-Pierre Blanchard réussit la première traversée de la Manche en ballon.",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Blanchard",
+   "theme": "histoire",
+   "quote": [
+    "la première traversée de",
+    "le 7 janvier 1785"
+   ]
+  },
+  {
+   "id": "oiseau",
+   "date": "1927",
+   "title": "L'Oiseau blanc ne répond plus",
+   "text": "Nungesser et Coli tentent Paris-New York sans escale et disparaissent. Moins de deux semaines plus tard, Lindbergh réussit dans l'autre sens.",
+   "url": "https://fr.wikipedia.org/wiki/L%27Oiseau_blanc",
+   "theme": "histoire",
+   "quote": [
+    "Moins de deux semaines après leur disparition"
+   ]
+  },
+  {
+   "id": "bleriot",
+   "date": "1909",
+   "title": "Un fabricant de lanternes survole la Manche",
+   "text": "Louis Blériot, constructeur de lanternes d'automobiles et d'avions, est le premier à traverser la Manche en avion.",
+   "url": "https://fr.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
+   "theme": "histoire",
+   "quote": [
+    "le tout premier à",
+    "le 25 juillet 1909"
+   ]
+  },
+  {
+   "id": "canons",
+   "date": "1918",
+   "title": "Paris bombardé à 120 km de distance",
+   "text": "Sept canons allemands géants tirent 367 obus sur Paris et ses environs, et tuent 256 personnes. Leur but : terroriser la population.",
+   "url": "https://fr.wikipedia.org/wiki/Pariser_Kanonen",
+   "theme": "histoire",
+   "quote": [
+    "à plus de 120 km de distance"
+   ]
+  },
+  {
+   "id": "photo",
+   "date": "1827",
+   "title": "La plus vieille photo qui nous reste",
+   "text": "Nicéphore Niépce la prend depuis sa maison de Bourgogne, en 1827 ou peut-être en 1826. Des photos plus anciennes ont existé, mais sont perdues.",
+   "url": "https://fr.wikipedia.org/wiki/Point_de_vue_du_Gras",
+   "theme": "sciences",
+   "quote": [
+    "première photographie, permanente, réussie",
+    "qui nous est parvenue"
+   ]
+  },
+  {
+   "id": "toulon",
+   "date": "1942",
+   "title": "La France coule sa propre flotte",
+   "text": "À Toulon, la marine de Vichy saborde ses navires pour qu'ils ne tombent pas aux mains des Allemands. 90 % de la flotte présente est détruite.",
+   "url": "https://fr.wikipedia.org/wiki/Sabordage_de_la_flotte_fran%C3%A7aise_%C3%A0_Toulon",
+   "theme": "histoire",
+   "quote": [
+    "ordonné par l'Amirauté du régime de Vichy"
+   ]
+  },
+  {
+   "id": "cugnot",
+   "date": "1769",
+   "title": "La première automobile est française",
+   "text": "Nicolas Joseph Cugnot commence un chariot à vapeur destiné à l'artillerie. C'est le premier véhicule automobile jamais construit, et il existe toujours.",
+   "url": "https://fr.wikipedia.org/wiki/Nicolas_Joseph_Cugnot",
+   "theme": "sciences",
+   "quote": [
+    "entre 1769 et 1771,",
+    "construit dans le monde"
+   ]
+  },
+  {
+   "id": "nesle",
+   "date": "1314",
+   "title": "Scandale chez les belles-filles du roi",
+   "text": "Les trois brus de Philippe le Bel sont accusées d'adultère par la propre fille du roi, Isabelle. Les amants sont exécutés, les princesses emprisonnées.",
+   "url": "https://fr.wikipedia.org/wiki/Affaire_de_la_tour_de_Nesle",
+   "theme": "histoire",
+   "quote": [
+    "les trois brus du",
+    "Philippe IV le Bel"
+   ]
+  },
+  {
+   "id": "bac",
+   "date": "1861",
+   "title": "La première bachelière de France",
+   "text": "À 37 ans, Julie-Victoire Daubié est la première Française à s'inscrire au baccalauréat et la première à l'obtenir.",
+   "url": "https://fr.wikipedia.org/wiki/Julie-Victoire_Daubi%C3%A9",
+   "theme": "histoire",
+   "quote": [
+    "première femme française à",
+    "aux épreuves du baccalauréat"
+   ]
+  },
+  {
+   "id": "stlouis",
+   "date": "1226",
+   "title": "Un roi de France de 12 ans",
+   "text": "Louis IX hérite de la couronne à la mort de son père. Sa mère, Blanche de Castille, dirige le royaume à sa place. On l'appellera Saint Louis.",
+   "url": "https://fr.wikipedia.org/wiki/Louis_IX",
+   "theme": "histoire",
+   "quote": [
+    "âgé que de douze ans"
+   ]
+  },
+  {
+   "id": "bres",
+   "date": "1875",
+   "title": "Une Française devient docteure en médecine",
+   "text": "Madeleine Brès est la première Française à avoir fait des études de médecine. Sa thèse porte sur le lait maternel.",
+   "url": "https://fr.wikipedia.org/wiki/Madeleine_Br%C3%A8s",
+   "theme": "sciences",
+   "quote": [
+    "la première femme de",
+    "des études de médecine"
+   ]
+  },
+  {
+   "id": "murparis",
+   "date": "1784",
+   "title": "« Le mur murant Paris rend Paris murmurant »",
+   "text": "On entame 24 km de mur autour de Paris pour taxer les marchandises qui entrent. Les Parisiens le détestent et un vers anonyme s'en moque.",
+   "url": "https://fr.wikipedia.org/wiki/Mur_des_Fermiers_g%C3%A9n%C3%A9raux",
+   "theme": "histoire",
+   "quote": [
+    "impôt sur les marchandises",
+    "entraient dans la ville"
+   ]
+  },
+  {
+   "id": "mirabeau",
+   "date": "1791",
+   "title": "Entré au Panthéon, puis mis dehors",
+   "text": "Mirabeau est le premier grand homme accueilli au Panthéon. On l'en retire après avoir découvert ses relations secrètes avec le roi.",
+   "url": "https://fr.wikipedia.org/wiki/Panth%C3%A9on_(Paris)",
+   "theme": "histoire",
+   "quote": [
+    "retiré quelques mois plus",
+    "secrètes avec la royauté"
+   ]
+  },
+  {
+   "id": "vikings",
+   "date": "885",
+   "title": "Les Vikings assiègent Paris",
+   "text": "L'empereur Charles le Gros finit par leur promettre 700 livres d'argent et les laisse aller piller la Bourgogne.",
+   "url": "https://fr.wikipedia.org/wiki/Si%C3%A8ge_de_Paris_(885-887)",
+   "theme": "histoire",
+   "quote": [
+    "les autorise à aller piller la Bourgogne"
+   ]
+  },
+  {
+   "id": "vercin",
+   "date": "46 av. J.-C.",
+   "title": "La fin de Vercingétorix",
+   "text": "Prisonnier des Romains pendant cinq ans, le chef gaulois est exhibé dans les rues de Rome lors du triomphe de César, puis probablement exécuté.",
+   "url": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix",
+   "theme": "histoire",
+   "quote": [
+    "En 46 av. J.-C.,",
+    "César, puis probablement exécuté"
+   ]
+  },
+  {
+   "id": "morris",
+   "date": "1930",
+   "title": "Le procès du pantalon",
+   "text": "Championne de lancer, de football et de course automobile, Violette Morris s'habille en homme et perd ses licences. Elle attaque sa fédération... et perd.",
+   "url": "https://fr.wikipedia.org/wiki/Violette_Morris",
+   "theme": "sport",
+   "quote": [
+    "le Bol d'or automobile"
+   ]
+  },
+  {
+   "id": "laroche",
+   "date": "1910",
+   "title": "La première aviatrice brevetée au monde",
+   "text": "Élisa Deroche, une actrice française connue sous le nom de baronne de Laroche, obtient son brevet de pilote le 8 mars.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89lisa_Deroche",
+   "theme": "histoire",
+   "quote": [
+    "la première femme au",
+    "le 8 mars 1910"
+   ]
+  },
+  {
+   "id": "elephant",
+   "date": "1814",
+   "title": "Un éléphant géant place de la Bastille",
+   "text": "Napoléon le voulait en bronze, sur une fontaine. Il n'y aura jamais qu'un modèle en plâtre, détruit en 1846, où Victor Hugo place Gavroche.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant_de_la_Bastille",
+   "theme": "histoire",
+   "quote": [
+    "ne fut jamais exécutée",
+    "1, élevé en 1814"
+   ]
+  },
+  {
+   "id": "montparnasse",
+   "date": "1895",
+   "title": "Le train qui n'a pas su s'arrêter",
+   "text": "L'express venu de Granville provoque un accident spectaculaire à la gare Montparnasse. Une personne est tuée. C'est l'un des accidents de train français les plus connus.",
+   "url": "https://fr.wikipedia.org/wiki/Accident_ferroviaire_de_la_gare_Montparnasse",
+   "theme": "histoire",
+   "quote": [
+    "l'un des accidents ferroviaires les plus connus"
+   ]
+  },
+  {
+   "id": "hachette",
+   "date": "XVe siècle",
+   "title": "Jeanne, la hachette et le Téméraire",
+   "text": "Selon la tradition, Jeanne Laisné repousse à coups de hachette une attaque des Bourguignons de Charles le Téméraire contre Beauvais. D'où son surnom : Jeanne Hachette.",
+   "url": "https://fr.wikipedia.org/wiki/Jeanne_Hachette",
+   "theme": "histoire",
+   "quote": [
+    "elle aurait repoussé une",
+    "Beauvais avec une hachette"
+   ]
+  },
+  {
+   "id": "belleville",
+   "date": "XIVe siècle",
+   "title": "La légende d'une baronne pirate",
+   "text": "Selon les récits, la baronne bretonne Jeanne de Belleville se fait pirate pour se venger. Au XIXe siècle, on la surnomme « la Lionne sanglante ».",
+   "url": "https://fr.wikipedia.org/wiki/Jeanne_de_Belleville",
+   "theme": "histoire",
+   "quote": [
+    "baronne bretonne devenue, selon",
+    "vengeance au XIVe siècle"
+   ]
+  },
+  {
+   "id": "ferry",
+   "date": "1881",
+   "title": "L'école devient gratuite",
+   "text": "C'est la première des deux lois Jules Ferry sur l'école primaire. L'année suivante, une seconde loi rend l'instruction obligatoire.",
+   "url": "https://fr.wikipedia.org/wiki/Lois_Jules_Ferry",
+   "theme": "histoire",
+   "quote": [
+    "l'école gratuite (loi du 16 juin 1881"
+   ]
+  },
+  {
+   "id": "catacombes",
+   "date": "1861",
+   "title": "Six millions de morts sous Paris",
+   "text": "Depuis la fin du XVIIIe siècle, on vide les cimetières parisiens dans d'anciennes carrières souterraines : les catacombes. Les transferts durent jusqu'en 1861.",
+   "url": "https://fr.wikipedia.org/wiki/Catacombes_de_Paris",
+   "theme": "histoire",
+   "quote": [
+    "à la fin du XVIIIe siècle"
+   ]
+  },
+  {
+   "id": "chappe",
+   "date": "1793",
+   "title": "Le télégramme avant l'électricité",
+   "text": "Claude Chappe installe des tours surmontées de sémaphores. De l'une à l'autre, les messages parcourent des centaines de kilomètres, à vue.",
+   "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9graphe_Chappe",
+   "theme": "sciences",
+   "quote": [
+    "mis en place à partir de 1793"
+   ]
+  },
+  {
+   "id": "deschanel",
+   "date": "1920",
+   "title": "Le président tombe du train",
+   "text": "Paul Deschanel fait une chute d'un train en pleine nuit, en mai. Malade, il démissionne en septembre, sept mois après son arrivée à l'Élysée.",
+   "url": "https://fr.wikipedia.org/wiki/Paul_Deschanel",
+   "theme": "histoire",
+   "quote": [
+    "il fait une chute",
+    "nocturne en mai 1920"
+   ]
+  },
+  {
+   "id": "cage",
+   "date": "",
+   "title": "Un morceau de musique sans aucune note",
+   "text": "Dans 4′33″ de John Cage, le musicien ne joue rien. La musique, ce sont les bruits de la salle pendant ce temps.",
+   "url": "https://fr.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3",
+   "theme": "arts",
+   "quote": [
+    "sons de l'environnement que les auditeurs entendent"
+   ]
+  },
+  {
+   "id": "orgue",
+   "date": "2001",
+   "title": "Un concert qui doit durer 639 ans",
+   "text": "Dans une église allemande, un orgue joue une œuvre de John Cage « aussi lentement que possible ». Fin prévue en 2640.",
+   "url": "https://fr.wikipedia.org/wiki/Organ%C2%B2/ASLSP",
+   "theme": "arts",
+   "quote": [
+    "a débuté en 2001",
+    "se terminant en 2640"
+   ]
+  },
+  {
+   "id": "christie",
+   "date": "",
+   "title": "La romancière la plus traduite au monde",
+   "text": "Agatha Christie a publié 66 romans. Elle en a aussi écrit des sentimentaux, sous le nom de Mary Westmacott.",
+   "url": "https://fr.wikipedia.org/wiki/Agatha_Christie",
+   "theme": "arts",
+   "quote": [
+    "l'auteure la plus traduite dans le monde"
+   ]
+  },
+  {
+   "id": "banksy",
+   "date": "2018",
+   "title": "Le tableau qui se détruit à peine vendu",
+   "text": "Juste après le coup de marteau, une œuvre de Banksy part en morceaux. L'artiste affirme avoir caché une déchiqueteuse dans le cadre.",
+   "url": "https://fr.wikipedia.org/wiki/La_Petite_Fille_au_ballon",
+   "theme": "arts",
+   "quote": [
+    "Immédiatement après le coup",
+    "final, l’œuvre s'est autodétruite"
+   ]
+  },
+  {
+   "id": "frankenstein",
+   "date": "1818",
+   "title": "Frankenstein, ce n'est pas le monstre",
+   "text": "Dans le roman de Mary Shelley, publié anonymement, c'est le nom du savant. Sa créature, elle, est douée de sensibilité et d'intelligence.",
+   "url": "https://fr.wikipedia.org/wiki/Frankenstein_ou_le_Prom%C3%A9th%C3%A9e_moderne",
+   "theme": "arts",
+   "quote": [
+    "publié anonymement à Londres",
+    "le 1er janvier 1818"
+   ]
+  },
+  {
+   "id": "meegeren",
+   "date": "",
+   "title": "Le faussaire aux millions",
+   "text": "Le Néerlandais Han van Meegeren aurait extorqué au moins 25 millions de dollars avec ses faux tableaux. Sa vie est liée au nom de Vermeer.",
+   "url": "https://fr.wikipedia.org/wiki/Han_van_Meegeren",
+   "theme": "arts",
+   "quote": [
+    "réussi à extorquer entre",
+    "30 millions de dollars"
+   ]
+  },
+  {
+   "id": "cri",
+   "date": "",
+   "title": "Il n'y a pas un « Cri », mais cinq",
+   "text": "Edvard Munch en a réalisé deux peintures, un pastel, un dessin au crayon et une lithographie, entre 1893 et 1917.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Cri",
+   "theme": "arts",
+   "quote": [
+    "cinq versions (deux peintures,",
+    "entre 1893 et 1917"
+   ],
+   "also": {
+    "name": "le musée Munch",
+    "url": "https://www.munch.no/en/The-Scream/",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "melies",
+   "date": "1902",
+   "title": "Méliès envoie des hommes sur la Lune",
+   "text": "« Le Voyage dans la Lune » est souvent considéré comme le premier film de science-fiction. D'autres films l'ont pourtant précédé.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Voyage_dans_la_Lune",
+   "theme": "arts",
+   "quote": [
+    "souvent considéré comme la",
+    "bien que d'autres films"
+   ]
+  },
+  {
+   "id": "beethoven",
+   "date": "",
+   "title": "Beethoven perd l'ouïe à partir de 27 ans",
+   "text": "Il continue pourtant à composer et influence la musique occidentale pendant une grande partie du XIXe siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Ludwig_van_Beethoven",
+   "theme": "arts",
+   "quote": [
+    "influencé la musique occidentale",
+    "partie du XIXe siècle"
+   ]
+  },
+  {
+   "id": "picasso",
+   "date": "",
+   "title": "Près de 50 000 œuvres pour un seul homme",
+   "text": "Picasso a produit 1 885 tableaux, mais aussi 2 880 céramiques, 342 tapisseries et environ 30 000 estampes.",
+   "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso",
+   "theme": "arts",
+   "quote": [
+    "près de 50 000",
+    "dont 1 885 tableaux"
+   ]
+  },
+  {
+   "id": "sagrada",
+   "date": "1882",
+   "title": "La basilique jamais terminée par Gaudí",
+   "text": "Le chantier de la Sagrada Família commence en 1882 à Barcelone. Son architecte la laisse inachevée, ce qui n'empêche pas des millions de visites par an.",
+   "url": "https://fr.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+   "theme": "arts",
+   "quote": [
+    "dont la construction a commencé en 1882"
+   ]
+  },
+  {
+   "id": "vangogh",
+   "date": "",
+   "title": "Van Gogh voulait être pasteur",
+   "text": "Avant de peindre, il est licencié d'un marchand d'art, puis échoue à ses examens de théologie. Il ne se tourne vers la peinture que vers 1880.",
+   "url": "https://fr.wikipedia.org/wiki/Vincent_van_Gogh",
+   "theme": "arts",
+   "quote": [
+    "À l'approche de 1880,",
+    "tourne vers la peinture"
+   ]
+  },
+  {
+   "id": "anniversaire",
+   "date": "",
+   "title": "La chanson la plus connue en anglais",
+   "text": "C'est « Joyeux anniversaire », d'après le Livre Guinness des records. Ses paroles existent dans au moins dix-huit langues.",
+   "url": "https://fr.wikipedia.org/wiki/Joyeux_Anniversaire",
+   "theme": "arts",
+   "quote": [
+    "selon le Livre Guinness",
+    "identifiée dans cette langue"
+   ]
+  },
+  {
+   "id": "perec",
+   "date": "1969",
+   "title": "Un roman entier sans la lettre « e »",
+   "text": "Dans « La Disparition », Georges Perec s'en passe pendant près de 300 pages. C'est pourtant la lettre la plus utilisée en français.",
+   "url": "https://fr.wikipedia.org/wiki/La_Disparition",
+   "theme": "arts",
+   "quote": [
+    "près de trois cents",
+    "fois la lettre e"
+   ]
+  },
+  {
+   "id": "mobydick",
+   "date": "1851",
+   "title": "Moby Dick est d'abord un échec",
+   "text": "Le roman de Melville se vend mal et est épuisé à la mort de l'auteur. Sa gloire ne vient que dans les années 1920.",
+   "url": "https://fr.wikipedia.org/wiki/Moby-Dick",
+   "theme": "arts",
+   "quote": [
+    "est un échec commercial",
+    "de l'auteur en 1891"
+   ]
+  },
+  {
+   "id": "david",
+   "date": "1501",
+   "title": "Un chef-d'œuvre dans un bloc abandonné",
+   "text": "Michel-Ange sculpte son David dans un marbre sur lequel d'autres avaient échoué. Il contourne même un défaut de la pierre.",
+   "url": "https://fr.wikipedia.org/wiki/David_(Michel-Ange)",
+   "theme": "arts",
+   "quote": [
+    "laissé à l'abandon après l'échec d'autres sculpteurs"
+   ]
+  },
+  {
+   "id": "urinoir",
+   "date": "1917",
+   "title": "Un urinoir entre dans l'histoire de l'art",
+   "text": "Signé « R. Mutt », il est attribué à Marcel Duchamp. Une exposition de New York le refuse, puis il disparaît : on n'en connaît que des répliques.",
+   "url": "https://fr.wikipedia.org/wiki/Fontaine_(Duchamp)",
+   "theme": "arts",
+   "quote": [
+    "urinoir en porcelaine renversé",
+    "signé « R. Mutt"
+   ]
+  },
+  {
+   "id": "guernica",
+   "date": "1937",
+   "title": "Guernica peint en cinq semaines",
+   "text": "Picasso réalise son immense toile à Paris, juste après le bombardement de la ville espagnole de Guernica.",
+   "url": "https://fr.wikipedia.org/wiki/Guernica_(Picasso)",
+   "theme": "arts",
+   "quote": [
+    "entre le 1er mai",
+    "juin 1937, à Paris"
+   ],
+   "also": {
+    "name": "le musée Reina Sofía",
+    "url": "https://www.museoreinasofia.es/en/collections/artwork/guernica-0/",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "verne",
+   "date": "",
+   "title": "Un premier roman, un énorme succès",
+   "text": "Jules Verne écrit d'abord du théâtre. Il ne perce qu'en 1863, avec « Cinq Semaines en ballon ».",
+   "url": "https://fr.wikipedia.org/wiki/Jules_Verne",
+   "theme": "arts",
+   "quote": [
+    "d'abord écrit des pièces",
+    "le succès qu'en 1863"
+   ]
+  },
+  {
+   "id": "perle",
+   "date": "",
+   "title": "La Joconde du Nord est une inconnue",
+   "text": "On ne sait pas qui est « La Jeune Fille à la perle ». Peut-être l'une des filles du peintre, Vermeer.",
+   "url": "https://fr.wikipedia.org/wiki/La_Jeune_Fille_%C3%A0_la_perle",
+   "theme": "arts",
+   "quote": [
+    "peut-être l'une des filles de Vermeer"
+   ],
+   "also": {
+    "name": "le musée Mauritshuis",
+    "url": "https://www.mauritshuis.nl/en/our-collection/stories/the-girl-our-most-famous-painting",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "jocondebois",
+   "date": "",
+   "title": "La Joconde n'est pas peinte sur une toile",
+   "text": "Léonard de Vinci l'a peinte sur une planche de peuplier de 79 × 53 cm.",
+   "url": "https://fr.wikipedia.org/wiki/La_Joconde",
+   "theme": "arts",
+   "quote": [
+    "cette peinture à l'huile",
+    "79 × 53 cm"
+   ]
+  },
+  {
+   "id": "petitprince",
+   "date": "1943",
+   "title": "Le Petit Prince naît à New York",
+   "text": "Le conte de Saint-Exupéry paraît d'abord en anglais, puis en français une quinzaine de jours plus tard.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Petit_Prince",
+   "theme": "arts",
+   "quote": [
+    "la version originale en",
+    "quinzaine de jours après"
+   ]
+  },
+  {
+   "id": "tournesols",
+   "date": "",
+   "title": "Van Gogh a copié ses propres Tournesols",
+   "text": "Après les quatre tableaux d'août 1888, à Arles, il en peint deux copies en janvier 1889. Il les appelle « les Répétitions ».",
+   "url": "https://fr.wikipedia.org/wiki/Les_Tournesols",
+   "theme": "arts",
+   "quote": [
+    "en août 1888 (quatre",
+    "qu'il appelle les Répétitions"
+   ]
+  },
+  {
+   "id": "moliere",
+   "date": "",
+   "title": "Molière ne s'appelait pas Molière",
+   "text": "Il est né Jean-Baptiste Poquelin. Avant de plaire à Louis XIV, il parcourt les provinces du sud pendant douze ans avec sa troupe.",
+   "url": "https://fr.wikipedia.org/wiki/Moli%C3%A8re",
+   "theme": "arts",
+   "quote": [
+    "parcourent pendant douze ans les provinces méridionales"
+   ]
+  },
+  {
+   "id": "holmes",
+   "date": "1887",
+   "title": "Sherlock Holmes démarre doucement",
+   "text": "Ses deux premiers romans ne connaissent qu'un succès discret. Il deviendra pourtant le modèle du détective privé.",
+   "url": "https://fr.wikipedia.org/wiki/Sherlock_Holmes",
+   "theme": "arts",
+   "quote": [
+    "Une étude en rouge en 1887"
+   ]
+  },
+  {
+   "id": "bayeux",
+   "date": "",
+   "title": "La tapisserie de Bayeux n'en est pas une",
+   "text": "C'est une broderie du XIe siècle. On y compte plus de 600 personnages.",
+   "url": "https://fr.wikipedia.org/wiki/Tapisserie_de_Bayeux",
+   "theme": "arts",
+   "quote": [
+    "623 personnages, 994 animaux"
+   ],
+   "also": {
+    "name": "le musée de Bayeux",
+    "url": "https://www.bayeuxmuseum.com/en/the-bayeux-tapestry/discover-the-bayeux-tapestry/the-characters/",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "milo",
+   "date": "1820",
+   "title": "La Vénus de Milo retrouvée sans bras",
+   "text": "La statue sort de terre en morceaux sur l'île grecque de Milos. On discute encore de la position qu'avaient ses bras.",
+   "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_de_Milo",
+   "theme": "arts",
+   "quote": [
+    "l'île grecque de Milos",
+    "en particulier sans bras"
+   ],
+   "also": {
+    "name": "le Louvre",
+    "url": "https://api-www.louvre.fr/sites/default/files/2024-09/Dossier%20p%C3%A9dagogique%20V%C3%A9nus.pdf",
+    "language": "fr",
+    "read": true
+   }
+  },
+  {
+   "id": "mozart",
+   "date": "",
+   "title": "Mozart en tournée dès 7 ans",
+   "text": "L'enfant prodige se produit à travers l'Europe avec sa sœur Maria Anna. Mort à 35 ans, il laisse 893 œuvres répertoriées.",
+   "url": "https://fr.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+   "theme": "arts",
+   "quote": [
+    "dès l'âge de sept",
+    "ans à travers l'Europe"
+   ]
+  },
+  {
+   "id": "monet",
+   "date": "1874",
+   "title": "Un tableau donne son nom à un mouvement",
+   "text": "C'est « Impression, Soleil levant », de Claude Monet. Le mot « impressionnisme » vient de son titre.",
+   "url": "https://fr.wikipedia.org/wiki/Impression,_Soleil_levant",
+   "theme": "arts",
+   "quote": [
+    "première exposition impressionniste d'avril",
+    "au courant de l'impressionnisme"
+   ]
+  },
+  {
+   "id": "radeau",
+   "date": "",
+   "title": "Le Radeau de la Méduse raconte un vrai naufrage",
+   "text": "En 1816, au moins 147 personnes s'entassent sur un radeau après l'échouage de la frégate Méduse. Géricault en tire une toile de 7 mètres de large.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Radeau_de_la_M%C3%A9duse",
+   "theme": "arts",
+   "quote": [
+    "au moins 147 personnes"
+   ]
+  },
+  {
+   "id": "salvator",
+   "date": "2017",
+   "title": "Le tableau le plus cher du monde",
+   "text": "Le « Salvator Mundi » part à 450 millions de dollars, commission comprise. On n'est même pas sûr que Léonard de Vinci l'ait peint en entier.",
+   "url": "https://fr.wikipedia.org/wiki/Salvator_Mundi_(version_Cook)",
+   "theme": "arts",
+   "quote": [
+    "la peinture la plus chère du monde"
+   ]
+  },
+  {
+   "id": "bolero",
+   "date": "1928",
+   "title": "Le Boléro, une « simple étude »",
+   "text": "C'est ainsi que Ravel voyait son œuvre, devenue la plus célèbre. Le rythme et le tempo n'y changent jamais.",
+   "url": "https://fr.wikipedia.org/wiki/Bol%C3%A9ro_(Ravel)",
+   "theme": "arts",
+   "quote": [
+    "au rythme et au tempo invariables"
+   ]
+  },
+  {
+   "id": "stradivarius",
+   "date": "",
+   "title": "Il reste environ 700 stradivarius",
+   "text": "Le luthier Antonio Stradivari en avait fabriqué un millier. Certains sont dans un état exceptionnel.",
+   "url": "https://fr.wikipedia.org/wiki/Instruments_de_Stradivarius",
+   "theme": "arts",
+   "quote": [
+    "Sur le millier d'instruments",
+    "environ sont encore conservés"
+   ]
+  },
+  {
+   "id": "pacman",
+   "date": "1980",
+   "title": "Pac-Man s'appelait d'abord Puckman",
+   "text": "Le jeu sort au Japon en 1980. À l'époque, les bornes les plus populaires sont surtout des jeux de tir.",
+   "url": "https://fr.wikipedia.org/wiki/Pac-Man",
+   "theme": "arts",
+   "quote": [
+    "les plus populaires étaient",
+    "les jeux de tir"
+   ]
+  },
+  {
+   "id": "tetris",
+   "date": "1984",
+   "title": "Tetris vient d'Union soviétique",
+   "text": "L'ingénieur Alekseï Pajitnov le conçoit à partir de 1984. Une bataille pour les droits du jeu éclate quelques années plus tard.",
+   "url": "https://fr.wikipedia.org/wiki/Tetris",
+   "theme": "arts",
+   "quote": [
+    "conçu par l'ingénieur soviétique",
+    "à partir de 1984"
+   ]
+  },
+  {
+   "id": "liberte",
+   "date": "1886",
+   "title": "La statue de la Liberté a dix ans de retard",
+   "text": "Construite en France, elle devait fêter les 100 ans de l'indépendance américaine. L'inauguration n'a lieu qu'en 1886.",
+   "url": "https://fr.wikipedia.org/wiki/Statue_de_la_Libert%C3%A9",
+   "theme": "arts",
+   "quote": [
+    "avec dix ans de",
+    "la Déclaration d'indépendance américaine"
+   ]
+  },
+  {
+   "id": "autotune",
+   "date": "1996",
+   "title": "L'Auto-Tune vient de l'industrie du pétrole",
+   "text": "Andy Hildebrand, son créateur, y travaillait comme ingénieur. Son logiciel sert à chanter juste. Poussé à fond, il rend la voix métallique.",
+   "url": "https://fr.wikipedia.org/wiki/Auto-Tune",
+   "theme": "arts",
+   "quote": [
+    "fin 1996 par Andy",
+    "travaillant dans l'industrie pétrolière"
+   ]
+  },
+  {
+   "id": "mickey",
+   "date": "1928",
+   "title": "Avant Mickey, il y avait un lapin",
+   "text": "Walt Disney doit laisser Oswald, son premier personnage créé avec Ub Iwerks. C'est après cela que naît Mickey.",
+   "url": "https://fr.wikipedia.org/wiki/Mickey_Mouse",
+   "theme": "arts",
+   "quote": [
+    "Mickey a été créé",
+    "Iwerks, Oswald le lapin"
+   ]
+  },
+  {
+   "id": "pise",
+   "date": "",
+   "title": "La tour de Pise penche depuis le chantier",
+   "text": "L'inclinaison est apparue très vite, pendant la construction. En cause : le terrain sur lequel elle est posée.",
+   "url": "https://fr.wikipedia.org/wiki/Tour_de_Pise",
+   "theme": "arts",
+   "quote": [
+    "apparue très rapidement pendant sa construction"
+   ]
+  },
+  {
+   "id": "antarctique",
+   "date": "",
+   "title": "Un continent sous 1,6 km de glace",
+   "text": "C'est l'épaisseur moyenne de la couche qui recouvre 98 % de l'Antarctique. Ce qu'il y a dessous reste mal connu.",
+   "url": "https://fr.wikipedia.org/wiki/Antarctique",
+   "theme": "geographie",
+   "quote": [
+    "98 % de sa",
+    "moyenne de 1,6 km"
+   ]
+  },
+  {
+   "id": "atacama",
+   "date": "",
+   "title": "Un désert parfois sans pluie pendant 400 ans",
+   "text": "Dans l'Atacama, en Amérique du Sud, certains secteurs peuvent rester plus de quatre siècles sans aucune précipitation.",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert_d%27Atacama",
+   "theme": "geographie",
+   "quote": [
+    "totalement privés de précipitations",
+    "plus de 400 ans"
+   ]
+  },
+  {
+   "id": "mariannes",
+   "date": "1960",
+   "title": "Deux hommes à près de 11 km sous la mer",
+   "text": "Le Suisse Jacques Piccard et l'Américain Don Walsh sont les premiers à descendre au fond de la fosse des Mariannes.",
+   "url": "https://fr.wikipedia.org/wiki/Fosse_des_Mariannes",
+   "theme": "geographie",
+   "quote": [
+    "Le Suisse Jacques Piccard",
+    "telles profondeurs en 1960"
+   ]
+  },
+  {
+   "id": "istanbul",
+   "date": "",
+   "title": "Une ville sur deux continents",
+   "text": "Istanbul est à cheval sur l'Europe et l'Asie. Elle s'est appelée Byzance, puis Constantinople. Et la capitale de la Turquie est Ankara.",
+   "url": "https://fr.wikipedia.org/wiki/Istanbul",
+   "theme": "geographie",
+   "quote": [
+    "à cheval sur deux",
+    "continents, l’Europe et l’Asie"
+   ]
+  },
+  {
+   "id": "baikal",
+   "date": "",
+   "title": "Un lac avec 20 % de l'eau douce du monde",
+   "text": "Le Baïkal, en Sibérie, contient à lui seul environ un cinquième de l'eau douce de surface de la planète. Il est aussi le plus profond et le plus ancien.",
+   "url": "https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal",
+   "theme": "geographie",
+   "quote": [
+    "environ 20 % de",
+    "surface de la planète"
+   ],
+   "also": {
+    "name": "l'Unesco",
+    "url": "https://whc.unesco.org/en/list/754/",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "lesotho",
+   "date": "",
+   "title": "Un pays entier au-dessus de 1 400 mètres",
+   "text": "Le Lesotho est aussi entièrement entouré par un seul pays, l'Afrique du Sud.",
+   "url": "https://fr.wikipedia.org/wiki/Lesotho",
+   "theme": "geographie",
+   "quote": [
+    "entièrement situé à plus",
+    "1 400 m d'altitude"
+   ]
+  },
+  {
+   "id": "maunakea",
+   "date": "",
+   "title": "Une montagne plus haute que l'Everest",
+   "text": "Si l'on compte sa partie sous la mer, le volcan Mauna Kea, à Hawaï, le dépasse. Son nom veut dire « montagne blanche ».",
+   "url": "https://fr.wikipedia.org/wiki/Mauna_Kea",
+   "theme": "geographie",
+   "quote": [
+    "En considérant sa partie",
+    "plus élevé que l'Everest"
+   ],
+   "also": {
+    "name": "l'agence américaine des océans (NOAA)",
+    "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "mermorte",
+   "date": "",
+   "title": "Pourquoi la mer Morte est morte",
+   "text": "Avec environ 27,5 % de sel, aucun poisson ne peut y vivre. Des micro-organismes, eux, s'y plaisent très bien.",
+   "url": "https://fr.wikipedia.org/wiki/Mer_Morte",
+   "theme": "geographie",
+   "quote": [
+    "d’approximativement 27,5 %"
+   ]
+  },
+  {
+   "id": "nemo",
+   "date": "",
+   "title": "L'endroit le plus loin de toute terre",
+   "text": "Dans le Pacifique sud, le point Nemo doit son nom au capitaine de Jules Verne. Ses environs servent de cimetière à vaisseaux spatiaux.",
+   "url": "https://fr.wikipedia.org/wiki/Point_Nemo",
+   "theme": "geographie",
+   "quote": [
+    "capitaine Nemo, héros de",
+    "mers de Jules Verne"
+   ],
+   "also": {
+    "name": "l'agence américaine des océans (NOAA)",
+    "url": "https://oceanservice.noaa.gov/facts/nemo.html",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "surtsey",
+   "date": "1963",
+   "title": "Une île sort de la mer",
+   "text": "Surtsey naît d'une éruption au large de l'Islande. Depuis, la mer et le vent la grignotent, et le public n'a pas le droit d'y aller.",
+   "url": "https://fr.wikipedia.org/wiki/Surtsey",
+   "theme": "geographie",
+   "quote": [
+    "a atteint la surface",
+    "le 14 novembre 1963"
+   ]
+  },
+  {
+   "id": "vatican",
+   "date": "",
+   "title": "Un pays de 764 habitants",
+   "text": "C'est le Vatican, au dernier compte de 2023. Avec 0,439 km², il est à la fois le plus petit État du monde et le moins peuplé.",
+   "url": "https://fr.wikipedia.org/wiki/Vatican",
+   "theme": "geographie",
+   "quote": [
+    "le plus petit État",
+    "que le moins peuplé"
+   ]
+  },
+  {
+   "id": "bouvet",
+   "date": "",
+   "title": "L'île norvégienne près de l'Antarctique",
+   "text": "L'île Bouvet est inhabitée et perdue dans l'Atlantique sud. Elle porte le nom du Français qui l'a découverte.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_Bouvet",
+   "theme": "geographie",
+   "quote": [
+    "île volcanique norvégienne inhabitée",
+    "de l'océan Atlantique sud"
+   ]
+  },
+  {
+   "id": "baerle",
+   "date": "",
+   "title": "Un village éparpillé entre deux pays",
+   "text": "À Baerle, des parcelles belges sont dispersées au milieu du territoire néerlandais. Le village est à la fois belge et néerlandais.",
+   "url": "https://fr.wikipedia.org/wiki/Baerle-Duc",
+   "theme": "geographie",
+   "quote": [
+    "enclavé en territoire néerlandais,",
+    "enchevêtré en parcelles discontinues"
+   ]
+  },
+  {
+   "id": "everest",
+   "date": "1865",
+   "title": "L'Everest porte le nom d'un arpenteur",
+   "text": "George Everest avait dirigé les relevés géographiques des Indes. Les Occidentaux donnent son nom au plus haut sommet du monde.",
+   "url": "https://fr.wikipedia.org/wiki/Everest",
+   "theme": "geographie",
+   "quote": [
+    "par les Occidentaux en",
+    "de 1830 à 1843"
+   ]
+  },
+  {
+   "id": "bermudes",
+   "date": "",
+   "title": "Rien d'anormal au triangle des Bermudes",
+   "text": "Les chiffres n'y montrent pas plus de disparitions qu'ailleurs. La légende repose surtout sur des informations fausses ou embellies.",
+   "url": "https://fr.wikipedia.org/wiki/Triangle_des_Bermudes",
+   "theme": "geographie",
+   "quote": [
+    "ne présentant statistiquement parlant aucune anomalie"
+   ]
+  },
+  {
+   "id": "llanfair",
+   "date": "",
+   "title": "Un village dont le nom a 58 caractères",
+   "text": "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch se trouve au pays de Galles. C'est le plus long nom de ville d'Europe.",
+   "url": "https://fr.wikipedia.org/wiki/Llanfair%C2%ADpwll%C2%ADgwyn%C2%ADgyll%C2%ADgo%C2%ADgery%C2%ADchwyrn%C2%ADdrobwll%C2%ADllan%C2%ADtysilio%C2%ADgogo%C2%ADgoch",
+   "theme": "geographie",
+   "quote": [
+    "Avec ses 58 caractères"
+   ]
+  },
+  {
+   "id": "amazone",
+   "date": "",
+   "title": "Un cinquième de l'eau des fleuves du monde",
+   "text": "C'est ce que l'Amazone déverse à elle seule. Son débit égale celui des six fleuves suivants réunis.",
+   "url": "https://fr.wikipedia.org/wiki/Amazone_(fleuve)",
+   "theme": "geographie",
+   "quote": [
+    "environ un cinquième du",
+    "fluvial du monde entier"
+   ]
+  },
+  {
+   "id": "vallee",
+   "date": "1913",
+   "title": "56,7 °C dans la vallée de la Mort",
+   "text": "C'est la température la plus élevée enregistrée sur Terre. Elle a été relevée à Furnace Creek, en Californie.",
+   "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_de_la_Mort",
+   "theme": "geographie",
+   "quote": [
+    "température la plus élevée",
+    "Creek avec 56,7 °C"
+   ]
+  },
+  {
+   "id": "nauru",
+   "date": "",
+   "title": "La plus petite république du monde",
+   "text": "Nauru est une île du Pacifique de 21,3 km². Elle compte environ 12 000 habitants.",
+   "url": "https://fr.wikipedia.org/wiki/Nauru",
+   "theme": "geographie",
+   "quote": [
+    "la plus petite république du monde"
+   ]
+  },
+  {
+   "id": "lapaz",
+   "date": "",
+   "title": "La Bolivie a deux capitales",
+   "text": "Le gouvernement siège à La Paz, mais la capitale inscrite dans la Constitution est Sucre.",
+   "url": "https://fr.wikipedia.org/wiki/La_Paz",
+   "theme": "geographie",
+   "quote": [
+    "capitale administrative du pays,",
+    "étant la capitale constitutionnelle"
+   ]
+  },
+  {
+   "id": "kaliningrad",
+   "date": "",
+   "title": "Un morceau de Russie coupé de la Russie",
+   "text": "Kaliningrad est coincée entre la Pologne, la Lituanie et la mer Baltique, à 663 km du reste du pays. Elle s'appelait Königsberg.",
+   "url": "https://fr.wikipedia.org/wiki/Kaliningrad",
+   "theme": "geographie",
+   "quote": [
+    "environ 663 kilomètres à",
+    "principal de la Russie"
+   ]
+  },
+  {
+   "id": "zanzibar",
+   "date": "1896",
+   "title": "Une guerre de 38 minutes",
+   "text": "Le Royaume-Uni bombarde Zanzibar après un désaccord sur le nouveau sultan. C'est le record de la guerre la plus courte de l'histoire.",
+   "url": "https://fr.wikipedia.org/wiki/Bombardement_de_Zanzibar",
+   "theme": "histoire",
+   "quote": [
+    "Avec une durée de",
+    "plus courte de l'histoire"
+   ]
+  },
+  {
+   "id": "cochon",
+   "date": "1859",
+   "title": "Une guerre dont la seule victime est un cochon",
+   "text": "Un coup de feu sur l'animal déclenche un bras de fer entre Américains et Britanniques, pour des îles proches de celle de Vancouver. Un compromis y met fin.",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_du_cochon",
+   "theme": "histoire",
+   "quote": [
+    "un coup de feu",
+    "de la « guerre"
+   ]
+  },
+  {
+   "id": "emeus",
+   "date": "1932",
+   "title": "Des mitrailleuses contre des oiseaux",
+   "text": "En Australie, des soldats sont envoyés réduire le nombre d'émeus. Les deux campagnes sont un échec.",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_des_%C3%A9meus",
+   "theme": "histoire",
+   "quote": [
+    "Deux campagnes de destruction",
+    "successives furent un échec"
+   ]
+  },
+  {
+   "id": "onoda",
+   "date": "1974",
+   "title": "Le soldat qui n'a pas cru à la fin de la guerre",
+   "text": "Le Japonais Hirō Onoda refuse de croire à la capitulation de 1945. Il continue le combat sur une île des Philippines jusqu'en 1974.",
+   "url": "https://fr.wikipedia.org/wiki/Hir%C5%8D_Onoda",
+   "theme": "histoire",
+   "quote": [
+    "refuse de croire à",
+    "la Seconde Guerre mondiale"
+   ]
+  },
+  {
+   "id": "yamaguchi",
+   "date": "1945",
+   "title": "Il a survécu aux deux bombes atomiques",
+   "text": "Tsutomu Yamaguchi est la seule personne reconnue comme ayant survécu à Hiroshima et à Nagasaki. Il est mort en 2010, à 93 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Tsutomu_Yamaguchi",
+   "theme": "histoire",
+   "quote": [
+    "la seule personne reconnue",
+    "d'Hiroshima et de Nagasaki"
+   ]
+  },
+  {
+   "id": "jessop",
+   "date": "",
+   "title": "Elle a survécu au Titanic et au Britannic",
+   "text": "Violet Jessop était à bord des deux navires quand ils ont coulé, en 1912 et en 1916. Elle a travaillé 44 ans en mer.",
+   "url": "https://fr.wikipedia.org/wiki/Violet_Constance_Jessop",
+   "theme": "histoire",
+   "quote": [
+    "à bord du Titanic",
+    "le 15 avril 1912"
+   ]
+  },
+  {
+   "id": "tulipes",
+   "date": "1637",
+   "title": "Un bulbe de tulipe à dix ans de salaire",
+   "text": "Aux Pays-Bas, les prix s'envolent : un seul bulbe est proposé pour dix fois ce qu'un artisan gagne en un an. Puis tout s'effondre.",
+   "url": "https://fr.wikipedia.org/wiki/Tulipomanie",
+   "theme": "histoire",
+   "quote": [
+    "un montant égal à",
+    "annuel d’un artisan spécialisé"
+   ]
+  },
+  {
+   "id": "celeste",
+   "date": "1872",
+   "title": "Un navire retrouvé sans personne à bord",
+   "text": "La Mary Celeste est découverte au large des Açores, cargaison presque intacte. On n'a jamais su où était passé l'équipage.",
+   "url": "https://fr.wikipedia.org/wiki/Mary_Celeste",
+   "theme": "histoire",
+   "quote": [
+    "aucun membre de son équipage n'est retrouvé"
+   ]
+  },
+  {
+   "id": "londres",
+   "date": "1666",
+   "title": "Un feu de boulangerie ravage Londres",
+   "text": "Parti d'une boulangerie peu après minuit, l'incendie brûle 13 200 maisons et la cathédrale Saint-Paul.",
+   "url": "https://fr.wikipedia.org/wiki/Grand_incendie_de_Londres",
+   "theme": "histoire",
+   "quote": [
+    "peu après minuit le",
+    "boulangerie de Pudding Lane"
+   ]
+  },
+  {
+   "id": "alaska",
+   "date": "1867",
+   "title": "La Russie vend l'Alaska",
+   "text": "Les États-Unis l'achètent pour sept millions de dollars. C'est aujourd'hui leur État le plus étendu.",
+   "url": "https://fr.wikipedia.org/wiki/Achat_de_l%27Alaska",
+   "theme": "histoire",
+   "quote": [
+    "céda ses territoires nord-américains",
+    "sept millions de dollars"
+   ]
+  },
+  {
+   "id": "caligula",
+   "date": "",
+   "title": "Caligula veut dire « petite sandale »",
+   "text": "C'est le surnom que lui donnent les soldats de son père. L'empereur romain s'appelait en fait Caius Julius Caesar Augustus Germanicus.",
+   "url": "https://fr.wikipedia.org/wiki/Caligula",
+   "theme": "histoire",
+   "quote": [
+    "le surnomment Caligula (« petite caliga, sandalette"
+   ]
+  },
+  {
+   "id": "terrecuite",
+   "date": "1974",
+   "title": "Des paysans découvrent une armée enterrée",
+   "text": "En Chine, près de 8 000 soldats et chevaux en terre cuite protégeaient la tombe du premier empereur. Presque tous les visages sont différents.",
+   "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_de_terre_cuite",
+   "theme": "histoire",
+   "quote": [
+    "ont été découvertes en",
+    "Xiyang par des agriculteurs"
+   ]
+  },
+  {
+   "id": "colosse",
+   "date": "",
+   "title": "Le colosse de Rhodes tient moins de 60 ans",
+   "text": "Cette statue de bronze d'environ 32 m est détruite par un séisme. On ne sait même pas où elle se dressait exactement.",
+   "url": "https://fr.wikipedia.org/wiki/Colosse_de_Rhodes",
+   "theme": "histoire",
+   "quote": [
+    "détruit par un séisme",
+    "moins de 60 ans"
+   ]
+  },
+  {
+   "id": "toungouska",
+   "date": "1908",
+   "title": "L'explosion qui brise des vitres à 200 km",
+   "text": "Elle se produit au-dessus d'une région presque vide de Sibérie. Des nuits anormalement claires suivent, jusqu'à l'ouest de l'Eurasie.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89v%C3%A9nement_de_la_Toungouska",
+   "theme": "histoire",
+   "quote": [
+    "brise des vitres dans",
+    "rayon de 200 km"
+   ]
+  },
+  {
+   "id": "endurance",
+   "date": "",
+   "title": "Une épave retrouvée par 3 000 m de fond",
+   "text": "L'Endurance, le navire de l'explorateur Shackleton, avait été écrasé par les glaces de l'Antarctique. On ne l'a revu qu'en 2022.",
+   "url": "https://fr.wikipedia.org/wiki/Endurance_(bateau)",
+   "theme": "histoire",
+   "quote": [
+    "écrasé par les glaces",
+    "000 mètres de fond"
+   ]
+  },
+  {
+   "id": "rubicon",
+   "date": "49 av. J.-C.",
+   "title": "« Franchir le Rubicon » vient d'un petit fleuve",
+   "text": "En le faisant traverser à ses légions, Jules César se met hors la loi et lance une guerre civile. On débat encore de l'endroit exact.",
+   "url": "https://fr.wikipedia.org/wiki/Rubicon",
+   "theme": "histoire",
+   "quote": [
+    "faisant traverser le Rubicon",
+    "légions que Jules César"
+   ]
+  },
+  {
+   "id": "baleine",
+   "date": "",
+   "title": "Aucun animal connu n'a été plus gros qu'elle",
+   "text": "La baleine bleue pèse en moyenne 130 tonnes. Dans l'état actuel des connaissances, elle bat même les dinosaures.",
+   "url": "https://fr.wikipedia.org/wiki/Baleine_bleue",
+   "theme": "nature",
+   "quote": [
+    "ayant vécu sur Terre",
+    "(devant deux grands sauropodes"
+   ],
+   "also": {
+    "name": "l'agence américaine des océans (NOAA)",
+    "url": "https://www.fisheries.noaa.gov/species/blue-whale",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "axolotl",
+   "date": "",
+   "title": "L'animal qui répare son cerveau",
+   "text": "L'axolotl peut refaire pousser un œil perdu et recréer certaines parties de son cerveau. Et il passe en général sa vie entière à l'état de larve.",
+   "url": "https://fr.wikipedia.org/wiki/Axolotl",
+   "theme": "nature",
+   "quote": [
+    "reconstituer par exemple un œil manquant"
+   ]
+  },
+  {
+   "id": "komodo",
+   "date": "",
+   "title": "Des bébés dragons réfugiés dans les arbres",
+   "text": "Le dragon de Komodo est le plus grand lézard vivant. Ses petits doivent grimper aux arbres pour échapper aux adultes cannibales.",
+   "url": "https://fr.wikipedia.org/wiki/Dragon_de_Komodo",
+   "theme": "nature",
+   "quote": [
+    "se réfugier dans les",
+    "l'abri des adultes cannibales"
+   ]
+  },
+  {
+   "id": "guepard",
+   "date": "",
+   "title": "112 km/h, mais quelques secondes",
+   "text": "Le guépard est considéré comme l'animal terrestre le plus rapide du monde. Il ne tient sa vitesse maximale que quelques secondes.",
+   "url": "https://fr.wikipedia.org/wiki/Gu%C3%A9pard",
+   "theme": "nature",
+   "quote": [
+    "atteindre 112 km/h, mais",
+    "seulement pendant quelques secondes"
+   ]
+  },
+  {
+   "id": "mathusalem",
+   "date": "",
+   "title": "Un arbre nommé Mathusalem",
+   "text": "Ce pin des États-Unis est considéré comme l'un des êtres vivants les plus âgés de la planète, si l'on met à part les colonies de clones.",
+   "url": "https://fr.wikipedia.org/wiki/Mathusalem_(arbre)",
+   "theme": "nature",
+   "quote": [
+    "l'un des organismes vivants",
+    "âgés de la planète"
+   ]
+  },
+  {
+   "id": "ornitho",
+   "date": "",
+   "title": "On a cru que cet animal était une blague",
+   "text": "Un bec de canard, une queue de castor, des œufs et du venin : en découvrant l'ornithorynque, bien des naturalistes européens ont cru à une plaisanterie.",
+   "url": "https://fr.wikipedia.org/wiki/Ornithorynque",
+   "theme": "nature",
+   "quote": [
+    "bon nombre de naturalistes",
+    "cru à une plaisanterie"
+   ],
+   "also": {
+    "name": "le Muséum de Londres",
+    "url": "https://www.nhm.ac.uk/discover/the-platypus-puzzle.html",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "pando",
+   "date": "",
+   "title": "Une forêt qui n'est qu'un seul arbre",
+   "text": "Dans l'Utah, Pando réunit plus de 40 000 peupliers, tous clones les uns des autres. Son nom veut dire « je m'étends » en latin.",
+   "url": "https://fr.wikipedia.org/wiki/Pando_(arbre)",
+   "theme": "nature",
+   "quote": [
+    "colonie clonale d'environ 47 000 peupliers"
+   ],
+   "also": {
+    "name": "le Service des forêts des États-Unis",
+    "url": "https://www.fs.usda.gov/r04/fishlake/recreation/explore-forest/pando",
+    "language": "en",
+    "read": false
+   }
+  },
+  {
+   "id": "rafflesia",
+   "date": "",
+   "title": "La plus grande fleur du monde est un parasite",
+   "text": "Rafflesia arnoldii n'a pas de chlorophylle : elle vit aux dépens d'une autre plante.",
+   "url": "https://fr.wikipedia.org/wiki/Rafflesia_arnoldii",
+   "theme": "nature",
+   "quote": [
+    "la plus grande vraie fleur au monde"
+   ]
+  },
+  {
+   "id": "rattaupe",
+   "date": "",
+   "title": "Un petit rongeur qui dépasse 30 ans",
+   "text": "Le rat-taupe nu d'Afrique de l'Est peut vivre plus de 30 ans en captivité. Il est aussi remarquable pour sa résistance aux cancers.",
+   "url": "https://fr.wikipedia.org/wiki/Rat-taupe_nu",
+   "theme": "nature",
+   "quote": [
+    "dépasser 30 ans en captivité"
+   ]
+  },
+  {
+   "id": "requin",
+   "date": "",
+   "title": "Un requin qui peut vivre plus de 250 ans",
+   "text": "Le requin du Groenland est le vertébré qui vit le plus longtemps : son espérance de vie est estimée entre 272 et 510 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Requin_du_Groenland",
+   "theme": "nature",
+   "quote": [
+    "le vertébré qui a",
+    "272 et 510 ans"
+   ],
+   "also": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "url": "https://oceanservice.noaa.gov/facts/greenland-shark.html",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "sterne",
+   "date": "",
+   "title": "L'oiseau qui vit deux étés par an",
+   "text": "La sterne arctique passe des régions arctiques aux abords de l'Antarctique et retour, souvent 70 000 km par an. Elle vole huit mois sur douze.",
+   "url": "https://fr.wikipedia.org/wiki/Sterne_arctique",
+   "theme": "nature",
+   "quote": [
+    "vole de ce fait",
+    "huit mois par an"
+   ]
+  },
+  {
+   "id": "sequoia",
+   "date": "",
+   "title": "L'arbre le plus gros n'est pas le plus haut",
+   "text": "Le séquoia géant de Californie est l'arbre le plus grand en volume. Son cousin, le séquoia à feuilles d'if, le dépasse en hauteur.",
+   "url": "https://fr.wikipedia.org/wiki/S%C3%A9quoia_g%C3%A9ant",
+   "theme": "nature",
+   "quote": [
+    "les arbres les plus",
+    "du monde en volume"
+   ]
+  },
+  {
+   "id": "meduse",
+   "date": "",
+   "title": "La méduse qui rajeunit",
+   "text": "Cette minuscule méduse des Caraïbes peut revenir au stade de polype et recommencer sa vie. On parle d'immortalité biologique.",
+   "url": "https://fr.wikipedia.org/wiki/Turritopsis_nutricula",
+   "theme": "nature",
+   "quote": [
+    "capacité d'immortalité biologique en",
+    "au stade de polype"
+   ]
+  },
+  {
+   "id": "wombat",
+   "date": "",
+   "title": "Un cousin du wombat pesait 2,5 tonnes",
+   "text": "Les wombats actuels pèsent de 15 à 40 kg. Leur parent disparu, le Diprotodon, était d'un tout autre gabarit.",
+   "url": "https://fr.wikipedia.org/wiki/Wombat",
+   "theme": "nature",
+   "quote": [
+    "comme le Diprotodon (2,5",
+    "existé dans le passé"
+   ]
+  },
+  {
+   "id": "champignon",
+   "date": "",
+   "title": "Un champignon d'environ 9 km²",
+   "text": "En Oregon, un seul et même champignon s'étend sous la forêt. Il détient le titre de plus grand organisme vivant.",
+   "url": "https://fr.wikipedia.org/wiki/Armillaria_solidipes",
+   "theme": "nature",
+   "quote": [
+    "le titre du plus",
+    "été trouvé en Oregon"
+   ],
+   "also": {
+    "name": "le Service des forêts des États-Unis",
+    "url": "https://www.fs.usda.gov/sites/nfs/files/r06/malheur/publication/Humongus%20Fungus.pdf",
+    "language": "en",
+    "read": false
+   }
+  },
+  {
+   "id": "pieuvre",
+   "date": "",
+   "title": "La pieuvre change de couleur selon son humeur",
+   "text": "Elle le fait presque instantanément, pour se camoufler ou selon ses émotions. Son sang, lui, est transparent et bleuâtre.",
+   "url": "https://fr.wikipedia.org/wiki/Pieuvre",
+   "theme": "nature",
+   "quote": [
+    "changer de couleur au millième de seconde"
+   ],
+   "also": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "tardigrade",
+   "date": "",
+   "title": "Cette bestiole survit dans l'espace",
+   "text": "Le tardigrade mesure environ un millimètre au plus. Il supporte des températures de −272 à +150 °C et même le vide spatial.",
+   "url": "https://fr.wikipedia.org/wiki/Tardigrada",
+   "theme": "nature",
+   "quote": [
+    "0,1 à un peu",
+    "plus de 1 mm"
+   ],
+   "also": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "url": "https://www.nhm.ac.uk/discover/life-in-earths-most-extreme-environments.html",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "mammouth",
+   "date": "",
+   "title": "Des mammouths au temps des pharaons",
+   "text": "Les derniers mammouths laineux ont disparu il y a seulement 4 000 ans. Leur plus proche parent actuel est l'éléphant d'Asie.",
+   "url": "https://fr.wikipedia.org/wiki/Mammouth_laineux",
+   "theme": "nature",
+   "quote": [
+    "il y a seulement",
+    "ans, durant l'Antiquité égyptienne"
+   ]
+  },
+  {
+   "id": "narval",
+   "date": "",
+   "title": "La corne de licorne était une dent",
+   "text": "Jusqu'au XVIIIe siècle, on attribuait à la licorne la longue dent torsadée du narval. Elle peut mesurer 3 m.",
+   "url": "https://fr.wikipedia.org/wiki/Narval",
+   "theme": "nature",
+   "quote": [
+    "unique défense torsadée, issue",
+    "mesurer jusqu'à 3 m"
+   ]
+  },
+  {
+   "id": "crevette",
+   "date": "",
+   "title": "La crevette qui assomme d'un claquement",
+   "text": "La crevette-pistolet ferme sa pince si vite qu'elle produit une détonation de près de 220 décibels. Le jet d'eau frappe la proie.",
+   "url": "https://fr.wikipedia.org/wiki/Crevette-pistolet",
+   "theme": "nature",
+   "quote": [
+    "une violente détonation de",
+    "près de 220 décibels"
+   ]
+  },
+  {
+   "id": "dodo",
+   "date": "",
+   "title": "Le dodo était de la famille des pigeons",
+   "text": "Cet oiseau de l'île Maurice mesurait un mètre pour environ 10 kg. Il a disparu à la fin du XVIIe siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Dodo_(oiseau)",
+   "theme": "nature",
+   "quote": [
+    "environ un mètre pour",
+    "moyenne de 10,2 kilogrammes"
+   ]
+  },
+  {
+   "id": "abeille",
+   "date": "",
+   "title": "La plupart des abeilles ne font pas de miel",
+   "text": "Il existe au moins 20 000 espèces d'abeilles. Celle de nos ruches n'est que la plus connue.",
+   "url": "https://fr.wikipedia.org/wiki/Abeille",
+   "theme": "nature",
+   "quote": [
+    "la majorité des espèces",
+    "produit pas de miel"
+   ]
+  },
+  {
+   "id": "chauvesouris",
+   "date": "",
+   "title": "Une espèce de mammifère sur cinq vole",
+   "text": "Ce sont les chauves-souris, avec près de 1 400 espèces. Elles sont les seuls mammifères à vraiment voler : les autres ne font que planer.",
+   "url": "https://fr.wikipedia.org/wiki/Chiroptera",
+   "theme": "nature",
+   "quote": [
+    "près de 1 400",
+    "espèces de mammifères connues"
+   ]
+  },
+  {
+   "id": "ambre",
+   "date": "",
+   "title": "Un parfum sorti de l'intestin d'un cachalot",
+   "text": "L'ambre gris se forme dans son ventre. Cette matière très parfumée est parfois retrouvée flottant sur l'océan.",
+   "url": "https://fr.wikipedia.org/wiki/Ambre_gris",
+   "theme": "nature",
+   "quote": [
+    "parfois flottant sur les océans"
+   ]
+  },
+  {
+   "id": "tanuki",
+   "date": "",
+   "title": "Le « chien » qui hiberne",
+   "text": "Le chien viverrin est plus proche du renard. Il est le seul de sa famille à hiberner, et il fait le mort quand on l'attaque.",
+   "url": "https://fr.wikipedia.org/wiki/Nyctereutes",
+   "theme": "nature",
+   "quote": [
+    "les seuls canidés à",
+    "dans une phase d’hibernation"
+   ]
+  },
+  {
+   "id": "manchot",
+   "date": "",
+   "title": "Une plongée à 535 m, sans bouteille",
+   "text": "Le manchot empereur peut rester 18 minutes sous l'eau pour chasser. C'est le plus grand des manchots.",
+   "url": "https://fr.wikipedia.org/wiki/Manchot_empereur",
+   "theme": "nature",
+   "quote": [
+    "rester sous l'eau durant",
+    "profondeur de 535 m"
+   ]
+  },
+  {
+   "id": "clown",
+   "date": "",
+   "title": "Les poissons-clowns commencent leur vie mâles",
+   "text": "Certains deviennent ensuite femelles. Ils vivent parmi des anémones mortelles pour les autres poissons.",
+   "url": "https://fr.wikipedia.org/wiki/Poisson-clown",
+   "theme": "nature",
+   "quote": [
+    "normalement mortelles pour les poissons"
+   ]
+  },
+  {
+   "id": "lovelace",
+   "date": "",
+   "title": "La première programmeuse, avant l'ordinateur",
+   "text": "Ada Lovelace, fille du poète Lord Byron, décrit au XIXe siècle le premier programme informatique publié. La machine était celle de Charles Babbage.",
+   "url": "https://fr.wikipedia.org/wiki/Ada_Lovelace",
+   "theme": "sciences",
+   "quote": [
+    "Fille unique de Lord Byron"
+   ]
+  },
+  {
+   "id": "turing",
+   "date": "",
+   "title": "Le héros secret de la guerre des codes",
+   "text": "Les machines d'Alan Turing aident à décrypter des milliers de messages allemands par jour. Le public ne l'apprend que dans les années 1970.",
+   "url": "https://fr.wikipedia.org/wiki/Alan_Turing",
+   "theme": "sciences",
+   "quote": [
+    "ne sera connu du",
+    "dans les années 1970"
+   ]
+  },
+  {
+   "id": "apollo",
+   "date": "1969",
+   "title": "Premiers pas sur la Lune",
+   "text": "Quand Kennedy fixe cet objectif en 1961, la NASA n'a encore placé aucun astronaute en orbite. Huit ans plus tard, c'est fait.",
+   "url": "https://fr.wikipedia.org/wiki/Apollo_11",
+   "theme": "sciences",
+   "quote": [
+    "alors que la NASA",
+    "orbite un seul astronaute"
+   ]
+  },
+  {
+   "id": "betelgeuse",
+   "date": "",
+   "title": "Cette étoile avalerait la Terre",
+   "text": "Placée au centre du Système solaire, Bételgeuse s'étendrait au moins au-delà de l'orbite de Mars. Elle finira par exploser.",
+   "url": "https://fr.wikipedia.org/wiki/B%C3%A9telgeuse",
+   "theme": "sciences",
+   "quote": [
+    "Si elle était au",
+    "et celle de Jupiter"
+   ]
+  },
+  {
+   "id": "poix",
+   "date": "",
+   "title": "L'expérience où il ne se passe presque rien",
+   "text": "Des scientifiques regardent couler de la poix, un liquide si visqueux qu'il semble solide. Il faut de nombreuses années.",
+   "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_la_goutte_de_poix",
+   "theme": "sciences",
+   "quote": [
+    "liquide très visqueux, qui semble solide"
+   ]
+  },
+  {
+   "id": "tache",
+   "date": "",
+   "title": "Une tempête plus grosse que la Terre",
+   "text": "C'est la Grande Tache rouge de Jupiter. Ses vents soufflent à environ 700 km/h, et celle que l'on voit s'est formée vers 1850.",
+   "url": "https://fr.wikipedia.org/wiki/Grande_Tache_rouge",
+   "theme": "sciences",
+   "quote": [
+    "un peu plus grosse que la Terre"
+   ]
+  },
+  {
+   "id": "laika",
+   "date": "1957",
+   "title": "Laïka, premier être vivant en orbite",
+   "text": "La chienne soviétique meurt environ sept heures après le lancement. Les vraies causes de sa mort ne sont révélées que des décennies plus tard.",
+   "url": "https://fr.wikipedia.org/wiki/La%C3%AFka",
+   "theme": "sciences",
+   "quote": [
+    "le premier être vivant mis en orbite"
+   ],
+   "also": {
+    "name": "la NASA",
+    "url": "https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "anticythere",
+   "date": "1901",
+   "title": "Un calculateur grec au fond de la mer",
+   "text": "Une épave livre un mécanisme antique de bronze à dizaines d'engrenages, capable de calculer la position des astres. On n'en connaît qu'un seul.",
+   "url": "https://fr.wikipedia.org/wiki/Machine_d%27Anticyth%C3%A8re",
+   "theme": "sciences",
+   "quote": [
+    "mécanisme de bronze comprenant",
+    "dizaines de roues dentées"
+   ]
+  },
+  {
+   "id": "curie",
+   "date": "",
+   "title": "La seule femme aux deux prix Nobel",
+   "text": "Marie Curie reçoit celui de physique en 1903, puis celui de chimie en 1911. Personne d'autre n'a été récompensé dans deux domaines scientifiques.",
+   "url": "https://fr.wikipedia.org/wiki/Marie_Curie",
+   "theme": "sciences",
+   "quote": [
+    "la seule personne à",
+    "deux domaines scientifiques distincts"
+   ],
+   "also": {
+    "name": "le site du prix Nobel",
+    "url": "https://www.nobelprize.org/prizes/lists/nobel-prize-awarded-women/",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "rosette",
+   "date": "1799",
+   "title": "La pierre qui fait parler les hiéroglyphes",
+   "text": "Un officier de Bonaparte la découvre en Égypte. Le même texte y figure en trois écritures, ce qui aidera à déchiffrer les hiéroglyphes.",
+   "url": "https://fr.wikipedia.org/wiki/Pierre_de_Rosette",
+   "theme": "sciences",
+   "quote": [
+    "par un officier de",
+    "Égypte par Napoléon Bonaparte"
+   ]
+  },
+  {
+   "id": "postit",
+   "date": "",
+   "title": "Le Post-it a attendu douze ans",
+   "text": "Deux chimistes l'inventent en deux temps, en 1968 et en 1974. Il n'est vendu massivement qu'en 1980.",
+   "url": "https://fr.wikipedia.org/wiki/Post-it",
+   "theme": "sciences",
+   "quote": [
+    "Inventée en deux temps,",
+    "1974, par deux chimistes"
+   ]
+  },
+  {
+   "id": "penicilline",
+   "date": "1928",
+   "title": "La moisissure qui soigne",
+   "text": "Alexander Fleming redécouvre la pénicilline, produite par des moisissures. Elle n'est utilisée comme traitement qu'à partir de 1941.",
+   "url": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline",
+   "theme": "sciences",
+   "quote": [
+    "redécouverte le 3 septembre",
+    "le Britannique Alexander Fleming"
+   ]
+  },
+  {
+   "id": "saturne",
+   "date": "",
+   "title": "Saturne a près de 300 lunes",
+   "text": "La NASA en comptait 293 en août 2026, un record dans le Système solaire. L'une d'elles, Titan, est plus grande que la planète Mercure.",
+   "url": "https://fr.wikipedia.org/wiki/Saturne_(plan%C3%A8te)",
+   "theme": "sciences",
+   "quote": [
+    "toutes deux plus grandes que Mercure"
+   ],
+   "also": {
+    "name": "la NASA",
+    "url": "https://science.nasa.gov/saturn/moons/",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "petrov",
+   "date": "1983",
+   "title": "L'homme qui n'a pas cru son ordinateur",
+   "text": "Le système soviétique signale des missiles américains. L'officier Stanislav Petrov juge que c'est une fausse alerte. Il a raison.",
+   "url": "https://fr.wikipedia.org/wiki/Stanislav_Petrov",
+   "theme": "sciences",
+   "quote": [
+    "fausse alerte, et non",
+    "d'un tir de missiles"
+   ]
+  },
+  {
+   "id": "trounoir",
+   "date": "",
+   "title": "Les trous noirs imaginés dès le XVIIIe siècle",
+   "text": "Bien avant Einstein, des savants envisagent un astre dont même la lumière ne peut s'échapper.",
+   "url": "https://fr.wikipedia.org/wiki/Trou_noir",
+   "theme": "sciences",
+   "quote": [
+    "empêche toute forme de",
+    "rayonnement de s'en échapper"
+   ]
+  },
+  {
+   "id": "venus",
+   "date": "",
+   "title": "Sur Vénus, le jour dure plus que l'année",
+   "text": "Vénus met 243 jours terrestres à tourner sur elle-même, mais moins de 225 à faire le tour du Soleil. Et le Soleil s'y lève à l'ouest.",
+   "url": "https://fr.wikipedia.org/wiki/V%C3%A9nus_(plan%C3%A8te)",
+   "theme": "sciences",
+   "quote": [
+    "période de rotation de 243 jours terrestres"
+   ],
+   "also": {
+    "name": "la NASA",
+    "url": "https://science.nasa.gov/venus/venus-facts/",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "ignobel",
+   "date": "",
+   "title": "Un prix pour les recherches les plus loufoques",
+   "text": "Chaque année, les prix Ig-Nobel distinguent dix travaux qui font rire, puis réfléchir. De vrais lauréats du Nobel participent à la cérémonie.",
+   "url": "https://fr.wikipedia.org/wiki/Prix_Ig-Nobel",
+   "theme": "sciences",
+   "quote": [
+    "d'abord rire les gens,",
+    "qui les font réfléchir"
+   ]
+  },
+  {
+   "id": "halley",
+   "date": "",
+   "title": "Rendez-vous avec la comète en 2061",
+   "text": "Edmond Halley avait prédit le retour de cette comète pour 1758. Elle est revenue comme prévu. Son dernier passage date de 1986.",
+   "url": "https://fr.wikipedia.org/wiki/Com%C3%A8te_de_Halley",
+   "theme": "sciences",
+   "quote": [
+    "Son dernier passage a",
+    "aura lieu en 2061"
+   ]
+  },
+  {
+   "id": "rayonx",
+   "date": "1895",
+   "title": "Pourquoi les rayons X s'appellent X",
+   "text": "Wilhelm Röntgen leur donne le nom de l'inconnue en mathématiques. Cette découverte lui vaut le tout premier prix Nobel de physique.",
+   "url": "https://fr.wikipedia.org/wiki/Rayon_X",
+   "theme": "sciences",
+   "quote": [
+    "il lui donna le",
+    "l'inconnue en mathématiques, X"
+   ]
+  },
+  {
+   "id": "bigbang",
+   "date": "1927",
+   "title": "Le Big Bang proposé par un chanoine",
+   "text": "Georges Lemaître est astrophysicien et homme d'Église. Et comparer le Big Bang à une explosion, comme on le fait souvent, est impropre.",
+   "url": "https://fr.wikipedia.org/wiki/Big_Bang",
+   "theme": "sciences",
+   "quote": [
+    "proposé en 1927 par",
+    "catholique belge Georges Lemaître"
+   ]
+  },
+  {
+   "id": "cafeine",
+   "date": "",
+   "title": "La théine, c'est de la caféine",
+   "text": "Les deux mots désignent la même molécule. Dans les plantes, elle sert d'insecticide naturel.",
+   "url": "https://fr.wikipedia.org/wiki/Caf%C3%A9ine",
+   "theme": "sciences",
+   "quote": [
+    "aussi désignée sous les noms de théine"
+   ]
+  },
+  {
+   "id": "supernova",
+   "date": "",
+   "title": "Une étoile explose toutes les 2 ou 3 secondes",
+   "text": "C'est l'estimation pour tout l'Univers observable. Dans notre galaxie, il n'y en aurait qu'une à trois par siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Supernova",
+   "theme": "sciences",
+   "quote": [
+    "une toutes les deux",
+    "secondes dans l'Univers observable"
+   ]
+  },
+  {
+   "id": "lucy",
+   "date": "1974",
+   "title": "Lucy a 3,18 millions d'années",
+   "text": "Ce fossile découvert en Éthiopie est conservé à 40 %. Il a montré que nos ancêtres marchaient debout bien avant d'avoir un gros cerveau.",
+   "url": "https://fr.wikipedia.org/wiki/Lucy_(australopith%C3%A8que)",
+   "theme": "sciences",
+   "quote": [
+    "l’acquisition de la bipédie",
+    "moins 3,2 millions d’années"
+   ]
+  },
+  {
+   "id": "aerogel",
+   "date": "1931",
+   "title": "Un matériau né d'un pari",
+   "text": "Il fallait remplacer le liquide d'un gel par du gaz sans qu'il se rétracte. Steven Kistler y arrive et crée l'aérogel, un solide très léger.",
+   "url": "https://fr.wikipedia.org/wiki/A%C3%A9rogel",
+   "theme": "sciences",
+   "quote": [
+    "créé par Steven Kistler",
+    "1931, lors d'un pari"
+   ]
+  },
+  {
+   "id": "radium",
+   "date": "1917",
+   "title": "Les ouvrières empoisonnées par les montres",
+   "text": "Aux États-Unis, elles peignent des aiguilles lumineuses avec du radium et tombent gravement malades. Cinq d'entre elles attaquent leur employeur.",
+   "url": "https://fr.wikipedia.org/wiki/Radium_Girls",
+   "theme": "sciences",
+   "quote": [
+    "rendre luminescents les aiguilles",
+    "des horloges et montres"
+   ]
+  },
+  {
+   "id": "chessboxing",
+   "date": "",
+   "title": "Un sport qui mélange échecs et boxe",
+   "text": "Le chessboxing a d'abord été imaginé par l'auteur de BD Enki Bilal, en 1992. De vrais combats existent depuis les années 2000.",
+   "url": "https://fr.wikipedia.org/wiki/Chessboxing",
+   "theme": "sport",
+   "quote": [
+    "de manière fictive par",
+    "Enki Bilal en 1992"
+   ]
+  },
+  {
+   "id": "curling",
+   "date": "",
+   "title": "Le curling serait né en Écosse",
+   "text": "On situe son invention au XVIe siècle. Mais des tableaux de Brueghel montrent des paysans flamands qui semblent y jouer vers la même époque.",
+   "url": "https://fr.wikipedia.org/wiki/Curling",
+   "theme": "sport",
+   "quote": [
+    "des paysans flamands en",
+    "vers la même époque"
+   ]
+  },
+  {
+   "id": "fosbury",
+   "date": "1968",
+   "title": "Il saute dos à la barre et gagne tout",
+   "text": "Dick Fosbury devient champion olympique de saut en hauteur à Mexico avec son rouleau dorsal. Depuis, sa technique a remplacé l'ancienne.",
+   "url": "https://fr.wikipedia.org/wiki/Dick_Fosbury",
+   "theme": "sport",
+   "quote": [
+    "dos à la barre,",
+    "le traditionnel rouleau ventral"
+   ],
+   "also": {
+    "name": "le site des Jeux olympiques",
+    "url": "https://www.olympics.com/en/news/when-high-jumper-dick-fosbury-changed-the-game-forever",
+    "language": "en",
+    "read": false
+   }
+  },
+  {
+   "id": "pietri",
+   "date": "1908",
+   "title": "Premier du marathon, puis disqualifié",
+   "text": "Aux Jeux de Londres, l'Italien Dorando Pietri franchit la ligne en tête. On lui retire la victoire : il a été aidé dans les derniers hectomètres.",
+   "url": "https://fr.wikipedia.org/wiki/Dorando_Pietri",
+   "theme": "sport",
+   "quote": [
+    "terminée en première position",
+    "lors des derniers hectomètres"
+   ],
+   "also": {
+    "name": "le site des Jeux olympiques",
+    "url": "https://www.olympics.com/en/athletes/dorando-pietri",
+    "language": "en",
+    "read": false
+   }
+  },
+  {
+   "id": "zatopek",
+   "date": "1952",
+   "title": "Il gagne le premier marathon de sa vie",
+   "text": "Aux Jeux d'Helsinki, Emil Zátopek remporte le 5 000 m, le 10 000 m, puis le marathon, qu'il n'avait jamais couru. Personne n'a refait ce triplé.",
+   "url": "https://fr.wikipedia.org/wiki/Emil_Z%C3%A1topek",
+   "theme": "sport",
+   "quote": [
+    "distance qu'il courait pour la première fois"
+   ],
+   "also": {
+    "name": "le site des Jeux olympiques",
+    "url": "https://www.olympics.com/en/news/zatopek-completes-incredible-long-distance-treble",
+    "language": "en",
+    "read": false
+   }
+  },
+  {
+   "id": "marathon1904",
+   "date": "1904",
+   "title": "Le marathon olympique qui tourne mal",
+   "text": "À Saint-Louis, 32 coureurs partent et seulement 14 arrivent. Plusieurs frôlent la mort, et le vainqueur met près de 3 h 29.",
+   "url": "https://fr.wikipedia.org/wiki/Marathon_aux_Jeux_olympiques_de_1904",
+   "theme": "sport",
+   "quote": [
+    "passent notamment près de la mort"
+   ]
+  },
+  {
+   "id": "comaneci",
+   "date": "1976",
+   "title": "Un 10 parfait à 14 ans",
+   "text": "À Montréal, la Roumaine Nadia Comăneci obtient la première note parfaite de l'histoire de la gymnastique olympique.",
+   "url": "https://fr.wikipedia.org/wiki/Nadia_Com%C4%83neci",
+   "theme": "sport",
+   "quote": [
+    "à Montréal en 1976",
+    "ans et huit mois"
+   ],
+   "also": {
+    "name": "le site des Jeux olympiques",
+    "url": "https://www.olympics.com/en/news/nadia-comaneci-a-pioneer-in-perfection",
+    "language": "en",
+    "read": false
+   }
+  },
+  {
+   "id": "bradbury",
+   "date": "2002",
+   "title": "Champion parce que les autres sont tombés",
+   "text": "Le patineur australien Steven Bradbury devient champion olympique, en partie grâce aux chutes et disqualifications de ses rivaux lors de trois courses.",
+   "url": "https://fr.wikipedia.org/wiki/Steven_Bradbury",
+   "theme": "sport",
+   "quote": [
+    "un titre olympique aux",
+    "les trois dernières courses"
+   ],
+   "also": {
+    "name": "le site des Jeux olympiques",
+    "url": "https://www.olympics.com/en/news/steven-bradbury-australia-s-last-man-standing",
+    "language": "en",
+    "read": false
+   }
+  },
+  {
+   "id": "corde",
+   "date": "",
+   "title": "Le tir à la corde a été un sport olympique",
+   "text": "Il figure au programme des Jeux de 1900 à 1920. À ses débuts, un même pays pouvait engager plusieurs équipes.",
+   "url": "https://fr.wikipedia.org/wiki/Tir_%C3%A0_la_corde_aux_Jeux_olympiques",
+   "theme": "sport",
+   "quote": [
+    "une nation pouvait engager plusieurs équipes"
+   ],
+   "also": {
+    "name": "le site des Jeux olympiques",
+    "url": "https://www.olympics.com/en/news/antwerp-1920-tug-of-war-and-a-72-year-old-medallist",
+    "language": "en",
+    "read": false
+   }
+  },
+  {
+   "id": "bolt",
+   "date": "",
+   "title": "Trois records du monde pendant les mêmes Jeux",
+   "text": "Usain Bolt est le seul athlète à l'avoir fait. Il détient aussi le record du 100 m, en 9 s 58.",
+   "url": "https://fr.wikipedia.org/wiki/Usain_Bolt",
+   "theme": "sport",
+   "quote": [
+    "le seul à avoir",
+    "lors d'une même olympiade"
+   ]
+  },
+  {
+   "id": "isner",
+   "date": "2010",
+   "title": "Un match de tennis de 11 heures",
+   "text": "À Wimbledon, John Isner bat Nicolas Mahut au bout de trois jours et de 183 jeux. Score du dernier set : 70 à 68.",
+   "url": "https://fr.wikipedia.org/wiki/Match_Isner_-_Mahut_lors_du_tournoi_de_Wimbledon_2010",
+   "theme": "sport",
+   "quote": [
+    "en nombre de jeux (183"
+   ],
+   "also": {
+    "name": "le Guinness des records",
+    "url": "https://www.guinnessworldrecords.com/world-records/longest-professional-tennis-match",
+    "language": "en",
+    "read": true
+   }
+  },
+  {
+   "id": "eagle",
+   "date": "1988",
+   "title": "Dernier, mais célèbre dans le monde entier",
+   "text": "Premier sauteur à ski olympique britannique, Eddie « l'aigle » finit dernier de ses deux épreuves à Calgary. Il reste un symbole de l'échec héroïque.",
+   "url": "https://fr.wikipedia.org/wiki/Michael_Edwards_(saut_%C3%A0_ski)",
+   "theme": "sport",
+   "quote": [
+    "premier sauteur à ski",
+    "la fédération olympique britannique"
+   ]
+  },
+  {
+   "id": "breal",
+   "date": "1896",
+   "title": "Le marathon est l'idée d'un linguiste",
+   "text": "Le Français Michel Bréal l'imagine pour les Jeux d'Athènes, d'après une légende grecque. La distance n'est fixée qu'en 1921.",
+   "url": "https://fr.wikipedia.org/wiki/Marathon_(sport)",
+   "theme": "sport",
+   "quote": [
+    "sur une idée du",
+    "linguiste français Michel Bréal"
+   ]
+  },
+  {
+   "id": "tour1903",
+   "date": "1903",
+   "title": "Le Tour de France, né pour vendre un journal",
+   "text": "Henri Desgrange et Géo Lefèvre l'organisent pour augmenter les ventes de L'Auto. Seules les guerres mondiales l'ont interrompu.",
+   "url": "https://fr.wikipedia.org/wiki/Tour_de_France",
+   "theme": "sport",
+   "quote": [
+    "pour augmenter les ventes du journal L'Auto"
+   ]
+  },
+  {
+   "id": "switzer",
+   "date": "1967",
+   "title": "La première inscrite au marathon de Boston",
+   "text": "Kathrine Switzer est la première femme à le courir comme participante enregistrée. Elle devient ensuite commentatrice à la télévision.",
+   "url": "https://fr.wikipedia.org/wiki/Kathrine_Switzer",
+   "theme": "sport",
+   "quote": [
+    "la première femme à",
+    "Boston comme participante enregistrée"
+   ]
+  },
+  {
+   "id": "coubertin",
+   "date": "",
+   "title": "Il a dessiné les anneaux olympiques",
+   "text": "Pierre de Coubertin a relancé les Jeux, mais il est aussi l'auteur de leur symbole. Il a présidé le Comité olympique jusqu'en 1925.",
+   "url": "https://fr.wikipedia.org/wiki/Pierre_de_Coubertin",
+   "theme": "sport",
+   "quote": [
+    "il dessine les anneaux olympiques"
+   ]
+  },
+  {
+   "id": "cascade",
+   "date": "",
+   "title": "La plus grande chute d'eau est sous la mer",
+   "text": "Entre le Groenland et l'Islande, de l'eau glacée plonge sous l'eau plus chaude le long du fond marin. En surface, on ne voit rien.",
+   "url": "https://oceanservice.noaa.gov/facts/largest-waterfall.html",
+   "theme": "geographie",
+   "photo": "Détroit du Danemark",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "largest waterfall is in",
+    "beneath the Denmark Strait"
+   ]
+  },
+  {
+   "id": "dorsale",
+   "date": "",
+   "title": "La plus longue montagne est sous l'eau",
+   "text": "La dorsale océanique fait le tour du globe sur environ 65 000 km. Près de 90 % se cachent sous la mer.",
+   "url": "https://oceanservice.noaa.gov/facts/midoceanridge.html",
+   "theme": "geographie",
+   "photo": "Dorsale océanique",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "90 percent of the",
+    "is under the ocean"
+   ]
+  },
+  {
+   "id": "maree",
+   "date": "",
+   "title": "Les plus fortes marées sont au Canada",
+   "text": "Elles remplissent la baie de Fundy, entre le Nouveau-Brunswick et la Nouvelle-Écosse. La forme de la côte y est pour beaucoup.",
+   "url": "https://oceanservice.noaa.gov/facts/highesttide.html",
+   "theme": "geographie",
+   "photo": "Baie de Fundy",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "highest tides in the",
+    "Brunswick from Nova Scotia"
+   ]
+  },
+  {
+   "id": "sargasses",
+   "date": "",
+   "title": "Une mer sans aucun rivage",
+   "text": "La mer des Sargasses est entièrement dans l'Atlantique. Elle doit son nom à des algues qui flottent en surface.",
+   "url": "https://oceanservice.noaa.gov/facts/sargassosea.html",
+   "theme": "geographie",
+   "photo": "Mer des Sargasses",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "located entirely within the",
+    "without a land boundary"
+   ]
+  },
+  {
+   "id": "pacifique",
+   "date": "1520",
+   "title": "Le Pacifique était calme ce jour-là",
+   "text": "C'est Magellan qui lui donne ce nom, car l'eau était tranquille à son arrivée. « Pacifique » veut dire paisible.",
+   "url": "https://oceanservice.noaa.gov/facts/pacific.html",
+   "theme": "geographie",
+   "photo": "Océan Pacifique",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "called this body of",
+    "calmness of the water"
+   ]
+  },
+  {
+   "id": "continents",
+   "date": "",
+   "title": "Tous les continents tiennent dans le Pacifique",
+   "text": "Cet océan est si vaste qu'on pourrait y ranger toutes les terres du monde. Il contient aussi plus de la moitié de l'eau libre de la planète.",
+   "url": "https://oceanservice.noaa.gov/facts/biggestocean.html",
+   "theme": "geographie",
+   "photo": "Ceinture de feu du Pacifique",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "All of the world’s",
+    "into the Pacific basin"
+   ]
+  },
+  {
+   "id": "geysers",
+   "date": "",
+   "title": "Deux geysers sur trois sont à Yellowstone",
+   "text": "Ce parc américain en compte environ 300. Il rassemble aussi plus de la moitié des phénomènes géothermiques connus dans le monde.",
+   "url": "https://whc.unesco.org/fr/list/28",
+   "theme": "geographie",
+   "photo": "Parc national de Yellowstone",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "300 environ qui représentent",
+    "geysers de la planète"
+   ]
+  },
+  {
+   "id": "pas",
+   "date": "",
+   "title": "Des pas vieux de 3,6 millions d'années",
+   "text": "Ces empreintes fossilisées ont été retrouvées en Tanzanie, dans la région du cratère du Ngorongoro.",
+   "url": "https://whc.unesco.org/fr/list/39",
+   "theme": "geographie",
+   "photo": "Ngorongoro",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "empreintes de pas fossilisées",
+    "de 3.6 millions d’années"
+   ]
+  },
+  {
+   "id": "mammoth",
+   "date": "",
+   "title": "560 km de grottes sous le Kentucky",
+   "text": "Mammoth Cave est le plus grand réseau souterrain naturel du monde. Et ce n'est que la partie déjà explorée.",
+   "url": "https://whc.unesco.org/fr/list/150",
+   "theme": "geographie",
+   "photo": "Parc national de Mammoth Cave",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "réseau de grottes le",
+    "plus vaste du monde"
+   ]
+  },
+  {
+   "id": "halong",
+   "date": "",
+   "title": "Une baie avec 1 133 îles",
+   "text": "La baie d'Ha Long, au Viet Nam, est semée d'îles et de pitons calcaires qui sortent de la mer.",
+   "url": "https://whc.unesco.org/fr/list/672",
+   "theme": "geographie",
+   "photo": "Baie d'Along",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "1 133 îles et îlots"
+   ]
+  },
+  {
+   "id": "namib",
+   "date": "",
+   "title": "Un désert qui vit du brouillard",
+   "text": "Dans l'erg du Namib, en Namibie, le brouillard venu de l'océan est la principale source d'eau pour les animaux.",
+   "url": "https://whc.unesco.org/fr/list/1430",
+   "theme": "geographie",
+   "photo": "Désert du Namib",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "Le brouillard est ici",
+    "la principale source d’eau"
+   ]
+  },
+  {
+   "id": "okavango",
+   "date": "",
+   "title": "Un fleuve qui n'atteint jamais la mer",
+   "text": "Au Botswana, les eaux de l'Okavango forment un immense delta, puis se perdent dans les sables du désert du Kalahari.",
+   "url": "https://whc.unesco.org/fr/list/1432",
+   "theme": "geographie",
+   "photo": "Delta de l'Okavango",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "ses eaux drainent dans",
+    "du désert du Kalahari"
+   ]
+  },
+  {
+   "id": "struve",
+   "date": "",
+   "title": "Des triangles pour mesurer la Terre",
+   "text": "De la Norvège à la mer Noire, l'arc de Struve aligne des points de mesure sur plus de 2 820 km. Il traverse 10 pays.",
+   "url": "https://whc.unesco.org/fr/list/1187",
+   "theme": "geographie",
+   "photo": "Arc géodésique de Struve",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "s’étend de Hammerfest en",
+    "de 2 820 km"
+   ]
+  },
+  {
+   "id": "ilulissat",
+   "date": "",
+   "title": "Un glacier qui avance de 40 m par jour",
+   "text": "C'est le Sermeq Kujalleq, au Groenland. Chaque année, il lâche plus de 46 km³ de glace dans la mer.",
+   "url": "https://whc.unesco.org/fr/list/1149",
+   "theme": "geographie",
+   "photo": "Fjord glacé d'Ilulissat",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "progression la plus rapide",
+    "(40 m par jour"
+   ]
+  },
+  {
+   "id": "lalibela",
+   "date": "",
+   "title": "Onze églises taillées d'un seul bloc",
+   "text": "À Lalibela, en Éthiopie, on n'a pas empilé de pierres : les églises ont été creusées directement dans la roche.",
+   "url": "https://whc.unesco.org/fr/list/18",
+   "theme": "geographie",
+   "photo": "Lalibela",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "onze églises médiévales monolithiques",
+    "creusées dans la roche"
+   ]
+  },
+  {
+   "id": "venise",
+   "date": "",
+   "title": "Venise est posée sur 118 îlots",
+   "text": "La ville est fondée au Ve siècle, quand des habitants se réfugient dans la lagune. Au Xe siècle, c'est une grande puissance maritime.",
+   "url": "https://whc.unesco.org/fr/list/394",
+   "theme": "geographie",
+   "photo": "Venise",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "devint une grande puissance",
+    "maritime au Xe siècle"
+   ]
+  },
+  {
+   "id": "baleines",
+   "date": "",
+   "title": "Des fossiles de baleines en plein désert",
+   "text": "En Égypte, la vallée de Wadi al-Hitan est pleine de fossiles de baleines. Ils racontent comment un animal terrestre est retourné à la mer.",
+   "url": "https://whc.unesco.org/fr/list/1186",
+   "theme": "geographie",
+   "photo": "Wadi al-Hitan",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "dans le désert occidental",
+    "des restes fossiles inestimables"
+   ]
+  },
+  {
+   "id": "tombouctou",
+   "date": "",
+   "title": "25 000 étudiants à Tombouctou",
+   "text": "Aux XVe et XVIe siècles, cette ville aux portes du Sahara est un grand centre du savoir. On y vend des manuscrits, du sel et de l'or.",
+   "url": "https://whc.unesco.org/fr/list/119",
+   "theme": "geographie",
+   "photo": "Tombouctou",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "apogée économique et culturel",
+    "XVe et XVIe siècles"
+   ]
+  },
+  {
+   "id": "sel",
+   "date": "",
+   "title": "Des chapelles sculptées dans le sel",
+   "text": "En Pologne, les mines de Wieliczka et Bochnia cachent sous terre des chapelles, des statues et des centaines de kilomètres de galeries.",
+   "url": "https://whc.unesco.org/fr/list/32",
+   "theme": "geographie",
+   "photo": "Mine de sel de Wieliczka",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "des centaines de kilomètres",
+    "sculptées dans le sel"
+   ]
+  },
+  {
+   "id": "monarque",
+   "date": "",
+   "title": "Quatre générations pour un aller-retour",
+   "text": "Les papillons monarques migrent du Mexique au Canada, puis reviennent. Comment les derniers retrouvent la forêt de départ reste un mystère.",
+   "url": "https://whc.unesco.org/fr/list/1290",
+   "theme": "nature",
+   "photo": "Monarque (papillon)",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "comment ils parviennent à retrouver leur chemin"
+   ]
+  },
+  {
+   "id": "poulpe",
+   "date": "",
+   "title": "Trois cœurs et du sang bleu",
+   "text": "C'est le poulpe. Son sang contient du cuivre au lieu du fer, d'où la couleur. Et son cerveau a la forme d'un donut.",
+   "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+   "theme": "nature",
+   "photo": "Poulpe",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "blue blood, three hearts",
+    "and a doughnut-shaped brain"
+   ]
+  },
+  {
+   "id": "couveuse",
+   "date": "",
+   "title": "Elle couve ses œufs plus de quatre ans",
+   "text": "Une pieuvre des grands fonds a été observée 53 mois sur sa ponte. Les chercheurs ne l'ont jamais vue ni la quitter, ni manger.",
+   "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
+   "theme": "nature",
+   "photo": "Graneledone boreopacifica",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "never saw the female",
+    "her eggs or eat"
+   ]
+  },
+  {
+   "id": "taupe",
+   "date": "",
+   "title": "Une étoile au bout du nez",
+   "text": "La taupe à nez étoilé a 22 petits tentacules autour des narines. Elle repère et avale une proie en 230 millièmes de seconde en moyenne.",
+   "url": "https://www.nhm.ac.uk/discover/star-nosed-moles-have-a-hand-on-their-face.html",
+   "theme": "nature",
+   "photo": "Condylure étoilé",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "eating it takes them",
+    "230 milliseconds on average"
+   ]
+  },
+  {
+   "id": "anneaux",
+   "date": "",
+   "title": "Une petite pieuvre très dangereuse",
+   "text": "Le venin de la pieuvre à anneaux bleus paralyse les muscles. Il n'existe aucun antidote.",
+   "url": "https://www.nhm.ac.uk/discover/blue-ringed-octopus-small-vibrant-deadly.html",
+   "theme": "nature",
+   "photo": "Hapalochlaena",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "stops muscles from being able to contract"
+   ]
+  },
+  {
+   "id": "nain",
+   "date": "",
+   "title": "Un éléphant d'un mètre de haut",
+   "text": "Il a vécu sur les îles de Sicile et de Malte. Ce mini-éléphant disparu pouvait dépasser 68 ans.",
+   "url": "https://www.nhm.ac.uk/discover/news/2021/november/worlds-smallest-elephants-led-long-lives.html",
+   "theme": "nature",
+   "photo": "Palaeoloxodon falconeri",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "life on Malta and Sicily"
+   ]
+  },
+  {
+   "id": "flamant",
+   "date": "",
+   "title": "Les flamants roses naissent gris",
+   "text": "Leur couleur vient des algues et des crevettes qu'ils mangent. Elles contiennent les mêmes pigments que les carottes.",
+   "url": "https://www.nhm.ac.uk/discover/rainbow-nature-life-in-pink.html",
+   "theme": "nature",
+   "photo": "Flamant rose",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "the same pigments that",
+    "carrots their vivid colours"
+   ]
+  },
+  {
+   "id": "terre",
+   "date": "",
+   "title": "Des milliards de microbes dans une cuillère",
+   "text": "Une cuillère à café de terre peut contenir plus de microbes qu'il n'y a de personnes sur la planète.",
+   "url": "https://www.nhm.ac.uk/discover/life-in-soil.html",
+   "theme": "nature",
+   "photo": "Sol (pédologie)",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "there can be more",
+    "people on the planet"
+   ]
+  },
+  {
+   "id": "sable",
+   "date": "",
+   "title": "Du sable en caca de poisson",
+   "text": "Le grand poisson-perroquet à bosse rejette du sable blanc : parfois plus de cent kilos par an.",
+   "url": "https://oceanservice.noaa.gov/facts/sand.html",
+   "theme": "nature",
+   "photo": "Bolbometopon muricatum",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "excretes white sand, which",
+    "hundred pounds a year"
+   ]
+  },
+  {
+   "id": "tortues",
+   "date": "",
+   "title": "La chaleur choisit le sexe des tortues",
+   "text": "Des œufs couvés sous 27,7 °C donnent des mâles. Au-dessus de 31 °C, ce sont des femelles.",
+   "url": "https://oceanservice.noaa.gov/facts/temperature-dependent.html",
+   "theme": "nature",
+   "photo": "Tortue verte",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "above 31° Celsius (88.8°",
+    "hatchlings will be female"
+   ]
+  },
+  {
+   "id": "corail",
+   "date": "",
+   "title": "Le corail est un animal",
+   "text": "On le prend souvent pour une plante. Certains coraux peuvent vivre jusqu'à 5 000 ans.",
+   "url": "https://oceanservice.noaa.gov/facts/oldest-living-animal.html",
+   "theme": "nature",
+   "photo": "Corail",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Some corals can live",
+    "living animals on Earth"
+   ]
+  },
+  {
+   "id": "gelee",
+   "date": "",
+   "title": "Ni cerveau, ni cœur, ni sang",
+   "text": "La méduse s'en passe très bien. Elle est faite d'eau à 95 %.",
+   "url": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+   "theme": "nature",
+   "photo": "Méduse (animal)",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Lacking brains, blood, or even hearts"
+   ]
+  },
+  {
+   "id": "etoile",
+   "date": "",
+   "title": "De l'eau de mer à la place du sang",
+   "text": "L'étoile de mer la fait circuler dans son corps pour se nourrir. Et malgré son nom anglais, « starfish », ce n'est pas un poisson.",
+   "url": "https://oceanservice.noaa.gov/facts/starfish.html",
+   "theme": "nature",
+   "photo": "Étoile de mer",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Sea water, instead of",
+    "nutrients through their bodies"
+   ]
+  },
+  {
+   "id": "limule",
+   "date": "",
+   "title": "Ce « crabe » est un cousin des araignées",
+   "text": "La limule, appelée « crabe fer à cheval » en anglais, est plus proche des araignées et des scorpions que des crabes.",
+   "url": "https://oceanservice.noaa.gov/facts/horseshoe-crab.html",
+   "theme": "nature",
+   "photo": "Limule",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "not really crabs (crustaceans),",
+    "to spiders and scorpions"
+   ]
+  },
+  {
+   "id": "barge",
+   "date": "2022",
+   "title": "Onze jours de vol sans une pause",
+   "text": "Une jeune barge rousse de 5 mois relie l'Alaska à la Tasmanie : environ 13 560 km sans manger ni se poser.",
+   "url": "https://www.guinnessworldrecords.com/world-records/86385-longest-non-stop-migration-by-a-bird",
+   "theme": "nature",
+   "photo": "Barge rousse",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "without stopping for food or rest"
+   ]
+  },
+  {
+   "id": "jonathan",
+   "date": "",
+   "title": "Une tortue née vers 1832",
+   "text": "Jonathan vit sur l'île de Sainte-Hélène. Le Guinness lui donnait au moins 194 ans en 2026 : c'est le plus vieil animal terrestre connu.",
+   "url": "https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal",
+   "theme": "nature",
+   "photo": "Jonathan (tortue)",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "born c. 1832, thus",
+    "years old in 2026"
+   ]
+  },
+  {
+   "id": "baleineboreale",
+   "date": "",
+   "title": "Une baleine qui peut vivre 200 ans",
+   "text": "La baleine boréale passe toute l'année dans l'Arctique. C'est le mammifère marin qui vit le plus longtemps.",
+   "url": "https://oceanservice.noaa.gov/facts/bowhead.html",
+   "theme": "nature",
+   "photo": "Baleine boréale",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "year-round Arctic dweller may live 200-plus years"
+   ]
+  },
+  {
+   "id": "kanakuri",
+   "date": "1912",
+   "title": "Un marathon bouclé 54 ans plus tard",
+   "text": "Le Japonais Shiso Kanakuri s'effondre pendant la course olympique de Stockholm et rentre chez lui sans le dire. Il revient la finir en 1967.",
+   "url": "https://www.guinnessworldrecords.com/world-records/585341-longest-time-to-complete-a-marathon",
+   "theme": "sport",
+   "photo": "Shizō Kanakuri",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "started the marathon at",
+    "until 20 March 1967"
+   ]
+  },
+  {
+   "id": "boxe",
+   "date": "1893",
+   "title": "Un combat de boxe de 110 rounds",
+   "text": "À La Nouvelle-Orléans, Andy Bowen et Jack Burke se battent plus de sept heures, jusqu'à 4 h 34 du matin. Aucun vainqueur.",
+   "url": "https://www.guinnessworldrecords.com/world-records/64545-longest-boxing-match-duration",
+   "theme": "sport",
+   "photo": "Boxe anglaise",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "110 rounds, 7 hr",
+    "min (9:15 p.m.-4:34 a.m"
+   ]
+  },
+  {
+   "id": "foot31",
+   "date": "2001",
+   "title": "31 à 0 dans un match de football",
+   "text": "L'Australie écrase les Samoa américaines en qualification pour la Coupe du monde. C'est le plus gros score entre deux pays.",
+   "url": "https://www.guinnessworldrecords.com/world-records/74025-highest-score-in-an-international-football-match",
+   "theme": "sport",
+   "photo": "Équipe des Samoa américaines de football",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "31-0 by Australia against",
+    "World Cup qualifying match"
+   ]
+  },
+  {
+   "id": "swahn",
+   "date": "1920",
+   "title": "Médaillé olympique à 72 ans",
+   "text": "Le Suédois Oscar Swahn gagne l'argent au tir, aux Jeux d'Anvers. Son fils Alfred participe à ses côtés.",
+   "url": "https://www.guinnessworldrecords.com/world-records/103843-oldest-olympic-medallist",
+   "theme": "sport",
+   "photo": "Oscar Swahn",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "72 years 281 days",
+    "won a silver medal"
+   ]
+  },
+  {
+   "id": "connolly",
+   "date": "1896",
+   "title": "Le premier champion depuis 1 500 ans",
+   "text": "L'Américain James Connolly gagne la première épreuve des Jeux modernes, à Athènes. Avant lui, le dernier champion connu date de l'an 369.",
+   "url": "https://www.guinnessworldrecords.com/world-records/540463-first-modern-olympic-champion",
+   "theme": "sport",
+   "photo": "Jeux olympiques de 1896",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "first modern Olympic champion was James Connolly"
+   ]
+  },
+  {
+   "id": "basket",
+   "date": "",
+   "title": "Le basket est né à cause de l'hiver",
+   "text": "James Naismith l'invente pour garder des athlètes en forme pendant la mauvaise saison. Il écrit 13 règles simples.",
+   "url": "https://www.guinnessworldrecords.com/world-records/428813-first-basketball-game",
+   "theme": "sport",
+   "photo": "James Naismith",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "keep track and field",
+    "during the winter months"
+   ]
+  },
+  {
+   "id": "maracana",
+   "date": "1950",
+   "title": "Près de 200 000 personnes dans un stade",
+   "text": "C'est le record du Guinness, au Maracanã de Rio, pour Brésil-Uruguay. Les chiffres varient selon les sources.",
+   "url": "https://www.guinnessworldrecords.com/world-records/64257-largest-attendance-at-a-stadium",
+   "theme": "sport",
+   "photo": "Stade Maracanã",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "largest attendance at a stadium is 199,854"
+   ]
+  },
+  {
+   "id": "cricket",
+   "date": "1939",
+   "title": "Le match arrêté pour ne pas rater le bateau",
+   "text": "Afrique du Sud-Angleterre, au cricket : après dix jours, toujours pas de vainqueur. Mais le bateau des Anglais doit partir.",
+   "url": "https://www.guinnessworldrecords.com/world-records/longest-test-match-(male)",
+   "theme": "sport",
+   "photo": "Test cricket",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "because the ship taking",
+    "was due to leave"
+   ]
+  },
+  {
+   "id": "tourbe",
+   "date": "",
+   "title": "Une course de nage dans une tourbière",
+   "text": "Au pays de Galles, on nage avec un tuba dans une tranchée de tourbe inondée. Beaucoup viennent déguisés.",
+   "url": "https://www.guinnessworldrecords.com/world-records/760589-longest-running-bog-snorkelling-championship",
+   "theme": "sport",
+   "photo": "Bog snorkelling",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "water-filled trench cut through",
+    "Waen Rhydd peat bog"
+   ]
+  },
+  {
+   "id": "georgia",
+   "date": "1916",
+   "title": "222 points à zéro",
+   "text": "C'est un match de football américain entre universités. Les perdants, les Bulldogs de Cumberland, ne marquent pas un seul point.",
+   "url": "https://www.guinnessworldrecords.com/products/books/bonus-content/superlative-states",
+   "theme": "sport",
+   "photo": "Match de football américain Cumberland - Georgia Tech",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "finished with 222 points,",
+    "a record 32 touchdowns"
+   ]
+  },
+  {
+   "id": "penalties",
+   "date": "2005",
+   "title": "48 tirs au but pour finir un match",
+   "text": "En finale de la Coupe de Namibie, certains joueurs doivent tirer trois fois. Score de la séance : 17 à 16.",
+   "url": "https://www.guinnessworldrecords.com/world-records/longest-penalty-shootout",
+   "theme": "sport",
+   "photo": "Tirs au but",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "final of the 2005",
+    "record-breaking 48 penalty kicks"
+   ]
+  },
+  {
+   "id": "but",
+   "date": "1995",
+   "title": "Un but en 3,69 secondes",
+   "text": "L'Australien Damian Mori voit le gardien trop avancé et tire dès le coup d'envoi, depuis le milieu du terrain.",
+   "url": "https://www.guinnessworldrecords.com/world-records/72575-fastest-goal-football-video",
+   "theme": "sport",
+   "photo": "Damian Mori",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "fastest men's football goal is 3.69 seconds"
+   ]
+  },
+  {
+   "id": "pingpong",
+   "date": "2025",
+   "title": "Un échange de ping-pong de 15 heures",
+   "text": "Les Suédois Emil Ohlsson et Fredrik Nilsson se renvoient la balle pendant 15 h 49. Ils battent leur propre record.",
+   "url": "https://www.guinnessworldrecords.com/world-records/longest-table-tennis-rally",
+   "theme": "sport",
+   "photo": "Tennis de table",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "longest table tennis rally",
+    "49 min 35 sec"
+   ]
+  },
+  {
+   "id": "cent",
+   "date": "1962",
+   "title": "100 points à lui tout seul",
+   "text": "Wilt Chamberlain les marque en un match pour les Warriors, contre les Knicks de New York. C'est toujours le record de la NBA.",
+   "url": "https://www.guinnessworldrecords.com/world-records/64635-most-points-scored-by-an-individual-in-an-nba-game",
+   "theme": "sport",
+   "photo": "Wilt Chamberlain",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "most points scored by",
+    "100 by Wilt Chamberlain"
+   ]
+  },
+  {
+   "id": "femme",
+   "date": "",
+   "title": "Le championnat du monde de porter d'épouse",
+   "text": "En Finlande, on court 253,5 m d'obstacles avec sa partenaire sur le dos. Si elle pèse moins de 49 kg, il faut ajouter un sac lesté.",
+   "url": "https://www.guinnessworldrecords.com/world-records/68165-fastest-wife-carrying-championships",
+   "theme": "sport",
+   "photo": "Porter d'épouse",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "a weighted rucksack must be carried"
+   ]
+  },
+  {
+   "id": "sauce",
+   "date": "",
+   "title": "Des combats dans la sauce froide",
+   "text": "En Angleterre, un championnat du monde de lutte se dispute dans une piscine gonflable remplie de sauce : jusqu'à 2 000 litres.",
+   "url": "https://www.guinnessworldrecords.com/news/2019/9/world-gravy-wrestling-championships-591178",
+   "theme": "sport",
+   "photo": "Sauce gravy",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "padded paddling pool filled with cold gravy"
+   ]
+  }
+ ]
+}
