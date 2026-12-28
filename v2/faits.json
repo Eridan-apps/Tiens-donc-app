@@ -1,5 +1,5 @@
 {
- "version": 29974872,
+ "version": 29974884,
  "facts": [
   {
    "id": "danse",
@@ -1577,6 +1577,114 @@
    ]
   },
   {
+   "id": "carmen",
+   "date": "1875",
+   "title": "Carmen, d'abord une déception",
+   "text": "L'opéra de Bizet ne marche pas aussi bien que prévu. Le compositeur meurt trois mois plus tard, bien avant le succès de 1878.",
+   "url": "https://fr.wikipedia.org/wiki/Carmen_(op%C3%A9ra)",
+   "theme": "arts",
+   "quote": [
+    "l'ouvrage ne rencontra pas",
+    "du 2 janvier 1878"
+   ]
+  },
+  {
+   "id": "fluteenchantee",
+   "date": "1791",
+   "title": "Le dernier opéra de Mozart",
+   "text": "« La Flûte enchantée » est jouée dans une petite salle en bois près de Vienne. Mozart meurt quelques semaines après la première.",
+   "url": "https://fr.wikipedia.org/wiki/La_Fl%C3%BBte_enchant%C3%A9e",
+   "theme": "arts",
+   "quote": [
+    "est le dernier opéra",
+    "après la première représentation"
+   ]
+  },
+  {
+   "id": "kahlo",
+   "date": "1940",
+   "title": "Elle épouse deux fois le même peintre",
+   "text": "Frida Kahlo se marie avec Diego Rivera en 1929, puis à nouveau en 1940.",
+   "url": "https://fr.wikipedia.org/wiki/Frida_Kahlo",
+   "theme": "arts",
+   "quote": [
+    "avec le peintre Diego",
+    "et ré-épouse en 1940"
+   ]
+  },
+  {
+   "id": "doh",
+   "date": "",
+   "title": "Homer Simpson a enrichi la langue anglaise",
+   "text": "Son cri d'agacement, « D'oh ! », est entré dans le dictionnaire. « Embiggen », un mot inventé par la série, aussi.",
+   "url": "https://fr.wikipedia.org/wiki/Les_Simpson",
+   "theme": "arts",
+   "quote": [
+    "D'oh! », l'expression d'abattement",
+    "le dictionnaire anglais, embiggen"
+   ]
+  },
+  {
+   "id": "caricatures",
+   "date": "",
+   "title": "Monet a commencé par les caricatures",
+   "text": "Avant les nénuphars, il dessinait les notables du Havre avec humour.",
+   "url": "https://fr.wikipedia.org/wiki/Claude_Monet",
+   "theme": "arts",
+   "quote": [
+    "Il commence sa carrière",
+    "la ville du Havre"
+   ]
+  },
+  {
+   "id": "sphinx",
+   "date": "1866",
+   "title": "Vermeer oublié pendant presque deux siècles",
+   "text": "Le peintre de « La Jeune Fille à la perle » meurt en 1675. Il revient en lumière grâce aux articles d'un journaliste français.",
+   "url": "https://fr.wikipedia.org/wiki/Johannes_Vermeer",
+   "theme": "arts",
+   "quote": [
+    "le peintre tombe dans",
+    "l'oubli après sa mort"
+   ]
+  },
+  {
+   "id": "klimt",
+   "date": "",
+   "title": "Un baiser recouvert de vraies feuilles d'or",
+   "text": "Gustav Klimt s'est probablement peint lui-même dans « Le Baiser », avec sa compagne Emilie Flöge.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Baiser_(Klimt)",
+   "theme": "arts",
+   "quote": [
+    "L'auteur lui-même et sa",
+    "sont probablement les modèles"
+   ]
+  },
+  {
+   "id": "beatles",
+   "date": "",
+   "title": "Les Beatles n'ont enregistré que sept ans",
+   "text": "Entre 1962 et 1969, ils sortent douze albums et composent près de 200 chansons.",
+   "url": "https://fr.wikipedia.org/wiki/The_Beatles",
+   "theme": "arts",
+   "quote": [
+    "seulement sept ans d’enregistrement",
+    "près de 200 chansons"
+   ]
+  },
+  {
+   "id": "tolkien",
+   "date": "1937",
+   "title": "Une suite réclamée, douze ans de travail",
+   "text": "L'éditeur du « Hobbit » veut un deuxième livre. Tolkien écrit « Le Seigneur des anneaux », qui paraît enfin en 1954 et 1955.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Seigneur_des_anneaux",
+   "theme": "arts",
+   "quote": [
+    "entreprend la rédaction du",
+    "demande de son éditeur"
+   ]
+  },
+  {
    "id": "antarctique",
    "date": "",
    "title": "Un continent sous 1,6 km de glace",
@@ -2032,6 +2140,54 @@
    "quote": [
     "liée aux variations d'épaisseur",
     "tous les deux ans"
+   ]
+  },
+  {
+   "id": "panama",
+   "date": "1914",
+   "title": "Un canal pour éviter 13 000 km",
+   "text": "Entre New York et San Francisco, un bateau fait 9 500 km par le canal de Panama. En passant par le cap Horn, il en ferait 22 500.",
+   "url": "https://fr.wikipedia.org/wiki/Canal_de_Panama",
+   "theme": "geographie",
+   "quote": [
+    "parcourt 9 500 kilomètres,",
+    "par le cap Horn"
+   ]
+  },
+  {
+   "id": "centralia",
+   "date": "1962",
+   "title": "Un feu brûle sous la ville depuis 1962",
+   "text": "À Centralia, aux États-Unis, une mine de charbon a pris feu et ne s'éteint pas. Il restait 5 habitants en 2020.",
+   "url": "https://fr.wikipedia.org/wiki/Centralia_(Pennsylvanie)",
+   "theme": "geographie",
+   "quote": [
+    "qui brûle depuis 1962",
+    "et ne s'éteint pas"
+   ]
+  },
+  {
+   "id": "dmz",
+   "date": "1953",
+   "title": "Une frontière devenue refuge pour les animaux",
+   "text": "Entre les deux Corées, une bande large de 4 km est vide d'habitants. Certaines espèces y sont à l'abri.",
+   "url": "https://fr.wikipedia.org/wiki/Zone_cor%C3%A9enne_d%C3%A9militaris%C3%A9e",
+   "theme": "geographie",
+   "quote": [
+    "elle est inhabitée. Elle",
+    "préservation de certaines espèces"
+   ]
+  },
+  {
+   "id": "hillier",
+   "date": "",
+   "title": "Un lac rose vif en Australie",
+   "text": "Le lac Hillier est très salé. Pour d'autres lacs roses de la région, la couleur vient de micro-organismes.",
+   "url": "https://fr.wikipedia.org/wiki/Lac_Hillier",
+   "theme": "geographie",
+   "quote": [
+    "d'autres lacs de la",
+    "due à des micro-organismes"
    ]
   },
   {
@@ -4661,6 +4817,295 @@
    ]
   },
   {
+   "id": "crivole",
+   "date": "2004",
+   "title": "« Le Cri » arraché du mur par des hommes armés",
+   "text": "Des voleurs jettent le tableau dans une camionnette, à Oslo. Il ne revient au musée que deux ans plus tard.",
+   "url": "https://www.munch.no/en/The-Scream/video-what-happened-to-the-scream-after-the-robbery/",
+   "theme": "arts",
+   "photo": "Le Cri",
+   "source": {
+    "name": "le musée Munch d'Oslo",
+    "language": "en"
+   },
+   "quote": [
+    "For two years The",
+    "returned to the museum"
+   ]
+  },
+  {
+   "id": "blanchit",
+   "date": "",
+   "title": "« Le Cri » perd ses couleurs",
+   "text": "Dans une des versions, des traits de peinture jaune sont devenus blancs. Le pigment utilisé par Munch vieillit mal.",
+   "url": "https://www.munch.no/en/about/conservation/researchers-have-found-out-why-the-scream-is-fading/",
+   "theme": "arts",
+   "photo": "Le Cri",
+   "source": {
+    "name": "le musée Munch d'Oslo",
+    "language": "en"
+   },
+   "quote": [
+    "In The Scream, several",
+    "strokes have turned white"
+   ]
+  },
+  {
+   "id": "foetus",
+   "date": "1896",
+   "title": "Un critique se moque du « Cri »",
+   "text": "Le tableau est exposé à Paris. Un critique propose de le rebaptiser « Fœtus errant ».",
+   "url": "https://www.munch.no/en/our-collection/a-scream-through-culture/",
+   "theme": "arts",
+   "photo": "Le Cri",
+   "source": {
+    "name": "le musée Munch d'Oslo",
+    "language": "en"
+   },
+   "quote": [
+    "when the picture was",
+    "title to ‘wandering foetus’"
+   ]
+  },
+  {
+   "id": "vampiremunch",
+   "date": "1893",
+   "title": "Ce « Vampire » n'en était pas un",
+   "text": "Edvard Munch avait appelé son tableau « Amour et douleur ». C'est sans doute un ami écrivain qui a trouvé l'autre titre.",
+   "url": "https://www.munch.no/en/our-collection/vampire-in-disgrace/",
+   "theme": "arts",
+   "photo": "Vampire (Munch)",
+   "source": {
+    "name": "le musée Munch d'Oslo",
+    "language": "en"
+   },
+   "quote": [
+    "It was probably Munch’s",
+    "Stanislaw Przybyszewski, who called the motif Vampire"
+   ]
+  },
+  {
+   "id": "steen",
+   "date": "",
+   "title": "Le peintre s'est mis dans le rôle du mauvais père",
+   "text": "Dans ce tableau, Jan Steen apprend en riant à un enfant à fumer la pipe. Il illustre un proverbe sur le mauvais exemple.",
+   "url": "https://www.mauritshuis.nl/en/our-collection/artworks/742-as-the-old-sing-so-pipe-the-young/",
+   "theme": "arts",
+   "photo": "Jan Steen",
+   "source": {
+    "name": "le musée Mauritshuis de La Haye",
+    "language": "en"
+   },
+   "quote": [
+    "the laughing father is",
+    "This is Steen himself"
+   ]
+  },
+  {
+   "id": "souriciere",
+   "date": "1952",
+   "title": "Une pièce jouée plus de 30 000 fois",
+   "text": "« La Souricière », d'Agatha Christie, est à l'affiche à Londres depuis cette année-là. Seul le Covid l'a interrompue.",
+   "url": "https://www.guinnessworldrecords.com/world-records/69569-longest-theatrical-run",
+   "theme": "arts",
+   "photo": "Agatha Christie",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "there had been 30,000",
+    "performances of The Mousetrap"
+   ]
+  },
+  {
+   "id": "fantasticks",
+   "date": "2002",
+   "title": "Un spectacle s'arrête après 42 ans",
+   "text": "La comédie musicale « The Fantasticks » a été jouée 17 162 fois dans le même petit théâtre de New York.",
+   "url": "https://www.guinnessworldrecords.com/world-records/longest-theatrical-run-of-a-musical",
+   "theme": "arts",
+   "photo": "Greenwich Village",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "opened on 3 May",
+    "the Sullivan Street Playhouse"
+   ]
+  },
+  {
+   "id": "bertrand",
+   "date": "1732",
+   "title": "Une librairie ouverte depuis 1732",
+   "text": "Bertrand, à Lisbonne, est la plus ancienne du monde encore en activité. C'est devenu une chaîne de magasins.",
+   "url": "https://www.guinnessworldrecords.com/news/2018/10/5-page-turning-book-facts",
+   "theme": "arts",
+   "photo": "Lisbonne",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "Established in 1732, Bertrand",
+    "world's Oldest operating bookshop"
+   ]
+  },
+  {
+   "id": "jikji",
+   "date": "1377",
+   "title": "Un livre imprimé avant celui de Gutenberg",
+   "text": "Le Jikji, un recueil bouddhiste coréen, est le plus vieux livre connu imprimé avec des caractères en métal. La Bible de Gutenberg arrive plus de 70 ans après.",
+   "url": "https://www.guinnessworldrecords.com/news/2026/3/literary-records-to-blow-your-mind-this-world-book-day-from-best-sellers-to-record-theft",
+   "theme": "arts",
+   "photo": "Jikji",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "This makes the Jikji",
+    "than the Gutenberg Bible"
+   ]
+  },
+  {
+   "id": "voleur",
+   "date": "",
+   "title": "Le voleur de livres était le bibliothécaire",
+   "text": "Pendant des années, Frede Møller-Kristensen vole la bibliothèque royale du Danemark, où il travaille. Il n'est jamais pris de son vivant.",
+   "url": "https://www.guinnessworldrecords.com/news/2026/3/literary-records-to-blow-your-mind-this-world-book-day-from-best-sellers-to-record-theft",
+   "theme": "arts",
+   "photo": "Bibliothèque royale (Danemark)",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "was never caught and",
+    "died three years later"
+   ]
+  },
+  {
+   "id": "shining",
+   "date": "",
+   "title": "148 prises pour une seule scène",
+   "text": "Dans « Shining », Stanley Kubrick fait rejouer la discussion entre le cuisinier et le petit Danny jusqu'à ce qu'elle soit parfaite.",
+   "url": "https://www.guinnessworldrecords.com/news/2022/4/five-movie-facts-we-bet-you-dont-know-696357",
+   "theme": "arts",
+   "photo": "Stanley Kubrick",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "the iconic scene took",
+    "less than 148 retakes"
+   ]
+  },
+  {
+   "id": "insomnie",
+   "date": "1987",
+   "title": "Un film de 85 heures contre l'insomnie",
+   "text": "« The Cure for Insomnia » est projeté sans pause à Chicago. On y lit notamment des poèmes. Toutes les copies semblent perdues.",
+   "url": "https://www.guinnessworldrecords.com/news/2022/4/five-movie-facts-we-bet-you-dont-know-696357",
+   "theme": "arts",
+   "photo": "School of the Art Institute of Chicago",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "the film is 85",
+    "days and 5 hours"
+   ]
+  },
+  {
+   "id": "robe",
+   "date": "2011",
+   "title": "4,6 millions de dollars pour une robe",
+   "text": "C'est celle que porte Marilyn Monroe au-dessus de la grille du métro, dans « Sept ans de réflexion ».",
+   "url": "https://www.guinnessworldrecords.com/news/2022/4/five-movie-facts-we-bet-you-dont-know-696357",
+   "theme": "arts",
+   "photo": "Robe blanche de Marilyn Monroe",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "the scene in which",
+    "on a subway grate"
+   ]
+  },
+  {
+   "id": "flute",
+   "date": "",
+   "title": "Une flûte de 9 000 ans qui marche encore",
+   "text": "Trouvée en Chine, elle est taillée dans un os de patte de grue. Des archéologues ont réussi à y jouer un air.",
+   "url": "https://www.guinnessworldrecords.com/world-records/72981-oldest-playable-instrument",
+   "theme": "arts",
+   "photo": "Flûte",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "uncovered a 9,000-year-old Chinese",
+    "a tune on it"
+   ]
+  },
+  {
+   "id": "pochoir",
+   "date": "",
+   "title": "Une main peinte il y a 67 800 ans",
+   "text": "Au moins ! Ce pochoir trouvé dans une grotte d'Indonésie est bien plus vieux que Lascaux. Un doigt semble avoir été changé en griffe.",
+   "url": "https://www.guinnessworldrecords.com/news/2026/4/record-breaking-works-of-art-that-have-shaped-our-world-from-da-vinci-to-banksy",
+   "theme": "arts",
+   "photo": "Sulawesi",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "a reddish-brown stencil of",
+    "least 67,800 years ago"
+   ]
+  },
+  {
+   "id": "assurance",
+   "date": "",
+   "title": "La Joconde n'est pas assurée",
+   "text": "On la juge irremplaçable, donc impossible à chiffrer. Pour son voyage aux États-Unis en 1962, elle l'avait pourtant été pour 100 millions de dollars.",
+   "url": "https://www.guinnessworldrecords.com/news/2026/4/record-breaking-works-of-art-that-have-shaped-our-world-from-da-vinci-to-banksy",
+   "theme": "arts",
+   "photo": "La Joconde",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "today it is uninsured.",
+    "a price on it"
+   ]
+  },
+  {
+   "id": "potter24",
+   "date": "2007",
+   "title": "345 833 livres vendus par heure",
+   "text": "C'est le rythme du dernier « Harry Potter » aux États-Unis, le jour de sa sortie. Il s'en vend 8,3 millions en 24 heures.",
+   "url": "https://www.guinnessworldrecords.com/news/2018/10/5-page-turning-book-facts",
+   "theme": "arts",
+   "photo": "Harry Potter et les Reliques de la Mort",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "shifting 8.3 million copies",
+    "release in the USA"
+   ]
+  },
+  {
    "id": "cascade",
    "date": "",
    "title": "La plus grande chute d'eau est sous la mer",
@@ -5170,6 +5615,193 @@
    ]
   },
   {
+   "id": "fuseaux",
+   "date": "",
+   "title": "Le pays aux 12 fuseaux horaires, c'est la France",
+   "text": "Grâce à ses territoires d'outre-mer, elle bat même la Russie et les États-Unis, qui en ont 11.",
+   "url": "https://www.guinnessworldrecords.com/world-records/584626-country-with-the-most-time-zones",
+   "theme": "geographie",
+   "photo": "Fuseau horaire",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "Owing to the number",
+    "year 13) time zones"
+   ]
+  },
+  {
+   "id": "chineheure",
+   "date": "1949",
+   "title": "Une seule heure pour toute la Chine",
+   "text": "Le pays s'étend sur cinq fuseaux, mais n'en utilise qu'un. Quand il est minuit à Pékin, le soleil se couche à peine tout à l'ouest.",
+   "url": "https://www.guinnessworldrecords.com/world-records/584635-largest-country-in-one-time-zone",
+   "theme": "geographie",
+   "photo": "Chine",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "when it is midnight",
+    "just setting in Xinjiang"
+   ]
+  },
+  {
+   "id": "kiribatidate",
+   "date": "1995",
+   "title": "Un pays déplace la ligne de changement de date",
+   "text": "Aux Kiribati, toutes les îles n'étaient pas le même jour. Le gouvernement a donc décalé la ligne, qui fait maintenant un grand détour.",
+   "url": "https://www.guinnessworldrecords.com/world-records/89815-most-easterly-country",
+   "theme": "geographie",
+   "photo": "Kiribati",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "In 1995 its government",
+    "the same time zone"
+   ]
+  },
+  {
+   "id": "finlande",
+   "date": "",
+   "title": "40 000 îles qui sortent de l'eau",
+   "text": "Cet archipel de Finlande s'élève encore lentement. Le sol remonte depuis que le poids des glaces a disparu.",
+   "url": "https://www.guinnessworldrecords.com/world-records/93039-most-islands-for-an-archipelago",
+   "theme": "geographie",
+   "photo": "Archipel de Turku",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "since the weight of",
+    "Ice Age was removed"
+   ]
+  },
+  {
+   "id": "courte",
+   "date": "",
+   "title": "Une rue de 2,05 mètres",
+   "text": "Ebenezer Place, en Écosse, est la plus courte du monde.",
+   "url": "https://www.guinnessworldrecords.com/world-records/shortest-street",
+   "theme": "geographie",
+   "photo": "Wick (Highland)",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "the shortest street is",
+    "which measured 2.05 m"
+   ]
+  },
+  {
+   "id": "pente",
+   "date": "",
+   "title": "La rue la plus raide du monde",
+   "text": "Baldwin Street, en Nouvelle-Zélande, monte à 34,8 %. Une rue galloise a un virage encore plus raide, mais on mesure au milieu de la route.",
+   "url": "https://www.guinnessworldrecords.com/world-records/62907-steepest-street-road",
+   "theme": "geographie",
+   "photo": "Baldwin Street",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "There is a street",
+    "a measurement of 37.45%"
+   ]
+  },
+  {
+   "id": "volcourt",
+   "date": "",
+   "title": "Un vol régulier de deux minutes",
+   "text": "Il relie deux îles écossaises séparées de 2,74 km. Le record est de 53 secondes.",
+   "url": "https://www.guinnessworldrecords.com/world-records/63191-shortest-domestic-scheduled-flight",
+   "theme": "geographie",
+   "photo": "Orcades",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "between the Orkney islands",
+    "two minutes (including taxiing"
+   ]
+  },
+  {
+   "id": "bangkok",
+   "date": "",
+   "title": "Bangkok a un nom de 168 lettres",
+   "text": "C'est la longueur de son nom officiel écrit dans notre alphabet. Il commence par « Krungthep Mahanakhon ».",
+   "url": "https://www.guinnessworldrecords.com/world-records/67273-longest-place-name",
+   "theme": "geographie",
+   "photo": "Bangkok",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "Krungthep Mahanakhon, the 168-letter",
+    "official name for Bangkok"
+   ]
+  },
+  {
+   "id": "athos",
+   "date": "",
+   "title": "Une montagne interdite aux femmes",
+   "text": "Le mont Athos, en Grèce, est un territoire de monastères avec son propre statut. Environ 1 400 moines y vivent.",
+   "url": "https://whc.unesco.org/fr/list/454",
+   "theme": "geographie",
+   "photo": "Mont Athos",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "interdite aux femmes et",
+    "statut autonome depuis Byzance"
+   ]
+  },
+  {
+   "id": "shibam",
+   "date": "",
+   "title": "Le « Manhattan du désert » est en terre",
+   "text": "Shibam, au Yémen, est une ville du XVIe siècle avec des maisons de sept étages. Elles sont en brique crue séchée au soleil.",
+   "url": "https://whc.unesco.org/fr/list/192",
+   "theme": "geographie",
+   "photo": "Shibam",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "lui ont valu son",
+    "« Manhattan du désert"
+   ]
+  },
+  {
+   "id": "eiders",
+   "date": "",
+   "title": "Des îles où l'on construit des nids aux canards",
+   "text": "Sur l'archipel de Vega, en Norvège, les habitants abritent les eiders sauvages. En échange, ils récoltent leur duvet.",
+   "url": "https://whc.unesco.org/fr/list/1143",
+   "theme": "geographie",
+   "photo": "Vegaøyan",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "Les populations locales ont",
+    "pour les eiders sauvages"
+   ]
+  },
+  {
    "id": "bikini",
    "date": "1946",
    "title": "67 essais nucléaires sur une île du Pacifique",
@@ -5354,6 +5986,74 @@
    "quote": [
     "It was at his",
     "to Amboise in 1516"
+   ]
+  },
+  {
+   "id": "medailles",
+   "date": "1940",
+   "title": "Des médailles Nobel dissoutes pour les cacher",
+   "text": "Les nazis entrent à Copenhague. Un chimiste fait disparaître dans un liquide l'or de deux médailles. Récupéré après la guerre, il permet d'en refaire.",
+   "url": "https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
+   "theme": "histoire",
+   "photo": "George de Hevesy",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "I decided to dissolve",
+    "the gold was recovered"
+   ]
+  },
+  {
+   "id": "echange",
+   "date": "1975",
+   "title": "Ils repartent avec la médaille de l'autre",
+   "text": "Un Russe et un Américain partagent un prix d'économie, mais les médailles sont inversées. En pleine guerre froide, l'échange prend quatre ans.",
+   "url": "https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
+   "theme": "histoire",
+   "photo": "Tjalling Koopmans",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "Their medals were mixed",
+    "years of diplomatic efforts"
+   ]
+  },
+  {
+   "id": "cuevamains",
+   "date": "",
+   "title": "Une grotte couverte de mains",
+   "text": "En Argentine, des gens ont laissé l'empreinte de leurs mains sur la roche, comme au pochoir. Les peintures ont entre 9 500 et 13 000 ans.",
+   "url": "https://whc.unesco.org/fr/list/936",
+   "theme": "histoire",
+   "photo": "Cueva de las Manos",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "exécuté il y a",
+    "– comme au pochoir"
+   ]
+  },
+  {
+   "id": "skellig",
+   "date": "",
+   "title": "Des moines sur un rocher en plein océan",
+   "text": "Au large de l'Irlande, des religieux se sont installés sur l'île pointue de Skellig Michael. Leur monastère est classé à l'Unesco.",
+   "url": "https://whc.unesco.org/fr/list/757",
+   "theme": "histoire",
+   "photo": "Skellig Michael",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "d'une installation religieuse primitive",
+    "pyramidal en plein océan"
    ]
   },
   {
@@ -6046,6 +6746,91 @@
    ]
   },
   {
+   "id": "vaquita",
+   "date": "",
+   "title": "Il ne vit que dans un seul coin de mer",
+   "text": "Le vaquita est le mammifère marin au territoire le plus petit. On ne le trouve que dans le nord du golfe de Californie, au Mexique.",
+   "url": "https://www.fisheries.noaa.gov/species/vaquita",
+   "theme": "nature",
+   "photo": "Marsouin du golfe de Californie",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "The vaquita has the",
+    "of California in Mexico"
+   ]
+  },
+  {
+   "id": "grise",
+   "date": "",
+   "title": "16 000 km par an, à la nage",
+   "text": "La baleine grise fait une des plus longues migrations de tous les mammifères. Certaines dépassent même les 22 000 km.",
+   "url": "https://www.fisheries.noaa.gov/species/gray-whale",
+   "theme": "nature",
+   "photo": "Baleine grise",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Gray whales make one",
+    "upwards of 14,000 miles"
+   ]
+  },
+  {
+   "id": "kemp",
+   "date": "1947",
+   "title": "Des milliers de tortues sur une plage en un jour",
+   "text": "Un film amateur montre des dizaines de milliers de tortues de Kemp venues pondre au Mexique. L'espèce est aujourd'hui en danger.",
+   "url": "https://www.fisheries.noaa.gov/species/kemps-ridley-turtle",
+   "theme": "nature",
+   "photo": "Tortue de Kemp",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "An amateur video from",
+    "on a single day"
+   ]
+  },
+  {
+   "id": "narine",
+   "date": "",
+   "title": "Le cachalot souffle de travers",
+   "text": "Il a une seule narine, placée à gauche de sa tête. Aucun autre cétacé vivant n'est fait comme ça.",
+   "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
+   "theme": "nature",
+   "photo": "Grand cachalot",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "They are the only",
+    "crown of the head"
+   ]
+  },
+  {
+   "id": "annele",
+   "date": "",
+   "title": "Des bébés phoques cachés dans la neige",
+   "text": "Le phoque annelé creuse une tanière dans la neige, sur la banquise, pour élever son petit. Elle le protège un peu des prédateurs.",
+   "url": "https://www.fisheries.noaa.gov/species/ringed-seal",
+   "theme": "nature",
+   "photo": "Phoque annelé",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "normally whelp and nurse",
+    "snow-covered lairs (snow caves"
+   ]
+  },
+  {
    "id": "bloop",
    "date": "1997",
    "title": "Un bruit géant et mystérieux dans l'océan",
@@ -6451,6 +7236,226 @@
    "quote": [
     "The nominations for the",
     "secret for 50 years"
+   ]
+  },
+  {
+   "id": "mimas",
+   "date": "",
+   "title": "Une lune qui ressemble à l'Étoile de la mort",
+   "text": "Mimas, autour de Saturne, porte un cratère géant qui couvre un tiers de sa face. On dirait la station de Star Wars.",
+   "url": "https://science.nasa.gov/saturn/moons/mimas/",
+   "theme": "sciences",
+   "photo": "Mimas (lune)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "which stretches a third",
+    "Star from \"Star Wars.\""
+   ]
+  },
+  {
+   "id": "triton",
+   "date": "",
+   "title": "Une grande lune qui tourne à l'envers",
+   "text": "Triton fait le tour de Neptune dans le sens contraire de la rotation de la planète. C'est la seule grande lune à faire ça.",
+   "url": "https://science.nasa.gov/neptune/moons/triton/",
+   "theme": "sciences",
+   "photo": "Triton (lune)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "it is the only",
+    "of its planet's rotation"
+   ]
+  },
+  {
+   "id": "phobos",
+   "date": "",
+   "title": "Cette lune fonce vers sa planète, doucement",
+   "text": "Phobos se rapproche de Mars de 1,8 mètre par siècle. Dans 50 millions d'années, elle devrait s'écraser ou se casser en anneau.",
+   "url": "https://science.nasa.gov/mars/moons/phobos/",
+   "theme": "sciences",
+   "photo": "Phobos (lune)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "at a rate of",
+    "up into a ring"
+   ]
+  },
+  {
+   "id": "hyperion",
+   "date": "",
+   "title": "Une lune en forme de patate",
+   "text": "Hypérion, autour de Saturne, n'est pas ronde. Elle culbute dans l'espace de façon imprévisible.",
+   "url": "https://science.nasa.gov/saturn/moons/hyperion/",
+   "theme": "sciences",
+   "photo": "Hypérion (lune)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Hyperion rotates chaotically, tumbling unpredictably through space"
+   ]
+  },
+  {
+   "id": "haumea",
+   "date": "",
+   "title": "Une planète naine en ballon de rugby",
+   "text": "Hauméa tourne sur elle-même en 4 heures. Cette vitesse la déforme.",
+   "url": "https://science.nasa.gov/dwarf-planets/haumea/",
+   "theme": "sciences",
+   "photo": "(136108) Hauméa",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "The fast spin distorts",
+    "look like a football"
+   ]
+  },
+  {
+   "id": "neptuneannee",
+   "date": "2011",
+   "title": "Neptune fête son premier anniversaire",
+   "text": "Découverte en 1846, elle vient alors de finir son premier tour du Soleil depuis ce jour. Une année y dure 165 ans.",
+   "url": "https://science.nasa.gov/neptune/neptune-facts/",
+   "theme": "sciences",
+   "photo": "Neptune (planète)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "In 2011 Neptune completed",
+    "its discovery in 1846"
+   ]
+  },
+  {
+   "id": "ceres",
+   "date": "",
+   "title": "Le mot « céréale » a de la famille dans l'espace",
+   "text": "La planète naine Cérès porte le nom de la déesse romaine des moissons. Le mot « céréale » vient du même nom.",
+   "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
+   "theme": "sciences",
+   "photo": "(1) Cérès",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Ceres is named for",
+    "from the same name"
+   ]
+  },
+  {
+   "id": "jourjupiter",
+   "date": "",
+   "title": "La plus grosse planète a le jour le plus court",
+   "text": "Jupiter tourne sur elle-même en 9,9 heures. Aucune autre planète du Système solaire ne va aussi vite.",
+   "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+   "theme": "sciences",
+   "photo": "Jupiter (planète)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "it has the shortest",
+    "once on its axis"
+   ]
+  },
+  {
+   "id": "ganymede",
+   "date": "",
+   "title": "Une lune plus grosse qu'une planète",
+   "text": "Ganymède, autour de Jupiter, dépasse Mercure en taille. C'est aussi la seule lune connue à avoir son propre champ magnétique.",
+   "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
+   "theme": "sciences",
+   "photo": "Ganymède (lune)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "is the largest moon",
+    "than the planet Mercury"
+   ]
+  },
+  {
+   "id": "miranda",
+   "date": "",
+   "title": "Une lune façon Frankenstein",
+   "text": "Miranda, autour d'Uranus, a l'air recousue à partir de morceaux mal assortis. Les scientifiques ne sont pas d'accord sur la raison.",
+   "url": "https://science.nasa.gov/uranus/moons/miranda/",
+   "theme": "sciences",
+   "photo": "Miranda (lune)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Like Frankenstein's monster, Miranda",
+    "didn't quite merge properly"
+   ]
+  },
+  {
+   "id": "makemake",
+   "date": "2005",
+   "title": "Un astre surnommé « lapin de Pâques »",
+   "text": "Il est découvert quelques jours après la fête. Cette planète naine s'appelle maintenant Makémaké.",
+   "url": "https://science.nasa.gov/dwarf-planets/makemake/",
+   "theme": "sciences",
+   "photo": "(136472) Makémaké",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Its unofficial codename was",
+    "few days past Easter.\""
+   ]
+  },
+  {
+   "id": "goodenough",
+   "date": "2019",
+   "title": "Prix Nobel à 97 ans",
+   "text": "John Goodenough reçoit celui de chimie. Il est le lauréat le plus âgé, toutes catégories confondues.",
+   "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-chemistry/",
+   "theme": "sciences",
+   "photo": "John B. Goodenough",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "who was 97 years",
+    "in all prize categories"
+   ]
+  },
+  {
+   "id": "aeroport",
+   "date": "",
+   "title": "Un prix Nobel intrigue la sécurité de l'aéroport",
+   "text": "La médaille en or de Brian Schmidt apparaît toute noire aux rayons X. Il explique que c'est un cadeau du roi de Suède.",
+   "url": "https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
+   "theme": "sciences",
+   "photo": "Brian P. Schmidt",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "it was a gold",
+    "‘The King of Sweden.’"
    ]
   },
   {
@@ -6887,6 +7892,40 @@
    "quote": [
     "aged 63 years 333",
     "Olympics in St Louis"
+   ]
+  },
+  {
+   "id": "sandygate",
+   "date": "1860",
+   "title": "On joue sur ce terrain depuis 1860",
+   "text": "Sandygate, à Sheffield, est le plus ancien terrain de football du monde. Le premier match s'y est joué un 26 décembre.",
+   "url": "https://www.guinnessworldrecords.com/world-records/75073-oldest-football-ground",
+   "theme": "sport",
+   "photo": "Sandygate Road",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "was against Sheffield Football",
+    "on 26 Dec 1860"
+   ]
+  },
+  {
+   "id": "gazon",
+   "date": "",
+   "title": "Le dernier grand tournoi sur herbe",
+   "text": "Wimbledon, créé en 1877, est le seul des quatre tournois majeurs à se jouer encore sur la surface d'origine du tennis.",
+   "url": "https://www.guinnessworldrecords.com/world-records/oldest-surviving-tennis-tournament",
+   "theme": "sport",
+   "photo": "Tournoi de Wimbledon",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "It is the only",
+    "sport’s original surface, grass"
    ]
   }
  ]
