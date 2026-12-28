@@ -1,5 +1,5 @@
 {
- "version": 29974758,
+ "version": 29974782,
  "facts": [
   {
    "id": "danse",
@@ -1339,6 +1339,17 @@
    ]
   },
   {
+   "id": "rushmore",
+   "date": "1941",
+   "title": "Quatre présidents taillés dans la montagne",
+   "text": "Au mont Rushmore, leurs portraits de granite mesurent 18 mètres de haut. Il a fallu quatorze ans pour les réaliser.",
+   "url": "https://fr.wikipedia.org/wiki/Mont_Rushmore",
+   "theme": "arts",
+   "quote": [
+    "hautes de dix-huit mètres, représentent quatre présidents"
+   ]
+  },
+  {
    "id": "antarctique",
    "date": "",
    "title": "Un continent sous 1,6 km de glace",
@@ -2471,6 +2482,17 @@
    ]
   },
   {
+   "id": "curiosity",
+   "date": "2012",
+   "title": "Un robot de 899 kg sur Mars",
+   "text": "Curiosity roule sur la planète rouge. L'une de ses caméras a été en partie conçue et fabriquée en France.",
+   "url": "https://fr.wikipedia.org/wiki/Curiosity_(astromobile)",
+   "theme": "sciences",
+   "quote": [
+    "en partie conçu et fabriqué en France"
+   ]
+  },
+  {
    "id": "chessboxing",
    "date": "",
    "title": "Un sport qui mélange échecs et boxe",
@@ -2696,6 +2718,18 @@
    "theme": "sport",
    "quote": [
     "il dessine les anneaux olympiques"
+   ]
+  },
+  {
+   "id": "bannister",
+   "date": "",
+   "title": "Le premier à courir le mile sous 4 minutes",
+   "text": "Le Britannique Roger Bannister est le premier athlète à passer sous cette barre. Un mile mesure un peu plus de 1,6 km.",
+   "url": "https://fr.wikipedia.org/wiki/Roger_Bannister",
+   "theme": "sport",
+   "quote": [
+    "le premier athlète à",
+    "moins de quatre minutes"
    ]
   },
   {
