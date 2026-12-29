@@ -1,5 +1,5 @@
 {
- "version": 29975633,
+ "version": 29975687,
  "facts": [
   {
    "id": "danse",
@@ -1839,6 +1839,764 @@
     "le premier long métrage"
    ],
    "photo": "Bong Joon-ho"
+  },
+  {
+   "id": "rondenuit",
+   "date": "",
+   "title": "« La Ronde de nuit » se passe en plein jour",
+   "text": "Un apprêt au bitume a assombri peu à peu le tableau de Rembrandt. Son nom vient de là.",
+   "url": "https://fr.wikipedia.org/wiki/La_Ronde_de_nuit",
+   "theme": "arts",
+   "quote": [
+    "s'est assombri inexorablement en",
+    "au bitume de Judée"
+   ]
+  },
+  {
+   "id": "chtis",
+   "date": "",
+   "title": "20 489 303 entrées pour les Ch'tis",
+   "text": "En 2008, « Bienvenue chez les Ch'tis » bat « La Grande Vadrouille » et devient le plus gros succès français en France.",
+   "url": "https://fr.wikipedia.org/wiki/Bienvenue_chez_les_Ch%27tis",
+   "theme": "arts",
+   "quote": [
+    "avec 20 489 303",
+    "français au box-office national"
+   ],
+   "photo": "Bergues"
+  },
+  {
+   "id": "mcdaniel",
+   "date": "",
+   "title": "Le premier Oscar d'une actrice afro-américaine",
+   "text": "Hattie McDaniel le reçoit pour son second rôle dans « Autant en emporte le vent ».",
+   "url": "https://fr.wikipedia.org/wiki/Autant_en_emporte_le_vent_(film)",
+   "theme": "arts",
+   "quote": [
+    "Hattie McDaniel d’être la",
+    "à recevoir un Oscar"
+   ],
+   "photo": "Hattie McDaniel"
+  },
+  {
+   "id": "oscarsdisney",
+   "date": "",
+   "title": "Le recordman des Oscars, c'est Walt Disney",
+   "text": "Il en a remporté 22, pour 59 nominations. Personne n'a fait mieux.",
+   "url": "https://fr.wikipedia.org/wiki/Walt_Disney",
+   "theme": "arts",
+   "quote": [
+    "il détient comme producteur",
+    "et de nominations (59"
+   ]
+  },
+  {
+   "id": "hendrix",
+   "date": "",
+   "title": "Un gaucher sur une guitare de droitier",
+   "text": "Jimi Hendrix retournait souvent l'instrument et remontait les cordes pour jouer de la main gauche.",
+   "url": "https://fr.wikipedia.org/wiki/Jimi_Hendrix",
+   "theme": "arts",
+   "quote": [
+    "pour un guitariste gaucher,",
+    "les cordes sont remontées"
+   ]
+  },
+  {
+   "id": "django",
+   "date": "",
+   "title": "Un génie de la guitare à la main brûlée",
+   "text": "À 18 ans, Django Reinhardt est blessé dans l'incendie de sa roulotte. Il invente une nouvelle façon de jouer.",
+   "url": "https://fr.wikipedia.org/wiki/Django_Reinhardt",
+   "theme": "arts",
+   "quote": [
+    "Grièvement blessé dans l'incendie",
+    "l'âge de 18 ans"
+   ]
+  },
+  {
+   "id": "francegall",
+   "date": "",
+   "title": "France Gall a gagné l'Eurovision pour le Luxembourg",
+   "text": "C'était en 1965, avec « Poupée de cire, poupée de son », une chanson écrite par Serge Gainsbourg.",
+   "url": "https://fr.wikipedia.org/wiki/France_Gall",
+   "theme": "arts",
+   "quote": [
+    "partir de 1965, date",
+    "Luxembourg au Concours Eurovision"
+   ]
+  },
+  {
+   "id": "cervantes",
+   "date": "",
+   "title": "L'auteur de Don Quichotte captif à Alger",
+   "text": "Miguel de Cervantes est capturé en mer en 1575. Il tente quatre fois de s'évader, sans succès.",
+   "url": "https://fr.wikipedia.org/wiki/Miguel_de_Cervantes",
+   "theme": "arts",
+   "quote": [
+    "Le 26 septembre 1575,",
+    "l'Espagne, il est capturé"
+   ]
+  },
+  {
+   "id": "lepante",
+   "date": "",
+   "title": "L'auteur de Don Quichotte avait perdu une main au combat",
+   "text": "Cervantes perd l'usage de sa main gauche à la bataille de Lépante, en 1571. Il y gagne un surnom : le « Manchot ».",
+   "url": "https://fr.wikipedia.org/wiki/Miguel_de_Cervantes",
+   "theme": "arts",
+   "quote": [
+    "participe à la bataille",
+    "de la main gauche"
+   ]
+  },
+  {
+   "id": "colette",
+   "date": "",
+   "title": "La première Française à recevoir des obsèques nationales",
+   "text": "C'est l'écrivaine Colette, morte en 1954.",
+   "url": "https://fr.wikipedia.org/wiki/Colette",
+   "theme": "arts",
+   "quote": [
+    "elle est la première",
+    "recevoir des obsèques nationales"
+   ]
+  },
+  {
+   "id": "vernetraduit",
+   "date": "",
+   "title": "L'auteur français le plus traduit au monde",
+   "text": "C'est Jules Verne, avec 4 751 traductions recensées. Il n'est devancé que par Agatha Christie.",
+   "url": "https://fr.wikipedia.org/wiki/Jules_Verne",
+   "theme": "arts",
+   "quote": [
+    "avec un total de",
+    "étrangères après Agatha Christie"
+   ]
+  },
+  {
+   "id": "plumes",
+   "date": "",
+   "title": "Orwell, Sand, Stendhal : trois noms inventés",
+   "text": "Ils s'appelaient en réalité Eric Blair, Aurore Dupin et Henri Beyle.",
+   "url": "https://fr.wikipedia.org/wiki/George_Orwell",
+   "theme": "arts",
+   "quote": [
+    "Eric Blair, plus connu",
+    "de plume George Orwell"
+   ]
+  },
+  {
+   "id": "voltaire",
+   "date": "",
+   "title": "Voltaire ne s'appelait pas Voltaire",
+   "text": "Il est né François-Marie Arouet. Dans sa jeunesse, il est enfermé deux fois à la Bastille.",
+   "url": "https://fr.wikipedia.org/wiki/Voltaire",
+   "theme": "arts",
+   "quote": [
+    "ce qui le conduit",
+    "reprises dans sa jeunesse"
+   ]
+  },
+  {
+   "id": "candide",
+   "date": "",
+   "title": "Voltaire se cache derrière un faux traducteur",
+   "text": "« Candide » paraît en 1759 comme la traduction d'un livre du docteur Ralph. Ce docteur n'existe pas.",
+   "url": "https://fr.wikipedia.org/wiki/Candide",
+   "theme": "arts",
+   "quote": [
+    "Prétendument traduit d'un ouvrage",
+    "pseudonyme utilisé par Voltaire"
+   ]
+  },
+  {
+   "id": "fleursmal",
+   "date": "",
+   "title": "« Les Fleurs du mal » finissent au tribunal",
+   "text": "Le recueil de Baudelaire fait scandale en 1857. Le procès aboutit à une amende et à la censure de six poèmes.",
+   "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal",
+   "theme": "arts",
+   "quote": [
+    "Publié le 21 juin",
+    "1857, le recueil scandalise"
+   ]
+  },
+  {
+   "id": "reputation",
+   "date": "",
+   "title": "Une chanson de Brassens interdite d'antenne",
+   "text": "« La Mauvaise Réputation » sort en 1952. La radiotélévision française refuse de la passer.",
+   "url": "https://fr.wikipedia.org/wiki/La_Mauvaise_R%C3%A9putation",
+   "theme": "arts",
+   "quote": [
+    "Elle est interdite d'antenne",
+    "lors de sa sortie"
+   ],
+   "photo": "Georges Brassens"
+  },
+  {
+   "id": "nympheas",
+   "date": "",
+   "title": "Environ 250 tableaux pour un seul bassin",
+   "text": "Claude Monet peint ses nénuphars de Giverny pendant 31 ans, en partie avec une cataracte.",
+   "url": "https://fr.wikipedia.org/wiki/Les_Nymph%C3%A9as",
+   "theme": "arts",
+   "quote": [
+    "pendant les 31 dernières",
+    "années de sa vie"
+   ]
+  },
+  {
+   "id": "samothrace",
+   "date": "",
+   "title": "Un chef-d'œuvre sans tête ni bras",
+   "text": "La Victoire de Samothrace accueille les visiteurs du Louvre en haut du grand escalier depuis 1884.",
+   "url": "https://fr.wikipedia.org/wiki/Victoire_de_Samothrace",
+   "theme": "arts",
+   "quote": [
+    "dont il manque la",
+    "tête et les bras"
+   ]
+  },
+  {
+   "id": "dictateur",
+   "date": "",
+   "title": "Le premier film parlant de Chaplin se moque de Hitler",
+   "text": "« Le Dictateur » sort en 1940. C'est son plus grand succès commercial.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Dictateur",
+   "theme": "arts",
+   "quote": [
+    "sorti en 1940. Il",
+    "film parlant du réalisateur"
+   ]
+  },
+  {
+   "id": "charlot",
+   "date": "",
+   "title": "Le dernier film de Charlot",
+   "text": "Dans « Les Temps modernes », en 1936, il se bat avec le travail à la chaîne. Chaplin n'incarnera plus ce personnage.",
+   "url": "https://fr.wikipedia.org/wiki/Les_Temps_modernes_(film)",
+   "theme": "arts",
+   "quote": [
+    "son dernier film présentant",
+    "le personnage de Charlot"
+   ]
+  },
+  {
+   "id": "thriller",
+   "date": "",
+   "title": "L'album le plus vendu de l'histoire",
+   "text": "C'est « Thriller », de Michael Jackson : environ 70 millions d'exemplaires.",
+   "url": "https://fr.wikipedia.org/wiki/Michael_Jackson",
+   "theme": "arts",
+   "quote": [
+    "Avec des ventes estimées",
+    "l'histoire de la musique"
+   ]
+  },
+  {
+   "id": "abbeyroad",
+   "date": "",
+   "title": "Le dernier album enregistré par les Beatles n'est pas le dernier sorti",
+   "text": "C'est « Abbey Road », sorti en 1969. « Let It Be » ne paraît qu'en mai 1970.",
+   "url": "https://fr.wikipedia.org/wiki/Abbey_Road_(album)",
+   "theme": "arts",
+   "quote": [
+    "Bien que sa sortie",
+    "le dernier album enregistré"
+   ],
+   "photo": "Abbey Road Studios"
+  },
+  {
+   "id": "aznavour",
+   "date": "",
+   "title": "Aznavour a enregistré près de 1 300 chansons",
+   "text": "Il en a écrit ou coécrit plus de mille, pour lui ou pour d'autres.",
+   "url": "https://fr.wikipedia.org/wiki/Charles_Aznavour",
+   "theme": "arts",
+   "quote": [
+    "il a enregistré près",
+    "mille trois cents chansons"
+   ]
+  },
+  {
+   "id": "stephalle",
+   "date": "",
+   "title": "Elle était mannequin avant d'être artiste",
+   "text": "Niki de Saint Phalle n'a jamais suivi d'école d'art. Elle a appris seule.",
+   "url": "https://fr.wikipedia.org/wiki/Niki_de_Saint_Phalle",
+   "theme": "arts",
+   "quote": [
+    "Elle n'a suivi aucun enseignement artistique académique"
+   ]
+  },
+  {
+   "id": "conandoyle",
+   "date": "",
+   "title": "Le père de Sherlock Holmes était médecin",
+   "text": "Arthur Conan Doyle écrivait aussi des pièces de théâtre et de la poésie.",
+   "url": "https://fr.wikipedia.org/wiki/Arthur_Conan_Doyle",
+   "theme": "arts",
+   "quote": [
+    "l'auteur de pièces de",
+    "théâtre et de poésies"
+   ]
+  },
+  {
+   "id": "rimbaud",
+   "date": "",
+   "title": "Rimbaud écrit ses premiers poèmes à 15 ans",
+   "text": "Son œuvre est brève, mais elle en fait une des grandes figures de la littérature française.",
+   "url": "https://fr.wikipedia.org/wiki/Arthur_Rimbaud",
+   "theme": "arts",
+   "quote": [
+    "une des grandes figures",
+    "de la littérature française"
+   ]
+  },
+  {
+   "id": "rep1984",
+   "date": "8 juin 1949",
+   "title": "George Orwell publie « 1984 »",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/1984_(roman)",
+   "theme": "arts",
+   "quote": [
+    "Publié le 8 juin 1949"
+   ]
+  },
+  {
+   "id": "repstex",
+   "date": "31 juillet 1944",
+   "title": "Antoine de Saint-Exupéry disparaît en vol",
+   "text": "Son avion se trouvait au large de Marseille.",
+   "url": "https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry",
+   "theme": "arts",
+   "quote": [
+    "disparu en vol le",
+    "des côtes de Marseille"
+   ]
+  },
+  {
+   "id": "repquichotte",
+   "date": "1605",
+   "title": "Parution de la première partie de Don Quichotte",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Don_Quichotte",
+   "theme": "arts",
+   "quote": [
+    "la première en 1605",
+    "la seconde en 1615"
+   ]
+  },
+  {
+   "id": "repdracula",
+   "date": "1897",
+   "title": "Bram Stoker publie « Dracula »",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Dracula",
+   "theme": "arts",
+   "quote": [
+    "Bram Stoker publié en 1897"
+   ]
+  },
+  {
+   "id": "repstranger",
+   "date": "1942",
+   "title": "Albert Camus publie « L'Étranger »",
+   "text": "C'est son premier roman publié. On peut le lire en 68 langues.",
+   "url": "https://fr.wikipedia.org/wiki/L%27%C3%89tranger",
+   "theme": "arts",
+   "quote": [
+    "est le premier roman",
+    "Camus, paru en 1942"
+   ]
+  },
+  {
+   "id": "repbeauvoir",
+   "date": "1949",
+   "title": "Simone de Beauvoir publie « Le Deuxième Sexe »",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Le_Deuxi%C3%A8me_Sexe",
+   "theme": "arts",
+   "quote": [
+    "un essai de Simone",
+    "Beauvoir, paru en 1949"
+   ]
+  },
+  {
+   "id": "repmandarins",
+   "date": "1954",
+   "title": "Prix Goncourt pour Simone de Beauvoir",
+   "text": "Elle est récompensée pour « Les Mandarins ».",
+   "url": "https://fr.wikipedia.org/wiki/Simone_de_Beauvoir",
+   "theme": "arts",
+   "quote": [
+    "elle obtient le prix",
+    "Goncourt pour Les Mandarins"
+   ]
+  },
+  {
+   "id": "repduras",
+   "date": "1984",
+   "title": "Prix Goncourt pour Marguerite Duras",
+   "text": "Elle est récompensée pour « L'Amant ».",
+   "url": "https://fr.wikipedia.org/wiki/Marguerite_Duras",
+   "theme": "arts",
+   "quote": [
+    "L'Amant, prix Goncourt en 1984"
+   ]
+  },
+  {
+   "id": "repproust",
+   "date": "1919",
+   "title": "Prix Goncourt pour Marcel Proust",
+   "text": "Il est récompensé pour « À l'ombre des jeunes filles en fleurs ».",
+   "url": "https://fr.wikipedia.org/wiki/Marcel_Proust",
+   "theme": "arts",
+   "quote": [
+    "À l'ombre des jeunes",
+    "prix Goncourt en 1919"
+   ]
+  },
+  {
+   "id": "repgoncourt",
+   "date": "21 décembre 1903",
+   "title": "Premier prix Goncourt",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Prix_Goncourt",
+   "theme": "arts",
+   "quote": [
+    "le premier prix Goncourt",
+    "le 21 décembre 1903"
+   ]
+  },
+  {
+   "id": "repbovary",
+   "date": "1857",
+   "title": "Gustave Flaubert publie « Madame Bovary »",
+   "text": "Le roman est attaqué en justice pour immoralité et obscénité.",
+   "url": "https://fr.wikipedia.org/wiki/Madame_Bovary",
+   "theme": "arts",
+   "quote": [
+    "paru en 1857 chez Michel Lévy"
+   ]
+  },
+  {
+   "id": "repmalade",
+   "date": "10 février 1673",
+   "title": "Première du « Malade imaginaire »",
+   "text": "C'est la dernière pièce de Molière.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire",
+   "theme": "arts",
+   "quote": [
+    "dernière œuvre dramatique écrite par Molière"
+   ]
+  },
+  {
+   "id": "repdante",
+   "date": "14 septembre 1321",
+   "title": "Mort de Dante, l'auteur de la « Divine Comédie »",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Dante_Alighieri",
+   "theme": "arts",
+   "quote": [
+    "mort le 14 septembre 1321 à Ravenne"
+   ]
+  },
+  {
+   "id": "repdylan",
+   "date": "13 octobre 2016",
+   "title": "Prix Nobel de littérature pour Bob Dylan",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bob_Dylan",
+   "theme": "arts",
+   "quote": [
+    "couronnée le 13 octobre",
+    "obtient le prix Nobel"
+   ]
+  },
+  {
+   "id": "repprintemps",
+   "date": "29 mai 1913",
+   "title": "« Le Sacre du printemps » fait scandale à Paris",
+   "text": "Ce ballet d'Igor Stravinsky est créé au théâtre des Champs-Élysées.",
+   "url": "https://fr.wikipedia.org/wiki/Le_Sacre_du_printemps",
+   "theme": "arts",
+   "quote": [
+    "au théâtre des Champs-Élysées",
+    "a provoqué un scandale"
+   ]
+  },
+  {
+   "id": "repneuvieme",
+   "date": "7 mai 1824",
+   "title": "Première de la Neuvième Symphonie de Beethoven",
+   "text": "Elle se termine par l'« Ode à la joie ».",
+   "url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven",
+   "theme": "arts",
+   "quote": [
+    "créée à Vienne le 7 mai 1824"
+   ]
+  },
+  {
+   "id": "repmusique",
+   "date": "21 juin 1982",
+   "title": "Première Fête de la musique",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_de_la_musique",
+   "theme": "arts",
+   "quote": [
+    "Institutionnalisée par Jack Lang en 1982"
+   ],
+   "photo": "Jack Lang"
+  },
+  {
+   "id": "repvictoires",
+   "date": "1985",
+   "title": "Création des Victoires de la musique",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Victoires_de_la_musique",
+   "theme": "arts",
+   "quote": [
+    "dont l'origine remonte à 1985"
+   ],
+   "photo": "La Seine musicale"
+  },
+  {
+   "id": "repdaft",
+   "date": "22 février 2021",
+   "title": "Daft Punk se sépare",
+   "text": "Le duo l'annonce dans une vidéo, après vingt-huit ans de carrière.",
+   "url": "https://fr.wikipedia.org/wiki/Daft_Punk",
+   "theme": "arts",
+   "quote": [
+    "Le 22 février 2021,",
+    "duo dans une vidéo"
+   ]
+  },
+  {
+   "id": "repelvis",
+   "date": "16 août 1977",
+   "title": "Mort d'Elvis Presley",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Elvis_Presley",
+   "theme": "arts",
+   "quote": [
+    "mort le 16 août 1977"
+   ]
+  },
+  {
+   "id": "repjackson",
+   "date": "25 juin 2009",
+   "title": "Mort de Michael Jackson",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Michael_Jackson",
+   "theme": "arts",
+   "quote": [
+    "mort le 25 juin 2009"
+   ]
+  },
+  {
+   "id": "repbrel",
+   "date": "9 octobre 1978",
+   "title": "Mort de Jacques Brel",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jacques_Brel",
+   "theme": "arts",
+   "quote": [
+    "mort le 9 octobre 1978"
+   ]
+  },
+  {
+   "id": "repbrassens",
+   "date": "29 octobre 1981",
+   "title": "Mort de Georges Brassens",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Georges_Brassens",
+   "theme": "arts",
+   "quote": [
+    "mort le 29 octobre 1981"
+   ]
+  },
+  {
+   "id": "repgainsbourg",
+   "date": "2 mars 1991",
+   "title": "Mort de Serge Gainsbourg",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Serge_Gainsbourg",
+   "theme": "arts",
+   "quote": [
+    "mort le 2 mars 1991"
+   ]
+  },
+  {
+   "id": "repjohnny",
+   "date": "5 décembre 2017",
+   "title": "Mort de Johnny Hallyday",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Johnny_Hallyday",
+   "theme": "arts",
+   "quote": [
+    "mort le 5 décembre 2017"
+   ]
+  },
+  {
+   "id": "repbarbara",
+   "date": "24 novembre 1997",
+   "title": "Mort de la chanteuse Barbara",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Barbara",
+   "theme": "arts",
+   "quote": [
+    "morte le 24 novembre 1997"
+   ]
+  },
+  {
+   "id": "repthriller",
+   "date": "30 novembre 1982",
+   "title": "Sortie de l'album « Thriller »",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Thriller_(album)",
+   "theme": "arts",
+   "quote": [
+    "il sort le 30 novembre 1982"
+   ],
+   "photo": "Michael Jackson"
+  },
+  {
+   "id": "repdelacroix",
+   "date": "1830",
+   "title": "Delacroix peint « La Liberté guidant le peuple »",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/La_Libert%C3%A9_guidant_le_peuple",
+   "theme": "arts",
+   "quote": [
+    "huile sur toile d'Eugène",
+    "Delacroix réalisée en 1830"
+   ]
+  },
+  {
+   "id": "repbaiser",
+   "date": "1950",
+   "title": "Robert Doisneau photographie un baiser à Paris",
+   "text": "C'est « Le Baiser de l'hôtel de ville ».",
+   "url": "https://fr.wikipedia.org/wiki/Le_Baiser_de_l%27h%C3%B4tel_de_ville",
+   "theme": "arts",
+   "quote": [
+    "Robert Doisneau. Prise en 1950"
+   ],
+   "photo": "Hôtel de ville de Paris"
+  },
+  {
+   "id": "repdior",
+   "date": "1947",
+   "title": "Naissance de la maison Dior",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Christian_Dior",
+   "theme": "arts",
+   "quote": [
+    "En 1947, il donne",
+    "maison de haute couture"
+   ]
+  },
+  {
+   "id": "repciotat",
+   "date": "25 janvier 1896",
+   "title": "Un train entre en gare au cinéma, à Lyon",
+   "text": "C'est « L'Arrivée d'un train en gare de La Ciotat », de Louis Lumière.",
+   "url": "https://fr.wikipedia.org/wiki/L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat",
+   "theme": "arts",
+   "quote": [
+    "Louis Lumière durant l'été",
+    "janvier 1896, à Lyon"
+   ]
+  },
+  {
+   "id": "repfeechoux",
+   "date": "1896",
+   "title": "Alice Guy réalise « La Fée aux choux »",
+   "text": "C'est la première réalisatrice de l'histoire du cinéma.",
+   "url": "https://fr.wikipedia.org/wiki/Alice_Guy",
+   "theme": "arts",
+   "quote": [
+    "Elle est la première",
+    "de l'histoire du cinéma"
+   ]
+  },
+  {
+   "id": "repvadrouille",
+   "date": "1966",
+   "title": "Sortie de « La Grande Vadrouille »",
+   "text": "Plus de 17 millions de spectateurs vont voir Bourvil et Louis de Funès.",
+   "url": "https://fr.wikipedia.org/wiki/La_Grande_Vadrouille",
+   "theme": "arts",
+   "quote": [
+    "Avec plus de 17 millions de spectateurs"
+   ]
+  },
+  {
+   "id": "repet",
+   "date": "11 juin 1982",
+   "title": "Sortie américaine de « E.T., l'extra-terrestre »",
+   "text": "Le film de Steven Spielberg reste le plus rentable de tous les temps pendant onze ans.",
+   "url": "https://fr.wikipedia.org/wiki/E.T.,_l%27extra-terrestre",
+   "theme": "arts",
+   "quote": [
+    "le film le plus",
+    "détient pendant onze ans"
+   ],
+   "photo": "Steven Spielberg"
+  },
+  {
+   "id": "repfilmtitanic",
+   "date": "1998",
+   "title": "Onze Oscars pour « Titanic »",
+   "text": "Le film de James Cameron égale le record.",
+   "url": "https://fr.wikipedia.org/wiki/Titanic_(film,_1997)",
+   "theme": "arts",
+   "quote": [
+    "Il a aussi égalé",
+    "onze Oscars en 1998"
+   ],
+   "photo": "James Cameron"
+  },
+  {
+   "id": "repchihiro",
+   "date": "2003",
+   "title": "Oscar du film d'animation pour « Le Voyage de Chihiro »",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Le_Voyage_de_Chihiro",
+   "theme": "arts",
+   "quote": [
+    "l'Oscar du meilleur film d'animation en 2003"
+   ],
+   "photo": "Hayao Miyazaki"
+  },
+  {
+   "id": "repsuperman",
+   "date": "1938",
+   "title": "Première apparition de Superman",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Superman",
+   "theme": "arts",
+   "quote": [
+    "apparaît pour la première",
+    "Comics en juin 1938"
+   ],
+   "photo": "Jerry Siegel"
+  },
+  {
+   "id": "repvarda",
+   "date": "29 mars 2019",
+   "title": "Mort de la cinéaste Agnès Varda",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Agn%C3%A8s_Varda",
+   "theme": "arts",
+   "quote": [
+    "morte le 29 mars 2019"
+   ]
   },
   {
    "id": "antarctique",
@@ -6547,6 +7305,644 @@
    "theme": "sciences",
    "quote": [
     "né le 23 décembre 1790"
+   ]
+  },
+  {
+   "id": "squelette",
+   "date": "",
+   "title": "On perd des os en grandissant",
+   "text": "Un bébé en a environ 270 à la naissance. Un adulte, environ 206.",
+   "url": "https://fr.wikipedia.org/wiki/Squelette_humain",
+   "theme": "sciences",
+   "quote": [
+    "d’environ 206 os constants",
+    "270 à la naissance"
+   ]
+  },
+  {
+   "id": "peau",
+   "date": "",
+   "title": "Votre peau couvre environ 1,8 m²",
+   "text": "Elle pèse 5 à 10 % du poids du corps. Elle ne fait qu'un demi-millimètre d'épaisseur sur les paupières.",
+   "url": "https://fr.wikipedia.org/wiki/Peau_humaine",
+   "theme": "sciences",
+   "quote": [
+    "sa surface est d'environ",
+    "de 0,5 mm (paupières"
+   ]
+  },
+  {
+   "id": "cerveau",
+   "date": "",
+   "title": "Le plus gros cerveau n'est pas le nôtre",
+   "text": "Celui de la baleine bleue pèse 6,92 kilos, le nôtre environ 1,5. Mais par rapport au corps, c'est nous qui avons le plus grand.",
+   "url": "https://fr.wikipedia.org/wiki/Cerveau_humain",
+   "theme": "sciences",
+   "quote": [
+    "la baleine bleue a",
+    "contre environ 1,5 kg"
+   ],
+   "photo": "Baleine bleue"
+  },
+  {
+   "id": "lasermot",
+   "date": "",
+   "title": "« Laser » est fait des initiales de cinq mots",
+   "text": "En anglais, il décrit une « amplification de la lumière par émission stimulée de radiation ».",
+   "url": "https://fr.wikipedia.org/wiki/Laser",
+   "theme": "sciences",
+   "quote": [
+    "amplification de la lumière",
+    "émission stimulée de radiation"
+   ]
+  },
+  {
+   "id": "grandeannee",
+   "date": "",
+   "title": "Le Soleil a aussi son année",
+   "text": "Il met de 225 à 250 millions d'années à faire le tour du centre de notre galaxie.",
+   "url": "https://fr.wikipedia.org/wiki/Soleil",
+   "theme": "sciences",
+   "quote": [
+    "Il orbite autour du",
+    "à 250 millions d'années"
+   ]
+  },
+  {
+   "id": "massesoleil",
+   "date": "",
+   "title": "99,8 % de la masse du Système solaire, c'est le Soleil",
+   "text": "Toutes les planètes, les lunes et les astéroïdes se partagent le reste.",
+   "url": "https://fr.wikipedia.org/wiki/Soleil",
+   "theme": "sciences",
+   "quote": [
+    "environ 99,854 % de",
+    "masse du système planétaire"
+   ]
+  },
+  {
+   "id": "bissextile",
+   "date": "",
+   "title": "1900 n'était pas bissextile, 2000 si",
+   "text": "Les années qui finissent par 00 n'ont pas de 29 février, sauf si elles sont multiples de 400.",
+   "url": "https://fr.wikipedia.org/wiki/Ann%C3%A9e_bissextile",
+   "theme": "sciences",
+   "quote": [
+    "les années finissant par",
+    "multiples de quatre cents"
+   ]
+  },
+  {
+   "id": "gregorien",
+   "date": "",
+   "title": "Après le 4 octobre 1582, on passe au 15",
+   "text": "L'Espagne, le Portugal et les États du pape sautent dix jours pour adopter le nouveau calendrier.",
+   "url": "https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien",
+   "theme": "sciences",
+   "quote": [
+    "Le lendemain du jeudi",
+    "dans les États pontificaux"
+   ]
+  },
+  {
+   "id": "metre",
+   "date": "",
+   "title": "Le mètre est né en mesurant la Terre",
+   "text": "En 1795, on le définit comme un dix-millionième de la distance entre le pôle et l'équateur.",
+   "url": "https://fr.wikipedia.org/wiki/M%C3%A8tre",
+   "theme": "sciences",
+   "quote": [
+    "a d'abord été défini",
+    "pôle boréal et l'équateur"
+   ]
+  },
+  {
+   "id": "fermat",
+   "date": "",
+   "title": "Un problème résolu après plus de trois siècles",
+   "text": "Pierre de Fermat l'avait énoncé dans la marge d'un livre. Andrew Wiles en donne la preuve en 1994.",
+   "url": "https://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat",
+   "theme": "sciences",
+   "quote": [
+    "dans une note marginale",
+    "d'un livre de Diophante"
+   ],
+   "photo": "Andrew Wiles"
+  },
+  {
+   "id": "chiffre",
+   "date": "",
+   "title": "« Zéro » et « chiffre » viennent du même mot",
+   "text": "C'est l'arabe « sifr », qui veut dire « vide ».",
+   "url": "https://fr.wikipedia.org/wiki/Z%C3%A9ro",
+   "theme": "sciences",
+   "quote": [
+    "le vide (qui en",
+    "a également donné chiffre"
+   ],
+   "photo": "Chiffres arabes"
+  },
+  {
+   "id": "zeroabsolu",
+   "date": "",
+   "title": "On ne peut pas descendre sous −273,15 °C",
+   "text": "C'est le zéro absolu, la température la plus basse qui puisse exister.",
+   "url": "https://fr.wikipedia.org/wiki/Z%C3%A9ro_absolu",
+   "theme": "sciences",
+   "quote": [
+    "est la température la",
+    "basse qui puisse exister"
+   ],
+   "photo": "Azote liquide"
+  },
+  {
+   "id": "premierpair",
+   "date": "",
+   "title": "2 est un nombre premier à part",
+   "text": "C'est le seul qui soit pair : tous les autres nombres pairs se divisent par 2.",
+   "url": "https://fr.wikipedia.org/wiki/Nombre_premier",
+   "theme": "sciences",
+   "quote": [
+    "les nombres premiers sont",
+    "le nombre 2 lui-même"
+   ],
+   "photo": "Ératosthène"
+  },
+  {
+   "id": "androm",
+   "date": "",
+   "title": "Une galaxie visible sans télescope",
+   "text": "Andromède se trouve à environ 2,55 millions d'années-lumière. On peut la voir à l'œil nu depuis l'hémisphère nord.",
+   "url": "https://fr.wikipedia.org/wiki/Galaxie_d%27Androm%C3%A8de",
+   "theme": "sciences",
+   "quote": [
+    "située à environ 2,55",
+    "millions d'années-lumière du Soleil"
+   ]
+  },
+  {
+   "id": "voielactee",
+   "date": "",
+   "title": "Au moins 200 milliards d'étoiles dans notre galaxie",
+   "text": "La Voie lactée en compte entre 200 et 400 milliards, et au moins autant de planètes.",
+   "url": "https://fr.wikipedia.org/wiki/Voie_lact%C3%A9e",
+   "theme": "sciences",
+   "quote": [
+    "entre 200 et 400",
+    "moins autant de planètes"
+   ]
+  },
+  {
+   "id": "proxima",
+   "date": "",
+   "title": "L'étoile la plus proche est à plus de 4 années-lumière",
+   "text": "Proxima du Centaure est notre voisine la plus proche, après le Soleil.",
+   "url": "https://fr.wikipedia.org/wiki/Proxima_Centauri",
+   "theme": "sciences",
+   "quote": [
+    "l'étoile la plus proche",
+    "Terre après le Soleil"
+   ]
+  },
+  {
+   "id": "sagittarius",
+   "date": "",
+   "title": "Un trou noir au centre de notre galaxie",
+   "text": "Sagittarius A* a une masse d'environ 4,3 millions de Soleils.",
+   "url": "https://fr.wikipedia.org/wiki/Sagittarius_A*",
+   "theme": "sciences",
+   "quote": [
+    "est un trou noir",
+    "de la Voie Lactée"
+   ]
+  },
+  {
+   "id": "exoplanetes",
+   "date": "",
+   "title": "Plus de 8 000 planètes autour d'autres étoiles",
+   "text": "C'est ce que l'on en connaissait en février 2026. Les premières n'ont été détectées que dans les années 1990.",
+   "url": "https://fr.wikipedia.org/wiki/Exoplan%C3%A8te",
+   "theme": "sciences",
+   "quote": [
+    "dans les années 1990",
+    "premières exoplanètes sont détectées"
+   ]
+  },
+  {
+   "id": "faceducachee",
+   "date": "",
+   "title": "La Lune nous montre toujours la même face",
+   "text": "Elle tourne sur elle-même au même rythme qu'elle tourne autour de nous.",
+   "url": "https://fr.wikipedia.org/wiki/Lune",
+   "theme": "sciences",
+   "quote": [
+    "La Lune est en",
+    "constamment la même face"
+   ]
+  },
+  {
+   "id": "tailleiss",
+   "date": "",
+   "title": "Une station de 420 tonnes dans l'espace",
+   "text": "La Station spatiale internationale mesure 109 mètres d'envergure. C'est le plus grand objet jamais construit dans l'espace.",
+   "url": "https://fr.wikipedia.org/wiki/Station_spatiale_internationale",
+   "theme": "sciences",
+   "quote": [
+    "109 mètres d'envergure pour",
+    "jamais construit dans l'espace"
+   ]
+  },
+  {
+   "id": "poliakov",
+   "date": "",
+   "title": "437 jours d'affilée dans l'espace",
+   "text": "Le cosmonaute Valeri Poliakov détient ce record, établi à bord de la station Mir.",
+   "url": "https://fr.wikipedia.org/wiki/Mir_(station_spatiale)",
+   "theme": "sciences",
+   "quote": [
+    "le record du plus",
+    "effectué par Valeri Poliakov"
+   ]
+  },
+  {
+   "id": "apollo13",
+   "date": "",
+   "title": "Une explosion sur la route de la Lune",
+   "text": "Un réservoir d'oxygène explose à bord d'Apollo 13. L'équipage renonce à la Lune et rentre sur Terre.",
+   "url": "https://fr.wikipedia.org/wiki/Apollo_13",
+   "theme": "sciences",
+   "quote": [
+    "l'explosion d'un réservoir d'oxygène",
+    "le module de service"
+   ],
+   "photo": "Jim Lovell"
+  },
+  {
+   "id": "niepcemoteur",
+   "date": "",
+   "title": "L'inventeur de la photo a aussi inventé un moteur",
+   "text": "Nicéphore Niépce est l'auteur du pyréolophore, le premier moteur à combustion interne du monde.",
+   "url": "https://fr.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce",
+   "theme": "sciences",
+   "quote": [
+    "du pyréolophore, le premier",
+    "combustion interne du monde"
+   ]
+  },
+  {
+   "id": "appert",
+   "date": "",
+   "title": "Les conserves ont d'abord été en verre",
+   "text": "Le Français Nicolas Appert chauffait les aliments dans des bouteilles bien fermées, avant de passer aux boîtes en fer-blanc.",
+   "url": "https://fr.wikipedia.org/wiki/Nicolas_Appert",
+   "theme": "sciences",
+   "quote": [
+    "en les soumettant à",
+    "boîtes métalliques en fer-blanc"
+   ]
+  },
+  {
+   "id": "mendel",
+   "date": "",
+   "title": "Le père de la génétique était moine",
+   "text": "Gregor Mendel a découvert comment les gènes passent d'une génération à l'autre.",
+   "url": "https://fr.wikipedia.org/wiki/Gregor_Mendel",
+   "theme": "sciences",
+   "quote": [
+    "la transmission des gènes",
+    "de génération en génération"
+   ]
+  },
+  {
+   "id": "nakamoto",
+   "date": "",
+   "title": "On ne sait pas qui a inventé le bitcoin",
+   "text": "Satoshi Nakamoto est un pseudonyme. Il cache une personne, ou peut-être un groupe.",
+   "url": "https://fr.wikipedia.org/wiki/Bitcoin",
+   "theme": "sciences",
+   "quote": [
+    "par une personne, ou",
+    "pseudonyme de Satoshi Nakamoto"
+   ],
+   "photo": "Pièce de monnaie"
+  },
+  {
+   "id": "edison",
+   "date": "",
+   "title": "Plus de mille brevets pour un seul homme",
+   "text": "Thomas Edison est aussi l'un des principaux inventeurs du cinéma et de l'enregistrement du son.",
+   "url": "https://fr.wikipedia.org/wiki/Thomas_Edison",
+   "theme": "sciences",
+   "quote": [
+    "un inventeur prolifique (plus de mille brevets"
+   ]
+  },
+  {
+   "id": "insulineile",
+   "date": "",
+   "title": "L'insuline tire son nom du mot « île »",
+   "text": "En latin, « insula » veut dire « île ». Elle est fabriquée dans les îlots de Langerhans, dans le pancréas.",
+   "url": "https://fr.wikipedia.org/wiki/Insuline",
+   "theme": "sciences",
+   "quote": [
+    "des îlots de Langerhans dans le pancréas"
+   ],
+   "photo": "Îlots de Langerhans"
+  },
+  {
+   "id": "aspirine",
+   "date": "",
+   "title": "120 milliards de comprimés par an",
+   "text": "C'est la consommation mondiale d'aspirine, soit environ 40 000 tonnes.",
+   "url": "https://fr.wikipedia.org/wiki/Acide_ac%C3%A9tylsalicylique",
+   "theme": "sciences",
+   "quote": [
+    "40 000 t/an mises",
+    "120 milliards de comprimés"
+   ],
+   "photo": "Comprimé"
+  },
+  {
+   "id": "repbraille",
+   "date": "4 janvier 1809",
+   "title": "Naissance de Louis Braille, qui inventera l'écriture en relief",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Louis_Braille",
+   "theme": "sciences",
+   "quote": [
+    "né le 4 janvier 1809"
+   ]
+  },
+  {
+   "id": "repleonov",
+   "date": "18 mars 1965",
+   "title": "Alexeï Leonov sort dans l'espace",
+   "text": "C'est le premier homme à le faire.",
+   "url": "https://fr.wikipedia.org/wiki/Alexe%C3%AF_Leonov",
+   "theme": "sciences",
+   "quote": [
+    "Il est le premier",
+    "réalisé une sortie extravéhiculaire"
+   ]
+  },
+  {
+   "id": "repariane",
+   "date": "24 décembre 1979",
+   "title": "Premier vol de la fusée Ariane",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Ariane_1",
+   "theme": "sciences",
+   "quote": [
+    "Le premier vol a",
+    "le 24 décembre 1979"
+   ]
+  },
+  {
+   "id": "repchallenger",
+   "date": "28 janvier 1986",
+   "title": "La navette Challenger se désintègre au décollage",
+   "text": "Les sept astronautes meurent, après 73 secondes de vol.",
+   "url": "https://fr.wikipedia.org/wiki/Challenger_(navette_spatiale)",
+   "theme": "sciences",
+   "quote": [
+    "Challenger s'est désintégrée le",
+    "73 secondes de vol"
+   ]
+  },
+  {
+   "id": "repcolumbia",
+   "date": "12 avril 1981",
+   "title": "Premier vol d'une navette spatiale",
+   "text": "C'est la navette américaine Columbia.",
+   "url": "https://fr.wikipedia.org/wiki/Columbia_(navette_spatiale)",
+   "theme": "sciences",
+   "quote": [
+    "première navette spatiale américaine",
+    "le 12 avril 1981"
+   ]
+  },
+  {
+   "id": "repmir",
+   "date": "19 février 1986",
+   "title": "Lancement de la station spatiale Mir",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Mir_(station_spatiale)",
+   "theme": "sciences",
+   "quote": [
+    "Mise en orbite le 19 février 1986"
+   ]
+  },
+  {
+   "id": "repcassini",
+   "date": "15 septembre 2017",
+   "title": "La sonde Cassini plonge dans Saturne",
+   "text": "On la détruit pour protéger les lunes de la planète.",
+   "url": "https://fr.wikipedia.org/wiki/Cassini-Huygens",
+   "theme": "sciences",
+   "quote": [
+    "Afin de protéger les",
+    "le 15 septembre 2017"
+   ]
+  },
+  {
+   "id": "reppioneer",
+   "date": "1973",
+   "title": "Première visite d'une sonde à Jupiter",
+   "text": "C'est la sonde américaine Pioneer 10.",
+   "url": "https://fr.wikipedia.org/wiki/Pioneer_10",
+   "theme": "sciences",
+   "quote": [
+    "le premier véhicule spatial",
+    "la planète Jupiter (1973"
+   ]
+  },
+  {
+   "id": "repvoyager",
+   "date": "1977",
+   "title": "Lancement des sondes Voyager 1 et Voyager 2",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Programme_Voyager",
+   "theme": "sciences",
+   "quote": [
+    "qui sont lancées en 1977"
+   ]
+  },
+  {
+   "id": "reppersev",
+   "date": "18 février 2021",
+   "title": "Le robot Perseverance se pose sur Mars",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Exploration_de_Mars_par_Perseverance",
+   "theme": "sciences",
+   "quote": [
+    "s'est posé le 18",
+    "de la planète Mars"
+   ],
+   "photo": "Perseverance (astromobile)"
+  },
+  {
+   "id": "reppluton",
+   "date": "2015",
+   "title": "Une sonde passe près de Pluton",
+   "text": "New Horizons avait été lancée en 2006.",
+   "url": "https://fr.wikipedia.org/wiki/New_Horizons",
+   "theme": "sciences",
+   "quote": [
+    "ce qui a été",
+    "à la mi-juillet 2015"
+   ]
+  },
+  {
+   "id": "repexoplanete",
+   "date": "1995",
+   "title": "Découverte d'une planète autour d'une étoile semblable au Soleil",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/51_Pegasi_b",
+   "theme": "sciences",
+   "quote": [
+    "Première exoplanète découverte autour",
+    "séquence principale (en 1995"
+   ],
+   "photo": "Didier Queloz"
+  },
+  {
+   "id": "repradio",
+   "date": "1896",
+   "title": "Henri Becquerel découvre la radioactivité",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Henri_Becquerel",
+   "theme": "sciences",
+   "quote": [
+    "Il découvre la radioactivité en 1896"
+   ]
+  },
+  {
+   "id": "repjoliot",
+   "date": "1935",
+   "title": "Prix Nobel de chimie pour Irène et Frédéric Joliot-Curie",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Ir%C3%A8ne_Joliot-Curie",
+   "theme": "sciences",
+   "quote": [
+    "a obtenu le prix",
+    "de chimie en 1935"
+   ]
+  },
+  {
+   "id": "repsang",
+   "date": "1900",
+   "title": "Karl Landsteiner distingue les premiers groupes sanguins",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Karl_Landsteiner",
+   "theme": "sciences",
+   "quote": [
+    "distingué les premiers groupes sanguins en 1900"
+   ]
+  },
+  {
+   "id": "repgenome",
+   "date": "14 avril 2003",
+   "title": "Fin du séquençage du génome humain",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Projet_G%C3%A9nome_humain",
+   "theme": "sciences",
+   "quote": [
+    "Son achèvement a été",
+    "le 14 avril 2003"
+   ]
+  },
+  {
+   "id": "reppuce",
+   "date": "25 mars 1974",
+   "title": "Roland Moreno dépose le brevet de la carte à puce",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Roland_Moreno",
+   "theme": "sciences",
+   "quote": [
+    "dépose 25 mars 1974",
+    "la carte à puce"
+   ]
+  },
+  {
+   "id": "repminitel",
+   "date": "30 juin 2012",
+   "title": "Fin du Minitel",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Minitel",
+   "theme": "sciences",
+   "quote": [
+    "et le 30 juin 2012"
+   ]
+  },
+  {
+   "id": "repgoogle",
+   "date": "1998",
+   "title": "Création de Google",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Google",
+   "theme": "sciences",
+   "quote": [
+    "fondée en 1998"
+   ]
+  },
+  {
+   "id": "repnylon",
+   "date": "28 février 1935",
+   "title": "Invention du nylon",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Nylon",
+   "theme": "sciences",
+   "quote": [
+    "il est inventé le",
+    "1935 par Wallace Carothers"
+   ]
+  },
+  {
+   "id": "replumiere",
+   "date": "1676",
+   "title": "Ole Rømer démontre que la lumière a une vitesse",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Vitesse_de_la_lumi%C3%A8re",
+   "theme": "sciences",
+   "quote": [
+    "Ole Rømer démontre en",
+    "1676 qu'elle est finie"
+   ],
+   "photo": "Ole Rømer"
+  },
+  {
+   "id": "repmetrique",
+   "date": "1795",
+   "title": "La France adopte le système métrique",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_m%C3%A9trique",
+   "theme": "sciences",
+   "quote": [
+    "adopté en France en 1795"
+   ],
+   "photo": "Mètre"
+  },
+  {
+   "id": "repkilo",
+   "date": "20 mai 2019",
+   "title": "Le kilogramme change de définition",
+   "text": "Il ne dépend plus d'un objet, mais d'une constante physique.",
+   "url": "https://fr.wikipedia.org/wiki/Kilogramme",
+   "theme": "sciences",
+   "quote": [
+    "à partir de la",
+    "la constante de Planck"
+   ]
+  },
+  {
+   "id": "replavoisier",
+   "date": "8 mai 1794",
+   "title": "Le chimiste Antoine Lavoisier est guillotiné",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier",
+   "theme": "sciences",
+   "quote": [
+    "guillotiné le 8 mai 1794"
    ]
   },
   {
