@@ -1,5 +1,5 @@
 {
- "version": 29975603,
+ "version": 29975633,
  "facts": [
   {
    "id": "danse",
@@ -2534,6 +2534,677 @@
    ]
   },
   {
+   "id": "pilat",
+   "date": "",
+   "title": "La plus haute dune d'Europe est en Gironde",
+   "text": "La dune du Pilat, à l'entrée du bassin d'Arcachon, mesurait 103,6 mètres en 2023.",
+   "url": "https://fr.wikipedia.org/wiki/Dune_du_Pilat",
+   "theme": "geographie",
+   "quote": [
+    "C'est la plus haute",
+    "2023 : 103,6 m"
+   ]
+  },
+  {
+   "id": "garonne",
+   "date": "",
+   "title": "La Garonne naît en Espagne",
+   "text": "Sa source se trouve dans les Pyrénées espagnoles. Elle passe ensuite par Toulouse et Bordeaux, avant de rejoindre l'Atlantique.",
+   "url": "https://fr.wikipedia.org/wiki/Garonne",
+   "theme": "geographie",
+   "quote": [
+    "prend sa source dans les Pyrénées espagnoles"
+   ]
+  },
+  {
+   "id": "verdon",
+   "date": "",
+   "title": "Un canyon de 700 mètres de profondeur en Provence",
+   "text": "Les gorges du Verdon s'étirent sur 25 kilomètres. C'est la rivière qui les a creusées.",
+   "url": "https://fr.wikipedia.org/wiki/Gorges_du_Verdon",
+   "theme": "geographie",
+   "quote": [
+    "25 kilomètres de longueur",
+    "700 mètres de profondeur"
+   ]
+  },
+  {
+   "id": "loire",
+   "date": "",
+   "title": "Le plus long fleuve entièrement français",
+   "text": "La Loire parcourt 1 006 kilomètres, de l'Ardèche à l'Atlantique.",
+   "url": "https://fr.wikipedia.org/wiki/Loire",
+   "theme": "geographie",
+   "quote": [
+    "avec une longueur de",
+    "s’écoulant entièrement en France"
+   ]
+  },
+  {
+   "id": "puydedome",
+   "date": "",
+   "title": "Un volcan de 11 000 ans près de Clermont-Ferrand",
+   "text": "Le puy de Dôme est l'un des plus jeunes volcans de la chaîne des Puys.",
+   "url": "https://fr.wikipedia.org/wiki/Puy_de_D%C3%B4me",
+   "theme": "geographie",
+   "quote": [
+    "Âgé d'environ 11 000",
+    "la chaîne des Puys"
+   ]
+  },
+  {
+   "id": "rhone",
+   "date": "",
+   "title": "Le Rhône commence dans un glacier suisse",
+   "text": "Il naît à 2 209 mètres d'altitude, traverse le Léman et finit sa course en Méditerranée.",
+   "url": "https://fr.wikipedia.org/wiki/Rh%C3%B4ne",
+   "theme": "geographie",
+   "quote": [
+    "Il prend sa source",
+    "de 2 209 m"
+   ]
+  },
+  {
+   "id": "seine",
+   "date": "",
+   "title": "Près d'un tiers des Français vit dans le bassin de la Seine",
+   "text": "Ce bassin réunit environ 30 % de la population du pays.",
+   "url": "https://fr.wikipedia.org/wiki/Seine",
+   "theme": "geographie",
+   "quote": [
+    "réunit environ 30 %",
+    "de la population française"
+   ]
+  },
+  {
+   "id": "aneto",
+   "date": "",
+   "title": "Le plus haut sommet des Pyrénées est en Espagne",
+   "text": "C'est le pic d'Aneto, à 3 404 mètres.",
+   "url": "https://fr.wikipedia.org/wiki/Aneto",
+   "theme": "geographie",
+   "quote": [
+    "est le point culminant",
+    "de 3 404 m"
+   ]
+  },
+  {
+   "id": "ecrins",
+   "date": "",
+   "title": "Le mont Blanc n'a pas toujours été le toit de la France",
+   "text": "Avant l'annexion de la Savoie, en 1860, le point culminant du pays était la barre des Écrins, à 4 101 mètres.",
+   "url": "https://fr.wikipedia.org/wiki/Barre_des_%C3%89crins",
+   "theme": "geographie",
+   "quote": [
+    "Avant l'annexion de la",
+    "culminant de la France"
+   ]
+  },
+  {
+   "id": "padirac",
+   "date": "",
+   "title": "Une rivière coule à 103 mètres sous terre",
+   "text": "Au fond du gouffre de Padirac, dans le Lot, elle a creusé ses galeries depuis un à deux millions d'années.",
+   "url": "https://fr.wikipedia.org/wiki/Gouffre_de_Padirac",
+   "theme": "geographie",
+   "quote": [
+    "à 103 mètres de",
+    "coule une rivière souterraine"
+   ]
+  },
+  {
+   "id": "etna",
+   "date": "",
+   "title": "Près de 80 éruptions en un siècle",
+   "text": "C'est le score de l'Etna, en Sicile, au XXe siècle. C'est le plus haut volcan actif d'Europe.",
+   "url": "https://fr.wikipedia.org/wiki/Etna",
+   "theme": "geographie",
+   "quote": [
+    "il est le plus",
+    "cours du XXe siècle"
+   ]
+  },
+  {
+   "id": "fournaise",
+   "date": "",
+   "title": "Une éruption tous les neuf mois",
+   "text": "C'est la moyenne du piton de la Fournaise, à La Réunion, sur les dix dernières années.",
+   "url": "https://fr.wikipedia.org/wiki/Piton_de_la_Fournaise",
+   "theme": "geographie",
+   "quote": [
+    "en moyenne une tous",
+    "des dix dernières années"
+   ]
+  },
+  {
+   "id": "aral",
+   "date": "",
+   "title": "La mer d'Aral est un lac",
+   "text": "Son nom vient d'un mot kazakh qui veut dire « île » : elle en comptait des milliers.",
+   "url": "https://fr.wikipedia.org/wiki/Mer_d%27Aral",
+   "theme": "geographie",
+   "quote": [
+    "qui signifie « île",
+    "référence aux milliers d'îles"
+   ]
+  },
+  {
+   "id": "oresund",
+   "date": "",
+   "title": "On passe de la Suède au Danemark par un pont, puis un tunnel",
+   "text": "Le pont de l'Øresund mène à une île, où commence un tunnel. Les voitures roulent en haut, les trains en bas.",
+   "url": "https://fr.wikipedia.org/wiki/Pont_de_l%27%C3%98resund",
+   "theme": "geographie",
+   "quote": [
+    "avec son prolongement par",
+    "de Copenhague au Danemark"
+   ]
+  },
+  {
+   "id": "serengeti",
+   "date": "",
+   "title": "Des millions d'animaux en marche deux fois par an",
+   "text": "Des gnous, des zèbres et des gazelles de Thomson traversent ainsi le Serengeti, en Tanzanie.",
+   "url": "https://fr.wikipedia.org/wiki/Parc_national_du_Serengeti",
+   "theme": "geographie",
+   "quote": [
+    "ses deux migrations annuelles",
+    "et gazelles de Thomson"
+   ],
+   "photo": "Gnou"
+  },
+  {
+   "id": "canada",
+   "date": "",
+   "title": "Le Canada doit son nom à un mot qui veut dire « village »",
+   "text": "Le mot iroquoien est « kanata ». Jacques Cartier donne ce nom aux terres qu'il explore à partir de 1534.",
+   "url": "https://fr.wikipedia.org/wiki/Jacques_Cartier",
+   "theme": "geographie",
+   "quote": [
+    "auxquels il donne le",
+    "iroquoien kanata (« village"
+   ]
+  },
+  {
+   "id": "gothard",
+   "date": "",
+   "title": "57,1 km de tunnel sous les Alpes",
+   "text": "Le tunnel de base du Saint-Gothard, en Suisse, était en 2020 le plus long du monde.",
+   "url": "https://fr.wikipedia.org/wiki/Tunnel_de_base_du_Saint-Gothard",
+   "theme": "geographie",
+   "quote": [
+    "Mesurant 57,1 km, c'est",
+    "long tunnel du monde"
+   ],
+   "photo": "Col du Saint-Gothard"
+  },
+  {
+   "id": "canberra",
+   "date": "",
+   "title": "Canberra, une capitale née d'un compromis",
+   "text": "Sydney et Melbourne étaient rivales. L'Australie a donc choisi un autre endroit, en 1908.",
+   "url": "https://fr.wikipedia.org/wiki/Canberra",
+   "theme": "geographie",
+   "quote": [
+    "capitale australienne en 1908",
+    "de Sydney et Melbourne"
+   ],
+   "photo": "Lac Burley Griffin"
+  },
+  {
+   "id": "tordesillas",
+   "date": "",
+   "title": "Deux royaumes se partagent le monde",
+   "text": "En 1494, l'Espagne et le Portugal signent un traité à Tordesillas pour se répartir les terres à découvrir.",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tordesillas",
+   "theme": "geographie",
+   "quote": [
+    "conclu le 7 juin 1494 à Tordesillas"
+   ]
+  },
+  {
+   "id": "troisgorges",
+   "date": "",
+   "title": "La centrale électrique d'eau la plus puissante du monde",
+   "text": "C'est le barrage des Trois-Gorges, en Chine. Sa retenue s'étire sur 600 kilomètres.",
+   "url": "https://fr.wikipedia.org/wiki/Barrage_des_Trois-Gorges",
+   "theme": "geographie",
+   "quote": [
+    "la plus grande centrale",
+    "par sa puissance installée"
+   ]
+  },
+  {
+   "id": "chantiermidi",
+   "date": "",
+   "title": "Le plus grand chantier du XVIIe siècle ?",
+   "text": "C'est ce que pensaient ses contemporains du canal du Midi, qui relie Toulouse à la Méditerranée.",
+   "url": "https://fr.wikipedia.org/wiki/Canal_du_Midi",
+   "theme": "geographie",
+   "quote": [
+    "considéré par ses contemporains",
+    "chantier du XVIIe siècle"
+   ]
+  },
+  {
+   "id": "reppuys",
+   "date": "2 juillet 2018",
+   "title": "La chaîne des Puys entre au patrimoine mondial",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Cha%C3%AEne_des_Puys",
+   "theme": "geographie",
+   "quote": [
+    "a été inscrite le",
+    "naturels du patrimoine mondial"
+   ],
+   "photo": "Puy de Pariou"
+  },
+  {
+   "id": "repstmichel",
+   "date": "1979",
+   "title": "Le mont Saint-Michel entre au patrimoine mondial",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Mont_Saint-Michel",
+   "theme": "geographie",
+   "quote": [
+    "patrimoine mondial de l’UNESCO depuis 1979"
+   ]
+  },
+  {
+   "id": "repyosemite",
+   "date": "1er octobre 1890",
+   "title": "Yosemite devient un parc national",
+   "text": "C'est l'un des trois plus anciens des États-Unis.",
+   "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Yosemite",
+   "theme": "geographie",
+   "quote": [
+    "Classé parc national le",
+    "de l'histoire des États-Unis"
+   ]
+  },
+  {
+   "id": "repportcros",
+   "date": "14 décembre 1963",
+   "title": "Création du parc national de Port-Cros",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Port-Cros",
+   "theme": "geographie",
+   "quote": [
+    "créé le 14 décembre 1963"
+   ]
+  },
+  {
+   "id": "repcalanques",
+   "date": "2012",
+   "title": "Création du parc national des Calanques",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Parc_national_des_Calanques",
+   "theme": "geographie",
+   "quote": [
+    "Créé en 2012"
+   ]
+  },
+  {
+   "id": "repcevennes",
+   "date": "2 septembre 1970",
+   "title": "Création du parc national des Cévennes",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Parc_national_des_C%C3%A9vennes",
+   "theme": "geographie",
+   "quote": [
+    "créé le 2 septembre 1970"
+   ]
+  },
+  {
+   "id": "repparcpyr",
+   "date": "1967",
+   "title": "Création du parc national des Pyrénées",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Parc_national_des_Pyr%C3%A9n%C3%A9es",
+   "theme": "geographie",
+   "quote": [
+    "créé par Pierre Chimits en mars 1967"
+   ],
+   "photo": "Cirque de Gavarnie"
+  },
+  {
+   "id": "repparcecr",
+   "date": "1973",
+   "title": "Création du parc national des Écrins",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Parc_national_des_%C3%89crins",
+   "theme": "geographie",
+   "quote": [
+    "créé en 1973"
+   ]
+  },
+  {
+   "id": "repmidi",
+   "date": "1681",
+   "title": "Fin du chantier du canal du Midi",
+   "text": "Il avait commencé en 1666, dirigé par Pierre-Paul Riquet.",
+   "url": "https://fr.wikipedia.org/wiki/Canal_du_Midi",
+   "theme": "geographie",
+   "quote": [
+    "Supervisé par Pierre-Paul Riquet,",
+    "de 1666 à 1681"
+   ]
+  },
+  {
+   "id": "repchauvet",
+   "date": "1994",
+   "title": "Découverte de la grotte Chauvet, en Ardèche",
+   "text": "Ses peintures et ses gravures comptent parmi les plus anciennes du monde.",
+   "url": "https://fr.wikipedia.org/wiki/Grotte_Chauvet",
+   "theme": "geographie",
+   "quote": [
+    "comptent parmi les plus anciennes au monde"
+   ]
+  },
+  {
+   "id": "repcook",
+   "date": "14 février 1779",
+   "title": "Mort du navigateur James Cook à Hawaï",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/James_Cook",
+   "theme": "geographie",
+   "quote": [
+    "mort le 14 février 1779 à Hawaï"
+   ]
+  },
+  {
+   "id": "repscott",
+   "date": "17 janvier 1912",
+   "title": "Robert Falcon Scott atteint le pôle Sud",
+   "text": "L'expédition norvégienne d'Amundsen l'avait précédé de quatre semaines.",
+   "url": "https://fr.wikipedia.org/wiki/Robert_Falcon_Scott",
+   "theme": "geographie",
+   "quote": [
+    "au pôle Sud le",
+    "précédés de quatre semaines"
+   ]
+  },
+  {
+   "id": "repantarctique",
+   "date": "1er décembre 1959",
+   "title": "Signature du traité sur l'Antarctique",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_l%27Antarctique",
+   "theme": "geographie",
+   "quote": [
+    "signé le 1er décembre 1959 à Washington"
+   ],
+   "photo": "Base antarctique Amundsen-Scott"
+  },
+  {
+   "id": "repgama",
+   "date": "1498",
+   "title": "Vasco de Gama ouvre la route maritime des Indes",
+   "text": "Il passe par le sud de l'Afrique.",
+   "url": "https://fr.wikipedia.org/wiki/Vasco_de_Gama",
+   "theme": "geographie",
+   "quote": [
+    "le premier Européen à",
+    "route des Indes maritime"
+   ]
+  },
+  {
+   "id": "replhassa",
+   "date": "1924",
+   "title": "Alexandra David-Néel atteint Lhassa, au Tibet",
+   "text": "C'est la première femme occidentale à y parvenir.",
+   "url": "https://fr.wikipedia.org/wiki/Alexandra_David-N%C3%A9el",
+   "theme": "geographie",
+   "quote": [
+    "Elle est, en 1924,",
+    "Lhassa, capitale du Tibet"
+   ]
+  },
+  {
+   "id": "repcharcot",
+   "date": "16 septembre 1936",
+   "title": "Mort en mer du commandant Charcot",
+   "text": "Cet explorateur polaire français avait aussi été champion de France de rugby.",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Charcot",
+   "theme": "geographie",
+   "quote": [
+    "il fut champion de",
+    "à XV en 1896"
+   ]
+  },
+  {
+   "id": "repk2",
+   "date": "1954",
+   "title": "Première ascension du K2",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/K2",
+   "theme": "geographie",
+   "quote": [
+    "Sa première ascension est réussie en 1954"
+   ]
+  },
+  {
+   "id": "repk2hiver",
+   "date": "2021",
+   "title": "Première ascension du K2 en hiver",
+   "text": "Elle est réussie par une équipe népalaise.",
+   "url": "https://fr.wikipedia.org/wiki/K2",
+   "theme": "geographie",
+   "quote": [
+    "la première hivernale est",
+    "par une équipe népalaise"
+   ]
+  },
+  {
+   "id": "repeverest",
+   "date": "29 mai 1953",
+   "title": "Première ascension de l'Everest",
+   "text": "Edmund Hillary et Tensing Norgay arrivent au sommet à 11 h 30.",
+   "url": "https://fr.wikipedia.org/wiki/Tensing_Norgay",
+   "theme": "geographie",
+   "quote": [
+    "Il est le premier",
+    "à 11 h 30"
+   ]
+  },
+  {
+   "id": "rephelens",
+   "date": "18 mai 1980",
+   "title": "Éruption du mont Saint Helens, aux États-Unis",
+   "text": "Elle tue 57 personnes et détruit 250 maisons.",
+   "url": "https://fr.wikipedia.org/wiki/Mont_Saint_Helens",
+   "theme": "geographie",
+   "quote": [
+    "du 18 mai 1980",
+    "et détruisit 250 maisons"
+   ]
+  },
+  {
+   "id": "reppinatubo",
+   "date": "1991",
+   "title": "Le Pinatubo se réveille après 500 ans de sommeil",
+   "text": "Son éruption, aux Philippines, est l'une des plus importantes du XXe siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Pinatubo",
+   "theme": "geographie",
+   "quote": [
+    "le volcan se réveille",
+    "500 ans de sommeil"
+   ]
+  },
+  {
+   "id": "repvesuve",
+   "date": "1944",
+   "title": "Dernière éruption du Vésuve",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/V%C3%A9suve",
+   "theme": "geographie",
+   "quote": [
+    "sa dernière éruption datant de 1944"
+   ]
+  },
+  {
+   "id": "repperouse",
+   "date": "1788",
+   "title": "Disparition de l'expédition de La Pérouse",
+   "text": "Elle avait quitté Brest trois ans plus tôt pour faire le tour du monde.",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_La_P%C3%A9rouse",
+   "theme": "geographie",
+   "quote": [
+    "Cette expédition maritime autour",
+    "son départ de Brest"
+   ]
+  },
+  {
+   "id": "repsoudan",
+   "date": "9 juillet 2011",
+   "title": "Indépendance du Soudan du Sud",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
+   "theme": "geographie",
+   "quote": [
+    "a fait sécession de",
+    "le 9 juillet 2011"
+   ],
+   "photo": "Nil Blanc"
+  },
+  {
+   "id": "repkosovo",
+   "date": "17 février 2008",
+   "title": "Le Kosovo proclame son indépendance",
+   "text": "La Serbie la conteste.",
+   "url": "https://fr.wikipedia.org/wiki/Kosovo",
+   "theme": "geographie",
+   "quote": [
+    "Sa déclaration d'indépendance le",
+    "contestée par la Serbie"
+   ],
+   "photo": "Bibliothèque nationale du Kosovo"
+  },
+  {
+   "id": "repnamibie",
+   "date": "1990",
+   "title": "Indépendance de la Namibie",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Namibie",
+   "theme": "geographie",
+   "quote": [
+    "l'indépendance du pays en 1990"
+   ],
+   "photo": "Sossusvlei"
+  },
+  {
+   "id": "reptimor",
+   "date": "2002",
+   "title": "Indépendance du Timor oriental",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Timor_oriental",
+   "theme": "geographie",
+   "quote": [
+    "la pleine indépendance du",
+    "Timor oriental en 2002"
+   ],
+   "photo": "Xanana Gusmão"
+  },
+  {
+   "id": "repabuja",
+   "date": "12 décembre 1991",
+   "title": "Abuja devient la capitale du Nigeria",
+   "text": "Elle remplace Lagos.",
+   "url": "https://fr.wikipedia.org/wiki/Abuja",
+   "theme": "geographie",
+   "quote": [
+    "Elle devient officiellement la",
+    "mégapole côtière de Lagos"
+   ],
+   "photo": "Mosquée nationale d'Abuja"
+  },
+  {
+   "id": "repastana",
+   "date": "1998",
+   "title": "Astana devient la capitale du Kazakhstan",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Astana",
+   "theme": "geographie",
+   "quote": [
+    "est la capitale du Kazakhstan depuis 1998"
+   ],
+   "photo": "Bayterek"
+  },
+  {
+   "id": "rephongkong",
+   "date": "1997",
+   "title": "Hong Kong est rendue à la Chine",
+   "text": "C'était une colonie britannique depuis 1842.",
+   "url": "https://fr.wikipedia.org/wiki/Hong_Kong",
+   "theme": "geographie",
+   "quote": [
+    "Colonie britannique à partir",
+    "la Chine en 1997"
+   ],
+   "photo": "Bank of China Tower"
+  },
+  {
+   "id": "repmacao",
+   "date": "20 décembre 1999",
+   "title": "Macao redevient chinoise",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Macao",
+   "theme": "geographie",
+   "quote": [
+    "république populaire de Chine",
+    "le 20 décembre 1999"
+   ],
+   "photo": "Ruines de Saint-Paul"
+  },
+  {
+   "id": "repquebec",
+   "date": "1608",
+   "title": "Samuel de Champlain fonde Québec",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Qu%C3%A9bec_(ville)",
+   "theme": "geographie",
+   "quote": [
+    "Fondée en 1608 par Samuel de Champlain"
+   ]
+  },
+  {
+   "id": "repreunion",
+   "date": "1946",
+   "title": "La Réunion devient un département français",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/La_R%C3%A9union",
+   "theme": "geographie",
+   "quote": [
+    "En 1946, l'île abandonne",
+    "devenir un département français"
+   ],
+   "photo": "Piton des Neiges"
+  },
+  {
+   "id": "repmontblanc",
+   "date": "19 juillet 1965",
+   "title": "Mise en service du tunnel du Mont-Blanc",
+   "text": "C'était alors le plus long tunnel routier du monde.",
+   "url": "https://fr.wikipedia.org/wiki/Tunnel_du_Mont-Blanc",
+   "theme": "geographie",
+   "quote": [
+    "Il était le plus",
+    "le 19 juillet 1965"
+   ]
+  },
+  {
+   "id": "repzhuhai",
+   "date": "23 octobre 2018",
+   "title": "Inauguration du pont Hong Kong-Zhuhai-Macao",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Pont_Hong_Kong-Zhuhai-Macao",
+   "theme": "geographie",
+   "quote": [
+    "son inauguration officielle a",
+    "le 23 octobre 2018"
+   ]
+  },
+  {
    "id": "zanzibar",
    "date": "1896",
    "title": "Une guerre de 38 minutes",
@@ -4430,6 +5101,515 @@
    "quote": [
     "a été pêché le",
     "côte est-africaine en 1938"
+   ]
+  },
+  {
+   "id": "sherman",
+   "date": "",
+   "title": "L'être vivant le plus imposant est un arbre",
+   "text": "Le tronc du General Sherman, un séquoia géant de Californie, fait 1 487 m³. L'arbre aurait environ 2 200 ans.",
+   "url": "https://fr.wikipedia.org/wiki/General_Sherman_(arbre)",
+   "theme": "nature",
+   "quote": [
+    "considéré comme l'organisme vivant",
+    "environ 2 200 ans"
+   ]
+  },
+  {
+   "id": "pigeonmigrateur",
+   "date": "",
+   "title": "Des milliards d'oiseaux, puis plus un seul",
+   "text": "La tourte voyageuse peuplait l'Amérique du Nord. Elle est exterminée en quelques dizaines d'années, et la dernière meurt dans un zoo en 1914.",
+   "url": "https://fr.wikipedia.org/wiki/Tourte_voyageuse",
+   "theme": "nature",
+   "quote": [
+    "signala en 1914 que",
+    "la toute dernière représentante"
+   ]
+  },
+  {
+   "id": "rhytine",
+   "date": "",
+   "title": "Découverte en 1741, disparue en 1768",
+   "text": "La rhytine de Steller, un grand mammifère marin, n'a survécu que vingt-sept ans à sa rencontre avec les naturalistes.",
+   "url": "https://fr.wikipedia.org/wiki/Rhytine_de_Steller",
+   "theme": "nature",
+   "quote": [
+    "Ce mammifère disparaît en",
+    "la découverte en 1741"
+   ]
+  },
+  {
+   "id": "bonobo",
+   "date": "",
+   "title": "Le bonobo a été découvert dans un musée",
+   "text": "En 1929, un anatomiste allemand est intrigué par un crâne trop petit pour être celui d'un chimpanzé commun.",
+   "url": "https://fr.wikipedia.org/wiki/Bonobo",
+   "theme": "nature",
+   "quote": [
+    "d'un crâne trop petit",
+    "en 1929 le bonobo"
+   ]
+  },
+  {
+   "id": "cigogne",
+   "date": "",
+   "title": "Les cigognes font un détour pour éviter la mer",
+   "text": "Elles ont besoin de courants d'air ascendants qui ne se forment pas au-dessus de la Méditerranée. Elles passent par le Levant ou par Gibraltar.",
+   "url": "https://fr.wikipedia.org/wiki/Cigogne_blanche",
+   "theme": "nature",
+   "quote": [
+    "elle évite la traversée",
+    "de la mer Méditerranée"
+   ]
+  },
+  {
+   "id": "diable",
+   "date": "",
+   "title": "Le plus grand marsupial carnivore du monde",
+   "text": "C'est le diable de Tasmanie. Il doit ce rang à la disparition du thylacine.",
+   "url": "https://fr.wikipedia.org/wiki/Diable_de_Tasmanie",
+   "theme": "nature",
+   "quote": [
+    "le plus grand marsupial",
+    "depuis l'extinction du thylacine"
+   ]
+  },
+  {
+   "id": "kangourouroux",
+   "date": "",
+   "title": "Le plus grand marsupial vivant est un kangourou",
+   "text": "C'est le kangourou roux, présent dans presque toute l'Australie.",
+   "url": "https://fr.wikipedia.org/wiki/Kangourou_roux",
+   "theme": "nature",
+   "quote": [
+    "le plus grand de",
+    "plus grand marsupial vivant"
+   ]
+  },
+  {
+   "id": "lion",
+   "date": "",
+   "title": "Le lion vit en famille, pas les autres félins",
+   "text": "Il forme de larges groupes. Le mâle ne chasse qu'occasionnellement : il défend surtout le territoire.",
+   "url": "https://fr.wikipedia.org/wiki/Lion",
+   "theme": "nature",
+   "quote": [
+    "qu'il vit en larges",
+    "contrairement aux autres félins"
+   ]
+  },
+  {
+   "id": "panda",
+   "date": "",
+   "title": "Le panda est classé parmi les carnivores",
+   "text": "Pourtant, le bambou constitue presque toute son alimentation.",
+   "url": "https://fr.wikipedia.org/wiki/Panda_g%C3%A9ant",
+   "theme": "nature",
+   "quote": [
+    "le bambou constitue la quasi-totalité"
+   ]
+  },
+  {
+   "id": "rhinonord",
+   "date": "",
+   "title": "Il ne reste que deux rhinocéros blancs du Nord",
+   "text": "Ce sont deux femelles. Le dernier mâle, Sudan, est mort en 2018.",
+   "url": "https://fr.wikipedia.org/wiki/Rhinoc%C3%A9ros_blanc_du_Nord",
+   "theme": "nature",
+   "quote": [
+    "Depuis 2018, elle est",
+    "du dernier mâle (Sudan"
+   ]
+  },
+  {
+   "id": "tigre",
+   "date": "",
+   "title": "Le plus grand félin sauvage n'est pas le lion",
+   "text": "C'est le tigre. Comme la plupart des félins, il vit le plus souvent seul.",
+   "url": "https://fr.wikipedia.org/wiki/Tigre",
+   "theme": "nature",
+   "quote": [
+    "Comme la plupart des",
+    "un animal généralement solitaire"
+   ]
+  },
+  {
+   "id": "castor",
+   "date": "",
+   "title": "Le plus gros rongeur d'Europe revient de loin",
+   "text": "Le castor a failli disparaître. Protégé, notamment en France, il reconquiert une partie des cours d'eau.",
+   "url": "https://fr.wikipedia.org/wiki/Castor_fiber",
+   "theme": "nature",
+   "quote": [
+    "C'est le plus grand rongeur autochtone d'Eurasie"
+   ]
+  },
+  {
+   "id": "oursblanc",
+   "date": "",
+   "title": "Le plus grand des ours est l'ours blanc",
+   "text": "Un mâle adulte pèse en général entre 300 et 800 kilos.",
+   "url": "https://fr.wikipedia.org/wiki/Ours_blanc",
+   "theme": "nature",
+   "quote": [
+    "les mâles adultes pesant",
+    "300 et 800 kg"
+   ]
+  },
+  {
+   "id": "autruche",
+   "date": "",
+   "title": "Le plus grand oiseau du monde ne vole pas",
+   "text": "C'est l'autruche d'Afrique, un oiseau coureur.",
+   "url": "https://fr.wikipedia.org/wiki/Autruche_d%27Afrique",
+   "theme": "nature",
+   "quote": [
+    "C'est le plus grand",
+    "tous les oiseaux actuels"
+   ],
+   "photo": "Autruche"
+  },
+  {
+   "id": "calmar",
+   "date": "",
+   "title": "Le calmar géant mesure jusqu'à 13 mètres",
+   "text": "C'est la taille des plus grandes femelles, tentacules compris. Ceux de 20 mètres n'ont jamais été prouvés.",
+   "url": "https://fr.wikipedia.org/wiki/Calmar_g%C3%A9ant",
+   "theme": "nature",
+   "quote": [
+    "Les observations de spécimens",
+    "sont scientifiquement pas documentées"
+   ]
+  },
+  {
+   "id": "edelweiss",
+   "date": "",
+   "title": "« Edelweiss » veut dire « noble » et « blanc »",
+   "text": "Le nom de cette fleur de montagne vient de l'allemand.",
+   "url": "https://fr.wikipedia.org/wiki/Edelweiss",
+   "theme": "nature",
+   "quote": [
+    "Son nom provient de",
+    "et weiß, « blanc"
+   ]
+  },
+  {
+   "id": "abeillemiel",
+   "date": "",
+   "title": "Un pollinisateur présent sur six continents",
+   "text": "L'abeille européenne occupe désormais tous les continents, sauf l'Antarctique.",
+   "url": "https://fr.wikipedia.org/wiki/Apis_mellifera",
+   "theme": "nature",
+   "quote": [
+    "le pollinisateur le plus",
+    "l'agriculture à l'échelle mondiale"
+   ]
+  },
+  {
+   "id": "grandpingouin",
+   "date": "",
+   "title": "Il y avait un pingouin qui ne volait pas",
+   "text": "Le Grand Pingouin vivait dans l'Atlantique nord et mesurait 75 à 85 cm. La chasse l'a fait disparaître au XIXe siècle.",
+   "url": "https://fr.wikipedia.org/wiki/Grand_Pingouin",
+   "theme": "nature",
+   "quote": [
+    "au milieu du XIXe",
+    "de la chasse commerciale"
+   ]
+  },
+  {
+   "id": "requinblanc",
+   "date": "",
+   "title": "Un seul animal chasse le grand requin blanc adulte",
+   "text": "C'est l'orque, son unique prédatrice documentée.",
+   "url": "https://fr.wikipedia.org/wiki/Grand_requin_blanc",
+   "theme": "nature",
+   "quote": [
+    "L'orque est en effet",
+    "documentée à l'âge adulte"
+   ]
+  },
+  {
+   "id": "thon",
+   "date": "",
+   "title": "Le thon rouge a le sang chaud",
+   "text": "Il peut ainsi chasser dans des eaux très froides. Les plus grands pèsent plus de 650 kilos.",
+   "url": "https://fr.wikipedia.org/wiki/Thunnus_thynnus",
+   "theme": "nature",
+   "quote": [
+    "Grâce à son sang",
+    "des eaux très froides"
+   ]
+  },
+  {
+   "id": "wollemi",
+   "date": "",
+   "title": "Un arbre resté inconnu jusqu'en 1994",
+   "text": "Le pin de Wollemi pousse dans des gorges, à 200 km de Sydney. Il y en a moins d'une centaine.",
+   "url": "https://fr.wikipedia.org/wiki/Wollemia_nobilis",
+   "theme": "nature",
+   "quote": [
+    "Découvert en 1994 dans",
+    "au nord-ouest de Sydney"
+   ]
+  },
+  {
+   "id": "megalodon",
+   "date": "",
+   "title": "On ne sait pas vraiment à quoi ressemblait le mégalodon",
+   "text": "On n'a retrouvé que des restes fragmentaires de ce requin géant, disparu il y a environ 3,6 millions d'années.",
+   "url": "https://fr.wikipedia.org/wiki/M%C3%A9galodon",
+   "theme": "nature",
+   "quote": [
+    "n'est connu que par des restes fragmentaires"
+   ]
+  },
+  {
+   "id": "trex",
+   "date": "",
+   "title": "« T. rex » veut dire « roi des lézards tyrans »",
+   "text": "Ses petits bras ne portaient que deux doigts griffus.",
+   "url": "https://fr.wikipedia.org/wiki/Tyrannosaurus",
+   "theme": "nature",
+   "quote": [
+    "signifie « roi des lézards tyrans"
+   ]
+  },
+  {
+   "id": "vanille",
+   "date": "",
+   "title": "La vanille vient d'une orchidée",
+   "text": "L'épice est le fruit de cette plante grimpante d'Amérique centrale.",
+   "url": "https://fr.wikipedia.org/wiki/Vanille",
+   "theme": "nature",
+   "quote": [
+    "une épice constituée par",
+    "lianescentes tropicales d'origine mésoaméricaine"
+   ]
+  },
+  {
+   "id": "svalbard",
+   "date": "",
+   "title": "Un coffre-fort pour les graines du monde entier",
+   "text": "Il est creusé sur une île norvégienne, à environ 1 120 km du pôle Nord, pour préserver les plantes que l'on cultive pour se nourrir.",
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_mondiale_de_semences_du_Svalbard",
+   "theme": "nature",
+   "quote": [
+    "chambre forte souterraine sur",
+    "l'île norvégienne du Spitzberg"
+   ],
+   "photo": "Longyearbyen"
+  },
+  {
+   "id": "goodall",
+   "date": "",
+   "title": "Les chimpanzés se servent d'outils",
+   "text": "Jane Goodall est la première scientifique à avoir observé qu'ils en utilisent pour s'alimenter.",
+   "url": "https://fr.wikipedia.org/wiki/Jane_Goodall",
+   "theme": "nature",
+   "quote": [
+    "Elle est la première",
+    "des outils pour s'alimenter"
+   ]
+  },
+  {
+   "id": "repgoodall",
+   "date": "1er octobre 2025",
+   "title": "Mort de Jane Goodall, qui étudiait les chimpanzés",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jane_Goodall",
+   "theme": "nature",
+   "quote": [
+    "morte le 1er octobre 2025"
+   ]
+  },
+  {
+   "id": "repfossey",
+   "date": "26 décembre 1985",
+   "title": "Assassinat de Dian Fossey, au Rwanda",
+   "text": "Elle est l'autrice de « Gorilles dans la brume ».",
+   "url": "https://fr.wikipedia.org/wiki/Dian_Fossey",
+   "theme": "nature",
+   "quote": [
+    "assassinée le 26 décembre",
+    "des Virunga au Rwanda"
+   ]
+  },
+  {
+   "id": "reploup",
+   "date": "1992",
+   "title": "Le loup revient en France",
+   "text": "Il arrive d'Italie, dans le parc national du Mercantour.",
+   "url": "https://fr.wikipedia.org/wiki/Parc_national_du_Mercantour",
+   "theme": "nature",
+   "quote": [
+    "C'est là que le",
+    "en 1992 depuis l'Italie"
+   ]
+  },
+  {
+   "id": "repbison",
+   "date": "1927",
+   "title": "Les derniers bisons d'Europe sauvages sont tués",
+   "text": "L'espèce est ensuite réintroduite à partir de douze animaux de parcs zoologiques.",
+   "url": "https://fr.wikipedia.org/wiki/Bison_d%27Europe",
+   "theme": "nature",
+   "quote": [
+    "les derniers spécimens sauvages",
+    "en Pologne en 1927"
+   ]
+  },
+  {
+   "id": "repexxon",
+   "date": "1989",
+   "title": "Marée noire de l'Exxon Valdez, en Alaska",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Exxon_Valdez",
+   "theme": "nature",
+   "quote": [
+    "qui s'échoua en 1989",
+    "une importante marée noire"
+   ]
+  },
+  {
+   "id": "repgreenpeace",
+   "date": "1971",
+   "title": "Fondation de Greenpeace",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Greenpeace",
+   "theme": "nature",
+   "quote": [
+    "Fondée en 1971"
+   ]
+  },
+  {
+   "id": "repwwf",
+   "date": "1961",
+   "title": "Création du WWF, le Fonds mondial pour la nature",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/WWF",
+   "theme": "nature",
+   "quote": [
+    "créée en 1961"
+   ]
+  },
+  {
+   "id": "repuicn",
+   "date": "5 octobre 1948",
+   "title": "Naissance de l'Union pour la conservation de la nature",
+   "text": "Elle est créée après une conférence à Fontainebleau.",
+   "url": "https://fr.wikipedia.org/wiki/Union_internationale_pour_la_conservation_de_la_nature",
+   "theme": "nature",
+   "quote": [
+    "Fondée le 5 octobre",
+    "internationale tenue à Fontainebleau"
+   ],
+   "photo": "Château de Fontainebleau"
+  },
+  {
+   "id": "repcousteau",
+   "date": "25 juin 1997",
+   "title": "Mort du commandant Cousteau",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jacques-Yves_Cousteau",
+   "theme": "nature",
+   "quote": [
+    "mort le 25 juin 1997"
+   ]
+  },
+  {
+   "id": "replinne",
+   "date": "23 mai 1707",
+   "title": "Naissance de Carl von Linné",
+   "text": "On lui doit les bases du système qui donne deux noms à chaque espèce.",
+   "url": "https://fr.wikipedia.org/wiki/Carl_von_Linn%C3%A9",
+   "theme": "nature",
+   "quote": [
+    "qui a posé les",
+    "de la nomenclature binominale"
+   ]
+  },
+  {
+   "id": "repbuffon",
+   "date": "7 septembre 1707",
+   "title": "Naissance du naturaliste Buffon",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Georges-Louis_Leclerc_de_Buffon",
+   "theme": "nature",
+   "quote": [
+    "né à Montbard le 7 septembre 1707"
+   ]
+  },
+  {
+   "id": "repfabre",
+   "date": "21 décembre 1823",
+   "title": "Naissance de Jean-Henri Fabre, spécialiste des insectes",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Henri_Fabre",
+   "theme": "nature",
+   "quote": [
+    "né le 21 décembre 1823"
+   ]
+  },
+  {
+   "id": "repgraines",
+   "date": "26 février 2008",
+   "title": "Inauguration de la réserve mondiale de graines",
+   "text": "Elle se trouve en Norvège, sur l'île du Spitzberg.",
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_mondiale_de_semences_du_Svalbard",
+   "theme": "nature",
+   "quote": [
+    "L'inauguration officielle a eu",
+    "le 26 février 2008"
+   ],
+   "photo": "Longyearbyen"
+  },
+  {
+   "id": "reptempete",
+   "date": "26 décembre 1999",
+   "title": "Première des deux tempêtes de décembre 1999",
+   "text": "Lothar et Martin traversent l'Europe en trois jours et font 140 morts.",
+   "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAtes_de_fin_d%C3%A9cembre_1999_en_Europe",
+   "theme": "nature",
+   "quote": [
+    "nommées respectivement Lothar et",
+    "et 28 décembre 1999"
+   ]
+  },
+  {
+   "id": "repcanicule",
+   "date": "2003",
+   "title": "Canicule en Europe",
+   "text": "De nombreux records de température tombent dans la première quinzaine d'août.",
+   "url": "https://fr.wikipedia.org/wiki/Canicule_d%27ao%C3%BBt_2003_en_Europe",
+   "theme": "nature",
+   "quote": [
+    "de nombreux records de",
+    "la première quinzaine d'août"
+   ]
+  },
+  {
+   "id": "repmaathai",
+   "date": "8 octobre 2004",
+   "title": "Prix Nobel de la paix pour Wangari Maathai",
+   "text": "Cette Kényane s'était engagée contre la déforestation.",
+   "url": "https://fr.wikipedia.org/wiki/Wangari_Muta_Maathai",
+   "theme": "nature",
+   "quote": [
+    "Le 8 octobre 2004,",
+    "Nobel de la paix"
+   ]
+  },
+  {
+   "id": "reprhino",
+   "date": "11 novembre 2011",
+   "title": "Le rhinocéros noir d'Afrique de l'Ouest est déclaré éteint",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Rhinoc%C3%A9ros_noir",
+   "theme": "nature",
+   "quote": [
+    "est déclarée éteinte le 11 novembre 2011"
    ]
   },
   {
