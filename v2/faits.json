@@ -1,5 +1,5 @@
 {
- "version": 29974934,
+ "version": 29975603,
  "facts": [
   {
    "id": "danse",
@@ -1698,6 +1698,149 @@
    ]
   },
   {
+   "id": "repcamus",
+   "date": "1957",
+   "title": "Prix Nobel de littérature pour Albert Camus",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Albert_Camus",
+   "theme": "arts",
+   "quote": [
+    "lauréat du prix Nobel",
+    "de littérature en 1957"
+   ]
+  },
+  {
+   "id": "repernaux",
+   "date": "2022",
+   "title": "Prix Nobel de littérature pour Annie Ernaux",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Annie_Ernaux",
+   "theme": "arts",
+   "quote": [
+    "lauréate du prix Nobel",
+    "est décerné en 2022"
+   ]
+  },
+  {
+   "id": "repacademie",
+   "date": "1635",
+   "title": "L'Académie française devient officielle",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_fran%C3%A7aise",
+   "theme": "arts",
+   "quote": [
+    "officialisée en 1635 par",
+    "le cardinal de Richelieu"
+   ]
+  },
+  {
+   "id": "repcomediefr",
+   "date": "1680",
+   "title": "Fondation de la Comédie-Française",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Com%C3%A9die-Fran%C3%A7aise",
+   "theme": "arts",
+   "quote": [
+    "fondée en 1680"
+   ]
+  },
+  {
+   "id": "repnotredame",
+   "date": "15 avril 2019",
+   "title": "Incendie de Notre-Dame de Paris",
+   "text": "Il dure près de quinze heures. La cathédrale rouvre en décembre 2024.",
+   "url": "https://fr.wikipedia.org/wiki/Incendie_de_Notre-Dame_de_Paris",
+   "theme": "arts",
+   "quote": [
+    "les 15 et 16",
+    "près de quinze heures"
+   ]
+  },
+  {
+   "id": "reporsay",
+   "date": "1986",
+   "title": "Inauguration du musée d'Orsay",
+   "text": "Il occupe une ancienne gare.",
+   "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay",
+   "theme": "arts",
+   "quote": [
+    "Inauguré en 1986, il",
+    "dans l'ancienne gare d'Orsay"
+   ],
+   "photo": "Gare d'Orsay"
+  },
+  {
+   "id": "repgarnier",
+   "date": "5 janvier 1875",
+   "title": "Inauguration de l'opéra Garnier",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_Garnier",
+   "theme": "arts",
+   "quote": [
+    "inauguré le 5 janvier 1875"
+   ]
+  },
+  {
+   "id": "repmodiano",
+   "date": "2014",
+   "title": "Prix Nobel de littérature pour Patrick Modiano",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Patrick_Modiano",
+   "theme": "arts",
+   "quote": [
+    "En 2014, son œuvre",
+    "prix Nobel de littérature"
+   ]
+  },
+  {
+   "id": "reppiaf",
+   "date": "10 octobre 1963",
+   "title": "Mort d'Édith Piaf",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf",
+   "theme": "arts",
+   "quote": [
+    "morte le 10 octobre 1963"
+   ]
+  },
+  {
+   "id": "repmonet",
+   "date": "1874",
+   "title": "Première exposition impressionniste",
+   "text": "Le mouvement doit son nom à un tableau de Claude Monet, « Impression, soleil levant ».",
+   "url": "https://fr.wikipedia.org/wiki/Impression,_Soleil_levant",
+   "theme": "arts",
+   "quote": [
+    "la première exposition impressionniste",
+    "au courant de l'impressionnisme"
+   ]
+  },
+  {
+   "id": "reposcars",
+   "date": "1929",
+   "title": "Première remise des Oscars",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Oscars_du_cin%C3%A9ma",
+   "theme": "arts",
+   "quote": [
+    "décernées chaque année depuis 1929"
+   ],
+   "photo": "Panneau Hollywood"
+  },
+  {
+   "id": "repparasite",
+   "date": "2020",
+   "title": "« Parasite » remporte l'Oscar du meilleur film",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Oscars_du_cin%C3%A9ma",
+   "theme": "arts",
+   "quote": [
+    "En 2020, Parasite de",
+    "le premier long métrage"
+   ],
+   "photo": "Bong Joon-ho"
+  },
+  {
    "id": "antarctique",
    "date": "",
    "title": "Un continent sous 1,6 km de glace",
@@ -2218,6 +2361,179 @@
    ]
   },
   {
+   "id": "repcolomb",
+   "date": "1492",
+   "title": "Christophe Colomb atteint l'Amérique",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Christophe_Colomb",
+   "theme": "geographie",
+   "quote": [
+    "en octobre 1492"
+   ]
+  },
+  {
+   "id": "repbrasilia",
+   "date": "21 avril 1960",
+   "title": "Inauguration de Brasilia",
+   "text": "La construction de cette ville nouvelle n'avait commencé qu'en 1956.",
+   "url": "https://fr.wikipedia.org/wiki/Brasilia",
+   "theme": "geographie",
+   "quote": [
+    "débute en 1956, pour",
+    "le 21 avril 1960"
+   ],
+   "photo": "Cathédrale de Brasilia"
+  },
+  {
+   "id": "repburj",
+   "date": "4 janvier 2010",
+   "title": "Inauguration de la Burj Khalifa, à Dubaï",
+   "text": "Cette tour mesure 828 mètres.",
+   "url": "https://fr.wikipedia.org/wiki/Burj_Khalifa",
+   "theme": "geographie",
+   "quote": [
+    "ont eu lieu le 4 janvier 2010"
+   ]
+  },
+  {
+   "id": "repsuez",
+   "date": "1869",
+   "title": "Fin du percement du canal de Suez",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Canal_de_Suez",
+   "theme": "geographie",
+   "quote": [
+    "Percé entre 1859 et 1869"
+   ]
+  },
+  {
+   "id": "repempire",
+   "date": "1er mai 1931",
+   "title": "Inauguration de l'Empire State Building, à New York",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Empire_State_Building",
+   "theme": "geographie",
+   "quote": [
+    "Inauguré le 1er mai 1931"
+   ]
+  },
+  {
+   "id": "reporient",
+   "date": "1883",
+   "title": "Naissance de l'Orient-Express",
+   "text": "Ce train de luxe relie d'abord Paris à Vienne.",
+   "url": "https://fr.wikipedia.org/wiki/Orient-Express",
+   "theme": "geographie",
+   "quote": [
+    "depuis 1883, assure la",
+    "entre Paris et Vienne"
+   ]
+  },
+  {
+   "id": "repsanfrancisco",
+   "date": "18 avril 1906",
+   "title": "Séisme de San Francisco",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1906_%C3%A0_San_Francisco",
+   "theme": "geographie",
+   "quote": [
+    "au matin du mercredi 18 avril 1906"
+   ]
+  },
+  {
+   "id": "reptsunami",
+   "date": "26 décembre 2004",
+   "title": "Séisme et tsunami dans l'océan Indien",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_et_tsunami_de_2004_dans_l%27oc%C3%A9an_Indien",
+   "theme": "geographie",
+   "quote": [
+    "séisme du 26 décembre",
+    "2004 dans l'océan Indien"
+   ]
+  },
+  {
+   "id": "reptoureiffel",
+   "date": "1889",
+   "title": "La tour Eiffel accueille l'Exposition universelle",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
+   "theme": "geographie",
+   "quote": [
+    "pour l'Exposition universelle de Paris de 1889"
+   ]
+  },
+  {
+   "id": "reptranssib",
+   "date": "5 octobre 1916",
+   "title": "Fin de la construction du Transsibérien",
+   "text": "Elle s'achève avec l'ouverture d'un pont sur le fleuve Amour.",
+   "url": "https://fr.wikipedia.org/wiki/Transsib%C3%A9rien",
+   "theme": "geographie",
+   "quote": [
+    "Sa construction s'achève le",
+    "du pont sur l’Amour"
+   ]
+  },
+  {
+   "id": "repmanche",
+   "date": "6 mai 1994",
+   "title": "Inauguration du tunnel sous la Manche",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Manche",
+   "theme": "geographie",
+   "quote": [
+    "Le tunnel est inauguré",
+    "le 6 mai 1994"
+   ],
+   "photo": "Eurostar"
+  },
+  {
+   "id": "repmillau",
+   "date": "14 décembre 2004",
+   "title": "Inauguration du viaduc de Millau",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Viaduc_de_Millau",
+   "theme": "geographie",
+   "quote": [
+    "inauguré le 14 décembre 2004"
+   ]
+  },
+  {
+   "id": "reppelee",
+   "date": "8 mai 1902",
+   "title": "La montagne Pelée détruit Saint-Pierre, en Martinique",
+   "text": "Plus de 30 000 personnes meurent.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_de_la_montagne_Pel%C3%A9e_en_1902",
+   "theme": "geographie",
+   "quote": [
+    "plus de 30 000 personnes sont mortes"
+   ]
+  },
+  {
+   "id": "repkrakatoa",
+   "date": "27 août 1883",
+   "title": "Fin de la grande éruption du Krakatoa",
+   "text": "Son éruption la plus violente avait commencé la veille, entre Sumatra et Java.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_du_Krakatoa_en_1883",
+   "theme": "geographie",
+   "quote": [
+    "commence le 26 août 1883"
+   ]
+  },
+  {
+   "id": "replisbonne",
+   "date": "1er novembre 1755",
+   "title": "Séisme de Lisbonne",
+   "text": "Il fait entre 50 000 et 70 000 morts.",
+   "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1755_%C3%A0_Lisbonne",
+   "theme": "geographie",
+   "quote": [
+    "survenu le 1er novembre",
+    "et 70 000 morts"
+   ]
+  },
+  {
    "id": "zanzibar",
    "date": "1896",
    "title": "Une guerre de 38 minutes",
@@ -2658,6 +2974,734 @@
    "quote": [
     "comme le détroit de",
     "créer de nouvelles terres"
+   ]
+  },
+  {
+   "id": "reparmistice",
+   "date": "11 novembre 1918",
+   "title": "Armistice de la Première Guerre mondiale",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918",
+   "theme": "histoire",
+   "quote": [
+    "signé le lundi 11",
+    "à 5 h 15"
+   ]
+  },
+  {
+   "id": "repversailles",
+   "date": "28 juin 1919",
+   "title": "Signature du traité de Versailles",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles",
+   "theme": "histoire",
+   "quote": [
+    "signé à Versailles le",
+    "l'Allemagne et les Alliés"
+   ]
+  },
+  {
+   "id": "repsarajevo",
+   "date": "28 juin 1914",
+   "title": "Assassinat de François-Ferdinand à Sarajevo",
+   "text": "L'archiduc était l'héritier de l'Empire austro-hongrois. Son épouse, Sophie Chotek, est tuée avec lui.",
+   "url": "https://fr.wikipedia.org/wiki/Attentat_de_Sarajevo",
+   "theme": "histoire",
+   "quote": [
+    "dimanche 28 juin 1914",
+    "héritier de l'Empire austro-hongrois"
+   ]
+  },
+  {
+   "id": "repverdun",
+   "date": "21 février 1916",
+   "title": "Début de la bataille de Verdun",
+   "text": "Elle dure jusqu'au 18 décembre et fait plus de 700 000 morts, disparus ou blessés.",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun",
+   "theme": "histoire",
+   "quote": [
+    "plus de 700 000",
+    "(morts, disparus ou blessés"
+   ]
+  },
+  {
+   "id": "reppearl",
+   "date": "7 décembre 1941",
+   "title": "Le Japon attaque Pearl Harbor",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor",
+   "theme": "histoire",
+   "quote": [
+    "le 7 décembre 1941",
+    "navale de Pearl Harbor"
+   ]
+  },
+  {
+   "id": "repappel",
+   "date": "18 juin 1940",
+   "title": "L'appel du général de Gaulle",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin",
+   "theme": "histoire",
+   "quote": [
+    "sur les ondes de",
+    "le 18 juin 1940"
+   ]
+  },
+  {
+   "id": "repdday",
+   "date": "6 juin 1944",
+   "title": "Débarquement de Normandie",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie",
+   "theme": "histoire",
+   "quote": [
+    "dans la nuit du",
+    "au 6 juin 1944"
+   ]
+  },
+  {
+   "id": "repprovence",
+   "date": "15 août 1944",
+   "title": "Débarquement de Provence",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Provence",
+   "theme": "histoire",
+   "quote": [
+    "à partir du 15 août 1944"
+   ]
+  },
+  {
+   "id": "repparis",
+   "date": "25 août 1944",
+   "title": "Paris est libéré",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris",
+   "theme": "histoire",
+   "quote": [
+    "du 19 au 25 août 1944"
+   ]
+  },
+  {
+   "id": "repbastille",
+   "date": "14 juillet 1789",
+   "title": "Prise de la Bastille",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille",
+   "theme": "histoire",
+   "quote": [
+    "survenue le mardi 14",
+    "juillet 1789 à Paris"
+   ]
+  },
+  {
+   "id": "repesclavage",
+   "date": "27 avril 1848",
+   "title": "La France abolit définitivement l'esclavage",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9cret_d%27abolition_de_l%27esclavage_du_27_avril_1848",
+   "theme": "histoire",
+   "quote": [
+    "signé le 27 avril 1848"
+   ]
+  },
+  {
+   "id": "repsacre",
+   "date": "2 décembre 1804",
+   "title": "Sacre de Napoléon Ier à Notre-Dame de Paris",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Sacre_de_Napol%C3%A9on_Ier",
+   "theme": "histoire",
+   "quote": [
+    "dimanche 2 décembre 1804,",
+    "à Notre-Dame de Paris"
+   ]
+  },
+  {
+   "id": "repausterlitz",
+   "date": "2 décembre 1805",
+   "title": "Bataille d'Austerlitz",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz",
+   "theme": "histoire",
+   "quote": [
+    "le lundi 2 décembre 1805"
+   ]
+  },
+  {
+   "id": "repwaterloo",
+   "date": "18 juin 1815",
+   "title": "Bataille de Waterloo",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo",
+   "theme": "histoire",
+   "quote": [
+    "le 18 juin 1815, en Belgique"
+   ]
+  },
+  {
+   "id": "repmarignan",
+   "date": "1515",
+   "title": "Victoire de François Ier à Marignan",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Marignan",
+   "theme": "histoire",
+   "quote": [
+    "Première victoire du jeune roi François Ier"
+   ]
+  },
+  {
+   "id": "repazincourt",
+   "date": "25 octobre 1415",
+   "title": "Bataille d'Azincourt",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt",
+   "theme": "histoire",
+   "quote": [
+    "se déroule le 25 octobre 1415"
+   ]
+  },
+  {
+   "id": "rephastings",
+   "date": "14 octobre 1066",
+   "title": "Bataille d'Hastings",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Hastings",
+   "theme": "histoire",
+   "quote": [
+    "le 14 octobre 1066"
+   ]
+  },
+  {
+   "id": "repconstantinople",
+   "date": "29 mai 1453",
+   "title": "Les Ottomans prennent Constantinople",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Chute_de_Constantinople",
+   "theme": "histoire",
+   "quote": [
+    "le 29 mai 1453,",
+    "conduites par Mehmed II"
+   ]
+  },
+  {
+   "id": "repjeanne",
+   "date": "30 mai 1431",
+   "title": "Mort de Jeanne d'Arc à Rouen",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jeanne_d%27Arc",
+   "theme": "histoire",
+   "quote": [
+    "morte sur le bûcher",
+    "mai 1431 à Rouen"
+   ]
+  },
+  {
+   "id": "rephugues",
+   "date": "987",
+   "title": "Hugues Capet devient roi des Francs",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Hugues_Capet",
+   "theme": "histoire",
+   "quote": [
+    "puis roi des Francs (987-996"
+   ]
+  },
+  {
+   "id": "repcharlemagne",
+   "date": "800",
+   "title": "Charlemagne est couronné empereur à Rome",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Charlemagne",
+   "theme": "histoire",
+   "quote": [
+    "est couronné empereur à",
+    "ou 25 décembre 800"
+   ]
+  },
+  {
+   "id": "repnantes",
+   "date": "1598",
+   "title": "Henri IV promulgue l'édit de Nantes",
+   "text": "Il accorde aux protestants des droits religieux, civils et politiques dans certaines parties du royaume.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89dit_de_Nantes",
+   "theme": "histoire",
+   "quote": [
+    "promulgué en avril 1598",
+    "de France Henri IV"
+   ]
+  },
+  {
+   "id": "repusa",
+   "date": "4 juillet 1776",
+   "title": "Déclaration d'indépendance des États-Unis",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_d%27ind%C3%A9pendance_des_%C3%89tats-Unis",
+   "theme": "histoire",
+   "quote": [
+    "le 4 juillet 1776"
+   ]
+  },
+  {
+   "id": "repoctobre",
+   "date": "7 novembre 1917",
+   "title": "La révolution d'Octobre commence en Russie",
+   "text": "Elle a lieu en novembre selon notre calendrier, mais le 25 octobre selon le calendrier julien.",
+   "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_d%27Octobre",
+   "theme": "histoire",
+   "quote": [
+    "selon le calendrier julien,",
+    "dans le calendrier grégorien"
+   ]
+  },
+  {
+   "id": "repkrach",
+   "date": "24 octobre 1929",
+   "title": "Début du krach de la Bourse de New York",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Krach_de_1929",
+   "theme": "histoire",
+   "quote": [
+    "entre le jeudi 24",
+    "mardi 29 octobre 1929"
+   ]
+  },
+  {
+   "id": "reponu",
+   "date": "24 octobre 1945",
+   "title": "Création de l'ONU",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies",
+   "theme": "histoire",
+   "quote": [
+    "instituée le 24 octobre 1945"
+   ],
+   "photo": "Siège des Nations unies"
+  },
+  {
+   "id": "repdudh",
+   "date": "10 décembre 1948",
+   "title": "Adoption de la Déclaration universelle des droits de l'homme",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_universelle_des_droits_de_l%27homme",
+   "theme": "histoire",
+   "quote": [
+    "le 10 décembre 1948 à Paris"
+   ]
+  },
+  {
+   "id": "replaicite",
+   "date": "9 décembre 1905",
+   "title": "Loi de séparation des Églises et de l'État",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Loi_du_9_d%C3%A9cembre_1905_concernant_la_s%C3%A9paration_des_%C3%89glises_et_de_l%27%C3%89tat",
+   "theme": "histoire",
+   "quote": [
+    "Adoptée le 9 décembre 1905"
+   ]
+  },
+  {
+   "id": "repcinquieme",
+   "date": "4 octobre 1958",
+   "title": "La Constitution de la Ve République entre en vigueur",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
+   "theme": "histoire",
+   "quote": [
+    "en vigueur en France",
+    "du 4 octobre 1958"
+   ]
+  },
+  {
+   "id": "repevian",
+   "date": "18 mars 1962",
+   "title": "Signature des accords d'Évian",
+   "text": "Un cessez-le-feu s'applique en Algérie dès le lendemain à midi.",
+   "url": "https://fr.wikipedia.org/wiki/Accords_d%27%C3%89vian",
+   "theme": "histoire",
+   "quote": [
+    "dès le lendemain 19 mars à midi"
+   ]
+  },
+  {
+   "id": "repelysee",
+   "date": "22 janvier 1963",
+   "title": "Traité de l'Élysée entre la France et l'Allemagne",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_l%27%C3%89lys%C3%A9e",
+   "theme": "histoire",
+   "quote": [
+    "signé au palais de",
+    "le 22 janvier 1963"
+   ]
+  },
+  {
+   "id": "repreve",
+   "date": "28 août 1963",
+   "title": "Martin Luther King prononce « I have a dream »",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Martin_Luther_King",
+   "theme": "histoire",
+   "quote": [
+    "I have a dream",
+    "le 28 août 1963"
+   ]
+  },
+  {
+   "id": "repveil",
+   "date": "17 janvier 1975",
+   "title": "La loi Veil dépénalise l'avortement en France",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Loi_Veil",
+   "theme": "histoire",
+   "quote": [
+    "une dépénalisation de l'avortement en France"
+   ]
+  },
+  {
+   "id": "repmandela",
+   "date": "1994",
+   "title": "Nelson Mandela devient président de l'Afrique du Sud",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Nelson_Mandela",
+   "theme": "histoire",
+   "quote": [
+    "président de la république",
+    "de 1994 à 1999"
+   ]
+  },
+  {
+   "id": "repurss",
+   "date": "26 décembre 1991",
+   "title": "Fin de l'URSS",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Dislocation_de_l%27URSS",
+   "theme": "histoire",
+   "quote": [
+    "se produit le 26 décembre 1991"
+   ]
+  },
+  {
+   "id": "repeuro",
+   "date": "1er janvier 2002",
+   "title": "Mise en circulation des pièces et billets en euros",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Euro",
+   "theme": "histoire",
+   "quote": [
+    "mis en circulation le 1er janvier 2002"
+   ]
+  },
+  {
+   "id": "reptitanic",
+   "date": "15 avril 1912",
+   "title": "Naufrage du Titanic",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Titanic",
+   "theme": "histoire",
+   "quote": [
+    "dans la nuit du",
+    "au 15 avril 1912"
+   ]
+  },
+  {
+   "id": "rephuitmai",
+   "date": "8 mai 1945",
+   "title": "Capitulation de l'Allemagne nazie",
+   "text": "Une première capitulation est signée à Reims le 7 mai. Une seconde l'est à Berlin, le 8 mai au soir.",
+   "url": "https://fr.wikipedia.org/wiki/Actes_de_capitulation_du_Troisi%C3%A8me_Reich",
+   "theme": "histoire",
+   "quote": [
+    "signée à Reims le",
+    "en vigueur le lendemain"
+   ]
+  },
+  {
+   "id": "repmurb",
+   "date": "13 août 1961",
+   "title": "Construction du mur de Berlin",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Mur_de_Berlin",
+   "theme": "histoire",
+   "quote": [
+    "dès la nuit du",
+    "au 13 août 1961"
+   ]
+  },
+  {
+   "id": "reptraiteverdun",
+   "date": "843",
+   "title": "Traité de Verdun",
+   "text": "Trois petits-fils de Charlemagne se partagent son empire.",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Verdun",
+   "theme": "histoire",
+   "quote": [
+    "petits-fils de Charlemagne, qui",
+    "se partagent ses territoires"
+   ],
+   "photo": "Charles II le Chauve"
+  },
+  {
+   "id": "repobama",
+   "date": "2008",
+   "title": "Barack Obama est élu président des États-Unis",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Barack_Obama",
+   "theme": "histoire",
+   "quote": [
+    "à l'élection présidentielle de",
+    "le républicain John McCain"
+   ]
+  },
+  {
+   "id": "repdreyfus",
+   "date": "1894",
+   "title": "Condamnation du capitaine Dreyfus",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Affaire_Dreyfus",
+   "theme": "histoire",
+   "quote": [
+    "La condamnation fin 1894 du capitaine Dreyfus"
+   ]
+  },
+  {
+   "id": "repseptembre",
+   "date": "11 septembre 2001",
+   "title": "Attentats aux États-Unis",
+   "text": "Ils font 2 977 morts.",
+   "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001",
+   "theme": "histoire",
+   "quote": [
+    "provoquant la mort de 2 977 personnes"
+   ]
+  },
+  {
+   "id": "repcommune",
+   "date": "18 mars 1871",
+   "title": "Début de la Commune de Paris",
+   "text": "Elle dure 72 jours.",
+   "url": "https://fr.wikipedia.org/wiki/Commune_de_Paris",
+   "theme": "histoire",
+   "quote": [
+    "dura 72 jours, du 18 mars 1871"
+   ]
+  },
+  {
+   "id": "repfront",
+   "date": "1936",
+   "title": "Victoire du Front populaire aux élections",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Front_populaire_(France)",
+   "theme": "histoire",
+   "quote": [
+    "Remportant une majorité de sièges"
+   ],
+   "photo": "Léon Blum"
+  },
+  {
+   "id": "reppacs",
+   "date": "1999",
+   "title": "Création du pacs",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Pacte_civil_de_solidarit%C3%A9",
+   "theme": "histoire",
+   "quote": [
+    "le pacs a été instauré en 1999"
+   ],
+   "photo": "Palais Bourbon"
+  },
+  {
+   "id": "reppeine",
+   "date": "9 octobre 1981",
+   "title": "Abolition de la peine de mort en France",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Peine_de_mort_en_France",
+   "theme": "histoire",
+   "quote": [
+    "finalement abolie par la",
+    "du 9 octobre 1981"
+   ]
+  },
+  {
+   "id": "reptlisbonne",
+   "date": "13 décembre 2007",
+   "title": "Signature du traité de Lisbonne",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Lisbonne",
+   "theme": "histoire",
+   "quote": [
+    "signé le 13 décembre 2007 à Lisbonne"
+   ],
+   "photo": "Monastère des Hiéronymites"
+  },
+  {
+   "id": "repecole",
+   "date": "28 mars 1882",
+   "title": "L'école devient obligatoire en France",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Lois_Jules_Ferry",
+   "theme": "histoire",
+   "quote": [
+    "loi du 28 mars 1882"
+   ]
+  },
+  {
+   "id": "repmariage",
+   "date": "17 mai 2013",
+   "title": "Mariage pour tous en France",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Mariage_entre_personnes_de_m%C3%AAme_sexe_en_France",
+   "theme": "histoire",
+   "quote": [
+    "est reconnu depuis le 17 mai 2013"
+   ]
+  },
+  {
+   "id": "repsecu",
+   "date": "4 octobre 1945",
+   "title": "Création de la Sécurité sociale en France",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_sociale_(France)",
+   "theme": "histoire",
+   "quote": [
+    "le 4 et le 19 octobre 1945"
+   ],
+   "photo": "Ambroise Croizat"
+  },
+  {
+   "id": "replincoln",
+   "date": "15 avril 1865",
+   "title": "Mort d'Abraham Lincoln, assassiné",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Abraham_Lincoln",
+   "theme": "histoire",
+   "quote": [
+    "mort assassiné le 15 avril 1865"
+   ]
+  },
+  {
+   "id": "repbouvines",
+   "date": "27 juillet 1214",
+   "title": "Bataille de Bouvines",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bouvines",
+   "theme": "histoire",
+   "quote": [
+    "le dimanche 27 juillet 1214"
+   ]
+  },
+  {
+   "id": "rephiroshima",
+   "date": "6 août 1945",
+   "title": "Bombardement atomique d'Hiroshima",
+   "text": "Nagasaki est bombardée trois jours plus tard.",
+   "url": "https://fr.wikipedia.org/wiki/Bombardements_atomiques_d%27Hiroshima_et_de_Nagasaki",
+   "theme": "histoire",
+   "quote": [
+    "les 6 et 9",
+    "sur les villes d'Hiroshima"
+   ]
+  },
+  {
+   "id": "repcode",
+   "date": "21 mars 1804",
+   "title": "Napoléon Bonaparte promulgue le Code civil",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Code_civil_(France)",
+   "theme": "histoire",
+   "quote": [
+    "Promulgué le 21 mars",
+    "XII) par Napoléon Bonaparte"
+   ]
+  },
+  {
+   "id": "repsecession",
+   "date": "12 avril 1861",
+   "title": "Début de la guerre de Sécession, aux États-Unis",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Guerre_de_S%C3%A9cession",
+   "theme": "histoire",
+   "quote": [
+    "Les combats commencent le 12 avril 1861"
+   ]
+  },
+  {
+   "id": "repkennedy",
+   "date": "22 novembre 1963",
+   "title": "Assassinat de John Fitzgerald Kennedy",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/John_Fitzgerald_Kennedy",
+   "theme": "histoire",
+   "quote": [
+    "mort assassiné le 22 novembre 1963"
+   ]
+  },
+  {
+   "id": "replouis14",
+   "date": "1er septembre 1715",
+   "title": "Mort de Louis XIV",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Louis_XIV",
+   "theme": "histoire",
+   "quote": [
+    "mort le 1er septembre 1715"
+   ]
+  },
+  {
+   "id": "replouis16",
+   "date": "21 janvier 1793",
+   "title": "Exécution de Louis XVI",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Louis_XVI",
+   "theme": "histoire",
+   "quote": [
+    "mort guillotiné le 21 janvier 1793"
+   ]
+  },
+  {
+   "id": "repantoinette",
+   "date": "16 octobre 1793",
+   "title": "Exécution de Marie-Antoinette",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Marie-Antoinette_d%27Autriche",
+   "theme": "histoire",
+   "quote": [
+    "elle meurt guillotinée le 16 octobre 1793"
+   ]
+  },
+  {
+   "id": "repschuman",
+   "date": "9 mai 1950",
+   "title": "Déclaration de Robert Schuman",
+   "text": "Elle est considérée comme le texte fondateur de la construction européenne.",
+   "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_du_9_mai_1950",
+   "theme": "histoire",
+   "quote": [
+    "le texte fondateur de la construction européenne"
+   ]
+  },
+  {
+   "id": "repinde",
+   "date": "1947",
+   "title": "L'Inde devient indépendante",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi",
+   "theme": "histoire",
+   "quote": [
+    "En août 1947, l'indépendance",
+    "accordée par le Royaume-Uni"
+   ]
+  },
+  {
+   "id": "repgandhi",
+   "date": "30 janvier 1948",
+   "title": "Assassinat de Gandhi",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi",
+   "theme": "histoire",
+   "quote": [
+    "mort assassiné à New",
+    "le 30 janvier 1948"
    ]
   },
   {
@@ -3296,6 +4340,99 @@
    ]
   },
   {
+   "id": "repcites",
+   "date": "3 mars 1973",
+   "title": "Signature de la convention qui protège les espèces menacées",
+   "text": "Elle encadre le commerce international des animaux et des plantes sauvages.",
+   "url": "https://fr.wikipedia.org/wiki/Convention_sur_le_commerce_international_des_esp%C3%A8ces_de_faune_et_de_flore_sauvages_menac%C3%A9es_d%27extinction",
+   "theme": "nature",
+   "quote": [
+    "signé le 3 mars 1973 à Washington"
+   ],
+   "photo": "Éléphant de savane d'Afrique"
+  },
+  {
+   "id": "repclimat",
+   "date": "4 novembre 2016",
+   "title": "L'accord de Paris sur le climat entre en vigueur",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat",
+   "theme": "nature",
+   "quote": [
+    "entre en vigueur le 4 novembre 2016"
+   ],
+   "photo": "Laurent Fabius"
+  },
+  {
+   "id": "repbouquetin",
+   "date": "2000",
+   "title": "Le bouquetin des Pyrénées s'éteint",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bouquetin_des_Pyr%C3%A9n%C3%A9es",
+   "theme": "nature",
+   "quote": [
+    "s'est éteinte officiellement en 2000"
+   ]
+  },
+  {
+   "id": "repcromagnon",
+   "date": "1868",
+   "title": "Découverte de l'homme de Cro-Magnon, en Dordogne",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Homme_de_Cro-Magnon",
+   "theme": "nature",
+   "quote": [
+    "découverts en 1868 par Louis Lartet"
+   ]
+  },
+  {
+   "id": "repneandertal",
+   "date": "1856",
+   "title": "Découverte de l'homme de Néandertal",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Homme_de_N%C3%A9andertal",
+   "theme": "nature",
+   "quote": [
+    "Depuis sa découverte en 1856"
+   ]
+  },
+  {
+   "id": "repterre",
+   "date": "1970",
+   "title": "Premier Jour de la Terre",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jour_de_la_Terre",
+   "theme": "nature",
+   "quote": [
+    "célébrée la première fois en 1970"
+   ]
+  },
+  {
+   "id": "repozone",
+   "date": "16 septembre 1987",
+   "title": "Signature du protocole de Montréal",
+   "text": "Il protège la couche d'ozone.",
+   "url": "https://fr.wikipedia.org/wiki/Protocole_de_Montr%C3%A9al",
+   "theme": "nature",
+   "quote": [
+    "le 16 septembre 1987",
+    "la ville de Montréal"
+   ],
+   "photo": "Trou de la couche d'ozone"
+  },
+  {
+   "id": "repcoelacanthe",
+   "date": "1938",
+   "title": "Un cœlacanthe est pêché au large de l'Afrique",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Coelacanthiformes",
+   "theme": "nature",
+   "quote": [
+    "a été pêché le",
+    "côte est-africaine en 1938"
+   ]
+  },
+  {
    "id": "lovelace",
    "date": "",
    "title": "La première programmeuse, avant l'ordinateur",
@@ -3915,6 +5052,321 @@
    "quote": [
     "Grâce aux calculs de",
     "le 23 septembre 1846"
+   ]
+  },
+  {
+   "id": "reptchernobyl",
+   "date": "26 avril 1986",
+   "title": "Accident nucléaire de Tchernobyl",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Catastrophe_nucl%C3%A9aire_de_Tchernobyl",
+   "theme": "sciences",
+   "quote": [
+    "le samedi 26 avril 1986"
+   ]
+  },
+  {
+   "id": "repgagarine",
+   "date": "12 avril 1961",
+   "title": "Youri Gagarine, premier homme dans l'espace",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Youri_Gagarine",
+   "theme": "sciences",
+   "quote": [
+    "premier être humain à",
+    "un vol dans l'espace"
+   ]
+  },
+  {
+   "id": "repspoutnik",
+   "date": "4 octobre 1957",
+   "title": "Lancement de Spoutnik 1, par l'Union soviétique",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Spoutnik_1",
+   "theme": "sciences",
+   "quote": [
+    "est lancé le 4 octobre 1957"
+   ]
+  },
+  {
+   "id": "repdarwin",
+   "date": "24 novembre 1859",
+   "title": "Darwin publie « L'Origine des espèces »",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/L%27Origine_des_esp%C3%A8ces",
+   "theme": "sciences",
+   "quote": [
+    "publié le 24 novembre 1859"
+   ]
+  },
+  {
+   "id": "repcurie1903",
+   "date": "1903",
+   "title": "Prix Nobel de physique pour Marie et Pierre Curie",
+   "text": "Ils le partagent avec Henri Becquerel, pour leurs recherches sur la radioactivité.",
+   "url": "https://fr.wikipedia.org/wiki/Marie_Curie",
+   "theme": "sciences",
+   "quote": [
+    "En 1903, les époux",
+    "prix Nobel de physique"
+   ]
+  },
+  {
+   "id": "repeinstein",
+   "date": "1915",
+   "title": "Einstein publie la relativité générale",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Albert_Einstein",
+   "theme": "sciences",
+   "quote": [
+    "dite relativité générale, en 1915"
+   ]
+  },
+  {
+   "id": "reppasteur",
+   "date": "27 décembre 1822",
+   "title": "Naissance de Louis Pasteur à Dole, dans le Jura",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
+   "theme": "sciences",
+   "quote": [
+    "né le 27 décembre",
+    "1822 à Dole (Jura"
+   ]
+  },
+  {
+   "id": "repcharpentier",
+   "date": "2020",
+   "title": "Prix Nobel de chimie pour Emmanuelle Charpentier",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Emmanuelle_Charpentier",
+   "theme": "sciences",
+   "quote": [
+    "prix Nobel de chimie",
+    "2020 avec Jennifer Doudna"
+   ]
+  },
+  {
+   "id": "repbell",
+   "date": "1876",
+   "title": "Alexander Graham Bell obtient un brevet pour le téléphone",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Alexander_Graham_Bell",
+   "theme": "sciences",
+   "quote": [
+    "le premier brevet pour",
+    "un téléphone en 1876"
+   ]
+  },
+  {
+   "id": "replindbergh",
+   "date": "21 mai 1927",
+   "title": "Charles Lindbergh relie New York à Paris sans escale",
+   "text": "Il vole seul pendant 33 heures et 30 minutes.",
+   "url": "https://fr.wikipedia.org/wiki/Charles_Lindbergh",
+   "theme": "sciences",
+   "quote": [
+    "sans escale et en",
+    "heures et 30 minutes"
+   ]
+  },
+  {
+   "id": "repwright",
+   "date": "1903",
+   "title": "Premiers vols motorisés des frères Wright",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Orville_et_Wilbur_Wright",
+   "theme": "sciences",
+   "quote": [
+    "ils effectuent fin 1903",
+    "leurs premiers vols motorisés"
+   ]
+  },
+  {
+   "id": "repa380",
+   "date": "2021",
+   "title": "Production du dernier Airbus A380",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Airbus_A380",
+   "theme": "sciences",
+   "quote": [
+    "Le dernier appareil est produit en 2021"
+   ]
+  },
+  {
+   "id": "reppascal",
+   "date": "19 juin 1623",
+   "title": "Naissance de Blaise Pascal",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Blaise_Pascal",
+   "theme": "sciences",
+   "quote": [
+    "né le 19 juin 1623"
+   ]
+  },
+  {
+   "id": "repgreffe",
+   "date": "1967",
+   "title": "Première greffe d'un cœur humain",
+   "text": "Elle est réalisée par le chirurgien sud-africain Christiaan Barnard.",
+   "url": "https://fr.wikipedia.org/wiki/Christiaan_Barnard",
+   "theme": "sciences",
+   "quote": [
+    "la première transplantation cardiaque",
+    "cœur humain en 1967"
+   ]
+  },
+  {
+   "id": "repconcorde",
+   "date": "21 janvier 1976",
+   "title": "Premiers vols commerciaux du Concorde",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Concorde_(avion)",
+   "theme": "sciences",
+   "quote": [
+    "Les vols commerciaux commencèrent",
+    "le 21 janvier 1976"
+   ]
+  },
+  {
+   "id": "repmendeleiev",
+   "date": "1869",
+   "title": "Mendeleïev publie son tableau des éléments",
+   "text": "La publication se poursuit en 1870.",
+   "url": "https://fr.wikipedia.org/wiki/Dmitri_Mendele%C3%AFev",
+   "theme": "sciences",
+   "quote": [
+    "la classification périodique des",
+    "éléments, publiée en 1869-1870"
+   ]
+  },
+  {
+   "id": "repiphone",
+   "date": "9 janvier 2007",
+   "title": "Steve Jobs dévoile le premier iPhone",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/IPhone",
+   "theme": "sciences",
+   "quote": [
+    "Steve Jobs dévoile le",
+    "le 9 janvier 2007"
+   ]
+  },
+  {
+   "id": "repchretien",
+   "date": "1982",
+   "title": "Jean-Loup Chrétien, premier Français dans l'espace",
+   "text": "Il embarque pour la station soviétique Saliout 7.",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Loup_Chr%C3%A9tien",
+   "theme": "sciences",
+   "quote": [
+    "En 1982, il devient",
+    "francophone à devenir astronaute"
+   ]
+  },
+  {
+   "id": "repcopernic",
+   "date": "19 février 1473",
+   "title": "Naissance de Nicolas Copernic",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Nicolas_Copernic",
+   "theme": "sciences",
+   "quote": [
+    "né le 19 février 1473"
+   ]
+  },
+  {
+   "id": "repphilae",
+   "date": "12 novembre 2014",
+   "title": "Philae se pose sur une comète",
+   "text": "C'est le premier atterrissage contrôlé sur le noyau d'une comète.",
+   "url": "https://fr.wikipedia.org/wiki/Philae_(atterrisseur)",
+   "theme": "sciences",
+   "quote": [
+    "premier atterrissage contrôlé sur un noyau cométaire"
+   ]
+  },
+  {
+   "id": "reptgv",
+   "date": "1981",
+   "title": "Mise en service du TGV",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/TGV",
+   "theme": "sciences",
+   "quote": [
+    "Depuis la mise en service en 1981"
+   ]
+  },
+  {
+   "id": "reptgvrecord",
+   "date": "3 avril 2007",
+   "title": "Un TGV roule à 574,8 km/h",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/TGV",
+   "theme": "sciences",
+   "quote": [
+    "La rame a atteint",
+    "le 3 avril 2007"
+   ]
+  },
+  {
+   "id": "repwiki",
+   "date": "15 janvier 2001",
+   "title": "Création de Wikipédia",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia",
+   "theme": "sciences",
+   "quote": [
+    "créée par Jimmy Wales",
+    "le 15 janvier 2001"
+   ],
+   "photo": "Jimmy Wales"
+  },
+  {
+   "id": "repwebb",
+   "date": "25 décembre 2021",
+   "title": "Lancement du télescope spatial James-Webb",
+   "text": "Il décolle de Kourou, en Guyane.",
+   "url": "https://fr.wikipedia.org/wiki/James_Webb_(t%C3%A9lescope_spatial)",
+   "theme": "sciences",
+   "quote": [
+    "le 25 décembre 2021",
+    "de Kourou en Guyane"
+   ]
+  },
+  {
+   "id": "repvariole",
+   "date": "8 mai 1980",
+   "title": "La variole est déclarée éradiquée",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Variole",
+   "theme": "sciences",
+   "quote": [
+    "officiellement déclarée éradiquée le 8 mai 1980"
+   ],
+   "photo": "Edward Jenner"
+  },
+  {
+   "id": "reprage",
+   "date": "1885",
+   "title": "Louis Pasteur crée le vaccin contre la rage",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Vaccin_antirabique",
+   "theme": "sciences",
+   "quote": [
+    "créé par Louis Pasteur en 1885"
+   ],
+   "photo": "Louis Pasteur"
+  },
+  {
+   "id": "repchampollion",
+   "date": "23 décembre 1790",
+   "title": "Naissance de Champollion, qui déchiffrera les hiéroglyphes",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion",
+   "theme": "sciences",
+   "quote": [
+    "né le 23 décembre 1790"
    ]
   },
   {
@@ -4658,6 +6110,335 @@
    ]
   },
   {
+   "id": "repmondial98",
+   "date": "12 juillet 1998",
+   "title": "La France championne du monde de football",
+   "text": "En finale, les Bleus battent le Brésil 3 à 0, avec deux buts de Zinédine Zidane.",
+   "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1998",
+   "theme": "sport",
+   "quote": [
+    "Zinédine Zidane marque deux",
+    "buts de la tête"
+   ],
+   "photo": "Zinédine Zidane"
+  },
+  {
+   "id": "repmondial2018",
+   "date": "15 juillet 2018",
+   "title": "La France championne du monde pour la deuxième fois",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2018",
+   "theme": "sport",
+   "quote": [
+    "au 15 juillet 2018",
+    "par l'équipe de France"
+   ],
+   "photo": "Didier Deschamps"
+  },
+  {
+   "id": "repeuro84",
+   "date": "27 juin 1984",
+   "title": "La France remporte l'Euro de football",
+   "text": "C'est le premier titre international du football français.",
+   "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Europe_de_football_1984",
+   "theme": "sport",
+   "quote": [
+    "entre le 12 et",
+    "le 27 juin 1984"
+   ],
+   "photo": "Michel Platini"
+  },
+  {
+   "id": "repeuro2000",
+   "date": "2 juillet 2000",
+   "title": "La France remporte l'Euro de football",
+   "text": "Elle bat l'Italie 2 à 1, grâce à un but en or de David Trezeguet.",
+   "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Europe_de_football_2000",
+   "theme": "sport",
+   "quote": [
+    "le 2 juillet 2000",
+    "France bat l'Italie 2-1"
+   ],
+   "photo": "David Trezeguet"
+  },
+  {
+   "id": "reppsg",
+   "date": "31 mai 2025",
+   "title": "Le PSG remporte sa première Ligue des champions",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Finale_de_la_Ligue_des_champions_de_l%27UEFA_2024-2025",
+   "theme": "sport",
+   "quote": [
+    "la première Ligue des",
+    "l'UEFA de son histoire"
+   ]
+  },
+  {
+   "id": "repnoah",
+   "date": "1983",
+   "title": "Yannick Noah gagne Roland-Garros",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Yannick_Noah",
+   "theme": "sport",
+   "quote": [
+    "remporté le tournoi de Roland-Garros en 1983"
+   ]
+  },
+  {
+   "id": "repperec",
+   "date": "1996",
+   "title": "Double titre olympique pour Marie-José Pérec",
+   "text": "À Atlanta, elle gagne le 200 et le 400 mètres.",
+   "url": "https://fr.wikipedia.org/wiki/Marie-Jos%C3%A9_P%C3%A9rec",
+   "theme": "sport",
+   "quote": [
+    "deux fois aux Jeux",
+    "mètres et 200 mètres"
+   ]
+  },
+  {
+   "id": "rephinault",
+   "date": "1985",
+   "title": "Cinquième Tour de France pour Bernard Hinault",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bernard_Hinault",
+   "theme": "sport",
+   "quote": [
+    "à cinq reprises le",
+    "1981, 1982 et 1985"
+   ]
+  },
+  {
+   "id": "reptour",
+   "date": "1er juillet 1903",
+   "title": "Départ du premier Tour de France",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1903",
+   "theme": "sport",
+   "quote": [
+    "la 1re édition du",
+    "1er au 19 juillet"
+   ]
+  },
+  {
+   "id": "repparker",
+   "date": "2007",
+   "title": "Tony Parker, meilleur joueur des finales NBA",
+   "text": "C'est le premier Français à recevoir ce titre.",
+   "url": "https://fr.wikipedia.org/wiki/Tony_Parker",
+   "theme": "sport",
+   "quote": [
+    "élu MVP des finales",
+    "devenant le premier français"
+   ]
+  },
+  {
+   "id": "reprugby87",
+   "date": "20 juin 1987",
+   "title": "La Nouvelle-Zélande gagne la première Coupe du monde de rugby",
+   "text": "Elle bat la France 29 à 9 en finale.",
+   "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV_1987",
+   "theme": "sport",
+   "quote": [
+    "en battant la France",
+    "par 29 à 9"
+   ],
+   "photo": "Eden Park"
+  },
+  {
+   "id": "repriner",
+   "date": "2007",
+   "title": "Teddy Riner champion du monde pour la première fois",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Teddy_Riner",
+   "theme": "sport",
+   "quote": [
+    "il devient en 2007",
+    "champion du monde masculin"
+   ]
+  },
+  {
+   "id": "reptoulouse",
+   "date": "27 juin 2026",
+   "title": "Le Stade toulousain remporte son 25e Bouclier de Brennus",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Bouclier_de_Brennus",
+   "theme": "sport",
+   "quote": [
+    "le Stade toulousain le",
+    "victoires avec 25 titres"
+   ]
+  },
+  {
+   "id": "repprost",
+   "date": "1993",
+   "title": "Quatrième titre mondial pour Alain Prost, en Formule 1",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Alain_Prost",
+   "theme": "sport",
+   "quote": [
+    "Formule 1 en 1985,",
+    "1986, 1989 et 1993"
+   ]
+  },
+  {
+   "id": "repmauresmo",
+   "date": "2006",
+   "title": "Amélie Mauresmo gagne Wimbledon et l'Open d'Australie",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Am%C3%A9lie_Mauresmo",
+   "theme": "sport",
+   "quote": [
+    "puis l'Open d'Australie et Wimbledon en 2006"
+   ]
+  },
+  {
+   "id": "repkilly",
+   "date": "1968",
+   "title": "Trois titres olympiques pour Jean-Claude Killy",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Claude_Killy",
+   "theme": "sport",
+   "quote": [
+    "triple champion olympique de",
+    "à Grenoble en 1968"
+   ]
+  },
+  {
+   "id": "repgrenoble",
+   "date": "6 février 1968",
+   "title": "Ouverture des Jeux olympiques d'hiver de Grenoble",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver_de_1968",
+   "theme": "sport",
+   "quote": [
+    "se déroulent du 6",
+    "au 18 février 1968"
+   ],
+   "photo": "Grenoble"
+  },
+  {
+   "id": "repalbertville",
+   "date": "8 février 1992",
+   "title": "Ouverture des Jeux olympiques d'hiver d'Albertville",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver_de_1992",
+   "theme": "sport",
+   "quote": [
+    "du 8 au 23 février 1992"
+   ],
+   "photo": "Albertville"
+  },
+  {
+   "id": "repmbappe",
+   "date": "2026",
+   "title": "Kylian Mbappé, meilleur buteur de l'histoire de la Coupe du monde",
+   "text": "Il compte 22 buts dans la compétition.",
+   "url": "https://fr.wikipedia.org/wiki/Kylian_Mbapp%C3%A9",
+   "theme": "sport",
+   "quote": [
+    "Lors de la Coupe",
+    "meilleur buteur de l'histoire"
+   ]
+  },
+  {
+   "id": "repmanaudou",
+   "date": "15 août 2004",
+   "title": "Laure Manaudou championne olympique du 400 mètres",
+   "text": "Elle a 17 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Laure_Manaudou",
+   "theme": "sport",
+   "quote": [
+    "à 17 ans sur",
+    "le 15 août 2004"
+   ]
+  },
+  {
+   "id": "repflorent",
+   "date": "2012",
+   "title": "Florent Manaudou champion olympique du 50 mètres",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Florent_Manaudou",
+   "theme": "sport",
+   "quote": [
+    "En 2012 aux Jeux",
+    "50 m nage libre"
+   ]
+  },
+  {
+   "id": "repmarchand",
+   "date": "2024",
+   "title": "Quatre médailles d'or olympiques pour Léon Marchand",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/L%C3%A9on_Marchand",
+   "theme": "sport",
+   "quote": [
+    "Jeux olympiques de Paris",
+    "avec quatre médailles d'or"
+   ]
+  },
+  {
+   "id": "repzidane",
+   "date": "1er août 2026",
+   "title": "Zinédine Zidane devient sélectionneur des Bleus",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane",
+   "theme": "sport",
+   "quote": [
+    "le sélectionneur de l’équipe",
+    "le 1er août 2026"
+   ]
+  },
+  {
+   "id": "reprugby23",
+   "date": "8 septembre 2023",
+   "title": "Début de la Coupe du monde de rugby en France",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV_2023",
+   "theme": "sport",
+   "quote": [
+    "a lieu en France",
+    "au 28 octobre 2023"
+   ],
+   "photo": "Stade de France"
+  },
+  {
+   "id": "reparthaud",
+   "date": "1990",
+   "title": "Florence Arthaud gagne la Route du Rhum",
+   "text": "C'est la première femme à remporter cette course à la voile.",
+   "url": "https://fr.wikipedia.org/wiki/Florence_Arthaud",
+   "theme": "sport",
+   "quote": [
+    "En 1990, elle est",
+    "la Route du Rhum"
+   ]
+  },
+  {
+   "id": "replavillenie",
+   "date": "15 février 2014",
+   "title": "Record du monde de saut à la perche pour Renaud Lavillenie",
+   "text": "Il franchit 6,16 mètres.",
+   "url": "https://fr.wikipedia.org/wiki/Renaud_Lavillenie",
+   "theme": "sport",
+   "quote": [
+    "Le 15 février 2014,",
+    "en franchissant 6,16 m"
+   ]
+  },
+  {
+   "id": "repali",
+   "date": "1964",
+   "title": "Cassius Clay champion du monde des poids lourds",
+   "text": "Il se fera connaître sous le nom de Mohamed Ali.",
+   "url": "https://fr.wikipedia.org/wiki/Mohamed_Ali",
+   "theme": "sport",
+   "quote": [
+    "En 1964, il remporte",
+    "monde des poids lourds"
+   ]
+  },
+  {
    "id": "sartre",
    "date": "1964",
    "title": "Il refuse le prix Nobel",
@@ -4672,7 +6453,8 @@
    "quote": [
     "Jean Paul Sartre, the",
     "declined all official honours"
-   ]
+   ],
+   "more": "Jean-Paul Sartre"
   },
   {
    "id": "churchill",
@@ -4689,7 +6471,8 @@
    "quote": [
     "Many believe that Winston",
     "Nobel Prize in Literature"
-   ]
+   ],
+   "more": "Winston Churchill"
   },
   {
    "id": "deuxcoups",
@@ -4706,7 +6489,8 @@
    "quote": [
     "This pearl is too",
     "strokes of white paint"
-   ]
+   ],
+   "more": "La Jeune Fille à la perle"
   },
   {
    "id": "chardonneret",
@@ -4723,7 +6507,8 @@
    "quote": [
     "That same year, at",
     "warehouse exploded in Delft"
-   ]
+   ],
+   "more": "Carel Fabritius"
   },
   {
    "id": "taureau",
@@ -4740,7 +6525,8 @@
    "quote": [
     "Potter composed his bull",
     "studies of different animals"
-   ]
+   ],
+   "more": "Le Taureau (Potter)"
   },
   {
    "id": "manteau",
@@ -4757,7 +6543,8 @@
    "quote": [
     "Aris was arrested for",
     "on 31 January 1632"
-   ]
+   ],
+   "more": "La Leçon d'anatomie du docteur Tulp"
   },
   {
    "id": "clocher",
@@ -4774,7 +6561,8 @@
    "quote": [
     "In reality, however, the",
     "it towards the centre"
-   ]
+   ],
+   "more": "Vue de Delft"
   },
   {
    "id": "boule",
@@ -4791,7 +6579,8 @@
    "quote": [
     "upon his death in",
     "painting Workers in Snow"
-   ]
+   ],
+   "more": "Edvard Munch"
   },
   {
    "id": "portable",
@@ -4808,7 +6597,8 @@
    "quote": [
     "Had I been in",
     "around in one’s pocket"
-   ]
+   ],
+   "more": "Edvard Munch"
   },
   {
    "id": "rolle",
@@ -4825,7 +6615,8 @@
    "quote": [
     "he decides to report",
     "a muzzle on Rolle"
-   ]
+   ],
+   "more": "Edvard Munch"
   },
   {
    "id": "crimots",
@@ -4842,7 +6633,8 @@
    "quote": [
     "Before The Scream transformed",
     "shape as a text"
-   ]
+   ],
+   "more": "Le Cri"
   },
   {
    "id": "guernicaexil",
@@ -4859,7 +6651,8 @@
    "quote": [
     "until such time that",
     "this country in 1981"
-   ]
+   ],
+   "more": "Guernica (Picasso)"
   },
   {
    "id": "crivole",
@@ -4876,7 +6669,8 @@
    "quote": [
     "For two years The",
     "returned to the museum"
-   ]
+   ],
+   "more": "Le Cri"
   },
   {
    "id": "blanchit",
@@ -4893,7 +6687,8 @@
    "quote": [
     "In The Scream, several",
     "strokes have turned white"
-   ]
+   ],
+   "more": "Le Cri"
   },
   {
    "id": "foetus",
@@ -4910,7 +6705,8 @@
    "quote": [
     "when the picture was",
     "title to ‘wandering foetus’"
-   ]
+   ],
+   "more": "Le Cri"
   },
   {
    "id": "vampiremunch",
@@ -4927,7 +6723,8 @@
    "quote": [
     "It was probably Munch’s",
     "Stanislaw Przybyszewski, who called the motif Vampire"
-   ]
+   ],
+   "more": "Vampire (Munch)"
   },
   {
    "id": "steen",
@@ -4944,7 +6741,8 @@
    "quote": [
     "the laughing father is",
     "This is Steen himself"
-   ]
+   ],
+   "more": "Jan Steen"
   },
   {
    "id": "souriciere",
@@ -4961,7 +6759,8 @@
    "quote": [
     "there had been 30,000",
     "performances of The Mousetrap"
-   ]
+   ],
+   "more": "La Souricière (théâtre)"
   },
   {
    "id": "fantasticks",
@@ -4978,7 +6777,8 @@
    "quote": [
     "opened on 3 May",
     "the Sullivan Street Playhouse"
-   ]
+   ],
+   "more": "The Fantasticks"
   },
   {
    "id": "bertrand",
@@ -4995,7 +6795,8 @@
    "quote": [
     "Established in 1732, Bertrand",
     "world's Oldest operating bookshop"
-   ]
+   ],
+   "more": "Livraria Bertrand"
   },
   {
    "id": "jikji",
@@ -5012,7 +6813,8 @@
    "quote": [
     "This makes the Jikji",
     "than the Gutenberg Bible"
-   ]
+   ],
+   "more": "Jikji"
   },
   {
    "id": "voleur",
@@ -5029,7 +6831,8 @@
    "quote": [
     "was never caught and",
     "died three years later"
-   ]
+   ],
+   "more": "Bibliothèque royale (Danemark)"
   },
   {
    "id": "shining",
@@ -5046,7 +6849,8 @@
    "quote": [
     "the iconic scene took",
     "less than 148 retakes"
-   ]
+   ],
+   "more": "Stanley Kubrick"
   },
   {
    "id": "insomnie",
@@ -5080,7 +6884,8 @@
    "quote": [
     "the scene in which",
     "on a subway grate"
-   ]
+   ],
+   "more": "Robe blanche de Marilyn Monroe"
   },
   {
    "id": "flute",
@@ -5097,7 +6902,8 @@
    "quote": [
     "uncovered a 9,000-year-old Chinese",
     "a tune on it"
-   ]
+   ],
+   "more": "Flûte"
   },
   {
    "id": "pochoir",
@@ -5114,7 +6920,8 @@
    "quote": [
     "a reddish-brown stencil of",
     "least 67,800 years ago"
-   ]
+   ],
+   "more": "Art pariétal"
   },
   {
    "id": "assurance",
@@ -5131,7 +6938,8 @@
    "quote": [
     "today it is uninsured.",
     "a price on it"
-   ]
+   ],
+   "more": "La Joconde"
   },
   {
    "id": "potter24",
@@ -5148,7 +6956,8 @@
    "quote": [
     "shifting 8.3 million copies",
     "release in the USA"
-   ]
+   ],
+   "more": "Harry Potter et les Reliques de la Mort"
   },
   {
    "id": "cascade",
@@ -5182,7 +6991,8 @@
    "quote": [
     "90 percent of the",
     "is under the ocean"
-   ]
+   ],
+   "more": "Dorsale océanique"
   },
   {
    "id": "maree",
@@ -5199,7 +7009,8 @@
    "quote": [
     "highest tides in the",
     "Brunswick from Nova Scotia"
-   ]
+   ],
+   "more": "Baie de Fundy"
   },
   {
    "id": "sargasses",
@@ -5216,7 +7027,8 @@
    "quote": [
     "located entirely within the",
     "without a land boundary"
-   ]
+   ],
+   "more": "Mer des Sargasses"
   },
   {
    "id": "pacifique",
@@ -5233,7 +7045,8 @@
    "quote": [
     "called this body of",
     "calmness of the water"
-   ]
+   ],
+   "more": "Océan Pacifique"
   },
   {
    "id": "continents",
@@ -5250,7 +7063,8 @@
    "quote": [
     "All of the world’s",
     "into the Pacific basin"
-   ]
+   ],
+   "more": "Océan Pacifique"
   },
   {
    "id": "geysers",
@@ -5267,7 +7081,8 @@
    "quote": [
     "300 environ qui représentent",
     "geysers de la planète"
-   ]
+   ],
+   "more": "Parc national de Yellowstone"
   },
   {
    "id": "pas",
@@ -5284,7 +7099,8 @@
    "quote": [
     "empreintes de pas fossilisées",
     "de 3.6 millions d’années"
-   ]
+   ],
+   "more": "Laetoli"
   },
   {
    "id": "mammoth",
@@ -5301,7 +7117,8 @@
    "quote": [
     "réseau de grottes le",
     "plus vaste du monde"
-   ]
+   ],
+   "more": "Parc national de Mammoth Cave"
   },
   {
    "id": "halong",
@@ -5317,7 +7134,8 @@
    },
    "quote": [
     "1 133 îles et îlots"
-   ]
+   ],
+   "more": "Baie d'Along"
   },
   {
    "id": "namib",
@@ -5334,7 +7152,8 @@
    "quote": [
     "Le brouillard est ici",
     "la principale source d’eau"
-   ]
+   ],
+   "more": "Désert du Namib"
   },
   {
    "id": "okavango",
@@ -5351,7 +7170,8 @@
    "quote": [
     "ses eaux drainent dans",
     "du désert du Kalahari"
-   ]
+   ],
+   "more": "Delta de l'Okavango"
   },
   {
    "id": "struve",
@@ -5368,7 +7188,8 @@
    "quote": [
     "s’étend de Hammerfest en",
     "de 2 820 km"
-   ]
+   ],
+   "more": "Arc géodésique de Struve"
   },
   {
    "id": "ilulissat",
@@ -5385,7 +7206,8 @@
    "quote": [
     "progression la plus rapide",
     "(40 m par jour"
-   ]
+   ],
+   "more": "Fjord glacé d'Ilulissat"
   },
   {
    "id": "lalibela",
@@ -5402,7 +7224,8 @@
    "quote": [
     "onze églises médiévales monolithiques",
     "creusées dans la roche"
-   ]
+   ],
+   "more": "Lalibela"
   },
   {
    "id": "venise",
@@ -5419,7 +7242,8 @@
    "quote": [
     "devint une grande puissance",
     "maritime au Xe siècle"
-   ]
+   ],
+   "more": "Venise"
   },
   {
    "id": "baleines",
@@ -5436,7 +7260,8 @@
    "quote": [
     "dans le désert occidental",
     "des restes fossiles inestimables"
-   ]
+   ],
+   "more": "Wadi al-Hitan"
   },
   {
    "id": "tombouctou",
@@ -5453,7 +7278,8 @@
    "quote": [
     "apogée économique et culturel",
     "XVe et XVIe siècles"
-   ]
+   ],
+   "more": "Tombouctou"
   },
   {
    "id": "sel",
@@ -5470,7 +7296,8 @@
    "quote": [
     "des centaines de kilomètres",
     "sculptées dans le sel"
-   ]
+   ],
+   "more": "Mine de sel de Wieliczka"
   },
   {
    "id": "iguazu",
@@ -5487,7 +7314,8 @@
    "quote": [
     "Haute de 80 m",
     "l’Argentine et le Brésil"
-   ]
+   ],
+   "more": "Chutes d'Iguazú"
   },
   {
    "id": "zambeze",
@@ -5504,7 +7332,8 @@
    "quote": [
     "Le Zambèze, large de",
     "km à cet endroit"
-   ]
+   ],
+   "more": "Chutes Victoria"
   },
   {
    "id": "geants",
@@ -5521,7 +7350,8 @@
    "quote": [
     "des légendes où des",
     "la mer jusqu'en Écosse"
-   ]
+   ],
+   "more": "Chaussée des Géants"
   },
   {
    "id": "aldabra",
@@ -5538,7 +7368,8 @@
    "quote": [
     "quelque 152 000 tortues",
     "mondiale de ce reptile"
-   ]
+   ],
+   "more": "Aldabra"
   },
   {
    "id": "socotra",
@@ -5555,7 +7386,8 @@
    "quote": [
     "90% of its reptile",
     "else in the world"
-   ]
+   ],
+   "more": "Socotra"
   },
   {
    "id": "canaima",
@@ -5572,7 +7404,8 @@
    "quote": [
     "la chute d'eau la",
     "à 1 000 m"
-   ]
+   ],
+   "more": "Salto Ángel"
   },
   {
    "id": "canyon",
@@ -5589,7 +7422,8 @@
    "quote": [
     "Sculpté par le Colorado,",
     "500 m de profondeur"
-   ]
+   ],
+   "more": "Grand Canyon"
   },
   {
    "id": "darwin",
@@ -5606,7 +7440,8 @@
    "quote": [
     "the land iguana, the",
     "his visit in 1835"
-   ]
+   ],
+   "more": "Îles Galápagos"
   },
   {
    "id": "bouts",
@@ -5623,7 +7458,8 @@
    "quote": [
     "the Seven Seas were",
     "Red, and Caspian seas"
-   ]
+   ],
+   "more": "Sept mers"
   },
   {
    "id": "hier",
@@ -5640,7 +7476,8 @@
    "quote": [
     "Cross to the west",
     "“gone back in time.\""
-   ]
+   ],
+   "more": "Ligne de changement de date"
   },
   {
    "id": "eau",
@@ -5657,7 +7494,8 @@
    "quote": [
     "about 97 percent of",
     "found in our ocean"
-   ]
+   ],
+   "more": "Hydrosphère"
   },
   {
    "id": "fuseaux",
@@ -5674,7 +7512,8 @@
    "quote": [
     "Owing to the number",
     "year 13) time zones"
-   ]
+   ],
+   "more": "Fuseau horaire"
   },
   {
    "id": "chineheure",
@@ -5691,7 +7530,8 @@
    "quote": [
     "when it is midnight",
     "just setting in Xinjiang"
-   ]
+   ],
+   "more": "Heure en Chine"
   },
   {
    "id": "kiribatidate",
@@ -5708,7 +7548,8 @@
    "quote": [
     "In 1995 its government",
     "the same time zone"
-   ]
+   ],
+   "more": "Kiribati"
   },
   {
    "id": "finlande",
@@ -5725,7 +7566,8 @@
    "quote": [
     "since the weight of",
     "Ice Age was removed"
-   ]
+   ],
+   "more": "Archipel de Turku"
   },
   {
    "id": "courte",
@@ -5742,7 +7584,8 @@
    "quote": [
     "the shortest street is",
     "which measured 2.05 m"
-   ]
+   ],
+   "more": "Wick (Highland)"
   },
   {
    "id": "pente",
@@ -5759,7 +7602,8 @@
    "quote": [
     "There is a street",
     "a measurement of 37.45%"
-   ]
+   ],
+   "more": "Baldwin Street"
   },
   {
    "id": "volcourt",
@@ -5776,7 +7620,8 @@
    "quote": [
     "between the Orkney islands",
     "two minutes (including taxiing"
-   ]
+   ],
+   "more": "Orcades"
   },
   {
    "id": "bangkok",
@@ -5793,7 +7638,8 @@
    "quote": [
     "Krungthep Mahanakhon, the 168-letter",
     "official name for Bangkok"
-   ]
+   ],
+   "more": "Bangkok"
   },
   {
    "id": "athos",
@@ -5810,7 +7656,8 @@
    "quote": [
     "interdite aux femmes et",
     "statut autonome depuis Byzance"
-   ]
+   ],
+   "more": "Mont Athos"
   },
   {
    "id": "shibam",
@@ -5827,7 +7674,8 @@
    "quote": [
     "lui ont valu son",
     "« Manhattan du désert"
-   ]
+   ],
+   "more": "Shibam"
   },
   {
    "id": "eiders",
@@ -5844,7 +7692,8 @@
    "quote": [
     "Les populations locales ont",
     "pour les eiders sauvages"
-   ]
+   ],
+   "more": "Vegaøyan"
   },
   {
    "id": "bikini",
@@ -5861,7 +7710,8 @@
    "quote": [
     "After the displacement of",
     "from 1946 to 1958"
-   ]
+   ],
+   "more": "Atoll de Bikini"
   },
   {
    "id": "potosi",
@@ -5878,7 +7728,8 @@
    "quote": [
     "considéré au XVIe siècle",
     "de moulins à eau"
-   ]
+   ],
+   "more": "Potosí"
   },
   {
    "id": "petra",
@@ -5895,7 +7746,8 @@
    "quote": [
     "située entre la mer",
     "et la mer Morte"
-   ]
+   ],
+   "more": "Pétra"
   },
   {
    "id": "muraille",
@@ -5912,7 +7764,8 @@
    "quote": [
     "réunir des tronçons de",
     "un système défensif cohérent"
-   ]
+   ],
+   "more": "Grande Muraille"
   },
   {
    "id": "cappadoce",
@@ -5929,7 +7782,8 @@
    "quote": [
     "des villages troglodytiques et",
     "remontent au IVe siècle"
-   ]
+   ],
+   "more": "Cappadoce"
   },
   {
    "id": "gandhi",
@@ -5946,7 +7800,8 @@
    "quote": [
     "was nominated in 1937,",
     "assassinated in January 1948"
-   ]
+   ],
+   "more": "Mohandas Karamchand Gandhi"
   },
   {
    "id": "satire",
@@ -5963,7 +7818,8 @@
    "quote": [
     "Adolf Hitler was nominated",
     "of the Swedish parliament"
-   ]
+   ],
+   "more": "Prix Nobel de la paix"
   },
   {
    "id": "interdit",
@@ -5980,7 +7836,8 @@
    "quote": [
     "Adolf Hitler forbade three",
     "accepting the Nobel Prize"
-   ]
+   ],
+   "more": "Gerhard Domagk"
   },
   {
    "id": "chaise",
@@ -5997,7 +7854,8 @@
    "quote": [
     "Liu Xiaobo’s Nobel Medal",
     "Norway, 10 December 2010"
-   ]
+   ],
+   "more": "Liu Xiaobo"
   },
   {
    "id": "croixrouge",
@@ -6014,7 +7872,8 @@
    "quote": [
     "has been honoured the",
     "Peace Prize in 1901"
-   ]
+   ],
+   "more": "Comité international de la Croix-Rouge"
   },
   {
    "id": "vinci",
@@ -6031,7 +7890,8 @@
    "quote": [
     "It was at his",
     "to Amboise in 1516"
-   ]
+   ],
+   "more": "Léonard de Vinci"
   },
   {
    "id": "medailles",
@@ -6048,7 +7908,8 @@
    "quote": [
     "I decided to dissolve",
     "the gold was recovered"
-   ]
+   ],
+   "more": "George de Hevesy"
   },
   {
    "id": "echange",
@@ -6065,7 +7926,8 @@
    "quote": [
     "Their medals were mixed",
     "years of diplomatic efforts"
-   ]
+   ],
+   "more": "Tjalling Koopmans"
   },
   {
    "id": "cuevamains",
@@ -6082,7 +7944,8 @@
    "quote": [
     "exécuté il y a",
     "– comme au pochoir"
-   ]
+   ],
+   "more": "Cueva de las Manos"
   },
   {
    "id": "skellig",
@@ -6099,7 +7962,8 @@
    "quote": [
     "d'une installation religieuse primitive",
     "pyramidal en plein océan"
-   ]
+   ],
+   "more": "Skellig Michael"
   },
   {
    "id": "monarque",
@@ -6115,7 +7979,8 @@
    },
    "quote": [
     "comment ils parviennent à retrouver leur chemin"
-   ]
+   ],
+   "more": "Monarque (papillon)"
   },
   {
    "id": "poulpe",
@@ -6132,7 +7997,8 @@
    "quote": [
     "blue blood, three hearts",
     "and a doughnut-shaped brain"
-   ]
+   ],
+   "more": "Poulpe"
   },
   {
    "id": "couveuse",
@@ -6149,7 +8015,8 @@
    "quote": [
     "never saw the female",
     "her eggs or eat"
-   ]
+   ],
+   "more": "Graneledone boreopacifica"
   },
   {
    "id": "taupe",
@@ -6166,7 +8033,8 @@
    "quote": [
     "eating it takes them",
     "230 milliseconds on average"
-   ]
+   ],
+   "more": "Condylure étoilé"
   },
   {
    "id": "anneaux",
@@ -6182,7 +8050,8 @@
    },
    "quote": [
     "stops muscles from being able to contract"
-   ]
+   ],
+   "more": "Hapalochlaena"
   },
   {
    "id": "nain",
@@ -6198,7 +8067,8 @@
    },
    "quote": [
     "life on Malta and Sicily"
-   ]
+   ],
+   "more": "Palaeoloxodon falconeri"
   },
   {
    "id": "flamant",
@@ -6215,7 +8085,8 @@
    "quote": [
     "the same pigments that",
     "carrots their vivid colours"
-   ]
+   ],
+   "more": "Flamant rose"
   },
   {
    "id": "terre",
@@ -6232,7 +8103,8 @@
    "quote": [
     "there can be more",
     "people on the planet"
-   ]
+   ],
+   "more": "Sol (pédologie)"
   },
   {
    "id": "sable",
@@ -6249,7 +8121,8 @@
    "quote": [
     "excretes white sand, which",
     "hundred pounds a year"
-   ]
+   ],
+   "more": "Bolbometopon muricatum"
   },
   {
    "id": "tortues",
@@ -6266,7 +8139,8 @@
    "quote": [
     "above 31° Celsius (88.8°",
     "hatchlings will be female"
-   ]
+   ],
+   "more": "Tortue verte"
   },
   {
    "id": "corail",
@@ -6283,7 +8157,8 @@
    "quote": [
     "Some corals can live",
     "living animals on Earth"
-   ]
+   ],
+   "more": "Corail"
   },
   {
    "id": "gelee",
@@ -6299,7 +8174,8 @@
    },
    "quote": [
     "Lacking brains, blood, or even hearts"
-   ]
+   ],
+   "more": "Méduse (animal)"
   },
   {
    "id": "etoile",
@@ -6316,7 +8192,8 @@
    "quote": [
     "Sea water, instead of",
     "nutrients through their bodies"
-   ]
+   ],
+   "more": "Étoile de mer"
   },
   {
    "id": "limule",
@@ -6333,7 +8210,8 @@
    "quote": [
     "not really crabs (crustaceans),",
     "to spiders and scorpions"
-   ]
+   ],
+   "more": "Limule"
   },
   {
    "id": "barge",
@@ -6349,7 +8227,8 @@
    },
    "quote": [
     "without stopping for food or rest"
-   ]
+   ],
+   "more": "Barge rousse"
   },
   {
    "id": "jonathan",
@@ -6366,7 +8245,8 @@
    "quote": [
     "born c. 1832, thus",
     "years old in 2026"
-   ]
+   ],
+   "more": "Jonathan (tortue)"
   },
   {
    "id": "baleineboreale",
@@ -6382,7 +8262,8 @@
    },
    "quote": [
     "year-round Arctic dweller may live 200-plus years"
-   ]
+   ],
+   "more": "Baleine boréale"
   },
   {
    "id": "vampire",
@@ -6399,7 +8280,8 @@
    "quote": [
     "squirts a copious cloud",
     "of sticky, bioluminescent mucus"
-   ]
+   ],
+   "more": "Vampyroteuthis infernalis"
   },
   {
    "id": "concombre",
@@ -6416,7 +8298,8 @@
    "quote": [
     "shoot some of their",
     "parts are quickly regenerated"
-   ]
+   ],
+   "more": "Holothurie"
   },
   {
    "id": "eponge",
@@ -6433,7 +8316,8 @@
    "quote": [
     "a male and a",
     "lives inside the sponge"
-   ]
+   ],
+   "more": "Euplectella aspergillum"
   },
   {
    "id": "sapin",
@@ -6450,7 +8334,8 @@
    "quote": [
     "The common name for",
     "derived from their appearance"
-   ]
+   ],
+   "more": "Spirobranchus giganteus"
   },
   {
    "id": "cuboz",
@@ -6466,7 +8351,8 @@
    },
    "quote": [
     "bootlace-like tentacles up to 10 feet long"
-   ]
+   ],
+   "more": "Chironex fleckeri"
   },
   {
    "id": "graisse",
@@ -6483,7 +8369,8 @@
    "quote": [
     "they eat only plants",
     "them their greenish-colored fat"
-   ]
+   ],
+   "more": "Tortue verte"
   },
   {
    "id": "nautile",
@@ -6500,7 +8387,8 @@
    "quote": [
     "function like the ballast",
     "tanks of a submarine"
-   ]
+   ],
+   "more": "Nautilidae"
   },
   {
    "id": "oxygene",
@@ -6517,7 +8405,8 @@
    "quote": [
     "this little bacteria produces",
     "in our entire biosphere"
-   ]
+   ],
+   "more": "Phytoplancton"
   },
   {
    "id": "requinbaleine",
@@ -6534,7 +8423,8 @@
    "quote": [
     "Whale sharks may grow",
     "up to 40 feet"
-   ]
+   ],
+   "more": "Requin-baleine"
   },
   {
    "id": "lamproie",
@@ -6551,7 +8441,8 @@
    "quote": [
     "so it can feed",
     "blood and body fluids"
-   ]
+   ],
+   "more": "Lamproie marine"
   },
   {
    "id": "balane",
@@ -6568,7 +8459,8 @@
    "quote": [
     "researchers are trying to",
     "can be used commercially"
-   ]
+   ],
+   "more": "Balane"
   },
   {
    "id": "baudroie",
@@ -6585,7 +8477,8 @@
    "quote": [
     "the males are just",
     "reach around one metre"
-   ]
+   ],
+   "more": "Ceratiidae"
   },
   {
    "id": "marin",
@@ -6602,7 +8495,8 @@
    "quote": [
     "the freshwater forms a",
     "freshwater that’s on top"
-   ]
+   ],
+   "more": "Hydrophiinae"
   },
   {
    "id": "clones",
@@ -6619,7 +8513,8 @@
    "quote": [
     "an incredible dispersal around",
     "us moving potted plants"
-   ]
+   ],
+   "more": "Indotyphlops braminus"
   },
   {
    "id": "tetues",
@@ -6636,7 +8531,8 @@
    "quote": [
     "Hatching and moving to",
     "critters overwhelm waiting predators"
-   ]
+   ],
+   "more": "Tortue marine"
   },
   {
    "id": "kea",
@@ -6652,7 +8548,8 @@
    },
    "quote": [
     "unique perroquet alpin du monde"
-   ]
+   ],
+   "more": "Nestor kéa"
   },
   {
    "id": "luth",
@@ -6669,7 +8566,8 @@
    "quote": [
     "can dive to depths",
     "up to 85 minutes"
-   ]
+   ],
+   "more": "Tortue luth"
   },
   {
    "id": "boreale",
@@ -6686,7 +8584,8 @@
    "quote": [
     "large, thick skull allows",
     "through 8-inch-thick sea ice"
-   ]
+   ],
+   "more": "Baleine boréale"
   },
   {
    "id": "beluga",
@@ -6703,7 +8602,8 @@
    "quote": [
     "which is why sailors",
     "called them “sea canaries.”"
-   ]
+   ],
+   "more": "Béluga (cétacé)"
   },
   {
    "id": "trompe",
@@ -6720,7 +8620,8 @@
    "quote": [
     "Adult males use their",
     "vocally threatening each other"
-   ]
+   ],
+   "more": "Éléphant de mer du nord"
   },
   {
    "id": "manta",
@@ -6737,7 +8638,8 @@
    "quote": [
     "The giant manta ray",
     "up to 26 feet"
-   ]
+   ],
+   "more": "Raie manta océanique"
   },
   {
    "id": "orque",
@@ -6754,7 +8656,8 @@
    "quote": [
     "The killer whale, also",
     "Delphinidae family, or dolphins"
-   ]
+   ],
+   "more": "Orque"
   },
   {
    "id": "queue",
@@ -6771,7 +8674,8 @@
    "quote": [
     "are unique to each",
     "“fingerprints” to identify individuals"
-   ]
+   ],
+   "more": "Baleine à bosse"
   },
   {
    "id": "bouchon",
@@ -6788,7 +8692,8 @@
    "quote": [
     "average lifespan is estimated",
     "collected from deceased animals"
-   ]
+   ],
+   "more": "Baleine bleue"
   },
   {
    "id": "vaquita",
@@ -6805,7 +8710,8 @@
    "quote": [
     "The vaquita has the",
     "of California in Mexico"
-   ]
+   ],
+   "more": "Marsouin du golfe de Californie"
   },
   {
    "id": "grise",
@@ -6822,7 +8728,8 @@
    "quote": [
     "Gray whales make one",
     "upwards of 14,000 miles"
-   ]
+   ],
+   "more": "Baleine grise"
   },
   {
    "id": "kemp",
@@ -6839,7 +8746,8 @@
    "quote": [
     "An amateur video from",
     "on a single day"
-   ]
+   ],
+   "more": "Tortue de Kemp"
   },
   {
    "id": "narine",
@@ -6856,7 +8764,8 @@
    "quote": [
     "They are the only",
     "crown of the head"
-   ]
+   ],
+   "more": "Grand cachalot"
   },
   {
    "id": "annele",
@@ -6873,7 +8782,8 @@
    "quote": [
     "normally whelp and nurse",
     "snow-covered lairs (snow caves"
-   ]
+   ],
+   "more": "Phoque annelé"
   },
   {
    "id": "bloop",
@@ -6890,7 +8800,8 @@
    "quote": [
     "in 2005. The Bloop",
     "from an Antarctic glacier"
-   ]
+   ],
+   "more": "Bloop"
   },
   {
    "id": "radiodurans",
@@ -6907,7 +8818,8 @@
    "quote": [
     "would kill most forms",
     "of life, including humans"
-   ]
+   ],
+   "more": "Deinococcus radiodurans"
   },
   {
    "id": "stromato",
@@ -6924,7 +8836,8 @@
    "quote": [
     "ses stromatolites, colonies d’algues",
     "de vie sur terre"
-   ]
+   ],
+   "more": "Stromatolithe"
   },
   {
    "id": "uranuscote",
@@ -6941,7 +8854,8 @@
    "quote": [
     "plunging the other half",
     "a 21-year-long, dark winter"
-   ]
+   ],
+   "more": "Uranus (planète)"
   },
   {
    "id": "shakespeare",
@@ -6958,7 +8872,8 @@
    "quote": [
     "Uranus' moons are unique",
     "Shakespeare and Alexander Pope"
-   ]
+   ],
+   "more": "Satellites naturels d'Uranus"
   },
   {
    "id": "flotte",
@@ -6975,7 +8890,8 @@
    "quote": [
     "Saturn is the only",
     "is less than water"
-   ]
+   ],
+   "more": "Saturne (planète)"
   },
   {
    "id": "anneauxfins",
@@ -6992,7 +8908,8 @@
    "quote": [
     "Saturn's ring system extends",
     "in the main rings"
-   ]
+   ],
+   "more": "Anneaux de Saturne"
   },
   {
    "id": "mercurejour",
@@ -7009,7 +8926,8 @@
    "quote": [
     "One Mercury solar day",
     "two years on Mercury"
-   ]
+   ],
+   "more": "Mercure (planète)"
   },
   {
    "id": "chaude",
@@ -7026,7 +8944,8 @@
    "quote": [
     "making it the hottest",
     "degrees Fahrenheit (467 Celsius"
-   ]
+   ],
+   "more": "Vénus (planète)"
   },
   {
    "id": "encelade",
@@ -7043,7 +8962,8 @@
    "quote": [
     "Enceladus sprays its ocean",
     "spacecraft can sample it"
-   ]
+   ],
+   "more": "Encelade (lune)"
   },
   {
    "id": "io",
@@ -7060,7 +8980,8 @@
    "quote": [
     "Jupiter's moon Io is",
     "with hundreds of volcanoes"
-   ]
+   ],
+   "more": "Io (lune)"
   },
   {
    "id": "venetia",
@@ -7077,7 +8998,8 @@
    "quote": [
     "over breakfast with her",
     "was March 14, 1930"
-   ]
+   ],
+   "more": "Venetia Burney"
   },
   {
    "id": "trenteterres",
@@ -7094,7 +9016,8 @@
    "quote": [
     "The Moon is an",
     "Earth and the Moon"
-   ]
+   ],
+   "more": "Lune"
   },
   {
    "id": "eloigne",
@@ -7111,7 +9034,8 @@
    "quote": [
     "The Moon is slowly",
     "moving away from Earth"
-   ]
+   ],
+   "more": "Lune"
   },
   {
    "id": "soleil",
@@ -7128,7 +9052,8 @@
    "quote": [
     "At its equator, the",
     "every 36 Earth days"
-   ]
+   ],
+   "more": "Soleil"
   },
   {
    "id": "seize",
@@ -7145,7 +9070,8 @@
    "quote": [
     "In 24 hours, the",
     "16 sunrises and sunsets"
-   ]
+   ],
+   "more": "Station spatiale internationale"
   },
   {
    "id": "noire",
@@ -7162,7 +9088,8 @@
    "quote": [
     "It is one of",
     "in the solar system"
-   ]
+   ],
+   "more": "Comète de Halley"
   },
   {
    "id": "crateres",
@@ -7179,7 +9106,8 @@
    "quote": [
     "Craters and features on",
     "children's author Dr. Seuss"
-   ]
+   ],
+   "more": "Mercure (planète)"
   },
   {
    "id": "disque",
@@ -7196,7 +9124,8 @@
    "quote": [
     "natural sounds, such as",
     "whales, and other animals"
-   ]
+   ],
+   "more": "Voyager Golden Record"
   },
   {
    "id": "bragg",
@@ -7213,7 +9142,8 @@
    "quote": [
     "the youngest Nobel Prize",
     "his father in 1915"
-   ]
+   ],
+   "more": "William Lawrence Bragg"
   },
   {
    "id": "freud",
@@ -7230,7 +9160,8 @@
    "quote": [
     "was nominated 32 times",
     "Medicine, but never awarded"
-   ]
+   ],
+   "more": "Sigmund Freud"
   },
   {
    "id": "steinman",
@@ -7247,7 +9178,8 @@
    "quote": [
     "stipulate that a Nobel",
     "cannot be awarded posthumously"
-   ]
+   ],
+   "more": "Ralph Steinman"
   },
   {
    "id": "pauling",
@@ -7264,7 +9196,8 @@
    "quote": [
     "Linus Pauling is the",
     "1962 Nobel Peace Prize"
-   ]
+   ],
+   "more": "Linus Pauling"
   },
   {
    "id": "secret",
@@ -7281,7 +9214,8 @@
    "quote": [
     "The nominations for the",
     "secret for 50 years"
-   ]
+   ],
+   "more": "Prix Nobel"
   },
   {
    "id": "mimas",
@@ -7298,7 +9232,8 @@
    "quote": [
     "which stretches a third",
     "Star from \"Star Wars.\""
-   ]
+   ],
+   "more": "Mimas (lune)"
   },
   {
    "id": "triton",
@@ -7315,7 +9250,8 @@
    "quote": [
     "it is the only",
     "of its planet's rotation"
-   ]
+   ],
+   "more": "Triton (lune)"
   },
   {
    "id": "phobos",
@@ -7332,7 +9268,8 @@
    "quote": [
     "at a rate of",
     "up into a ring"
-   ]
+   ],
+   "more": "Phobos (lune)"
   },
   {
    "id": "hyperion",
@@ -7348,7 +9285,8 @@
    },
    "quote": [
     "Hyperion rotates chaotically, tumbling unpredictably through space"
-   ]
+   ],
+   "more": "Hypérion (lune)"
   },
   {
    "id": "haumea",
@@ -7365,7 +9303,8 @@
    "quote": [
     "The fast spin distorts",
     "look like a football"
-   ]
+   ],
+   "more": "(136108) Hauméa"
   },
   {
    "id": "neptuneannee",
@@ -7382,7 +9321,8 @@
    "quote": [
     "In 2011 Neptune completed",
     "its discovery in 1846"
-   ]
+   ],
+   "more": "Neptune (planète)"
   },
   {
    "id": "ceres",
@@ -7399,7 +9339,8 @@
    "quote": [
     "Ceres is named for",
     "from the same name"
-   ]
+   ],
+   "more": "(1) Cérès"
   },
   {
    "id": "jourjupiter",
@@ -7416,7 +9357,8 @@
    "quote": [
     "it has the shortest",
     "once on its axis"
-   ]
+   ],
+   "more": "Jupiter (planète)"
   },
   {
    "id": "ganymede",
@@ -7433,7 +9375,8 @@
    "quote": [
     "is the largest moon",
     "than the planet Mercury"
-   ]
+   ],
+   "more": "Ganymède (lune)"
   },
   {
    "id": "miranda",
@@ -7450,7 +9393,8 @@
    "quote": [
     "Like Frankenstein's monster, Miranda",
     "didn't quite merge properly"
-   ]
+   ],
+   "more": "Miranda (lune)"
   },
   {
    "id": "makemake",
@@ -7467,7 +9411,8 @@
    "quote": [
     "Its unofficial codename was",
     "few days past Easter.\""
-   ]
+   ],
+   "more": "(136472) Makémaké"
   },
   {
    "id": "goodenough",
@@ -7484,7 +9429,8 @@
    "quote": [
     "who was 97 years",
     "in all prize categories"
-   ]
+   ],
+   "more": "John B. Goodenough"
   },
   {
    "id": "aeroport",
@@ -7501,7 +9447,8 @@
    "quote": [
     "it was a gold",
     "‘The King of Sweden.’"
-   ]
+   ],
+   "more": "Brian P. Schmidt"
   },
   {
    "id": "kanakuri",
@@ -7518,7 +9465,8 @@
    "quote": [
     "started the marathon at",
     "until 20 March 1967"
-   ]
+   ],
+   "more": "Shizō Kanakuri"
   },
   {
    "id": "boxe",
@@ -7535,7 +9483,8 @@
    "quote": [
     "110 rounds, 7 hr",
     "min (9:15 p.m.-4:34 a.m"
-   ]
+   ],
+   "more": "Boxe anglaise"
   },
   {
    "id": "foot31",
@@ -7552,7 +9501,8 @@
    "quote": [
     "31-0 by Australia against",
     "World Cup qualifying match"
-   ]
+   ],
+   "more": "Australie - Samoa américaines (football, 2001)"
   },
   {
    "id": "swahn",
@@ -7569,7 +9519,8 @@
    "quote": [
     "72 years 281 days",
     "won a silver medal"
-   ]
+   ],
+   "more": "Oscar Swahn"
   },
   {
    "id": "connolly",
@@ -7585,7 +9536,8 @@
    },
    "quote": [
     "first modern Olympic champion was James Connolly"
-   ]
+   ],
+   "more": "Jeux olympiques de 1896"
   },
   {
    "id": "basket",
@@ -7602,7 +9554,8 @@
    "quote": [
     "keep track and field",
     "during the winter months"
-   ]
+   ],
+   "more": "James Naismith"
   },
   {
    "id": "maracana",
@@ -7618,7 +9571,8 @@
    },
    "quote": [
     "largest attendance at a stadium is 199,854"
-   ]
+   ],
+   "more": "Stade Maracanã"
   },
   {
    "id": "cricket",
@@ -7635,7 +9589,8 @@
    "quote": [
     "because the ship taking",
     "was due to leave"
-   ]
+   ],
+   "more": "Test cricket"
   },
   {
    "id": "tourbe",
@@ -7652,7 +9607,8 @@
    "quote": [
     "water-filled trench cut through",
     "Waen Rhydd peat bog"
-   ]
+   ],
+   "more": "Bog snorkelling"
   },
   {
    "id": "georgia",
@@ -7669,7 +9625,8 @@
    "quote": [
     "finished with 222 points,",
     "a record 32 touchdowns"
-   ]
+   ],
+   "more": "Match de football américain Cumberland - Georgia Tech"
   },
   {
    "id": "penalties",
@@ -7686,7 +9643,8 @@
    "quote": [
     "final of the 2005",
     "record-breaking 48 penalty kicks"
-   ]
+   ],
+   "more": "Tirs au but (football)"
   },
   {
    "id": "but",
@@ -7719,7 +9677,8 @@
    "quote": [
     "longest table tennis rally",
     "49 min 35 sec"
-   ]
+   ],
+   "more": "Tennis de table"
   },
   {
    "id": "cent",
@@ -7736,7 +9695,8 @@
    "quote": [
     "most points scored by",
     "100 by Wilt Chamberlain"
-   ]
+   ],
+   "more": "Wilt Chamberlain"
   },
   {
    "id": "femme",
@@ -7752,7 +9712,8 @@
    },
    "quote": [
     "a weighted rucksack must be carried"
-   ]
+   ],
+   "more": "Porter d'épouse"
   },
   {
    "id": "sauce",
@@ -7785,7 +9746,8 @@
    "quote": [
     "springboard diving title at",
     "13 yr 268 days"
-   ]
+   ],
+   "more": "Marjorie Gestring"
   },
   {
    "id": "rouges36",
@@ -7802,7 +9764,8 @@
    "quote": [
     "11 onfield players and",
     "substitutes) were sent off"
-   ]
+   ],
+   "more": "Carton rouge"
   },
   {
    "id": "fromage",
@@ -7818,7 +9781,8 @@
    },
    "quote": [
     "in pursuit of the 8-lb (3.6-kg) double-gloucester"
-   ]
+   ],
+   "more": "Cooper's Hill Cheese-Rolling and Wake"
   },
   {
    "id": "fleche",
@@ -7852,7 +9816,8 @@
    "quote": [
     "the 111th Boston Marathon",
     "on 16 April 2007"
-   ]
+   ],
+   "more": "Sunita Williams"
   },
   {
    "id": "pele",
@@ -7869,7 +9834,8 @@
    "quote": [
     "Pelé, aged 17 yrs",
     "on 19 June 1958"
-   ]
+   ],
+   "more": "Pelé"
   },
   {
    "id": "pourtales",
@@ -7886,7 +9852,8 @@
    "quote": [
     "The 1900 Olympics were",
     "were allowed to compete"
-   ]
+   ],
+   "more": "Jeux olympiques de 1900"
   },
   {
    "id": "hiver",
@@ -7903,7 +9870,8 @@
    "quote": [
     "a total of 247",
     "across just 16 events"
-   ]
+   ],
+   "more": "Jeux olympiques d'hiver de 1924"
   },
   {
    "id": "miura",
@@ -7920,7 +9888,8 @@
    "quote": [
     "He was 80 years",
     "on 23 May 2013"
-   ]
+   ],
+   "more": "Yuichiro Miura"
   },
   {
    "id": "vieille",
@@ -7954,7 +9923,8 @@
    "quote": [
     "was against Sheffield Football",
     "on 26 Dec 1860"
-   ]
+   ],
+   "more": "Sandygate Road"
   },
   {
    "id": "gazon",
@@ -7971,7 +9941,8 @@
    "quote": [
     "It is the only",
     "sport’s original surface, grass"
-   ]
+   ],
+   "more": "Tournoi de Wimbledon"
   },
   {
    "id": "ynwa",
@@ -7988,7 +9959,8 @@
    "quote": [
     "debuting on the Kop",
     "in the early 1960s"
-   ]
+   ],
+   "more": "Gerry and the Pacemakers"
   },
   {
    "id": "anfield",
@@ -8005,7 +9977,8 @@
    "quote": [
     "Left with a venue",
     "side to play there"
-   ]
+   ],
+   "more": "Anfield"
   },
   {
    "id": "neal",
@@ -8021,7 +9994,8 @@
    },
    "quote": [
     "417 (October 1976 to September 1983"
-   ]
+   ],
+   "more": "Phil Neal"
   },
   {
    "id": "quatorze",
@@ -8038,7 +10012,8 @@
    "quote": [
     "He used just 14",
     "a handful of games"
-   ]
+   ],
+   "more": "Bill Shankly"
   },
   {
    "id": "omdefaite",
@@ -8054,7 +10029,8 @@
    },
    "quote": [
     "fondé le 31 août 1899"
-   ]
+   ],
+   "more": "Olympique de Marseille"
   },
   {
    "id": "omcoupe",
@@ -8071,7 +10047,8 @@
    "quote": [
     "L’OM est le premier",
     "à remporter cette Coupe"
-   ]
+   ],
+   "more": "Coupe de France de football"
   },
   {
    "id": "minots",
@@ -8088,7 +10065,8 @@
    "quote": [
     "ne connaissent aucune défaite",
     "des six derniers matches"
-   ]
+   ],
+   "more": "Olympique de Marseille"
   },
   {
    "id": "skoblar",
@@ -8105,7 +10083,8 @@
    "quote": [
     "Josip Skoblar inscrit notamment",
     "en championnat. Un record"
-   ]
+   ],
+   "more": "Josip Skoblar"
   },
   {
    "id": "omva",
@@ -8122,7 +10101,8 @@
    "quote": [
     "retirer le titre de",
     "France 1993 à l’OM"
-   ]
+   ],
+   "more": "Olympique de Marseille"
   },
   {
    "id": "rugbyusa",
@@ -8139,7 +10119,8 @@
    "quote": [
     "15s was played at",
     "1908, 1920 and 1924"
-   ]
+   ],
+   "more": "Rugby à XV aux Jeux olympiques"
   },
   {
    "id": "sifflet",
@@ -8156,7 +10137,8 @@
    "quote": [
     "elected him to referee",
     "the inaugural French championship"
-   ]
+   ],
+   "more": "Pierre de Coubertin"
   },
   {
    "id": "unmatch",
@@ -8173,7 +10155,8 @@
    "quote": [
     "France withdrew on the",
     "raise a representative team"
-   ]
+   ],
+   "more": "Rugby à XV aux Jeux olympiques"
   },
   {
    "id": "presses",
@@ -8190,7 +10173,8 @@
    "quote": [
     "The match between Germany",
     "did not take place"
-   ]
+   ],
+   "more": "Rugby à XV aux Jeux olympiques"
   },
   {
    "id": "cardiff",
@@ -8207,7 +10191,8 @@
    "quote": [
     "it was the first",
     "secured a 1-0 victory"
-   ]
+   ],
+   "more": "Cardiff City Football Club"
   },
   {
    "id": "potdepart",
@@ -8241,7 +10226,8 @@
    "quote": [
     "banged the ball past",
     "into his own net"
-   ]
+   ],
+   "more": "Arsenal Football Club"
   },
   {
    "id": "jimmyhill",
@@ -8258,7 +10244,8 @@
    "quote": [
     "out of the crowd,",
     "hand, loped Jimmy Hill"
-   ]
+   ],
+   "more": "Jimmy Hill"
   },
   {
    "id": "pires",
@@ -8274,7 +10261,8 @@
    },
    "quote": [
     "which rolled forward just a few inches"
-   ]
+   ],
+   "more": "Robert Pirès"
   },
   {
    "id": "whitehart",
@@ -8291,7 +10279,8 @@
    "quote": [
     "had to play their",
     "at White Hart Lane"
-   ]
+   ],
+   "more": "White Hart Lane"
   },
   {
    "id": "dialsquare",
@@ -8308,7 +10297,8 @@
    "quote": [
     "They called themselves Dial",
     "Square after a workshop"
-   ]
+   ],
+   "more": "Arsenal Football Club"
   },
   {
    "id": "masia",
@@ -8325,7 +10315,8 @@
    "quote": [
     "later used as a",
     "workshop for making models"
-   ]
+   ],
+   "more": "La Masia"
   },
   {
    "id": "blason",
@@ -8342,7 +10333,8 @@
    "quote": [
     "The current crest dates",
     "has only changed aesthetically"
-   ]
+   ],
+   "more": "FC Barcelone"
   },
   {
    "id": "shortblanc",
@@ -8359,7 +10351,8 @@
    "quote": [
     "The shorts were white",
     "since the 1920s, blue"
-   ]
+   ],
+   "more": "FC Barcelone"
   }
  ]
 }
