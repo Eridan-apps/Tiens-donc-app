@@ -1,5 +1,5 @@
 {
- "version": 29975687,
+ "version": 29975736,
  "facts": [
   {
    "id": "danse",
@@ -6371,6 +6371,430 @@
    ]
   },
   {
+   "id": "velociraptor",
+   "date": "",
+   "title": "Le vélociraptor avait la taille d'une dinde",
+   "text": "Celui des films est bien plus grand : il s'inspire d'un cousin, le Deinonychus.",
+   "url": "https://fr.wikipedia.org/wiki/Velociraptor",
+   "theme": "nature",
+   "quote": [
+    "les films (qui sont",
+    "du genre apparenté Deinonychus"
+   ]
+  },
+  {
+   "id": "harfang",
+   "date": "",
+   "title": "Cette chouette blanche est un hibou",
+   "text": "Le harfang des neiges a de petites aigrettes repliées sur la tête, presque invisibles.",
+   "url": "https://fr.wikipedia.org/wiki/Harfang_des_neiges",
+   "theme": "nature",
+   "quote": [
+    "Comme tous les hiboux,",
+    "paire de petites aigrettes"
+   ]
+  },
+  {
+   "id": "hyene",
+   "date": "",
+   "title": "Chez les hyènes, les femelles commandent",
+   "text": "Chez la hyène tachetée, elles sont plus grandes que les mâles et les dominent.",
+   "url": "https://fr.wikipedia.org/wiki/Hy%C3%A8ne_tachet%C3%A9e",
+   "theme": "nature",
+   "quote": [
+    "les femelles sont plus",
+    "mâles et les dominent"
+   ]
+  },
+  {
+   "id": "hyeneos",
+   "date": "",
+   "title": "Elle digère même les os",
+   "text": "La hyène tachetée est surtout un chasseur puissant, capable de courir à 60 km/h.",
+   "url": "https://fr.wikipedia.org/wiki/Hy%C3%A8ne_tachet%C3%A9e",
+   "theme": "nature",
+   "quote": [
+    "S'il s'agit avant tout",
+    "pointe de 60 km/h"
+   ]
+  },
+  {
+   "id": "pangolin",
+   "date": "",
+   "title": "Le seul mammifère couvert d'écailles",
+   "text": "C'est le pangolin. Il en existe huit espèces, en Afrique et en Asie.",
+   "url": "https://fr.wikipedia.org/wiki/Manidae",
+   "theme": "nature",
+   "quote": [
+    "Ils sont les seuls",
+    "au monde recouverts d’écailles"
+   ]
+  },
+  {
+   "id": "echidne",
+   "date": "",
+   "title": "Un mammifère qui pond des œufs",
+   "text": "L'échidné a ce point commun avec l'ornithorynque. Il n'en reste que quatre espèces.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89chidn%C3%A9",
+   "theme": "nature",
+   "quote": [
+    "ils pondent des œufs"
+   ]
+  },
+  {
+   "id": "rayures",
+   "date": "",
+   "title": "Aucun zèbre n'a les mêmes rayures",
+   "text": "Elles servent peut-être surtout à éloigner les mouches piqueuses.",
+   "url": "https://fr.wikipedia.org/wiki/Z%C3%A8bre",
+   "theme": "nature",
+   "quote": [
+    "Les rayures des zèbres",
+    "propres à chaque individu"
+   ]
+  },
+  {
+   "id": "zebredompte",
+   "date": "",
+   "title": "On n'a jamais vraiment domestiqué le zèbre",
+   "text": "Il est pourtant de la même famille que le cheval et l'âne.",
+   "url": "https://fr.wikipedia.org/wiki/Z%C3%A8bre",
+   "theme": "nature",
+   "quote": [
+    "contrairement aux chevaux et",
+    "jamais été complètement domestiqués"
+   ]
+  },
+  {
+   "id": "chien",
+   "date": "",
+   "title": "Les plus vieux chiens ont peut-être 33 000 ans",
+   "text": "Selon les sources, les plus anciens restes de chiens modernes ont 33 000 ans ou 12 000 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Chien",
+   "theme": "nature",
+   "quote": [
+    "les plus anciens restes",
+    "de 12 000 ans"
+   ]
+  },
+  {
+   "id": "bosse",
+   "date": "",
+   "title": "La bosse du dromadaire est pleine de graisse",
+   "text": "C'est une réserve d'énergie, pas d'eau. Ses naseaux, eux, se ferment complètement.",
+   "url": "https://fr.wikipedia.org/wiki/Dromadaire",
+   "theme": "nature",
+   "quote": [
+    "ses naseaux se fermant",
+    "d'énergie et de graisse"
+   ]
+  },
+  {
+   "id": "orangoutan",
+   "date": "",
+   "title": "Le grand singe qui préfère vivre seul",
+   "text": "Les orangs-outans sont les seuls grands singes à ne pas vivre en groupe.",
+   "url": "https://fr.wikipedia.org/wiki/Orang-outan",
+   "theme": "nature",
+   "quote": [
+    "Ce sont les seuls",
+    "pas vivre en groupe"
+   ]
+  },
+  {
+   "id": "leopard",
+   "date": "",
+   "title": "Au Moyen Âge, le léopard passait pour un croisement",
+   "text": "On le croyait né d'un lion et d'un félin de légende, le « pard ». Le pard n'existe pas.",
+   "url": "https://fr.wikipedia.org/wiki/L%C3%A9opard",
+   "theme": "nature",
+   "quote": [
+    "un animal vil issu",
+    "félin légendaire, le pard"
+   ]
+  },
+  {
+   "id": "okapi",
+   "date": "",
+   "title": "Le cousin de la girafe vit dans la forêt",
+   "text": "L'okapi est la seule autre branche de la famille. Il ne vit qu'en République démocratique du Congo.",
+   "url": "https://fr.wikipedia.org/wiki/Okapi",
+   "theme": "nature",
+   "quote": [
+    "de la famille des",
+    "République démocratique du Congo"
+   ]
+  },
+  {
+   "id": "capybara",
+   "date": "",
+   "title": "Le plus gros rongeur du monde pèse jusqu'à 91 kilos",
+   "text": "Le capybara vit en Amérique du Sud. C'est aussi un très bon nageur.",
+   "url": "https://fr.wikipedia.org/wiki/Hydrochoerus_hydrochaeris",
+   "theme": "nature",
+   "quote": [
+    "Originaire d'Amérique du Sud,",
+    "grand rongeur du monde"
+   ]
+  },
+  {
+   "id": "opossum",
+   "date": "",
+   "title": "Un marsupial en Amérique du Nord",
+   "text": "L'opossum de Virginie est le seul que l'on trouve au nord du Mexique.",
+   "url": "https://fr.wikipedia.org/wiki/Didelphis_virginiana",
+   "theme": "nature",
+   "quote": [
+    "C'est le seul marsupial",
+    "au nord du Mexique"
+   ]
+  },
+  {
+   "id": "pterosaure",
+   "date": "",
+   "title": "Des reptiles volants de 12 m d'envergure",
+   "text": "Les plus grands ptérosaures pesaient peut-être plus de 300 kilos.",
+   "url": "https://fr.wikipedia.org/wiki/Pterosauria",
+   "theme": "nature",
+   "quote": [
+    "de plus de 12",
+    "plus de 300 kg"
+   ],
+   "photo": "Quetzalcoatlus"
+  },
+  {
+   "id": "ourscavernes",
+   "date": "",
+   "title": "Un ours géant qui mangeait surtout des plantes",
+   "text": "L'ours des cavernes s'est éteint il y a environ 24 000 ans. On a retrouvé la plupart de ses os dans des grottes.",
+   "url": "https://fr.wikipedia.org/wiki/Ursus_spelaeus",
+   "theme": "nature",
+   "quote": [
+    "Il s'est éteint il",
+    "environ 24 000 ans"
+   ]
+  },
+  {
+   "id": "condor",
+   "date": "",
+   "title": "3 mètres d'envergure au-dessus des montagnes",
+   "text": "Le condor des Andes est le plus grand oiseau volant terrestre du monde.",
+   "url": "https://fr.wikipedia.org/wiki/Condor_des_Andes",
+   "theme": "nature",
+   "quote": [
+    "Par son envergure de",
+    "3,20 m en moyenne"
+   ]
+  },
+  {
+   "id": "corbeauoutil",
+   "date": "",
+   "title": "Un corbeau qui fabrique ses outils",
+   "text": "Le corbeau de Nouvelle-Calédonie est l'un des rares animaux à savoir le faire.",
+   "url": "https://fr.wikipedia.org/wiki/Corbeau_cal%C3%A9donien",
+   "theme": "nature",
+   "quote": [
+    "connus pour fabriquer et utiliser des outils"
+   ]
+  },
+  {
+   "id": "corbeauvieux",
+   "date": "",
+   "title": "Des corbeaux ont vécu 40 ans",
+   "text": "Le grand corbeau vit d'habitude de 10 à 15 ans.",
+   "url": "https://fr.wikipedia.org/wiki/Grand_Corbeau",
+   "theme": "nature",
+   "quote": [
+    "vivent généralement de 10",
+    "ont vécu 40 ans"
+   ]
+  },
+  {
+   "id": "aiglechauve",
+   "date": "",
+   "title": "L'« aigle à tête blanche » n'est pas un vrai aigle",
+   "text": "C'est un pygargue. Il vit en Amérique du Nord et mange surtout du poisson.",
+   "url": "https://fr.wikipedia.org/wiki/Pygargue_%C3%A0_t%C3%AAte_blanche",
+   "theme": "nature",
+   "quote": [
+    "il ne s'agit pas d'un aigle"
+   ]
+  },
+  {
+   "id": "faucon",
+   "date": "",
+   "title": "Le rapace le plus rapide ne fait pas de nid",
+   "text": "Le faucon pèlerin, imbattable en piqué, niche surtout sur des falaises.",
+   "url": "https://fr.wikipedia.org/wiki/Faucon_p%C3%A8lerin",
+   "theme": "nature",
+   "quote": [
+    "Ce faucon ne construit",
+    "essentiellement sur des falaises"
+   ]
+  },
+  {
+   "id": "kiwi",
+   "date": "",
+   "title": "L'oiseau qui porte le nom d'un fruit",
+   "text": "L'oiseau ne vole pas et ne vit qu'en Nouvelle-Zélande. Le fruit, lui, est originaire de Chine.",
+   "url": "https://fr.wikipedia.org/wiki/Apterygiformes",
+   "theme": "nature",
+   "quote": [
+    "d'une liane originaire de Chine"
+   ]
+  },
+  {
+   "id": "vipere",
+   "date": "",
+   "title": "Les plus longs crochets de tous les serpents",
+   "text": "Ce sont ceux de la vipère du Gabon. C'est aussi elle qui produit le plus de venin.",
+   "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_du_Gabon",
+   "theme": "nature",
+   "quote": [
+    "Elle possède les plus",
+    "grande quantité de venin"
+   ]
+  },
+  {
+   "id": "galapago",
+   "date": "",
+   "title": "Une tortue de 422 kilos",
+   "text": "Le record vient des tortues géantes des Galápagos. En moyenne, elles pèsent autour de 220 kilos.",
+   "url": "https://fr.wikipedia.org/wiki/Tortue_g%C3%A9ante_des_Gal%C3%A1pagos",
+   "theme": "nature",
+   "quote": [
+    "pèse en moyenne autour de 220 kg"
+   ]
+  },
+  {
+   "id": "yeux",
+   "date": "",
+   "title": "Il regarde dans deux directions à la fois",
+   "text": "Les yeux du caméléon bougent chacun de leur côté.",
+   "url": "https://fr.wikipedia.org/wiki/Chamaeleonidae",
+   "theme": "nature",
+   "quote": [
+    "la mobilité indépendante de leurs yeux"
+   ]
+  },
+  {
+   "id": "cygne",
+   "date": "",
+   "title": "Un oiseau de 10 kilos capable de voler",
+   "text": "Le cygne tuberculé est l'un des plus lourds. Son nom vient de la bosse qu'il a sur le bec.",
+   "url": "https://fr.wikipedia.org/wiki/Cygne_tubercul%C3%A9",
+   "theme": "nature",
+   "quote": [
+    "C'est l'un des plus",
+    "moyenne environ 10,2 kg"
+   ]
+  },
+  {
+   "id": "paresseux",
+   "date": "",
+   "title": "Il passe sa vie la tête en bas",
+   "text": "Le paresseux est presque toujours suspendu à l'envers dans les arbres. Des cousins géants ont existé en Amérique.",
+   "url": "https://fr.wikipedia.org/wiki/Paresseux",
+   "theme": "nature",
+   "quote": [
+    "quatre espèces éteintes de",
+    "qui vivaient en Amérique"
+   ]
+  },
+  {
+   "id": "smilodon",
+   "date": "",
+   "title": "Des tigres à dents de sabre à Los Angeles",
+   "text": "On y a retrouvé des centaines de fossiles de Smilodon dans des puits de goudron.",
+   "url": "https://fr.wikipedia.org/wiki/Smilodon",
+   "theme": "nature",
+   "quote": [
+    "Les centaines de spécimens",
+    "Pits à Los Angeles"
+   ]
+  },
+  {
+   "id": "morse",
+   "date": "",
+   "title": "Jusqu'à deux tonnes sur la banquise",
+   "text": "Le morse vit dans l'Arctique, environ 40 ans. Seul l'éléphant de mer est plus gros, dans sa famille d'animaux.",
+   "url": "https://fr.wikipedia.org/wiki/Morse_(animal)",
+   "theme": "nature",
+   "quote": [
+    "l'espèce n'est dépassée en",
+    "par l'Éléphant de mer"
+   ]
+  },
+  {
+   "id": "rorqual",
+   "date": "",
+   "title": "Le deuxième plus grand animal de la planète",
+   "text": "Le rorqual commun mesure environ 20 mètres. Seule la baleine bleue le dépasse.",
+   "url": "https://fr.wikipedia.org/wiki/Rorqual_commun",
+   "theme": "nature",
+   "quote": [
+    "Avec une longueur d'environ",
+    "après la baleine bleue"
+   ]
+  },
+  {
+   "id": "rennes",
+   "date": "",
+   "title": "Des rennes sauvages sur une île française",
+   "text": "On les a introduits aux Kerguelen, dans le sud de l'océan Indien. Ils y vivent toujours.",
+   "url": "https://fr.wikipedia.org/wiki/Rangifer_tarandus",
+   "theme": "nature",
+   "quote": [
+    "îles Kerguelen où il",
+    "désormais à l'état sauvage"
+   ]
+  },
+  {
+   "id": "elan",
+   "date": "",
+   "title": "Le plus grand cousin du cerf, c'est l'élan",
+   "text": "En Amérique du Nord, on l'appelle « orignal ».",
+   "url": "https://fr.wikipedia.org/wiki/Alces",
+   "theme": "nature",
+   "quote": [
+    "orignal (pour les individus d'Amérique du Nord"
+   ]
+  },
+  {
+   "id": "casoar",
+   "date": "",
+   "title": "Peut-être le premier oiseau élevé par l'homme",
+   "text": "C'est le casoar, un grand oiseau coureur.",
+   "url": "https://fr.wikipedia.org/wiki/Casoar_%C3%A0_casque",
+   "theme": "nature",
+   "quote": [
+    "Il est possible que",
+    "élevé par les humains"
+   ]
+  },
+  {
+   "id": "goupil",
+   "date": "",
+   "title": "Le renard s'appelait « goupil »",
+   "text": "C'était son nom au Moyen Âge.",
+   "url": "https://fr.wikipedia.org/wiki/Renard_roux",
+   "theme": "nature",
+   "quote": [
+    "sous la dénomination médiévale de goupil"
+   ]
+  },
+  {
+   "id": "aigleroyal",
+   "date": "",
+   "title": "Un territoire de 155 km² pour un aigle",
+   "text": "L'aigle royal peut défendre jusqu'à 155 km².",
+   "url": "https://fr.wikipedia.org/wiki/Aigle_royal",
+   "theme": "nature",
+   "quote": [
+    "un territoire pouvant atteindre 155 kilomètres carrés"
+   ]
+  },
+  {
    "id": "lovelace",
    "date": "",
    "title": "La première programmeuse, avant l'ordinateur",
@@ -9013,6 +9437,811 @@
     "En 1964, il remporte",
     "monde des poids lourds"
    ]
+  },
+  {
+   "id": "tarzan",
+   "date": "",
+   "title": "Tarzan était champion olympique de natation",
+   "text": "Johnny Weissmuller a gagné cinq médailles d'or. Il a ensuite joué douze fois l'homme de la jungle au cinéma.",
+   "url": "https://fr.wikipedia.org/wiki/Johnny_Weissmuller",
+   "theme": "sport",
+   "quote": [
+    "incarné le personnage de",
+    "Tarzan à douze reprises"
+   ]
+  },
+  {
+   "id": "panenkapen",
+   "date": "",
+   "title": "Le penalty tout en douceur",
+   "text": "En 1976, Antonín Panenka pique son ballon au centre du but et offre l'Euro à la Tchécoslovaquie. Le geste porte son nom.",
+   "url": "https://fr.wikipedia.org/wiki/Panenka",
+   "theme": "sport",
+   "quote": [
+    "Antonín Panenka était le",
+    "victoire à son équipe"
+   ],
+   "photo": "Antonín Panenka"
+  },
+  {
+   "id": "huitsecondes",
+   "date": "",
+   "title": "Un Tour de France perdu pour huit secondes",
+   "text": "En 1989, Greg LeMond bat Laurent Fignon le tout dernier jour. C'est le plus petit écart de l'histoire du Tour.",
+   "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1989",
+   "theme": "sport",
+   "quote": [
+    "par l'Américain Greg LeMond",
+    "petit écart de l'histoire"
+   ],
+   "photo": "Greg LeMond"
+  },
+  {
+   "id": "poupou",
+   "date": "",
+   "title": "Huit podiums, jamais de maillot jaune",
+   "text": "Raymond Poulidor n'a pas porté une seule fois le maillot jaune du Tour. Il y détient pourtant le record de podiums.",
+   "url": "https://fr.wikipedia.org/wiki/Raymond_Poulidor",
+   "theme": "sport",
+   "quote": [
+    "n'y a jamais porté",
+    "de podiums finals (huit"
+   ]
+  },
+  {
+   "id": "beamon",
+   "date": "",
+   "title": "Un saut trop long pour l'appareil de mesure",
+   "text": "En 1968, Bob Beamon saute 8,90 m. Le viseur n'est pas prévu pour ça : les officiels sortent le décamètre.",
+   "url": "https://fr.wikipedia.org/wiki/Bob_Beamon",
+   "theme": "sport",
+   "quote": [
+    "il sauta à 8,90",
+    "durent ressortir leur décamètre"
+   ]
+  },
+  {
+   "id": "rocky",
+   "date": "",
+   "title": "Rocky Balboa doit son nom à un vrai champion",
+   "text": "Rocky Marciano est l'un des rares champions du monde poids lourds à n'avoir jamais perdu chez les professionnels.",
+   "url": "https://fr.wikipedia.org/wiki/Rocky_Marciano",
+   "theme": "sport",
+   "quote": [
+    "Son surnom a été",
+    "de fiction Rocky Balboa"
+   ]
+  },
+  {
+   "id": "messner",
+   "date": "",
+   "title": "Le premier à gravir les 14 plus hauts sommets",
+   "text": "Tous dépassent 8 000 mètres. L'Italien Reinhold Messner termine la série en octobre 1986.",
+   "url": "https://fr.wikipedia.org/wiki/Reinhold_Messner",
+   "theme": "sport",
+   "quote": [
+    "le premier à avoir",
+    "d'altitude, en octobre 1986"
+   ]
+  },
+  {
+   "id": "baumgartner",
+   "date": "",
+   "title": "Plus vite que le son, sans avion",
+   "text": "En 2012, Felix Baumgartner saute de près de 39 km d'altitude. Il atteint 1 357,6 km/h en chute libre.",
+   "url": "https://fr.wikipedia.org/wiki/Felix_Baumgartner",
+   "theme": "sport",
+   "quote": [
+    "le 14 octobre 2012,",
+    "1,25 (1 357,6 km/h"
+   ]
+  },
+  {
+   "id": "mayol",
+   "date": "",
+   "title": "100 mètres sous l'eau sans respirer",
+   "text": "Jacques Mayol est le premier à atteindre cette profondeur, en 1976. Il s'aidait d'une méditation inspirée du yoga.",
+   "url": "https://fr.wikipedia.org/wiki/Jacques_Mayol",
+   "theme": "sport",
+   "quote": [
+    "une méditation inspirée du",
+    "apnée, en novembre 1976"
+   ]
+  },
+  {
+   "id": "gretzky",
+   "date": "",
+   "title": "Un numéro que plus aucun club ne peut donner",
+   "text": "Le 99 de Wayne Gretzky a été retiré dans toutes les équipes de la grande ligue nord-américaine de hockey sur glace.",
+   "url": "https://fr.wikipedia.org/wiki/Wayne_Gretzky",
+   "theme": "sport",
+   "quote": [
+    "Portant le numéro 99",
+    "pour l'ensemble des équipes"
+   ]
+  },
+  {
+   "id": "flammeantique",
+   "date": "",
+   "title": "Pas de flamme olympique dans l'Antiquité",
+   "text": "Ce symbole n'existait pas dans les Jeux antiques. C'est une idée moderne.",
+   "url": "https://fr.wikipedia.org/wiki/Flamme_olympique",
+   "theme": "sport",
+   "quote": [
+    "Ce symbole n'existait pas",
+    "les Jeux olympiques antiques"
+   ],
+   "photo": "Olympie"
+  },
+  {
+   "id": "pentathlon",
+   "date": "",
+   "title": "Aucune épreuve du pentathlon moderne n'est antique",
+   "text": "Le nom vient des Jeux grecs, mais on y trouve par exemple du tir au pistolet.",
+   "url": "https://fr.wikipedia.org/wiki/Pentathlon_moderne",
+   "theme": "sport",
+   "quote": [
+    "aucune des épreuves du",
+    "des premiers Jeux olympiques"
+   ],
+   "photo": "Pierre de Coubertin"
+  },
+  {
+   "id": "latynina",
+   "date": "",
+   "title": "Un record de médailles tenu pendant 48 ans",
+   "text": "La gymnaste Larissa Latynina en a gagné 18 aux Jeux. Michael Phelps ne la dépasse qu'en 2012.",
+   "url": "https://fr.wikipedia.org/wiki/Larissa_Latynina",
+   "theme": "sport",
+   "quote": [
+    "Pendant exactement 48 ans"
+   ]
+  },
+  {
+   "id": "dityatin",
+   "date": "",
+   "title": "Huit médailles en une seule édition des Jeux",
+   "text": "Le gymnaste Aleksandr Dityatin réussit l'exploit à Moscou, en 1980. Seul Michael Phelps l'a égalé.",
+   "url": "https://fr.wikipedia.org/wiki/Aleksandr_Dityatin",
+   "theme": "sport",
+   "quote": [
+    "Remportant huit médailles aux",
+    "il établit le record"
+   ],
+   "photo": "Stade Loujniki"
+  },
+  {
+   "id": "bubka",
+   "date": "",
+   "title": "35 records du monde pour un perchiste",
+   "text": "Sergueï Bubka est aussi le premier à franchir six mètres. C'était en 1985, à Paris.",
+   "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Bubka",
+   "theme": "sport",
+   "quote": [
+    "Premier athlète à franchir",
+    "trente-cinq records du monde"
+   ]
+  },
+  {
+   "id": "tyson",
+   "date": "",
+   "title": "Champion du monde des lourds à 20 ans",
+   "text": "Mike Tyson reste le plus jeune boxeur à avoir gagné ce titre. Il avait 20 ans, 4 mois et 23 jours.",
+   "url": "https://fr.wikipedia.org/wiki/Mike_Tyson",
+   "theme": "sport",
+   "quote": [
+    "il reste le plus",
+    "mois et 23 jours"
+   ]
+  },
+  {
+   "id": "borg",
+   "date": "",
+   "title": "Il prend sa retraite à 26 ans",
+   "text": "Björn Borg a déjà gagné onze tournois du Grand Chelem quand il s'arrête d'un coup.",
+   "url": "https://fr.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
+   "theme": "sport",
+   "quote": [
+    "ayant pris subitement sa",
+    "à seulement vingt-six ans"
+   ]
+  },
+  {
+   "id": "navratilova",
+   "date": "",
+   "title": "74 matchs de tennis gagnés à la suite",
+   "text": "Martina Navrátilová a aussi remporté 59 titres du Grand Chelem, en comptant le double.",
+   "url": "https://fr.wikipedia.org/wiki/Martina_Navr%C3%A1tilov%C3%A1",
+   "theme": "sport",
+   "quote": [
+    "la plus longue série",
+    "tennis (74 matchs consécutifs"
+   ]
+  },
+  {
+   "id": "wimbledonage",
+   "date": "",
+   "title": "Le plus vieux tournoi de tennis du monde",
+   "text": "On joue à Wimbledon depuis le 3 juillet 1877.",
+   "url": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon",
+   "theme": "sport",
+   "quote": [
+    "Joué depuis le 3",
+    "de tennis au monde"
+   ],
+   "photo": "All England Lawn Tennis and Croquet Club"
+  },
+  {
+   "id": "kelly",
+   "date": "",
+   "title": "Le même tournoi de surf gagné 30 ans plus tard",
+   "text": "Kelly Slater remporte le Pipeline à 50 ans, trente ans après sa première victoire là-bas.",
+   "url": "https://fr.wikipedia.org/wiki/Kelly_Slater",
+   "theme": "sport",
+   "quote": [
+    "remporte à 50 ans",
+    "après sa première victoire"
+   ]
+  },
+  {
+   "id": "kahanamoku",
+   "date": "",
+   "title": "Champion de natation, surfeur et acteur",
+   "text": "L'Hawaïen Duke Kahanamoku est champion olympique du 100 mètres nage libre en 1912, puis encore en 1920.",
+   "url": "https://fr.wikipedia.org/wiki/Duke_Kahanamoku",
+   "theme": "sport",
+   "quote": [
+    "Premier nageur à conserver",
+    "après celui de 1912"
+   ]
+  },
+  {
+   "id": "bjorndalen",
+   "date": "",
+   "title": "À 41 ans, il gagne encore en Coupe du monde",
+   "text": "Le biathlète norvégien Ole Einar Bjørndalen compte 115 victoires avec les relais.",
+   "url": "https://fr.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen",
+   "theme": "sport",
+   "quote": [
+    "À 41 ans, il",
+    "monde par une victoire"
+   ]
+  },
+  {
+   "id": "fischer",
+   "date": "",
+   "title": "Champion d'échecs des États-Unis à 14 ans",
+   "text": "Bobby Fischer devient champion du monde en 1972, contre le Soviétique Boris Spassky, en pleine guerre froide.",
+   "url": "https://fr.wikipedia.org/wiki/Bobby_Fischer",
+   "theme": "sport",
+   "quote": [
+    "Champion des États-Unis à",
+    "1972, champion du monde"
+   ]
+  },
+  {
+   "id": "webbellis",
+   "date": "",
+   "title": "Un trophée au nom d'une légende",
+   "text": "William Webb Ellis aurait inventé le rugby. C'est une légende, mais la Coupe du monde de rugby porte bien son nom.",
+   "url": "https://fr.wikipedia.org/wiki/Coupe_Webb_Ellis",
+   "theme": "sport",
+   "quote": [
+    "William Webb Ellis, qui",
+    "légende l'inventeur du rugby"
+   ],
+   "photo": "William Webb Ellis"
+  },
+  {
+   "id": "harlem",
+   "date": "",
+   "title": "Les Globetrotters de Harlem viennent de Chicago",
+   "text": "Cette équipe de basket joue des matchs de spectacle dans le monde entier.",
+   "url": "https://fr.wikipedia.org/wiki/Globetrotters_de_Harlem",
+   "theme": "sport",
+   "quote": [
+    "Ils se produisent à",
+    "cours de matchs d'exhibition"
+   ],
+   "photo": "Wilt Chamberlain"
+  },
+  {
+   "id": "quinze",
+   "date": "",
+   "title": "Un tournoi gagné sans changer un seul joueur",
+   "text": "En 1977, les mêmes quinze Français jouent les quatre matchs du Tournoi en entier. Ils réussissent le grand chelem.",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Rives",
+   "theme": "sport",
+   "quote": [
+    "en 1977 — où",
+    "l'intégralité des quatre rencontres"
+   ]
+  },
+  {
+   "id": "dakaramerique",
+   "date": "",
+   "title": "Le Dakar ne passe plus par Dakar",
+   "text": "Le rallye s'est couru en Amérique du Sud de 2009 à 2019. Depuis 2020, il se déroule en Arabie saoudite.",
+   "url": "https://fr.wikipedia.org/wiki/Rallye_Dakar",
+   "theme": "sport",
+   "quote": [
+    "l'épreuve se déroule en",
+    "à partir de 2020"
+   ],
+   "photo": "Thierry Sabine"
+  },
+  {
+   "id": "marathondist",
+   "date": "",
+   "title": "Le marathon n'a pas toujours fait 42,195 km",
+   "text": "Jusqu'en 1921, la distance n'était pas fixée. On courait environ 40 km.",
+   "url": "https://fr.wikipedia.org/wiki/Marathon_(sport)",
+   "theme": "sport",
+   "quote": [
+    "L’épreuve se courait jusqu’en",
+    "fixée d’environ 40 km"
+   ]
+  },
+  {
+   "id": "sotomayor",
+   "date": "",
+   "title": "89 fois au-dessus de 2,35 m",
+   "text": "Le Cubain Javier Sotomayor est aussi passé 21 fois au-dessus de 2,40 m, en saut en hauteur.",
+   "url": "https://fr.wikipedia.org/wiki/Javier_Sotomayor",
+   "theme": "sport",
+   "quote": [
+    "a franchi à vingt",
+    "hauteur de 2,35 m"
+   ]
+  },
+  {
+   "id": "blanco",
+   "date": "",
+   "title": "Le « Pelé du rugby » est né au Venezuela",
+   "text": "Serge Blanco, l'une des légendes du XV de France, a vu le jour à Caracas.",
+   "url": "https://fr.wikipedia.org/wiki/Serge_Blanco",
+   "theme": "sport",
+   "quote": [
+    "surnommé « le Pelé",
+    "à Caracas au Venezuela"
+   ]
+  },
+  {
+   "id": "thorpe",
+   "date": "",
+   "title": "Champion du monde de natation à 15 ans",
+   "text": "L'Australien Ian Thorpe gagne le 400 mètres nage libre en 1998. Il est alors le plus jeune champion du monde de l'histoire.",
+   "url": "https://fr.wikipedia.org/wiki/Ian_Thorpe",
+   "theme": "sport",
+   "quote": [
+    "sa victoire sur 400",
+    "de tous les temps"
+   ]
+  },
+  {
+   "id": "destivelle",
+   "date": "",
+   "title": "Seule, en hiver, sur trois faces nord",
+   "text": "Catherine Destivelle est la première femme à gravir ainsi les trois grandes faces nord des Alpes.",
+   "url": "https://fr.wikipedia.org/wiki/Catherine_Destivelle",
+   "theme": "sport",
+   "quote": [
+    "la première femme à",
+    "faces nord des Alpes"
+   ]
+  },
+  {
+   "id": "aikidosans",
+   "date": "",
+   "title": "Un art martial presque sans compétition",
+   "text": "En aïkido, une seule école organise des combats officiels.",
+   "url": "https://fr.wikipedia.org/wiki/A%C3%AFkido",
+   "theme": "sport",
+   "quote": [
+    "il n'existe pas de",
+    "dans le style Shodokan"
+   ]
+  },
+  {
+   "id": "natationart",
+   "date": "",
+   "title": "La natation synchronisée a changé de nom",
+   "text": "Depuis 2017, on dit officiellement « natation artistique ».",
+   "url": "https://fr.wikipedia.org/wiki/Natation_synchronis%C3%A9e",
+   "theme": "sport",
+   "quote": [
+    "officiellement dénommée natation artistique depuis l'été 2017"
+   ],
+   "photo": "Piscine"
+  },
+  {
+   "id": "repmaillot",
+   "date": "1919",
+   "title": "Premier maillot jaune connu du Tour de France",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Maillot_jaune",
+   "theme": "sport",
+   "quote": [
+    "en particulier lors du",
+    "au moins depuis 1919"
+   ],
+   "photo": "Eugène Christophe"
+  },
+  {
+   "id": "deuxcourses",
+   "date": "",
+   "title": "Il finit une course et repart huit heures après",
+   "text": "En 1965, Jacques Anquetil gagne le Dauphiné libéré, puis enchaîne avec Bordeaux-Paris. Il la gagne aussi.",
+   "url": "https://fr.wikipedia.org/wiki/Jacques_Anquetil",
+   "theme": "sport",
+   "quote": [
+    "le doublé Dauphiné libéré-Bordeaux-Paris",
+    "l'arrivée de la première"
+   ]
+  },
+  {
+   "id": "indurain",
+   "date": "",
+   "title": "Cinq Tours de France gagnés d'affilée",
+   "text": "L'Espagnol Miguel Indurain est le seul à avoir réussi cette série.",
+   "url": "https://fr.wikipedia.org/wiki/Miguel_Indurain",
+   "theme": "sport",
+   "quote": [
+    "Il est le seul",
+    "le Tour de France"
+   ]
+  },
+  {
+   "id": "reparmstrong",
+   "date": "2012",
+   "title": "Lance Armstrong perd ses sept Tours de France",
+   "text": "Ils lui sont retirés pour dopage.",
+   "url": "https://fr.wikipedia.org/wiki/Lance_Armstrong",
+   "theme": "sport",
+   "quote": [
+    "sept Tours de France",
+    "de 1999 à 2005"
+   ]
+  },
+  {
+   "id": "reptourfemmes",
+   "date": "2022",
+   "title": "Création du Tour de France Femmes",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Tour_de_France_Femmes",
+   "theme": "sport",
+   "quote": [
+    "disputée chaque année en",
+    "des femmes depuis 2022"
+   ],
+   "photo": "Marion Rousse"
+  },
+  {
+   "id": "repspitz",
+   "date": "1972",
+   "title": "Sept médailles d'or olympiques pour Mark Spitz",
+   "text": "Le nageur américain les gagne aux Jeux de Munich.",
+   "url": "https://fr.wikipedia.org/wiki/Mark_Spitz",
+   "theme": "sport",
+   "quote": [
+    "Il a gagné sept",
+    "de 1972 à Munich"
+   ]
+  },
+  {
+   "id": "repbesson",
+   "date": "1968",
+   "title": "Colette Besson championne olympique du 400 mètres",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Colette_Besson",
+   "theme": "sport",
+   "quote": [
+    "En 1968, elle remporte",
+    "Jeux olympiques de Mexico"
+   ]
+  },
+  {
+   "id": "repdrut",
+   "date": "1976",
+   "title": "Guy Drut champion olympique du 110 mètres haies",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Guy_Drut",
+   "theme": "sport",
+   "quote": [
+    "en 1976 à Montréal",
+    "du 110 mètres haies"
+   ]
+  },
+  {
+   "id": "repmimoun",
+   "date": "1956",
+   "title": "Alain Mimoun gagne le marathon olympique",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Alain_Mimoun",
+   "theme": "sport",
+   "quote": [
+    "le marathon des Jeux",
+    "de 1956 à Melbourne"
+   ]
+  },
+  {
+   "id": "repmayer",
+   "date": "16 septembre 2018",
+   "title": "Record du monde du décathlon pour Kevin Mayer",
+   "text": "Il totalise 9 126 points.",
+   "url": "https://fr.wikipedia.org/wiki/Kevin_Mayer",
+   "theme": "sport",
+   "quote": [
+    "depuis le 16 septembre",
+    "avec 9 126 points"
+   ]
+  },
+  {
+   "id": "repcerdan",
+   "date": "28 octobre 1949",
+   "title": "Mort du boxeur Marcel Cerdan dans un accident d'avion",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Marcel_Cerdan",
+   "theme": "sport",
+   "quote": [
+    "mort le 28 octobre",
+    "dans un accident aérien"
+   ]
+  },
+  {
+   "id": "repsenna",
+   "date": "1er mai 1994",
+   "title": "Mort du pilote Ayrton Senna",
+   "text": "Il a un accident pendant le Grand Prix de Saint-Marin.",
+   "url": "https://fr.wikipedia.org/wiki/Ayrton_Senna",
+   "theme": "sport",
+   "quote": [
+    "mort le 1er mai",
+    "lors du Grand Prix"
+   ]
+  },
+  {
+   "id": "reptabarly",
+   "date": "13 juin 1998",
+   "title": "Éric Tabarly meurt en mer",
+   "text": "Le navigateur tombe à l'eau en mer d'Irlande.",
+   "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Tabarly",
+   "theme": "sport",
+   "quote": [
+    "mort en mer d'Irlande",
+    "d'une chute en mer"
+   ]
+  },
+  {
+   "id": "repjappeloup",
+   "date": "1988",
+   "title": "Pierre Durand et Jappeloup champions olympiques",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Pierre_Durand_(%C3%A9quitation)",
+   "theme": "sport",
+   "quote": [
+    "Il a remporté la",
+    "de Séoul en 1988"
+   ],
+   "photo": "Jappeloup"
+  },
+  {
+   "id": "repkopa",
+   "date": "1958",
+   "title": "Raymond Kopa reçoit le Ballon d'or",
+   "text": "C'est le premier Français à le gagner.",
+   "url": "https://fr.wikipedia.org/wiki/Raymond_Kopa",
+   "theme": "sport",
+   "quote": [
+    "le premier Français à recevoir cette distinction"
+   ]
+  },
+  {
+   "id": "repmaradona",
+   "date": "25 novembre 2020",
+   "title": "Mort de Diego Maradona",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Diego_Maradona",
+   "theme": "sport",
+   "quote": [
+    "mort le 25 novembre 2020"
+   ]
+  },
+  {
+   "id": "replomu",
+   "date": "18 novembre 2015",
+   "title": "Mort du rugbyman Jonah Lomu",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jonah_Lomu",
+   "theme": "sport",
+   "quote": [
+    "mort le 18 novembre 2015"
+   ]
+  },
+  {
+   "id": "repkobe",
+   "date": "26 janvier 2020",
+   "title": "Mort du basketteur Kobe Bryant",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
+   "theme": "sport",
+   "quote": [
+    "mort le 26 janvier 2020"
+   ]
+  },
+  {
+   "id": "repmohamedali",
+   "date": "3 juin 2016",
+   "title": "Mort de Mohamed Ali",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Mohamed_Ali",
+   "theme": "sport",
+   "quote": [
+    "mort le 3 juin 2016"
+   ]
+  },
+  {
+   "id": "repstadefrance",
+   "date": "28 janvier 1998",
+   "title": "Inauguration du Stade de France",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Stade_de_France",
+   "theme": "sport",
+   "quote": [
+    "il est inauguré le 28 janvier 1998"
+   ]
+  },
+  {
+   "id": "repmans",
+   "date": "1923",
+   "title": "Premières 24 Heures du Mans",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/24_Heures_du_Mans",
+   "theme": "sport",
+   "quote": [
+    "Cette épreuve, existant depuis 1923"
+   ],
+   "photo": "Bentley 3 Litre"
+  },
+  {
+   "id": "repdakar",
+   "date": "décembre 1978",
+   "title": "Départ du premier rallye Paris-Dakar",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Rallye_Dakar",
+   "theme": "sport",
+   "quote": [
+    "lancé pour la première",
+    "fois en décembre 1978"
+   ],
+   "photo": "Thierry Sabine"
+  },
+  {
+   "id": "repathenes",
+   "date": "1896",
+   "title": "Premiers Jeux olympiques modernes, à Athènes",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_de_1896",
+   "theme": "sport",
+   "quote": [
+    "Ce sont les premiers",
+    "olympiques de l'ère moderne"
+   ],
+   "photo": "Stade panathénaïque"
+  },
+  {
+   "id": "repparis2024",
+   "date": "26 juillet 2024",
+   "title": "Ouverture des Jeux olympiques de Paris",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2024",
+   "theme": "sport",
+   "quote": [
+    "ont lieu du 26",
+    "août 2024 à Paris"
+   ],
+   "photo": "Paris"
+  },
+  {
+   "id": "reptokyo",
+   "date": "2020",
+   "title": "Les Jeux de Tokyo sont repoussés d'un an",
+   "text": "C'est la première fois que des Jeux olympiques sont reportés.",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2020",
+   "theme": "sport",
+   "quote": [
+    "il s'agit de la",
+    "fois qu'ils sont reportés"
+   ],
+   "photo": "Tokyo"
+  },
+  {
+   "id": "repmoscou",
+   "date": "1980",
+   "title": "Des dizaines de pays boycottent les Jeux de Moscou",
+   "text": "Ils protestent contre l'invasion de l'Afghanistan par l'Union soviétique.",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_1980",
+   "theme": "sport",
+   "quote": [
+    "marqués par le boycott",
+    "d'une cinquantaine de nations"
+   ],
+   "photo": "Stade Loujniki"
+  },
+  {
+   "id": "repparalympiques",
+   "date": "1960",
+   "title": "Premiers Jeux paralympiques, à Rome",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Jeux_paralympiques",
+   "theme": "sport",
+   "quote": [
+    "ont eu lieu à Rome en 1960"
+   ],
+   "photo": "Ludwig Guttmann"
+  },
+  {
+   "id": "repsept",
+   "date": "2016",
+   "title": "Le rugby à sept entre aux Jeux olympiques",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Rugby_%C3%A0_sept",
+   "theme": "sport",
+   "quote": [
+    "devient un sport olympique",
+    "Rio de Janeiro 2016"
+   ]
+  },
+  {
+   "id": "repfeminin",
+   "date": "1991",
+   "title": "Première Coupe du monde féminine de football",
+   "text": "Les États-Unis la gagnent, en Chine.",
+   "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_f%C3%A9minine_de_football",
+   "theme": "sport",
+   "quote": [
+    "La première édition se",
+    "les États-Unis sortent vainqueur"
+   ],
+   "photo": "Mia Hamm"
+  },
+  {
+   "id": "repkauli",
+   "date": "2024",
+   "title": "Kauli Vaast champion olympique de surf",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Kauli_Vaast",
+   "theme": "sport",
+   "quote": [
+    "est champion olympique de",
+    "aux Jeux olympiques 2024"
+   ],
+   "photo": "Teahupo'o"
+  },
+  {
+   "id": "repmacarthur",
+   "date": "2005",
+   "title": "Ellen MacArthur bat le record du tour du monde en solitaire",
+   "text": "",
+   "url": "https://fr.wikipedia.org/wiki/Ellen_MacArthur",
+   "theme": "sport",
+   "quote": [
+    "en battant le record",
+    "en solitaire en 2005"
+   ]
+  },
+  {
+   "id": "repdeuxheures",
+   "date": "26 avril 2026",
+   "title": "Premier marathon couru en moins de deux heures",
+   "text": "C'est l'exploit du Kényan Sabastian Sawe.",
+   "url": "https://fr.wikipedia.org/wiki/Kelvin_Kiptum",
+   "theme": "sport",
+   "quote": [
+    "jusqu'au 26 avril 2026,",
+    "moins de deux heures"
+   ],
+   "photo": "Sabastian Sawe"
   },
   {
    "id": "sartre",
