@@ -1,5 +1,5 @@
 {
- "version": 29975785,
+ "version": 29975809,
  "facts": [
   {
    "id": "danse",
@@ -896,6 +896,7 @@
    "text": "Juste après le coup de marteau, une œuvre de Banksy part en morceaux. L'artiste affirme avoir caché une déchiqueteuse dans le cadre.",
    "url": "https://fr.wikipedia.org/wiki/La_Petite_Fille_au_ballon",
    "theme": "arts",
+   "day": "10-05",
    "quote": [
     "Immédiatement après le coup",
     "final, l’œuvre s'est autodétruite"
@@ -908,6 +909,7 @@
    "text": "Dans le roman de Mary Shelley, publié anonymement, c'est le nom du savant. Sa créature, elle, est douée de sensibilité et d'intelligence.",
    "url": "https://fr.wikipedia.org/wiki/Frankenstein_ou_le_Prom%C3%A9th%C3%A9e_moderne",
    "theme": "arts",
+   "day": "01-01",
    "quote": [
     "publié anonymement à Londres",
     "le 1er janvier 1818"
@@ -1127,6 +1129,7 @@
    "text": "Le conte de Saint-Exupéry paraît d'abord en anglais, puis en français une quinzaine de jours plus tard.",
    "url": "https://fr.wikipedia.org/wiki/Le_Petit_Prince",
    "theme": "arts",
+   "day": "04-06",
    "quote": [
     "la version originale en",
     "quinzaine de jours après"
@@ -1278,6 +1281,7 @@
    "text": "Le jeu sort au Japon en 1980. À l'époque, les bornes les plus populaires sont surtout des jeux de tir.",
    "url": "https://fr.wikipedia.org/wiki/Pac-Man",
    "theme": "arts",
+   "day": "05-22",
    "quote": [
     "les plus populaires étaient",
     "les jeux de tir"
@@ -1303,6 +1307,7 @@
    "text": "Construite en France, elle devait fêter les 100 ans de l'indépendance américaine. L'inauguration n'a lieu qu'en 1886.",
    "url": "https://fr.wikipedia.org/wiki/Statue_de_la_Libert%C3%A9",
    "theme": "arts",
+   "day": "10-28",
    "quote": [
     "avec dix ans de",
     "la Déclaration d'indépendance américaine"
@@ -1327,6 +1332,7 @@
    "text": "Walt Disney doit laisser Oswald, son premier personnage créé avec Ub Iwerks. C'est après cela que naît Mickey.",
    "url": "https://fr.wikipedia.org/wiki/Mickey_Mouse",
    "theme": "arts",
+   "day": "11-18",
    "quote": [
     "Mickey a été créé",
     "Iwerks, Oswald le lapin"
@@ -1436,6 +1442,7 @@
    "text": "Chacun voit ce qu'il veut dans l'opéra de Sydney, imaginé par le Danois Jørn Utzon et inauguré par la reine Élisabeth II.",
    "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_de_Sydney",
    "theme": "arts",
+   "day": "10-20",
    "quote": [
     "qui ressemble à un",
     "le Danois Jørn Utzon"
@@ -1522,6 +1529,7 @@
    "text": "René Goscinny et Albert Uderzo le créent pour le premier numéro de « Pilote ». La série comptait 41 albums fin 2025.",
    "url": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix",
    "theme": "arts",
+   "day": "10-29",
    "quote": [
     "créée le 29 octobre",
     "du journal français Pilote"
@@ -1595,6 +1603,7 @@
    "text": "L'opéra de Bizet ne marche pas aussi bien que prévu. Le compositeur meurt trois mois plus tard, bien avant le succès de 1878.",
    "url": "https://fr.wikipedia.org/wiki/Carmen_(op%C3%A9ra)",
    "theme": "arts",
+   "day": "03-03",
    "quote": [
     "l'ouvrage ne rencontra pas",
     "du 2 janvier 1878"
@@ -1607,6 +1616,7 @@
    "text": "« La Flûte enchantée » est jouée dans une petite salle en bois près de Vienne. Mozart meurt quelques semaines après la première.",
    "url": "https://fr.wikipedia.org/wiki/La_Fl%C3%BBte_enchant%C3%A9e",
    "theme": "arts",
+   "day": "09-30",
    "quote": [
     "est le dernier opéra",
     "après la première représentation"
@@ -1730,6 +1740,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Acad%C3%A9mie_fran%C3%A7aise",
    "theme": "arts",
+   "day": "01-29",
    "quote": [
     "officialisée en 1635 par",
     "le cardinal de Richelieu"
@@ -1755,6 +1766,7 @@
    "text": "Il dure près de quinze heures. La cathédrale rouvre en décembre 2024.",
    "url": "https://fr.wikipedia.org/wiki/Incendie_de_Notre-Dame_de_Paris",
    "theme": "arts",
+   "day": "04-15",
    "quote": [
     "les 15 et 16",
     "près de quinze heures"
@@ -1782,6 +1794,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_Garnier",
    "theme": "arts",
+   "day": "01-05",
    "quote": [
     "inauguré le 5 janvier 1875"
    ],
@@ -1807,6 +1820,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/%C3%89dith_Piaf",
    "theme": "arts",
+   "day": "10-10",
    "quote": [
     "morte le 10 octobre 1963"
    ],
@@ -2174,6 +2188,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/1984_(roman)",
    "theme": "arts",
+   "day": "06-08",
    "quote": [
     "Publié le 8 juin 1949"
    ],
@@ -2186,6 +2201,7 @@
    "text": "Son avion se trouvait au large de Marseille.",
    "url": "https://fr.wikipedia.org/wiki/Antoine_de_Saint-Exup%C3%A9ry",
    "theme": "arts",
+   "day": "07-31",
    "quote": [
     "disparu en vol le",
     "des côtes de Marseille"
@@ -2288,6 +2304,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Prix_Goncourt",
    "theme": "arts",
+   "day": "12-21",
    "quote": [
     "le premier prix Goncourt",
     "le 21 décembre 1903"
@@ -2301,6 +2318,7 @@
    "text": "Le roman est attaqué en justice pour immoralité et obscénité.",
    "url": "https://fr.wikipedia.org/wiki/Madame_Bovary",
    "theme": "arts",
+   "day": "04-15",
    "quote": [
     "paru en 1857 chez Michel Lévy"
    ],
@@ -2313,6 +2331,7 @@
    "text": "C'est la dernière pièce de Molière.",
    "url": "https://fr.wikipedia.org/wiki/Le_Malade_imaginaire",
    "theme": "arts",
+   "day": "02-10",
    "quote": [
     "dernière œuvre dramatique écrite par Molière"
    ],
@@ -2325,6 +2344,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Dante_Alighieri",
    "theme": "arts",
+   "day": "09-14",
    "quote": [
     "mort le 14 septembre 1321 à Ravenne"
    ],
@@ -2337,6 +2357,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Bob_Dylan",
    "theme": "arts",
+   "day": "10-13",
    "quote": [
     "couronnée le 13 octobre",
     "obtient le prix Nobel"
@@ -2350,6 +2371,7 @@
    "text": "Ce ballet d'Igor Stravinsky est créé au théâtre des Champs-Élysées.",
    "url": "https://fr.wikipedia.org/wiki/Le_Sacre_du_printemps",
    "theme": "arts",
+   "day": "05-29",
    "quote": [
     "au théâtre des Champs-Élysées",
     "a provoqué un scandale"
@@ -2363,6 +2385,7 @@
    "text": "Elle se termine par l'« Ode à la joie ».",
    "url": "https://fr.wikipedia.org/wiki/Symphonie_no_9_de_Beethoven",
    "theme": "arts",
+   "day": "05-07",
    "quote": [
     "créée à Vienne le 7 mai 1824"
    ],
@@ -2375,6 +2398,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/F%C3%AAte_de_la_musique",
    "theme": "arts",
+   "day": "06-21",
    "quote": [
     "Institutionnalisée par Jack Lang en 1982"
    ],
@@ -2401,6 +2425,7 @@
    "text": "Le duo l'annonce dans une vidéo, après vingt-huit ans de carrière.",
    "url": "https://fr.wikipedia.org/wiki/Daft_Punk",
    "theme": "arts",
+   "day": "02-22",
    "quote": [
     "Le 22 février 2021,",
     "duo dans une vidéo"
@@ -2414,6 +2439,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Elvis_Presley",
    "theme": "arts",
+   "day": "08-16",
    "quote": [
     "mort le 16 août 1977"
    ],
@@ -2426,6 +2452,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Michael_Jackson",
    "theme": "arts",
+   "day": "06-25",
    "quote": [
     "mort le 25 juin 2009"
    ],
@@ -2438,6 +2465,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jacques_Brel",
    "theme": "arts",
+   "day": "10-09",
    "quote": [
     "mort le 9 octobre 1978"
    ],
@@ -2450,6 +2478,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Georges_Brassens",
    "theme": "arts",
+   "day": "10-29",
    "quote": [
     "mort le 29 octobre 1981"
    ],
@@ -2462,6 +2491,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Serge_Gainsbourg",
    "theme": "arts",
+   "day": "03-02",
    "quote": [
     "mort le 2 mars 1991"
    ],
@@ -2474,6 +2504,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Johnny_Hallyday",
    "theme": "arts",
+   "day": "12-05",
    "quote": [
     "mort le 5 décembre 2017"
    ],
@@ -2486,6 +2517,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Barbara",
    "theme": "arts",
+   "day": "11-24",
    "quote": [
     "morte le 24 novembre 1997"
    ],
@@ -2498,6 +2530,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Thriller_(album)",
    "theme": "arts",
+   "day": "11-30",
    "quote": [
     "il sort le 30 novembre 1982"
    ],
@@ -2550,6 +2583,7 @@
    "text": "C'est « L'Arrivée d'un train en gare de La Ciotat », de Louis Lumière.",
    "url": "https://fr.wikipedia.org/wiki/L%27Arriv%C3%A9e_d%27un_train_en_gare_de_La_Ciotat",
    "theme": "arts",
+   "day": "01-25",
    "quote": [
     "Louis Lumière durant l'été",
     "janvier 1896, à Lyon"
@@ -2588,6 +2622,7 @@
    "text": "Le film de Steven Spielberg reste le plus rentable de tous les temps pendant onze ans.",
    "url": "https://fr.wikipedia.org/wiki/E.T.,_l%27extra-terrestre",
    "theme": "arts",
+   "day": "06-11",
    "quote": [
     "le film le plus",
     "détient pendant onze ans"
@@ -2643,6 +2678,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Agn%C3%A8s_Varda",
    "theme": "arts",
+   "day": "03-29",
    "quote": [
     "morte le 29 mars 2019"
    ],
@@ -2783,6 +2819,7 @@
    "text": "Surtsey naît d'une éruption au large de l'Islande. Depuis, la mer et le vent la grignotent, et le public n'a pas le droit d'y aller.",
    "url": "https://fr.wikipedia.org/wiki/Surtsey",
    "theme": "geographie",
+   "day": "11-14",
    "quote": [
     "a atteint la surface",
     "le 14 novembre 1963"
@@ -2879,6 +2916,7 @@
    "text": "C'est la température la plus élevée enregistrée sur Terre. Elle a été relevée à Furnace Creek, en Californie.",
    "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_de_la_Mort",
    "theme": "geographie",
+   "day": "07-10",
    "quote": [
     "température la plus élevée",
     "Creek avec 56,7 °C"
@@ -2966,6 +3004,7 @@
    "text": "C'est le Néerlandais Jakob Roggeveen qui visite l'île de Pâques, célèbre pour ses statues géantes. On y compte 1 042 moaï.",
    "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_P%C3%A2ques",
    "theme": "geographie",
+   "day": "04-05",
    "quote": [
     "Visitée par le navigateur",
     "1722, jour de Pâques"
@@ -3126,6 +3165,7 @@
    "text": "Entre New York et San Francisco, un bateau fait 9 500 km par le canal de Panama. En passant par le cap Horn, il en ferait 22 500.",
    "url": "https://fr.wikipedia.org/wiki/Canal_de_Panama",
    "theme": "geographie",
+   "day": "08-15",
    "quote": [
     "parcourt 9 500 kilomètres,",
     "par le cap Horn"
@@ -3150,6 +3190,7 @@
    "text": "Entre les deux Corées, une bande large de 4 km est vide d'habitants. Certaines espèces y sont à l'abri.",
    "url": "https://fr.wikipedia.org/wiki/Zone_cor%C3%A9enne_d%C3%A9militaris%C3%A9e",
    "theme": "geographie",
+   "day": "07-27",
    "quote": [
     "elle est inhabitée. Elle",
     "préservation de certaines espèces"
@@ -3187,6 +3228,7 @@
    "text": "La construction de cette ville nouvelle n'avait commencé qu'en 1956.",
    "url": "https://fr.wikipedia.org/wiki/Brasilia",
    "theme": "geographie",
+   "day": "04-21",
    "quote": [
     "débute en 1956, pour",
     "le 21 avril 1960"
@@ -3201,6 +3243,7 @@
    "text": "Cette tour mesure 828 mètres.",
    "url": "https://fr.wikipedia.org/wiki/Burj_Khalifa",
    "theme": "geographie",
+   "day": "01-04",
    "quote": [
     "ont eu lieu le 4 janvier 2010"
    ],
@@ -3225,6 +3268,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Empire_State_Building",
    "theme": "geographie",
+   "day": "05-01",
    "quote": [
     "Inauguré le 1er mai 1931"
    ],
@@ -3250,6 +3294,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1906_%C3%A0_San_Francisco",
    "theme": "geographie",
+   "day": "04-18",
    "quote": [
     "au matin du mercredi 18 avril 1906"
    ],
@@ -3262,6 +3307,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_et_tsunami_de_2004_dans_l%27oc%C3%A9an_Indien",
    "theme": "geographie",
+   "day": "12-26",
    "quote": [
     "séisme du 26 décembre",
     "2004 dans l'océan Indien"
@@ -3287,6 +3333,7 @@
    "text": "Elle s'achève avec l'ouverture d'un pont sur le fleuve Amour.",
    "url": "https://fr.wikipedia.org/wiki/Transsib%C3%A9rien",
    "theme": "geographie",
+   "day": "10-05",
    "quote": [
     "Sa construction s'achève le",
     "du pont sur l’Amour"
@@ -3300,6 +3347,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Manche",
    "theme": "geographie",
+   "day": "05-06",
    "quote": [
     "Le tunnel est inauguré",
     "le 6 mai 1994"
@@ -3314,6 +3362,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Viaduc_de_Millau",
    "theme": "geographie",
+   "day": "12-14",
    "quote": [
     "inauguré le 14 décembre 2004"
    ],
@@ -3326,6 +3375,7 @@
    "text": "Plus de 30 000 personnes meurent.",
    "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_de_la_montagne_Pel%C3%A9e_en_1902",
    "theme": "geographie",
+   "day": "05-08",
    "quote": [
     "plus de 30 000 personnes sont mortes"
    ],
@@ -3338,6 +3388,7 @@
    "text": "Son éruption la plus violente avait commencé la veille, entre Sumatra et Java.",
    "url": "https://fr.wikipedia.org/wiki/%C3%89ruption_du_Krakatoa_en_1883",
    "theme": "geographie",
+   "day": "08-27",
    "quote": [
     "commence le 26 août 1883"
    ],
@@ -3350,6 +3401,7 @@
    "text": "Il fait entre 50 000 et 70 000 morts.",
    "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_1755_%C3%A0_Lisbonne",
    "theme": "geographie",
+   "day": "11-01",
    "quote": [
     "survenu le 1er novembre",
     "et 70 000 morts"
@@ -3616,6 +3668,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Cha%C3%AEne_des_Puys",
    "theme": "geographie",
+   "day": "07-02",
    "quote": [
     "a été inscrite le",
     "naturels du patrimoine mondial"
@@ -3642,6 +3695,7 @@
    "text": "C'est l'un des trois plus anciens des États-Unis.",
    "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Yosemite",
    "theme": "geographie",
+   "day": "10-01",
    "quote": [
     "Classé parc national le",
     "de l'histoire des États-Unis"
@@ -3655,6 +3709,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Port-Cros",
    "theme": "geographie",
+   "day": "12-14",
    "quote": [
     "créé le 14 décembre 1963"
    ],
@@ -3679,6 +3734,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Parc_national_des_C%C3%A9vennes",
    "theme": "geographie",
+   "day": "09-02",
    "quote": [
     "créé le 2 septembre 1970"
    ],
@@ -3741,6 +3797,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/James_Cook",
    "theme": "geographie",
+   "day": "02-14",
    "quote": [
     "mort le 14 février 1779 à Hawaï"
    ],
@@ -3753,6 +3810,7 @@
    "text": "L'expédition norvégienne d'Amundsen l'avait précédé de quatre semaines.",
    "url": "https://fr.wikipedia.org/wiki/Robert_Falcon_Scott",
    "theme": "geographie",
+   "day": "01-17",
    "quote": [
     "au pôle Sud le",
     "précédés de quatre semaines"
@@ -3766,6 +3824,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_sur_l%27Antarctique",
    "theme": "geographie",
+   "day": "12-01",
    "quote": [
     "signé le 1er décembre 1959 à Washington"
    ],
@@ -3805,6 +3864,7 @@
    "text": "Cet explorateur polaire français avait aussi été champion de France de rugby.",
    "url": "https://fr.wikipedia.org/wiki/Jean-Baptiste_Charcot",
    "theme": "geographie",
+   "day": "09-16",
    "quote": [
     "il fut champion de",
     "à XV en 1896"
@@ -3843,6 +3903,7 @@
    "text": "Edmund Hillary et Tensing Norgay arrivent au sommet à 11 h 30.",
    "url": "https://fr.wikipedia.org/wiki/Tensing_Norgay",
    "theme": "geographie",
+   "day": "05-29",
    "quote": [
     "Il est le premier",
     "à 11 h 30"
@@ -3856,6 +3917,7 @@
    "text": "Elle tue 57 personnes et détruit 250 maisons.",
    "url": "https://fr.wikipedia.org/wiki/Mont_Saint_Helens",
    "theme": "geographie",
+   "day": "05-18",
    "quote": [
     "du 18 mai 1980",
     "et détruisit 250 maisons"
@@ -3907,6 +3969,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
    "theme": "geographie",
+   "day": "07-09",
    "quote": [
     "a fait sécession de",
     "le 9 juillet 2011"
@@ -3921,6 +3984,7 @@
    "text": "La Serbie la conteste.",
    "url": "https://fr.wikipedia.org/wiki/Kosovo",
    "theme": "geographie",
+   "day": "02-17",
    "quote": [
     "Sa déclaration d'indépendance le",
     "contestée par la Serbie"
@@ -3962,6 +4026,7 @@
    "text": "Elle remplace Lagos.",
    "url": "https://fr.wikipedia.org/wiki/Abuja",
    "theme": "geographie",
+   "day": "12-12",
    "quote": [
     "Elle devient officiellement la",
     "mégapole côtière de Lagos"
@@ -4003,6 +4068,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Macao",
    "theme": "geographie",
+   "day": "12-20",
    "quote": [
     "république populaire de Chine",
     "le 20 décembre 1999"
@@ -4043,6 +4109,7 @@
    "text": "C'était alors le plus long tunnel routier du monde.",
    "url": "https://fr.wikipedia.org/wiki/Tunnel_du_Mont-Blanc",
    "theme": "geographie",
+   "day": "07-19",
    "quote": [
     "Il était le plus",
     "le 19 juillet 1965"
@@ -4056,11 +4123,38 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Pont_Hong_Kong-Zhuhai-Macao",
    "theme": "geographie",
+   "day": "10-23",
    "quote": [
     "son inauguration officielle a",
     "le 23 octobre 2018"
    ],
    "milestone": true
+  },
+  {
+   "id": "rephaiti",
+   "date": "12 janvier 2010",
+   "title": "Séisme en Haïti",
+   "text": "Un bilan officiel parle de plus de 280 000 morts et de 1,3 million de sans-abri.",
+   "url": "https://fr.wikipedia.org/wiki/S%C3%A9isme_de_2010_en_Ha%C3%AFti",
+   "theme": "geographie",
+   "day": "01-12",
+   "quote": [
+    "confirme plus de 280",
+    "1,3 million de sans-abris"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "trieste",
+   "date": "23 janvier 1960",
+   "title": "Deux hommes descendent à plus de 10 900 mètres",
+   "text": "À bord du Trieste, Jacques Piccard et Don Walsh plongent au fond de la fosse des Mariannes.",
+   "url": "https://fr.wikipedia.org/wiki/Trieste_(bathyscaphe)",
+   "theme": "geographie",
+   "day": "01-23",
+   "quote": [
+    "il effectue le 23 janvier 1960"
+   ]
   },
   {
    "id": "zanzibar",
@@ -4069,6 +4163,7 @@
    "text": "Le Royaume-Uni bombarde Zanzibar après un désaccord sur le nouveau sultan. C'est le record de la guerre la plus courte de l'histoire.",
    "url": "https://fr.wikipedia.org/wiki/Bombardement_de_Zanzibar",
    "theme": "histoire",
+   "day": "08-27",
    "quote": [
     "Avec une durée de",
     "plus courte de l'histoire"
@@ -4154,6 +4249,7 @@
    "text": "La Mary Celeste est découverte au large des Açores, cargaison presque intacte. On n'a jamais su où était passé l'équipage.",
    "url": "https://fr.wikipedia.org/wiki/Mary_Celeste",
    "theme": "histoire",
+   "day": "12-04",
    "quote": [
     "aucun membre de son équipage n'est retrouvé"
    ]
@@ -4165,6 +4261,7 @@
    "text": "Parti d'une boulangerie peu après minuit, l'incendie brûle 13 200 maisons et la cathédrale Saint-Paul.",
    "url": "https://fr.wikipedia.org/wiki/Grand_incendie_de_Londres",
    "theme": "histoire",
+   "day": "09-02",
    "quote": [
     "peu après minuit le",
     "boulangerie de Pudding Lane"
@@ -4224,6 +4321,7 @@
    "text": "Elle se produit au-dessus d'une région presque vide de Sibérie. Des nuits anormalement claires suivent, jusqu'à l'ouest de l'Eurasie.",
    "url": "https://fr.wikipedia.org/wiki/%C3%89v%C3%A9nement_de_la_Toungouska",
    "theme": "histoire",
+   "day": "06-30",
    "quote": [
     "brise des vitres dans",
     "rayon de 200 km"
@@ -4272,6 +4370,7 @@
    "text": "Roald Amundsen fait semblant de préparer un voyage vers le nord. Le 14 décembre 1911, il est le premier à atteindre le pôle Sud.",
    "url": "https://fr.wikipedia.org/wiki/Roald_Amundsen",
    "theme": "histoire",
+   "day": "12-14",
    "quote": [
     "Faisant semblant de se",
     "départ pour le Sud"
@@ -4320,6 +4419,7 @@
    "text": "Apprenant par les médias que le passage est permis, des Berlinois de l'Est forcent sans violence l'ouverture. Le Mur était là depuis 1961.",
    "url": "https://fr.wikipedia.org/wiki/Chute_du_mur_de_Berlin",
    "theme": "histoire",
+   "day": "11-09",
    "quote": [
     "dans la nuit du",
     "au 13 août 1961"
@@ -4355,6 +4455,7 @@
    "text": "Il est tué aux Philippines. C'est son lieutenant, Juan Sebastián Elcano, qui ramène le navire à Séville.",
    "url": "https://fr.wikipedia.org/wiki/Fernand_de_Magellan",
    "theme": "histoire",
+   "day": "04-27",
    "quote": [
     "les îles Philippines où,",
     "combat en avril 1521"
@@ -4391,6 +4492,7 @@
    "text": "L'empereur Shâh Jahân le fait construire pour son épouse, morte à la naissance de leur quatorzième enfant.",
    "url": "https://fr.wikipedia.org/wiki/Taj_Mahal",
    "theme": "histoire",
+   "day": "06-17",
    "quote": [
     "C'est un mausolée de",
     "mémoire de son épouse"
@@ -4427,6 +4529,7 @@
    "text": "Ötzi est découvert par hasard dans les Alpes, à 3 210 mètres d'altitude. L'enquête a montré que cet homme avait été tué.",
    "url": "https://fr.wikipedia.org/wiki/%C3%96tzi",
    "theme": "histoire",
+   "day": "09-19",
    "quote": [
     "découvert fortuitement le 19",
     "3 210 mètres d'altitude"
@@ -4512,6 +4615,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Armistice_du_11_novembre_1918",
    "theme": "histoire",
+   "day": "11-11",
    "quote": [
     "signé le lundi 11",
     "à 5 h 15"
@@ -4525,6 +4629,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Versailles",
    "theme": "histoire",
+   "day": "06-28",
    "quote": [
     "signé à Versailles le",
     "l'Allemagne et les Alliés"
@@ -4538,6 +4643,7 @@
    "text": "L'archiduc était l'héritier de l'Empire austro-hongrois. Son épouse, Sophie Chotek, est tuée avec lui.",
    "url": "https://fr.wikipedia.org/wiki/Attentat_de_Sarajevo",
    "theme": "histoire",
+   "day": "06-28",
    "quote": [
     "dimanche 28 juin 1914",
     "héritier de l'Empire austro-hongrois"
@@ -4551,6 +4657,7 @@
    "text": "Elle dure jusqu'au 18 décembre et fait plus de 700 000 morts, disparus ou blessés.",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Verdun",
    "theme": "histoire",
+   "day": "02-21",
    "quote": [
     "plus de 700 000",
     "(morts, disparus ou blessés"
@@ -4564,6 +4671,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Attaque_de_Pearl_Harbor",
    "theme": "histoire",
+   "day": "12-07",
    "quote": [
     "le 7 décembre 1941",
     "navale de Pearl Harbor"
@@ -4577,6 +4685,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Appel_du_18_Juin",
    "theme": "histoire",
+   "day": "06-18",
    "quote": [
     "sur les ondes de",
     "le 18 juin 1940"
@@ -4590,6 +4699,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Normandie",
    "theme": "histoire",
+   "day": "06-06",
    "quote": [
     "dans la nuit du",
     "au 6 juin 1944"
@@ -4603,6 +4713,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9barquement_de_Provence",
    "theme": "histoire",
+   "day": "08-15",
    "quote": [
     "à partir du 15 août 1944"
    ],
@@ -4615,6 +4726,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Lib%C3%A9ration_de_Paris",
    "theme": "histoire",
+   "day": "08-25",
    "quote": [
     "du 19 au 25 août 1944"
    ],
@@ -4627,6 +4739,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Prise_de_la_Bastille",
    "theme": "histoire",
+   "day": "07-14",
    "quote": [
     "survenue le mardi 14",
     "juillet 1789 à Paris"
@@ -4640,6 +4753,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9cret_d%27abolition_de_l%27esclavage_du_27_avril_1848",
    "theme": "histoire",
+   "day": "04-27",
    "quote": [
     "signé le 27 avril 1848"
    ],
@@ -4652,6 +4766,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Sacre_de_Napol%C3%A9on_Ier",
    "theme": "histoire",
+   "day": "12-02",
    "quote": [
     "dimanche 2 décembre 1804,",
     "à Notre-Dame de Paris"
@@ -4665,6 +4780,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Austerlitz",
    "theme": "histoire",
+   "day": "12-02",
    "quote": [
     "le lundi 2 décembre 1805"
    ],
@@ -4677,6 +4793,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Waterloo",
    "theme": "histoire",
+   "day": "06-18",
    "quote": [
     "le 18 juin 1815, en Belgique"
    ],
@@ -4689,6 +4806,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Marignan",
    "theme": "histoire",
+   "day": "09-14",
    "quote": [
     "Première victoire du jeune roi François Ier"
    ],
@@ -4701,6 +4819,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Azincourt",
    "theme": "histoire",
+   "day": "10-25",
    "quote": [
     "se déroule le 25 octobre 1415"
    ],
@@ -4713,6 +4832,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Bataille_d%27Hastings",
    "theme": "histoire",
+   "day": "10-14",
    "quote": [
     "le 14 octobre 1066"
    ],
@@ -4725,6 +4845,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Chute_de_Constantinople",
    "theme": "histoire",
+   "day": "05-29",
    "quote": [
     "le 29 mai 1453,",
     "conduites par Mehmed II"
@@ -4738,6 +4859,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jeanne_d%27Arc",
    "theme": "histoire",
+   "day": "05-30",
    "quote": [
     "morte sur le bûcher",
     "mai 1431 à Rouen"
@@ -4789,6 +4911,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_d%27ind%C3%A9pendance_des_%C3%89tats-Unis",
    "theme": "histoire",
+   "day": "07-04",
    "quote": [
     "le 4 juillet 1776"
    ],
@@ -4801,6 +4924,7 @@
    "text": "Elle a lieu en novembre selon notre calendrier, mais le 25 octobre selon le calendrier julien.",
    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_d%27Octobre",
    "theme": "histoire",
+   "day": "11-07",
    "quote": [
     "selon le calendrier julien,",
     "dans le calendrier grégorien"
@@ -4814,6 +4938,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Krach_de_1929",
    "theme": "histoire",
+   "day": "10-24",
    "quote": [
     "entre le jeudi 24",
     "mardi 29 octobre 1929"
@@ -4827,6 +4952,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Organisation_des_Nations_unies",
    "theme": "histoire",
+   "day": "10-24",
    "quote": [
     "instituée le 24 octobre 1945"
    ],
@@ -4840,6 +4966,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_universelle_des_droits_de_l%27homme",
    "theme": "histoire",
+   "day": "12-10",
    "quote": [
     "le 10 décembre 1948 à Paris"
    ],
@@ -4852,6 +4979,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Loi_du_9_d%C3%A9cembre_1905_concernant_la_s%C3%A9paration_des_%C3%89glises_et_de_l%27%C3%89tat",
    "theme": "histoire",
+   "day": "12-09",
    "quote": [
     "Adoptée le 9 décembre 1905"
    ],
@@ -4864,6 +4992,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Constitution_de_la_Cinqui%C3%A8me_R%C3%A9publique_fran%C3%A7aise",
    "theme": "histoire",
+   "day": "10-04",
    "quote": [
     "en vigueur en France",
     "du 4 octobre 1958"
@@ -4877,6 +5006,7 @@
    "text": "Un cessez-le-feu s'applique en Algérie dès le lendemain à midi.",
    "url": "https://fr.wikipedia.org/wiki/Accords_d%27%C3%89vian",
    "theme": "histoire",
+   "day": "03-18",
    "quote": [
     "dès le lendemain 19 mars à midi"
    ],
@@ -4889,6 +5019,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_l%27%C3%89lys%C3%A9e",
    "theme": "histoire",
+   "day": "01-22",
    "quote": [
     "signé au palais de",
     "le 22 janvier 1963"
@@ -4902,6 +5033,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Martin_Luther_King",
    "theme": "histoire",
+   "day": "08-28",
    "quote": [
     "I have a dream",
     "le 28 août 1963"
@@ -4915,6 +5047,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Loi_Veil",
    "theme": "histoire",
+   "day": "01-17",
    "quote": [
     "une dépénalisation de l'avortement en France"
    ],
@@ -4940,6 +5073,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Dislocation_de_l%27URSS",
    "theme": "histoire",
+   "day": "12-26",
    "quote": [
     "se produit le 26 décembre 1991"
    ],
@@ -4952,6 +5086,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Euro",
    "theme": "histoire",
+   "day": "01-01",
    "quote": [
     "mis en circulation le 1er janvier 2002"
    ],
@@ -4964,6 +5099,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Titanic",
    "theme": "histoire",
+   "day": "04-15",
    "quote": [
     "dans la nuit du",
     "au 15 avril 1912"
@@ -4977,6 +5113,7 @@
    "text": "Une première capitulation est signée à Reims le 7 mai. Une seconde l'est à Berlin, le 8 mai au soir.",
    "url": "https://fr.wikipedia.org/wiki/Actes_de_capitulation_du_Troisi%C3%A8me_Reich",
    "theme": "histoire",
+   "day": "05-08",
    "quote": [
     "signée à Reims le",
     "en vigueur le lendemain"
@@ -4990,6 +5127,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Mur_de_Berlin",
    "theme": "histoire",
+   "day": "08-13",
    "quote": [
     "dès la nuit du",
     "au 13 août 1961"
@@ -5042,6 +5180,7 @@
    "text": "Ils font 2 977 morts.",
    "url": "https://fr.wikipedia.org/wiki/Attentats_du_11_septembre_2001",
    "theme": "histoire",
+   "day": "09-11",
    "quote": [
     "provoquant la mort de 2 977 personnes"
    ],
@@ -5054,6 +5193,7 @@
    "text": "Elle dure 72 jours.",
    "url": "https://fr.wikipedia.org/wiki/Commune_de_Paris",
    "theme": "histoire",
+   "day": "03-18",
    "quote": [
     "dura 72 jours, du 18 mars 1871"
    ],
@@ -5092,6 +5232,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Peine_de_mort_en_France",
    "theme": "histoire",
+   "day": "10-09",
    "quote": [
     "finalement abolie par la",
     "du 9 octobre 1981"
@@ -5105,6 +5246,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Lisbonne",
    "theme": "histoire",
+   "day": "12-13",
    "quote": [
     "signé le 13 décembre 2007 à Lisbonne"
    ],
@@ -5118,6 +5260,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Lois_Jules_Ferry",
    "theme": "histoire",
+   "day": "03-28",
    "quote": [
     "loi du 28 mars 1882"
    ],
@@ -5130,6 +5273,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Mariage_entre_personnes_de_m%C3%AAme_sexe_en_France",
    "theme": "histoire",
+   "day": "05-17",
    "quote": [
     "est reconnu depuis le 17 mai 2013"
    ],
@@ -5142,6 +5286,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/S%C3%A9curit%C3%A9_sociale_(France)",
    "theme": "histoire",
+   "day": "10-04",
    "quote": [
     "le 4 et le 19 octobre 1945"
    ],
@@ -5155,6 +5300,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Abraham_Lincoln",
    "theme": "histoire",
+   "day": "04-15",
    "quote": [
     "mort assassiné le 15 avril 1865"
    ],
@@ -5167,6 +5313,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Bouvines",
    "theme": "histoire",
+   "day": "07-27",
    "quote": [
     "le dimanche 27 juillet 1214"
    ],
@@ -5179,6 +5326,7 @@
    "text": "Nagasaki est bombardée trois jours plus tard.",
    "url": "https://fr.wikipedia.org/wiki/Bombardements_atomiques_d%27Hiroshima_et_de_Nagasaki",
    "theme": "histoire",
+   "day": "08-06",
    "quote": [
     "les 6 et 9",
     "sur les villes d'Hiroshima"
@@ -5192,6 +5340,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Code_civil_(France)",
    "theme": "histoire",
+   "day": "03-21",
    "quote": [
     "Promulgué le 21 mars",
     "XII) par Napoléon Bonaparte"
@@ -5205,6 +5354,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Guerre_de_S%C3%A9cession",
    "theme": "histoire",
+   "day": "04-12",
    "quote": [
     "Les combats commencent le 12 avril 1861"
    ],
@@ -5217,6 +5367,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/John_Fitzgerald_Kennedy",
    "theme": "histoire",
+   "day": "11-22",
    "quote": [
     "mort assassiné le 22 novembre 1963"
    ],
@@ -5229,6 +5380,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Louis_XIV",
    "theme": "histoire",
+   "day": "09-01",
    "quote": [
     "mort le 1er septembre 1715"
    ],
@@ -5241,6 +5393,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Louis_XVI",
    "theme": "histoire",
+   "day": "01-21",
    "quote": [
     "mort guillotiné le 21 janvier 1793"
    ],
@@ -5253,6 +5406,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Marie-Antoinette_d%27Autriche",
    "theme": "histoire",
+   "day": "10-16",
    "quote": [
     "elle meurt guillotinée le 16 octobre 1793"
    ],
@@ -5265,6 +5419,7 @@
    "text": "Elle est considérée comme le texte fondateur de la construction européenne.",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9claration_du_9_mai_1950",
    "theme": "histoire",
+   "day": "05-09",
    "quote": [
     "le texte fondateur de la construction européenne"
    ],
@@ -5290,9 +5445,122 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi",
    "theme": "histoire",
+   "day": "01-30",
    "quote": [
     "mort assassiné à New",
     "le 30 janvier 1948"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "repbecket",
+   "date": "29 décembre 1170",
+   "title": "Assassinat de Thomas Becket, archevêque de Canterbury",
+   "text": "Ses meurtriers étaient des partisans du roi d'Angleterre. Trois ans plus tard, il est déclaré saint.",
+   "url": "https://fr.wikipedia.org/wiki/Thomas_Becket",
+   "theme": "histoire",
+   "day": "12-29",
+   "quote": [
+    "mort à Canterbury le",
+    " 29 décembre 1170"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "repcreaurss",
+   "date": "30 décembre 1922",
+   "title": "Naissance de l'URSS",
+   "text": "Un traité réunit la Russie, l'Ukraine, la Biélorussie et la Transcaucasie.",
+   "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_relatif_%C3%A0_la_formation_de_l%27Union_des_r%C3%A9publiques_socialistes_sovi%C3%A9tiques",
+   "theme": "histoire",
+   "day": "12-30",
+   "quote": [
+    "l'acte officiel de fondation",
+    "des républiques socialistes soviétiques"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "repeltsine",
+   "date": "31 décembre 1999",
+   "title": "Démission de Boris Eltsine, président de la Russie",
+   "text": "Il dirigeait le pays depuis huit ans.",
+   "url": "https://fr.wikipedia.org/wiki/Boris_Eltsine",
+   "theme": "histoire",
+   "day": "12-31",
+   "quote": [
+    "du 10 juillet 1991",
+    "au 31 décembre 1999"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "repluther",
+   "date": "3 janvier 1521",
+   "title": "Le pape excommunie Martin Luther",
+   "text": "Quelques mois plus tôt, Luther avait brûlé le texte qui l'en menaçait.",
+   "url": "https://fr.wikipedia.org/wiki/Decet_Romanum_Pontificem",
+   "theme": "histoire",
+   "day": "01-03",
+   "quote": [
+    "qui excommunie le réformateur",
+    "le pape Léon X"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "repcapitole",
+   "date": "6 janvier 2021",
+   "title": "Des partisans de Donald Trump envahissent le Capitole",
+   "text": "L'assaut a causé cinq morts à Washington.",
+   "url": "https://fr.wikipedia.org/wiki/Assaut_du_Capitole_par_des_partisans_de_Donald_Trump",
+   "theme": "histoire",
+   "day": "01-06",
+   "quote": [
+    "a lieu à Washington",
+    "le 6 janvier 2021"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "repjaccuse",
+   "date": "13 janvier 1898",
+   "title": "Émile Zola publie « J'accuse…! »",
+   "text": "Il y défend le capitaine Dreyfus, condamné à tort, dans une lettre ouverte au président.",
+   "url": "https://fr.wikipedia.org/wiki/J%27accuse%E2%80%A6!",
+   "theme": "histoire",
+   "day": "01-13",
+   "quote": [
+    "publié dans le journal",
+    "de la République française"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "repprohibition",
+   "date": "16 janvier 1919",
+   "title": "La prohibition entre dans la Constitution américaine",
+   "text": "Cet amendement est le seul à avoir été abrogé, en 1933.",
+   "url": "https://fr.wikipedia.org/wiki/Dix-huiti%C3%A8me_amendement_de_la_Constitution_des_%C3%89tats-Unis",
+   "theme": "histoire",
+   "day": "01-16",
+   "quote": [
+    "Sa ratification a été",
+    "à avoir été abrogé"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "repwannsee",
+   "date": "20 janvier 1942",
+   "title": "Conférence de Wannsee",
+   "text": "À Berlin, quinze hauts responsables nazis organisent l'extermination des Juifs d'Europe.",
+   "url": "https://fr.wikipedia.org/wiki/Conf%C3%A9rence_de_Wannsee",
+   "theme": "histoire",
+   "day": "01-20",
+   "quote": [
+    "le 20 janvier 1942,",
+    "responsables du Troisième Reich"
    ],
    "milestone": true
   },
@@ -5938,6 +6206,7 @@
    "text": "Elle encadre le commerce international des animaux et des plantes sauvages.",
    "url": "https://fr.wikipedia.org/wiki/Convention_sur_le_commerce_international_des_esp%C3%A8ces_de_faune_et_de_flore_sauvages_menac%C3%A9es_d%27extinction",
    "theme": "nature",
+   "day": "03-03",
    "quote": [
     "signé le 3 mars 1973 à Washington"
    ],
@@ -5951,6 +6220,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Accord_de_Paris_sur_le_climat",
    "theme": "nature",
+   "day": "11-04",
    "quote": [
     "entre en vigueur le 4 novembre 2016"
    ],
@@ -6012,6 +6282,7 @@
    "text": "Il protège la couche d'ozone.",
    "url": "https://fr.wikipedia.org/wiki/Protocole_de_Montr%C3%A9al",
    "theme": "nature",
+   "day": "09-16",
    "quote": [
     "le 16 septembre 1987",
     "la ville de Montréal"
@@ -6349,6 +6620,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jane_Goodall",
    "theme": "nature",
+   "day": "10-01",
    "quote": [
     "morte le 1er octobre 2025"
    ],
@@ -6361,6 +6633,7 @@
    "text": "Elle est l'autrice de « Gorilles dans la brume ».",
    "url": "https://fr.wikipedia.org/wiki/Dian_Fossey",
    "theme": "nature",
+   "day": "12-26",
    "quote": [
     "assassinée le 26 décembre",
     "des Virunga au Rwanda"
@@ -6437,6 +6710,7 @@
    "text": "Elle est créée après une conférence à Fontainebleau.",
    "url": "https://fr.wikipedia.org/wiki/Union_internationale_pour_la_conservation_de_la_nature",
    "theme": "nature",
+   "day": "10-05",
    "quote": [
     "Fondée le 5 octobre",
     "internationale tenue à Fontainebleau"
@@ -6451,6 +6725,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jacques-Yves_Cousteau",
    "theme": "nature",
+   "day": "06-25",
    "quote": [
     "mort le 25 juin 1997"
    ],
@@ -6463,6 +6738,7 @@
    "text": "On lui doit les bases du système qui donne deux noms à chaque espèce.",
    "url": "https://fr.wikipedia.org/wiki/Carl_von_Linn%C3%A9",
    "theme": "nature",
+   "day": "05-23",
    "quote": [
     "qui a posé les",
     "de la nomenclature binominale"
@@ -6476,6 +6752,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Georges-Louis_Leclerc_de_Buffon",
    "theme": "nature",
+   "day": "09-07",
    "quote": [
     "né à Montbard le 7 septembre 1707"
    ],
@@ -6488,6 +6765,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jean-Henri_Fabre",
    "theme": "nature",
+   "day": "12-21",
    "quote": [
     "né le 21 décembre 1823"
    ],
@@ -6500,6 +6778,7 @@
    "text": "Elle se trouve en Norvège, sur l'île du Spitzberg.",
    "url": "https://fr.wikipedia.org/wiki/R%C3%A9serve_mondiale_de_semences_du_Svalbard",
    "theme": "nature",
+   "day": "02-26",
    "quote": [
     "L'inauguration officielle a eu",
     "le 26 février 2008"
@@ -6514,6 +6793,7 @@
    "text": "Lothar et Martin traversent l'Europe en trois jours et font 140 morts.",
    "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAtes_de_fin_d%C3%A9cembre_1999_en_Europe",
    "theme": "nature",
+   "day": "12-26",
    "quote": [
     "nommées respectivement Lothar et",
     "et 28 décembre 1999"
@@ -6540,6 +6820,7 @@
    "text": "Cette Kényane s'était engagée contre la déforestation.",
    "url": "https://fr.wikipedia.org/wiki/Wangari_Muta_Maathai",
    "theme": "nature",
+   "day": "10-08",
    "quote": [
     "Le 8 octobre 2004,",
     "Nobel de la paix"
@@ -6553,6 +6834,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Rhinoc%C3%A9ros_noir",
    "theme": "nature",
+   "day": "11-11",
    "quote": [
     "est déclarée éteinte le 11 novembre 2011"
    ],
@@ -7413,6 +7695,7 @@
    "text": "Quand Kennedy fixe cet objectif en 1961, la NASA n'a encore placé aucun astronaute en orbite. Huit ans plus tard, c'est fait.",
    "url": "https://fr.wikipedia.org/wiki/Apollo_11",
    "theme": "sciences",
+   "day": "07-21",
    "quote": [
     "alors que la NASA",
     "orbite un seul astronaute"
@@ -7460,6 +7743,7 @@
    "text": "La chienne soviétique meurt environ sept heures après le lancement. Les vraies causes de sa mort ne sont révélées que des décennies plus tard.",
    "url": "https://fr.wikipedia.org/wiki/La%C3%AFka",
    "theme": "sciences",
+   "day": "11-03",
    "quote": [
     "le premier être vivant mis en orbite"
    ],
@@ -7507,6 +7791,7 @@
    "text": "Un officier de Bonaparte la découvre en Égypte. Le même texte y figure en trois écritures, ce qui aidera à déchiffrer les hiéroglyphes.",
    "url": "https://fr.wikipedia.org/wiki/Pierre_de_Rosette",
    "theme": "sciences",
+   "day": "07-15",
    "quote": [
     "par un officier de",
     "Égypte par Napoléon Bonaparte"
@@ -7532,6 +7817,7 @@
    "text": "Alexander Fleming redécouvre la pénicilline, produite par des moisissures. Elle n'est utilisée comme traitement qu'à partir de 1941.",
    "url": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline",
    "theme": "sciences",
+   "day": "09-03",
    "quote": [
     "redécouverte le 3 septembre",
     "le Britannique Alexander Fleming"
@@ -7722,6 +8008,7 @@
    "text": "Lancée en 1977, Voyager 1 est le premier objet humain à dépasser cette distance : ses signaux mettent 24 heures à nous arriver.",
    "url": "https://fr.wikipedia.org/wiki/Voyager_1",
    "theme": "sciences",
+   "day": "11-18",
    "quote": [
     "Le 18 novembre 2026,",
     "une distance d'un jour-lumière"
@@ -7771,6 +8058,7 @@
    "text": "Découverte en 1930, elle a été la neuvième planète jusqu'à ce que les astronomes en revoient la définition. C'est depuis une planète naine.",
    "url": "https://fr.wikipedia.org/wiki/Pluton_(plan%C3%A8te_naine)",
    "theme": "sciences",
+   "day": "08-24",
    "quote": [
     "Clyde Tombaugh en 1930,",
     "comme la neuvième planète"
@@ -7795,6 +8083,7 @@
    "text": "Son onde de choc fait des dégâts importants à Tcheliabinsk, en Russie. Un fragment d'environ 600 kg est retrouvé presque intact dans un lac gelé.",
    "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9ore_de_Tcheliabinsk",
    "theme": "sciences",
+   "day": "02-15",
    "quote": [
     "d’une masse estimée de",
     "à 20 000 tonnes"
@@ -7904,6 +8193,7 @@
    "text": "Valentina Terechkova est la première à y aller. En près de trois jours, elle fait 48 fois le tour de la Terre.",
    "url": "https://fr.wikipedia.org/wiki/Valentina_Terechkova",
    "theme": "sciences",
+   "day": "06-16",
    "quote": [
     "la première femme à",
     "le 16 juin 1963"
@@ -7916,6 +8206,7 @@
    "text": "C'est le premier mammifère cloné à partir d'une cellule adulte. Elle est née en Écosse et a vécu un peu plus de six ans.",
    "url": "https://fr.wikipedia.org/wiki/Dolly_(brebis)",
    "theme": "sciences",
+   "day": "07-05",
    "quote": [
     "le premier clone de",
     "de cellule somatique adulte"
@@ -8000,6 +8291,7 @@
    "text": "Le Français Urbain Le Verrier calcule où doit se trouver Neptune. Un astronome la repère à un degré seulement de l'endroit prévu.",
    "url": "https://fr.wikipedia.org/wiki/Neptune_(plan%C3%A8te)",
    "theme": "sciences",
+   "day": "09-23",
    "quote": [
     "Grâce aux calculs de",
     "le 23 septembre 1846"
@@ -8012,6 +8304,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Catastrophe_nucl%C3%A9aire_de_Tchernobyl",
    "theme": "sciences",
+   "day": "04-26",
    "quote": [
     "le samedi 26 avril 1986"
    ],
@@ -8024,6 +8317,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Youri_Gagarine",
    "theme": "sciences",
+   "day": "04-12",
    "quote": [
     "premier être humain à",
     "un vol dans l'espace"
@@ -8037,6 +8331,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Spoutnik_1",
    "theme": "sciences",
+   "day": "10-04",
    "quote": [
     "est lancé le 4 octobre 1957"
    ],
@@ -8049,6 +8344,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/L%27Origine_des_esp%C3%A8ces",
    "theme": "sciences",
+   "day": "11-24",
    "quote": [
     "publié le 24 novembre 1859"
    ],
@@ -8086,6 +8382,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Louis_Pasteur",
    "theme": "sciences",
+   "day": "12-27",
    "quote": [
     "né le 27 décembre",
     "1822 à Dole (Jura"
@@ -8125,6 +8422,7 @@
    "text": "Il vole seul pendant 33 heures et 30 minutes.",
    "url": "https://fr.wikipedia.org/wiki/Charles_Lindbergh",
    "theme": "sciences",
+   "day": "05-21",
    "quote": [
     "sans escale et en",
     "heures et 30 minutes"
@@ -8163,6 +8461,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Blaise_Pascal",
    "theme": "sciences",
+   "day": "06-19",
    "quote": [
     "né le 19 juin 1623"
    ],
@@ -8188,6 +8487,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Concorde_(avion)",
    "theme": "sciences",
+   "day": "01-21",
    "quote": [
     "Les vols commerciaux commencèrent",
     "le 21 janvier 1976"
@@ -8214,6 +8514,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/IPhone",
    "theme": "sciences",
+   "day": "01-09",
    "quote": [
     "Steve Jobs dévoile le",
     "le 9 janvier 2007"
@@ -8240,6 +8541,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Nicolas_Copernic",
    "theme": "sciences",
+   "day": "02-19",
    "quote": [
     "né le 19 février 1473"
    ],
@@ -8252,6 +8554,7 @@
    "text": "C'est le premier atterrissage contrôlé sur le noyau d'une comète.",
    "url": "https://fr.wikipedia.org/wiki/Philae_(atterrisseur)",
    "theme": "sciences",
+   "day": "11-12",
    "quote": [
     "premier atterrissage contrôlé sur un noyau cométaire"
    ],
@@ -8276,6 +8579,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/TGV",
    "theme": "sciences",
+   "day": "04-03",
    "quote": [
     "La rame a atteint",
     "le 3 avril 2007"
@@ -8289,6 +8593,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia",
    "theme": "sciences",
+   "day": "01-15",
    "quote": [
     "créée par Jimmy Wales",
     "le 15 janvier 2001"
@@ -8303,6 +8608,7 @@
    "text": "Il décolle de Kourou, en Guyane.",
    "url": "https://fr.wikipedia.org/wiki/James_Webb_(t%C3%A9lescope_spatial)",
    "theme": "sciences",
+   "day": "12-25",
    "quote": [
     "le 25 décembre 2021",
     "de Kourou en Guyane"
@@ -8316,6 +8622,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Variole",
    "theme": "sciences",
+   "day": "05-08",
    "quote": [
     "officiellement déclarée éradiquée le 8 mai 1980"
    ],
@@ -8342,6 +8649,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Champollion",
    "theme": "sciences",
+   "day": "12-23",
    "quote": [
     "né le 23 décembre 1790"
    ],
@@ -8709,6 +9017,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Louis_Braille",
    "theme": "sciences",
+   "day": "01-04",
    "quote": [
     "né le 4 janvier 1809"
    ],
@@ -8721,6 +9030,7 @@
    "text": "C'est le premier homme à le faire.",
    "url": "https://fr.wikipedia.org/wiki/Alexe%C3%AF_Leonov",
    "theme": "sciences",
+   "day": "03-18",
    "quote": [
     "Il est le premier",
     "réalisé une sortie extravéhiculaire"
@@ -8734,6 +9044,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Ariane_1",
    "theme": "sciences",
+   "day": "12-24",
    "quote": [
     "Le premier vol a",
     "le 24 décembre 1979"
@@ -8747,6 +9058,7 @@
    "text": "Les sept astronautes meurent, après 73 secondes de vol.",
    "url": "https://fr.wikipedia.org/wiki/Challenger_(navette_spatiale)",
    "theme": "sciences",
+   "day": "01-28",
    "quote": [
     "Challenger s'est désintégrée le",
     "73 secondes de vol"
@@ -8760,6 +9072,7 @@
    "text": "C'est la navette américaine Columbia.",
    "url": "https://fr.wikipedia.org/wiki/Columbia_(navette_spatiale)",
    "theme": "sciences",
+   "day": "04-12",
    "quote": [
     "première navette spatiale américaine",
     "le 12 avril 1981"
@@ -8773,6 +9086,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Mir_(station_spatiale)",
    "theme": "sciences",
+   "day": "02-19",
    "quote": [
     "Mise en orbite le 19 février 1986"
    ],
@@ -8785,6 +9099,7 @@
    "text": "On la détruit pour protéger les lunes de la planète.",
    "url": "https://fr.wikipedia.org/wiki/Cassini-Huygens",
    "theme": "sciences",
+   "day": "09-15",
    "quote": [
     "Afin de protéger les",
     "le 15 septembre 2017"
@@ -8823,6 +9138,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Exploration_de_Mars_par_Perseverance",
    "theme": "sciences",
+   "day": "02-18",
    "quote": [
     "s'est posé le 18",
     "de la planète Mars"
@@ -8837,6 +9153,7 @@
    "text": "New Horizons avait été lancée en 2006.",
    "url": "https://fr.wikipedia.org/wiki/New_Horizons",
    "theme": "sciences",
+   "day": "07-14",
    "quote": [
     "ce qui a été",
     "à la mi-juillet 2015"
@@ -8901,6 +9218,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Projet_G%C3%A9nome_humain",
    "theme": "sciences",
+   "day": "04-14",
    "quote": [
     "Son achèvement a été",
     "le 14 avril 2003"
@@ -8914,6 +9232,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Roland_Moreno",
    "theme": "sciences",
+   "day": "03-25",
    "quote": [
     "dépose 25 mars 1974",
     "la carte à puce"
@@ -8927,6 +9246,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Minitel",
    "theme": "sciences",
+   "day": "06-30",
    "quote": [
     "et le 30 juin 2012"
    ],
@@ -8951,6 +9271,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Nylon",
    "theme": "sciences",
+   "day": "02-28",
    "quote": [
     "il est inventé le",
     "1935 par Wallace Carothers"
@@ -8978,6 +9299,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Syst%C3%A8me_m%C3%A9trique",
    "theme": "sciences",
+   "day": "04-07",
    "quote": [
     "adopté en France en 1795"
    ],
@@ -8991,6 +9313,7 @@
    "text": "Il ne dépend plus d'un objet, mais d'une constante physique.",
    "url": "https://fr.wikipedia.org/wiki/Kilogramme",
    "theme": "sciences",
+   "day": "05-20",
    "quote": [
     "à partir de la",
     "la constante de Planck"
@@ -9004,8 +9327,75 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Antoine_Lavoisier",
    "theme": "sciences",
+   "day": "05-08",
    "quote": [
     "guillotiné le 8 mai 1794"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "luna1",
+   "date": "2 janvier 1959",
+   "title": "La première sonde à frôler la Lune l'a ratée",
+   "text": "La sonde soviétique Luna 1 devait s'y écraser. Elle est passée à environ 6 000 kilomètres.",
+   "url": "https://fr.wikipedia.org/wiki/Luna_1",
+   "theme": "sciences",
+   "day": "01-02",
+   "quote": [
+    "lancée le 2 janvier",
+    "proximité de la Lune"
+   ]
+  },
+  {
+   "id": "manche1785",
+   "date": "7 janvier 1785",
+   "title": "Première traversée de la Manche en ballon",
+   "text": "Le Français Jean-Pierre Blanchard réussit ce vol.",
+   "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Blanchard",
+   "theme": "sciences",
+   "day": "01-07",
+   "quote": [
+    "la première traversée de",
+    "le 7 janvier 1785"
+   ]
+  },
+  {
+   "id": "huygens",
+   "date": "14 janvier 2005",
+   "title": "Un engin se pose sur une lune de Saturne",
+   "text": "Huygens atterrit sur Titan. C'est toujours l'atterrissage le plus lointain jamais réussi.",
+   "url": "https://fr.wikipedia.org/wiki/Huygens_(sonde_spatiale)",
+   "theme": "sciences",
+   "day": "01-14",
+   "quote": [
+    "Il reste à ce",
+    "éloigné de la Terre"
+   ]
+  },
+  {
+   "id": "rephorizons",
+   "date": "19 janvier 2006",
+   "title": "Départ de la sonde New Horizons vers Pluton",
+   "text": "Elle passera près de Pluton en 2015.",
+   "url": "https://fr.wikipedia.org/wiki/New_Horizons",
+   "theme": "sciences",
+   "day": "01-19",
+   "quote": [
+    "de Pluton, qu'elle survole",
+    "le 14 juillet 2015"
+   ],
+   "milestone": true
+  },
+  {
+   "id": "repmacintosh",
+   "date": "24 janvier 1984",
+   "title": "Apple lance le Macintosh",
+   "text": "Deux jours plus tôt, une publicité de Ridley Scott l'annonçait pendant le Super Bowl.",
+   "url": "https://fr.wikipedia.org/wiki/Macintosh_128K",
+   "theme": "sciences",
+   "day": "01-24",
+   "quote": [
+    "lancé par Apple le 24 janvier 1984"
    ],
    "milestone": true
   },
@@ -9094,6 +9484,7 @@
    "text": "À Saint-Louis, 32 coureurs partent et seulement 14 arrivent. Plusieurs frôlent la mort, et le vainqueur met près de 3 h 29.",
    "url": "https://fr.wikipedia.org/wiki/Marathon_aux_Jeux_olympiques_de_1904",
    "theme": "sport",
+   "day": "08-30",
    "quote": [
     "passent notamment près de la mort"
    ]
@@ -9284,6 +9675,7 @@
    "text": "Alain Bernard est le premier à nager le 100 m en moins de 47 secondes. Son temps n'est pas homologué comme record du monde, mais compte en France.",
    "url": "https://fr.wikipedia.org/wiki/Alain_Bernard",
    "theme": "sport",
+   "day": "04-23",
    "quote": [
     "le premier nageur de",
     "moins de 47 s"
@@ -9599,6 +9991,7 @@
    "text": "C'est l'alpiniste japonaise Junko Tabei, le 16 mai 1975, à 35 ans.",
    "url": "https://fr.wikipedia.org/wiki/Junko_Tabei",
    "theme": "sport",
+   "day": "05-16",
    "quote": [
     "Elle fut la première",
     "le 16 mai 1975"
@@ -9756,6 +10149,7 @@
    "text": "En finale, les Bleus battent le Brésil 3 à 0, avec deux buts de Zinédine Zidane.",
    "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1998",
    "theme": "sport",
+   "day": "07-12",
    "quote": [
     "Zinédine Zidane marque deux",
     "buts de la tête"
@@ -9770,6 +10164,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_2018",
    "theme": "sport",
+   "day": "07-15",
    "quote": [
     "au 15 juillet 2018",
     "par l'équipe de France"
@@ -9784,6 +10179,7 @@
    "text": "C'est le premier titre international du football français.",
    "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Europe_de_football_1984",
    "theme": "sport",
+   "day": "06-27",
    "quote": [
     "entre le 12 et",
     "le 27 juin 1984"
@@ -9798,6 +10194,7 @@
    "text": "Elle bat l'Italie 2 à 1, grâce à un but en or de David Trezeguet.",
    "url": "https://fr.wikipedia.org/wiki/Championnat_d%27Europe_de_football_2000",
    "theme": "sport",
+   "day": "07-02",
    "quote": [
     "le 2 juillet 2000",
     "France bat l'Italie 2-1"
@@ -9812,6 +10209,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Finale_de_la_Ligue_des_champions_de_l%27UEFA_2024-2025",
    "theme": "sport",
+   "day": "05-31",
    "quote": [
     "la première Ligue des",
     "l'UEFA de son histoire"
@@ -9863,6 +10261,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1903",
    "theme": "sport",
+   "day": "07-01",
    "quote": [
     "la 1re édition du",
     "1er au 19 juillet"
@@ -9889,6 +10288,7 @@
    "text": "Elle bat la France 29 à 9 en finale.",
    "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV_1987",
    "theme": "sport",
+   "day": "06-20",
    "quote": [
     "en battant la France",
     "par 29 à 9"
@@ -9916,6 +10316,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Bouclier_de_Brennus",
    "theme": "sport",
+   "day": "06-27",
    "quote": [
     "le Stade toulousain le",
     "victoires avec 25 titres"
@@ -9967,6 +10368,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver_de_1968",
    "theme": "sport",
+   "day": "02-06",
    "quote": [
     "se déroulent du 6",
     "au 18 février 1968"
@@ -9981,6 +10383,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27hiver_de_1992",
    "theme": "sport",
+   "day": "02-08",
    "quote": [
     "du 8 au 23 février 1992"
    ],
@@ -10007,6 +10410,7 @@
    "text": "Elle a 17 ans.",
    "url": "https://fr.wikipedia.org/wiki/Laure_Manaudou",
    "theme": "sport",
+   "day": "08-15",
    "quote": [
     "à 17 ans sur",
     "le 15 août 2004"
@@ -10046,6 +10450,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Zin%C3%A9dine_Zidane",
    "theme": "sport",
+   "day": "08-01",
    "quote": [
     "le sélectionneur de l’équipe",
     "le 1er août 2026"
@@ -10059,6 +10464,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_rugby_%C3%A0_XV_2023",
    "theme": "sport",
+   "day": "09-08",
    "quote": [
     "a lieu en France",
     "au 28 octobre 2023"
@@ -10086,6 +10492,7 @@
    "text": "Il franchit 6,16 mètres.",
    "url": "https://fr.wikipedia.org/wiki/Renaud_Lavillenie",
    "theme": "sport",
+   "day": "02-15",
    "quote": [
     "Le 15 février 2014,",
     "en franchissant 6,16 m"
@@ -10645,6 +11052,7 @@
    "text": "Il totalise 9 126 points.",
    "url": "https://fr.wikipedia.org/wiki/Kevin_Mayer",
    "theme": "sport",
+   "day": "09-16",
    "quote": [
     "depuis le 16 septembre",
     "avec 9 126 points"
@@ -10658,6 +11066,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Marcel_Cerdan",
    "theme": "sport",
+   "day": "10-28",
    "quote": [
     "mort le 28 octobre",
     "dans un accident aérien"
@@ -10671,6 +11080,7 @@
    "text": "Il a un accident pendant le Grand Prix de Saint-Marin.",
    "url": "https://fr.wikipedia.org/wiki/Ayrton_Senna",
    "theme": "sport",
+   "day": "05-01",
    "quote": [
     "mort le 1er mai",
     "lors du Grand Prix"
@@ -10684,6 +11094,7 @@
    "text": "Le navigateur tombe à l'eau en mer d'Irlande.",
    "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Tabarly",
    "theme": "sport",
+   "day": "06-13",
    "quote": [
     "mort en mer d'Irlande",
     "d'une chute en mer"
@@ -10723,6 +11134,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Diego_Maradona",
    "theme": "sport",
+   "day": "11-25",
    "quote": [
     "mort le 25 novembre 2020"
    ],
@@ -10735,6 +11147,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jonah_Lomu",
    "theme": "sport",
+   "day": "11-18",
    "quote": [
     "mort le 18 novembre 2015"
    ],
@@ -10747,6 +11160,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Kobe_Bryant",
    "theme": "sport",
+   "day": "01-26",
    "quote": [
     "mort le 26 janvier 2020"
    ],
@@ -10759,6 +11173,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Mohamed_Ali",
    "theme": "sport",
+   "day": "06-03",
    "quote": [
     "mort le 3 juin 2016"
    ],
@@ -10771,6 +11186,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Stade_de_France",
    "theme": "sport",
+   "day": "01-28",
    "quote": [
     "il est inauguré le 28 janvier 1998"
    ],
@@ -10824,6 +11240,7 @@
    "text": "",
    "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_2024",
    "theme": "sport",
+   "day": "07-26",
    "quote": [
     "ont lieu du 26",
     "août 2024 à Paris"
@@ -10933,6 +11350,7 @@
    "text": "C'est l'exploit du Kényan Sabastian Sawe.",
    "url": "https://fr.wikipedia.org/wiki/Kelvin_Kiptum",
    "theme": "sport",
+   "day": "04-26",
    "quote": [
     "jusqu'au 26 avril 2026,",
     "moins de deux heures"
