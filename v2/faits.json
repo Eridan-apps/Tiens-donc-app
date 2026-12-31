@@ -1,5 +1,5 @@
 {
- "version": 29978771,
+ "version": 29978834,
  "facts": [
   {
    "id": "danse",
@@ -65,7 +65,8 @@
    "quote": [
     "il est le seul",
     "dans le palais présidentiel"
-   ]
+   ],
+   "photo": "Palais de l'Élysée"
   },
   {
    "id": "eon",
@@ -195,7 +196,8 @@
    "quote": [
     "ces récipients ont progressivement",
     "été appelés des poubelles"
-   ]
+   ],
+   "photo": "Poubelle"
   },
   {
    "id": "patisseries",
@@ -303,7 +305,8 @@
    "theme": "arts",
    "quote": [
     "plus du double de Sarah Bernhardt"
-   ]
+   ],
+   "photo": "Moulin-Rouge"
   },
   {
    "id": "minitel",
@@ -384,7 +387,8 @@
    "quote": [
     "la première à traverser",
     "vers l'Angleterre en 1909"
-   ]
+   ],
+   "photo": "Ballon à gaz"
   },
   {
    "id": "eiffel",
@@ -487,7 +491,7 @@
    "quote": [
     "dirigée par le lieutenant-colonel Jean Bastien-Thiry"
    ],
-   "photo": "Charles de Gaulle"
+   "photo": "Citroën DS"
   },
   {
    "id": "canard",
@@ -563,7 +567,8 @@
    "quote": [
     "mort décapité le 25",
     "février 1922 à Versailles"
-   ]
+   ],
+   "photo": "Gambais"
   },
   {
    "id": "manche",
@@ -598,7 +603,8 @@
    "quote": [
     "le tout premier à",
     "le 25 juillet 1909"
-   ]
+   ],
+   "photo": "Blériot XI"
   },
   {
    "id": "canons",
@@ -644,7 +650,8 @@
    "quote": [
     "entre 1769 et 1771,",
     "construit dans le monde"
-   ]
+   ],
+   "photo": "Musée des Arts et Métiers"
   },
   {
    "id": "nesle",
@@ -668,7 +675,8 @@
    "quote": [
     "première femme française à",
     "aux épreuves du baccalauréat"
-   ]
+   ],
+   "photo": "Sorbonne"
   },
   {
    "id": "stlouis",
@@ -691,7 +699,8 @@
    "quote": [
     "la première femme de",
     "des études de médecine"
-   ]
+   ],
+   "photo": "Stéthoscope"
   },
   {
    "id": "murparis",
@@ -853,7 +862,8 @@
    "quote": [
     "il fait une chute",
     "nocturne en mai 1920"
-   ]
+   ],
+   "photo": "Locomotive à vapeur"
   },
   {
    "id": "cage",
@@ -887,7 +897,8 @@
    "theme": "arts",
    "quote": [
     "l'auteure la plus traduite dans le monde"
-   ]
+   ],
+   "photo": "Machine à écrire"
   },
   {
    "id": "banksy",
@@ -979,7 +990,8 @@
    "quote": [
     "près de 50 000",
     "dont 1 885 tableaux"
-   ]
+   ],
+   "photo": "Bateau-Lavoir"
   },
   {
    "id": "sagrada",
@@ -1091,7 +1103,8 @@
    "quote": [
     "d'abord écrit des pièces",
     "le succès qu'en 1863"
-   ]
+   ],
+   "photo": "Nautilus (Jules Verne)"
   },
   {
    "id": "perle",
@@ -1298,7 +1311,7 @@
     "conçu par l'ingénieur soviétique",
     "à partir de 1984"
    ],
-   "photo": "Alekseï Pajitnov"
+   "photo": "Game Boy"
   },
   {
    "id": "liberte",
@@ -1337,7 +1350,7 @@
     "Mickey a été créé",
     "Iwerks, Oswald le lapin"
    ],
-   "photo": "Walt Disney"
+   "photo": "Lapin"
   },
   {
    "id": "pise",
@@ -1397,7 +1410,7 @@
     "En 2020, Parasite de",
     "long métrage non anglophone"
    ],
-   "photo": "Bong Joon-ho"
+   "photo": "Séoul"
   },
   {
    "id": "psychose",
@@ -1421,7 +1434,8 @@
    "quote": [
     "À l'âge de 5",
     "première apparition sur scène"
-   ]
+   ],
+   "photo": "Charlot"
   },
   {
    "id": "tintin",
@@ -1433,7 +1447,7 @@
    "quote": [
     "Hergé, de son vrai nom Georges Remi"
    ],
-   "photo": "Hergé"
+   "photo": "Grand-Place de Bruxelles"
   },
   {
    "id": "sydney",
@@ -1458,7 +1472,8 @@
    "quote": [
     "plus de deux millions",
     "pour lui rendre hommage"
-   ]
+   ],
+   "photo": "Maison de Victor Hugo"
   },
   {
    "id": "potter",
@@ -1471,7 +1486,7 @@
     "En février 2018, ils",
     "l'histoire de la littérature"
    ],
-   "photo": "J. K. Rowling"
+   "photo": "Viaduc de Glenfinnan"
   },
   {
    "id": "vivaldi",
@@ -1520,7 +1535,7 @@
     "Les épisodes IV, V",
     "I, II et III"
    ],
-   "photo": "George Lucas"
+   "photo": "R2-D2"
   },
   {
    "id": "gaulois",
@@ -1546,7 +1561,7 @@
     "il est le premier",
     "synthèse des studios Pixar"
    ],
-   "photo": "John Lasseter"
+   "photo": "Pixar Animation Studios"
   },
   {
    "id": "sixtine",
@@ -1632,7 +1647,8 @@
    "quote": [
     "avec le peintre Diego",
     "et ré-épouse en 1940"
-   ]
+   ],
+   "photo": "Musée Frida Kahlo"
   },
   {
    "id": "doh",
@@ -1645,7 +1661,7 @@
     "D'oh! », l'expression d'abattement",
     "le dictionnaire anglais, embiggen"
    ],
-   "photo": "Dan Castellaneta"
+   "photo": "Doughnut"
   },
   {
    "id": "caricatures",
@@ -1657,7 +1673,8 @@
    "quote": [
     "Il commence sa carrière",
     "la ville du Havre"
-   ]
+   ],
+   "photo": "Fondation Claude Monet"
   },
   {
    "id": "sphinx",
@@ -1718,6 +1735,7 @@
     "lauréat du prix Nobel",
     "de littérature en 1957"
    ],
+   "photo": "Lourmarin",
    "milestone": true
   },
   {
@@ -1731,6 +1749,7 @@
     "lauréate du prix Nobel",
     "est décerné en 2022"
    ],
+   "photo": "Cergy",
    "milestone": true
   },
   {
@@ -1811,6 +1830,7 @@
     "En 2014, son œuvre",
     "prix Nobel de littérature"
    ],
+   "photo": "Place de l'Étoile",
    "milestone": true
   },
   {
@@ -1863,7 +1883,7 @@
     "En 2020, Parasite de",
     "le premier long métrage"
    ],
-   "photo": "Bong Joon-ho",
+   "photo": "Dolby Theatre",
    "milestone": true
   },
   {
@@ -1914,7 +1934,8 @@
    "quote": [
     "il détient comme producteur",
     "et de nominations (59"
-   ]
+   ],
+   "photo": "Walt Disney Concert Hall"
   },
   {
    "id": "hendrix",
@@ -1986,7 +2007,8 @@
    "quote": [
     "elle est la première",
     "recevoir des obsèques nationales"
-   ]
+   ],
+   "photo": "Palais-Royal"
   },
   {
    "id": "vernetraduit",
@@ -1998,7 +2020,8 @@
    "quote": [
     "avec un total de",
     "étrangères après Agatha Christie"
-   ]
+   ],
+   "photo": "Vingt Mille Lieues sous les mers"
   },
   {
    "id": "plumes",
@@ -2010,7 +2033,8 @@
    "quote": [
     "Eric Blair, plus connu",
     "de plume George Orwell"
-   ]
+   ],
+   "photo": "Plume (écriture)"
   },
   {
    "id": "voltaire",
@@ -2155,7 +2179,8 @@
    "theme": "arts",
    "quote": [
     "Elle n'a suivi aucun enseignement artistique académique"
-   ]
+   ],
+   "photo": "Jardin des Tarots"
   },
   {
    "id": "conandoyle",
@@ -2167,7 +2192,8 @@
    "quote": [
     "l'auteur de pièces de",
     "théâtre et de poésies"
-   ]
+   ],
+   "photo": "Baker Street"
   },
   {
    "id": "rimbaud",
@@ -2206,6 +2232,7 @@
     "disparu en vol le",
     "des côtes de Marseille"
    ],
+   "photo": "Lockheed P-38 Lightning",
    "milestone": true
   },
   {
@@ -2270,6 +2297,7 @@
     "elle obtient le prix",
     "Goncourt pour Les Mandarins"
    ],
+   "photo": "Café de Flore",
    "milestone": true
   },
   {
@@ -2282,6 +2310,7 @@
    "quote": [
     "L'Amant, prix Goncourt en 1984"
    ],
+   "photo": "Mékong",
    "milestone": true
   },
   {
@@ -2295,6 +2324,7 @@
     "À l'ombre des jeunes",
     "prix Goncourt en 1919"
    ],
+   "photo": "Madeleine (cuisine)",
    "milestone": true
   },
   {
@@ -2402,7 +2432,7 @@
    "quote": [
     "Institutionnalisée par Jack Lang en 1982"
    ],
-   "photo": "Jack Lang",
+   "photo": "Accordéon",
    "milestone": true
   },
   {
@@ -2508,6 +2538,7 @@
    "quote": [
     "mort le 5 décembre 2017"
    ],
+   "photo": "Église de la Madeleine",
    "milestone": true
   },
   {
@@ -2574,6 +2605,7 @@
     "En 1947, il donne",
     "maison de haute couture"
    ],
+   "photo": "Avenue Montaigne",
    "milestone": true
   },
   {
@@ -2601,6 +2633,7 @@
     "Elle est la première",
     "de l'histoire du cinéma"
    ],
+   "photo": "Chou commun",
    "milestone": true
   },
   {
@@ -2627,7 +2660,7 @@
     "le film le plus",
     "détient pendant onze ans"
    ],
-   "photo": "Steven Spielberg",
+   "photo": "Pleine lune",
    "milestone": true
   },
   {
@@ -2641,7 +2674,7 @@
     "Il a aussi égalé",
     "onze Oscars en 1998"
    ],
-   "photo": "James Cameron",
+   "photo": "Titanic",
    "milestone": true
   },
   {
@@ -2654,7 +2687,7 @@
    "quote": [
     "l'Oscar du meilleur film d'animation en 2003"
    ],
-   "photo": "Hayao Miyazaki",
+   "photo": "Dōgo Onsen",
    "milestone": true
   },
   {
@@ -2668,7 +2701,7 @@
     "apparaît pour la première",
     "Comics en juin 1938"
    ],
-   "photo": "Jerry Siegel",
+   "photo": "Comic book",
    "milestone": true
   },
   {
@@ -2682,6 +2715,7 @@
    "quote": [
     "morte le 29 mars 2019"
    ],
+   "photo": "Pomme de terre",
    "milestone": true
   },
   {
@@ -3815,6 +3849,7 @@
     "au pôle Sud le",
     "précédés de quatre semaines"
    ],
+   "photo": "Base antarctique Amundsen-Scott",
    "milestone": true
   },
   {
@@ -3855,6 +3890,7 @@
     "Elle est, en 1924,",
     "Lhassa, capitale du Tibet"
    ],
+   "photo": "Palais du Potala",
    "milestone": true
   },
   {
@@ -3869,6 +3905,7 @@
     "il fut champion de",
     "à XV en 1896"
    ],
+   "photo": "Iceberg",
    "milestone": true
   },
   {
@@ -3908,6 +3945,7 @@
     "Il est le premier",
     "à 11 h 30"
    ],
+   "photo": "Everest",
    "milestone": true
   },
   {
@@ -4016,7 +4054,7 @@
     "la pleine indépendance du",
     "Timor oriental en 2002"
    ],
-   "photo": "Xanana Gusmão",
+   "photo": "Timor",
    "milestone": true
   },
   {
@@ -4228,7 +4266,8 @@
    "quote": [
     "à bord du Titanic",
     "le 15 avril 1912"
-   ]
+   ],
+   "photo": "Titanic"
   },
   {
    "id": "tulipes",
@@ -5038,6 +5077,7 @@
     "I have a dream",
     "le 28 août 1963"
    ],
+   "photo": "Marche sur Washington pour l'emploi et la liberté",
    "milestone": true
   },
   {
@@ -5064,6 +5104,7 @@
     "président de la république",
     "de 1994 à 1999"
    ],
+   "photo": "Robben Island",
    "milestone": true
   },
   {
@@ -5159,6 +5200,7 @@
     "à l'élection présidentielle de",
     "le républicain John McCain"
    ],
+   "photo": "Capitole des États-Unis",
    "milestone": true
   },
   {
@@ -5209,7 +5251,7 @@
    "quote": [
     "Remportant une majorité de sièges"
    ],
-   "photo": "Léon Blum",
+   "photo": "Palais Bourbon",
    "milestone": true
   },
   {
@@ -5290,7 +5332,7 @@
    "quote": [
     "le 4 et le 19 octobre 1945"
    ],
-   "photo": "Ambroise Croizat",
+   "photo": "Carte Vitale",
    "milestone": true
   },
   {
@@ -5304,6 +5346,7 @@
    "quote": [
     "mort assassiné le 15 avril 1865"
    ],
+   "photo": "Lincoln Memorial",
    "milestone": true
   },
   {
@@ -5371,6 +5414,7 @@
    "quote": [
     "mort assassiné le 22 novembre 1963"
    ],
+   "photo": "Dealey Plaza",
    "milestone": true
   },
   {
@@ -5436,6 +5480,7 @@
     "En août 1947, l'indépendance",
     "accordée par le Royaume-Uni"
    ],
+   "photo": "Fort Rouge (Delhi)",
    "milestone": true
   },
   {
@@ -5450,6 +5495,7 @@
     "mort assassiné à New",
     "le 30 janvier 1948"
    ],
+   "photo": "Raj Ghat",
    "milestone": true
   },
   {
@@ -5492,6 +5538,7 @@
     "du 10 juillet 1991",
     "au 31 décembre 1999"
    ],
+   "photo": "Kremlin de Moscou",
    "milestone": true
   },
   {
@@ -6224,7 +6271,7 @@
    "quote": [
     "entre en vigueur le 4 novembre 2016"
    ],
-   "photo": "Laurent Fabius",
+   "photo": "Éolienne",
    "milestone": true
   },
   {
@@ -6611,7 +6658,8 @@
    "quote": [
     "Elle est la première",
     "des outils pour s'alimenter"
-   ]
+   ],
+   "photo": "Chimpanzé commun"
   },
   {
    "id": "repgoodall",
@@ -6624,6 +6672,7 @@
    "quote": [
     "morte le 1er octobre 2025"
    ],
+   "photo": "Chimpanzé commun",
    "milestone": true
   },
   {
@@ -6638,6 +6687,7 @@
     "assassinée le 26 décembre",
     "des Virunga au Rwanda"
    ],
+   "photo": "Gorille des montagnes",
    "milestone": true
   },
   {
@@ -6729,6 +6779,7 @@
    "quote": [
     "mort le 25 juin 1997"
    ],
+   "photo": "Calypso (bateau)",
    "milestone": true
   },
   {
@@ -6825,6 +6876,7 @@
     "Le 8 octobre 2004,",
     "Nobel de la paix"
    ],
+   "photo": "Mont Kenya",
    "milestone": true
   },
   {
@@ -7686,7 +7738,8 @@
    "quote": [
     "ne sera connu du",
     "dans les années 1970"
-   ]
+   ],
+   "photo": "Enigma (machine)"
   },
   {
    "id": "apollo",
@@ -7777,6 +7830,7 @@
     "la seule personne à",
     "deux domaines scientifiques distincts"
    ],
+   "photo": "Radium",
    "also": {
     "name": "le site du prix Nobel",
     "url": "https://www.nobelprize.org/prizes/lists/nobel-prize-awarded-women/",
@@ -7808,7 +7862,7 @@
     "Inventée en deux temps,",
     "1974, par deux chimistes"
    ],
-   "photo": "Arthur Fry"
+   "photo": "Papier"
   },
   {
    "id": "penicilline",
@@ -7822,7 +7876,7 @@
     "redécouverte le 3 septembre",
     "le Britannique Alexander Fleming"
    ],
-   "photo": "Alexander Fleming"
+   "photo": "Penicillium"
   },
   {
    "id": "saturne",
@@ -7851,7 +7905,8 @@
    "quote": [
     "fausse alerte, et non",
     "d'un tir de missiles"
-   ]
+   ],
+   "photo": "Missile balistique intercontinental"
   },
   {
    "id": "trounoir",
@@ -8099,7 +8154,8 @@
    "quote": [
     "quelque 300 brevets couvrant",
     "à tort à Edison"
-   ]
+   ],
+   "photo": "Bobine Tesla"
   },
   {
    "id": "gamma",
@@ -8172,7 +8228,8 @@
    "quote": [
     "le lavage des mains",
     "par la fièvre puerpérale"
-   ]
+   ],
+   "photo": "Lavage des mains"
   },
   {
    "id": "lamarr",
@@ -8197,7 +8254,8 @@
    "quote": [
     "la première femme à",
     "le 16 juin 1963"
-   ]
+   ],
+   "photo": "Vostok 6"
   },
   {
    "id": "dolly",
@@ -8270,7 +8328,8 @@
    "quote": [
     "elle fait partie des",
     "et vérifient les trajectoires"
-   ]
+   ],
+   "photo": "Règle à calcul"
   },
   {
    "id": "rouge",
@@ -8361,6 +8420,7 @@
     "En 1903, les époux",
     "prix Nobel de physique"
    ],
+   "photo": "Uraninite",
    "milestone": true
   },
   {
@@ -8373,6 +8433,7 @@
    "quote": [
     "dite relativité générale, en 1915"
    ],
+   "photo": "Lentille gravitationnelle",
    "milestone": true
   },
   {
@@ -8387,6 +8448,7 @@
     "né le 27 décembre",
     "1822 à Dole (Jura"
    ],
+   "photo": "Dole (Jura)",
    "milestone": true
   },
   {
@@ -8400,6 +8462,7 @@
     "prix Nobel de chimie",
     "2020 avec Jennifer Doudna"
    ],
+   "photo": "Streptococcus pyogenes",
    "milestone": true
   },
   {
@@ -8413,6 +8476,7 @@
     "le premier brevet pour",
     "un téléphone en 1876"
    ],
+   "photo": "Téléphone",
    "milestone": true
   },
   {
@@ -8427,6 +8491,7 @@
     "sans escale et en",
     "heures et 30 minutes"
    ],
+   "photo": "Spirit of St. Louis",
    "milestone": true
   },
   {
@@ -8440,6 +8505,7 @@
     "ils effectuent fin 1903",
     "leurs premiers vols motorisés"
    ],
+   "photo": "Wright Flyer",
    "milestone": true
   },
   {
@@ -8478,6 +8544,7 @@
     "la première transplantation cardiaque",
     "cœur humain en 1967"
    ],
+   "photo": "Stéthoscope",
    "milestone": true
   },
   {
@@ -8505,6 +8572,7 @@
     "la classification périodique des",
     "éléments, publiée en 1869-1870"
    ],
+   "photo": "Gallium",
    "milestone": true
   },
   {
@@ -8532,6 +8600,7 @@
     "En 1982, il devient",
     "francophone à devenir astronaute"
    ],
+   "photo": "Soyouz (véhicule spatial)",
    "milestone": true
   },
   {
@@ -8598,7 +8667,7 @@
     "créée par Jimmy Wales",
     "le 15 janvier 2001"
    ],
-   "photo": "Jimmy Wales",
+   "photo": "Ordinateur portable",
    "milestone": true
   },
   {
@@ -8639,7 +8708,7 @@
    "quote": [
     "créé par Louis Pasteur en 1885"
    ],
-   "photo": "Louis Pasteur",
+   "photo": "Institut Pasteur",
    "milestone": true
   },
   {
@@ -8775,7 +8844,7 @@
     "dans une note marginale",
     "d'un livre de Diophante"
    ],
-   "photo": "Andrew Wiles"
+   "photo": "Pierre de Fermat"
   },
   {
    "id": "chiffre",
@@ -8923,7 +8992,7 @@
     "l'explosion d'un réservoir d'oxygène",
     "le module de service"
    ],
-   "photo": "Jim Lovell"
+   "photo": "Module lunaire Apollo"
   },
   {
    "id": "niepcemoteur",
@@ -8947,7 +9016,8 @@
    "quote": [
     "en les soumettant à",
     "boîtes métalliques en fer-blanc"
-   ]
+   ],
+   "photo": "Boîte de conserve"
   },
   {
    "id": "mendel",
@@ -8959,7 +9029,8 @@
    "quote": [
     "la transmission des gènes",
     "de génération en génération"
-   ]
+   ],
+   "photo": "Pois"
   },
   {
    "id": "nakamoto",
@@ -8983,7 +9054,8 @@
    "theme": "sciences",
    "quote": [
     "un inventeur prolifique (plus de mille brevets"
-   ]
+   ],
+   "photo": "Lampe à incandescence classique"
   },
   {
    "id": "insulineile",
@@ -9021,6 +9093,7 @@
    "quote": [
     "né le 4 janvier 1809"
    ],
+   "photo": "Braille",
    "milestone": true
   },
   {
@@ -9035,6 +9108,7 @@
     "Il est le premier",
     "réalisé une sortie extravéhiculaire"
    ],
+   "photo": "Sortie extravéhiculaire",
    "milestone": true
   },
   {
@@ -9171,7 +9245,7 @@
     "Première exoplanète découverte autour",
     "séquence principale (en 1995"
    ],
-   "photo": "Didier Queloz",
+   "photo": "Observatoire de Haute-Provence",
    "milestone": true
   },
   {
@@ -9184,6 +9258,7 @@
    "quote": [
     "Il découvre la radioactivité en 1896"
    ],
+   "photo": "Uraninite",
    "milestone": true
   },
   {
@@ -9197,6 +9272,7 @@
     "a obtenu le prix",
     "de chimie en 1935"
    ],
+   "photo": "Chambre à brouillard",
    "milestone": true
   },
   {
@@ -9209,6 +9285,7 @@
    "quote": [
     "distingué les premiers groupes sanguins en 1900"
    ],
+   "photo": "Sang",
    "milestone": true
   },
   {
@@ -9237,6 +9314,7 @@
     "dépose 25 mars 1974",
     "la carte à puce"
    ],
+   "photo": "Carte à puce",
    "milestone": true
   },
   {
@@ -9619,7 +9697,8 @@
    "quote": [
     "la première femme à",
     "Boston comme participante enregistrée"
-   ]
+   ],
+   "photo": "Course à pied"
   },
   {
    "id": "coubertin",
@@ -9630,7 +9709,8 @@
    "theme": "sport",
    "quote": [
     "il dessine les anneaux olympiques"
-   ]
+   ],
+   "photo": "Anneaux olympiques"
   },
   {
    "id": "bannister",
@@ -9642,7 +9722,8 @@
    "quote": [
     "le premier athlète à",
     "moins de quatre minutes"
-   ]
+   ],
+   "photo": "Course à pied"
   },
   {
    "id": "ali",
@@ -9679,7 +9760,8 @@
    "quote": [
     "le premier nageur de",
     "moins de 47 s"
-   ]
+   ],
+   "photo": "Centre national de natation de Pékin"
   },
   {
    "id": "bikila",
@@ -9691,7 +9773,8 @@
    "quote": [
     "Premier médaillé olympique éthiopien,",
     "de 1960 et 1964"
-   ]
+   ],
+   "photo": "Arc de Constantin"
   },
   {
    "id": "rimet",
@@ -9774,7 +9857,8 @@
    "quote": [
     "il remporte les huit",
     "épreuves auxquelles il participe"
-   ]
+   ],
+   "photo": "Nage libre"
   },
   {
    "id": "badminton",
@@ -9933,7 +10017,8 @@
    "quote": [
     "il est le seul",
     "est attribué en 1963"
-   ]
+   ],
+   "photo": "Gardien de but (football)"
   },
   {
    "id": "olympie",
@@ -9982,7 +10067,7 @@
     "Les concurrents les plus",
     "plus de 150 jours"
    ],
-   "photo": "Armel Le Cléac'h"
+   "photo": "Voilier"
   },
   {
    "id": "tabei",
@@ -10007,7 +10092,8 @@
    "quote": [
     "la première personne à",
     "le sommet de l'Everest"
-   ]
+   ],
+   "photo": "Everest"
   },
   {
    "id": "rudolph",
@@ -10019,7 +10105,8 @@
    "quote": [
     "triple médaille d'or des",
     "200 mètres et relais"
-   ]
+   ],
+   "photo": "Colisée"
   },
   {
    "id": "longo",
@@ -10030,7 +10117,8 @@
    "theme": "sport",
    "quote": [
     "aux Jeux olympiques de 1984 à 2008"
-   ]
+   ],
+   "photo": "Vélodrome"
   },
   {
    "id": "muses",
@@ -10043,7 +10131,7 @@
     "pour des œuvres d'art",
     "lien avec le sport"
    ],
-   "photo": "Pierre de Coubertin"
+   "photo": "Lyre"
   },
   {
    "id": "calcio",
@@ -10154,7 +10242,7 @@
     "Zinédine Zidane marque deux",
     "buts de la tête"
    ],
-   "photo": "Zinédine Zidane",
+   "photo": "Stade de France",
    "milestone": true
   },
   {
@@ -10169,7 +10257,7 @@
     "au 15 juillet 2018",
     "par l'équipe de France"
    ],
-   "photo": "Didier Deschamps",
+   "photo": "Trophée de la Coupe du monde de football",
    "milestone": true
   },
   {
@@ -10184,7 +10272,7 @@
     "entre le 12 et",
     "le 27 juin 1984"
    ],
-   "photo": "Michel Platini",
+   "photo": "Parc des Princes",
    "milestone": true
   },
   {
@@ -10199,7 +10287,7 @@
     "le 2 juillet 2000",
     "France bat l'Italie 2-1"
    ],
-   "photo": "David Trezeguet",
+   "photo": "De Kuip",
    "milestone": true
   },
   {
@@ -10226,6 +10314,7 @@
    "quote": [
     "remporté le tournoi de Roland-Garros en 1983"
    ],
+   "photo": "Court Philippe-Chatrier",
    "milestone": true
   },
   {
@@ -10279,6 +10368,7 @@
     "élu MVP des finales",
     "devenant le premier français"
    ],
+   "photo": "Ballon de basket-ball",
    "milestone": true
   },
   {
@@ -10334,6 +10424,7 @@
     "Formule 1 en 1985,",
     "1986, 1989 et 1993"
    ],
+   "photo": "McLaren MP4/2",
    "milestone": true
   },
   {
@@ -10359,6 +10450,7 @@
     "triple champion olympique de",
     "à Grenoble en 1968"
    ],
+   "photo": "Grenoble",
    "milestone": true
   },
   {
@@ -10483,6 +10575,7 @@
     "En 1990, elle est",
     "la Route du Rhum"
    ],
+   "photo": "Pointe-à-Pitre",
    "milestone": true
   },
   {
@@ -10522,7 +10615,8 @@
    "quote": [
     "incarné le personnage de",
     "Tarzan à douze reprises"
-   ]
+   ],
+   "photo": "Tarzan"
   },
   {
    "id": "panenkapen",
@@ -10535,7 +10629,7 @@
     "Antonín Panenka était le",
     "victoire à son équipe"
    ],
-   "photo": "Antonín Panenka"
+   "photo": "Penalty (football)"
   },
   {
    "id": "huitsecondes",
@@ -10572,7 +10666,8 @@
    "quote": [
     "il sauta à 8,90",
     "durent ressortir leur décamètre"
-   ]
+   ],
+   "photo": "Saut en longueur"
   },
   {
    "id": "rocky",
@@ -10584,7 +10679,8 @@
    "quote": [
     "Son surnom a été",
     "de fiction Rocky Balboa"
-   ]
+   ],
+   "photo": "Gant de boxe"
   },
   {
    "id": "messner",
@@ -10596,7 +10692,8 @@
    "quote": [
     "le premier à avoir",
     "d'altitude, en octobre 1986"
-   ]
+   ],
+   "photo": "Nanga Parbat"
   },
   {
    "id": "baumgartner",
@@ -10694,7 +10791,8 @@
    "quote": [
     "Premier athlète à franchir",
     "trente-cinq records du monde"
-   ]
+   ],
+   "photo": "Saut à la perche"
   },
   {
    "id": "tyson",
@@ -10718,7 +10816,8 @@
    "quote": [
     "ayant pris subitement sa",
     "à seulement vingt-six ans"
-   ]
+   ],
+   "photo": "Raquette de tennis"
   },
   {
    "id": "navratilova",
@@ -10730,7 +10829,8 @@
    "quote": [
     "la plus longue série",
     "tennis (74 matchs consécutifs"
-   ]
+   ],
+   "photo": "Centre Court"
   },
   {
    "id": "wimbledonage",
@@ -10755,7 +10855,8 @@
    "quote": [
     "remporte à 50 ans",
     "après sa première victoire"
-   ]
+   ],
+   "photo": "Surf"
   },
   {
    "id": "kahanamoku",
@@ -10804,7 +10905,7 @@
     "William Webb Ellis, qui",
     "légende l'inventeur du rugby"
    ],
-   "photo": "William Webb Ellis"
+   "photo": "Ballon de rugby"
   },
   {
    "id": "harlem",
@@ -10842,7 +10943,7 @@
     "l'épreuve se déroule en",
     "à partir de 2020"
    ],
-   "photo": "Thierry Sabine"
+   "photo": "Désert"
   },
   {
    "id": "marathondist",
@@ -10866,7 +10967,8 @@
    "quote": [
     "a franchi à vingt",
     "hauteur de 2,35 m"
-   ]
+   ],
+   "photo": "Saut en hauteur"
   },
   {
    "id": "blanco",
@@ -10878,7 +10980,8 @@
    "quote": [
     "surnommé « le Pelé",
     "à Caracas au Venezuela"
-   ]
+   ],
+   "photo": "Ballon de rugby"
   },
   {
    "id": "thorpe",
@@ -10890,7 +10993,8 @@
    "quote": [
     "sa victoire sur 400",
     "de tous les temps"
-   ]
+   ],
+   "photo": "Nage libre"
   },
   {
    "id": "destivelle",
@@ -10977,6 +11081,7 @@
     "sept Tours de France",
     "de 1999 à 2005"
    ],
+   "photo": "Vélodrome",
    "milestone": true
   },
   {
@@ -11004,6 +11109,7 @@
     "Il a gagné sept",
     "de 1972 à Munich"
    ],
+   "photo": "Parc olympique de Munich",
    "milestone": true
   },
   {
@@ -11043,6 +11149,7 @@
     "le marathon des Jeux",
     "de 1956 à Melbourne"
    ],
+   "photo": "Melbourne Cricket Ground",
    "milestone": true
   },
   {
@@ -11085,6 +11192,7 @@
     "mort le 1er mai",
     "lors du Grand Prix"
    ],
+   "photo": "McLaren MP4/4",
    "milestone": true
   },
   {
@@ -11099,6 +11207,7 @@
     "mort en mer d'Irlande",
     "d'une chute en mer"
    ],
+   "photo": "Pen Duick",
    "milestone": true
   },
   {
@@ -11125,6 +11234,7 @@
    "quote": [
     "le premier Français à recevoir cette distinction"
    ],
+   "photo": "Ballon d'or",
    "milestone": true
   },
   {
@@ -11151,6 +11261,7 @@
    "quote": [
     "mort le 18 novembre 2015"
    ],
+   "photo": "Ballon de rugby",
    "milestone": true
   },
   {
@@ -11216,7 +11327,7 @@
     "lancé pour la première",
     "fois en décembre 1978"
    ],
-   "photo": "Thierry Sabine",
+   "photo": "Désert",
    "milestone": true
   },
   {
@@ -11286,7 +11397,7 @@
    "quote": [
     "ont eu lieu à Rome en 1960"
    ],
-   "photo": "Ludwig Guttmann",
+   "photo": "Basket-ball en fauteuil roulant",
    "milestone": true
   },
   {
@@ -11313,7 +11424,7 @@
     "La première édition se",
     "les États-Unis sortent vainqueur"
    ],
-   "photo": "Mia Hamm",
+   "photo": "Ballon de football",
    "milestone": true
   },
   {
@@ -11341,6 +11452,7 @@
     "en battant le record",
     "en solitaire en 2005"
    ],
+   "photo": "Trimaran",
    "milestone": true
   },
   {
@@ -11365,7 +11477,7 @@
    "text": "Jean-Paul Sartre dit non au Nobel de littérature. Il refusait depuis toujours les honneurs officiels.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-literature/",
    "theme": "arts",
-   "photo": "Jean-Paul Sartre",
+   "photo": "Les Deux Magots",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -11383,7 +11495,7 @@
    "text": "Beaucoup pensent qu'il a reçu celui de la paix. Il a bien été proposé pour les deux, mais n'a eu que celui des écrivains.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-literature/",
    "theme": "arts",
-   "photo": "Winston Churchill",
+   "photo": "Palais de Blenheim",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -11491,7 +11603,7 @@
    "text": "À la mort d'Edvard Munch, une boule de neige dégelée en révèle. Le peintre gardait beaucoup d'œuvres dehors.",
    "url": "https://www.munch.no/en/edvard-munch/10-things-you-may-not-know-about-edvard-munch/",
    "theme": "arts",
-   "photo": "Edvard Munch",
+   "photo": "Boule à neige",
    "source": {
     "name": "le musée Munch d'Oslo",
     "language": "en"
@@ -11509,7 +11621,7 @@
    "text": "Dans une lettre, Edvard Munch imagine un petit téléphone « pas encore découvert », qu'on emporterait partout.",
    "url": "https://www.munch.no/en/edvard-munch/10-things-you-may-not-know-about-edvard-munch/",
    "theme": "arts",
-   "photo": "Edvard Munch",
+   "photo": "Téléphone mobile",
    "source": {
     "name": "le musée Munch d'Oslo",
     "language": "en"
@@ -11527,7 +11639,7 @@
    "text": "Rolle l'avait mordu à la jambe. Le voisin reçoit une amende et le chien doit porter une muselière.",
    "url": "https://www.munch.no/en/edvard-munch/edvard-munch-and-the-dog-rolle-the-story-of-a-classic-norwegian-neighbor-quarrel/",
    "theme": "arts",
-   "photo": "Edvard Munch",
+   "photo": "Berger allemand",
    "source": {
     "name": "le musée Munch d'Oslo",
     "language": "en"
@@ -11760,7 +11872,7 @@
    "text": "Dans « Shining », Stanley Kubrick fait rejouer la discussion entre le cuisinier et le petit Danny jusqu'à ce qu'elle soit parfaite.",
    "url": "https://www.guinnessworldrecords.com/news/2022/4/five-movie-facts-we-bet-you-dont-know-696357",
    "theme": "arts",
-   "photo": "Stanley Kubrick",
+   "photo": "Timberline Lodge",
    "source": {
     "name": "Guinness World Records",
     "language": "en"
@@ -12940,7 +13052,7 @@
    "text": "Il a été proposé cinq fois. En 1948, année de son assassinat, le jury n'en donne à personne, faute de « candidat vivant » qui convienne.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-peace-prize/",
    "theme": "histoire",
-   "photo": "Mohandas Karamchand Gandhi",
+   "photo": "Raj Ghat",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -12976,7 +13088,7 @@
    "text": "Trois savants allemands doivent refuser. Plus tard, ils recevront le diplôme et la médaille, mais pas l'argent.",
    "url": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
    "theme": "histoire",
-   "photo": "Gerhard Domagk",
+   "photo": "Stockholm",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -12994,7 +13106,7 @@
    "text": "Le Chinois Liu Xiaobo, défenseur des droits humains, est en prison. À Oslo, sa médaille et son diplôme l'attendent sur sa chaise.",
    "url": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
    "theme": "histoire",
-   "photo": "Liu Xiaobo",
+   "photo": "Hôtel de ville d'Oslo",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -13048,7 +13160,7 @@
    "text": "Les nazis entrent à Copenhague. Un chimiste fait disparaître dans un liquide l'or de deux médailles. Récupéré après la guerre, il permet d'en refaire.",
    "url": "https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
    "theme": "histoire",
-   "photo": "George de Hevesy",
+   "photo": "Or",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -13066,7 +13178,7 @@
    "text": "Un Russe et un Américain partagent un prix d'économie, mais les médailles sont inversées. En pleine guerre froide, l'échange prend quatre ans.",
    "url": "https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
    "theme": "histoire",
-   "photo": "Tjalling Koopmans",
+   "photo": "Stockholm",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -14388,7 +14500,7 @@
    "text": "Venetia Burney propose ce nom à son grand-père pendant le petit-déjeuner. Il le transmet à l'observatoire, qui le choisit.",
    "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/",
    "theme": "sciences",
-   "photo": "Venetia Burney",
+   "photo": "Pluton (planète naine)",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -14532,7 +14644,7 @@
    "text": "Lawrence Bragg est encore aujourd'hui le plus jeune lauréat en physique.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physics/",
    "theme": "sciences",
-   "photo": "William Lawrence Bragg",
+   "photo": "Cristal",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -14550,7 +14662,7 @@
    "text": "En 1929, un expert juge que le travail du père de la psychanalyse n'a pas de valeur scientifique prouvée.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physiology-or-medicine/",
    "theme": "sciences",
-   "photo": "Sigmund Freud",
+   "photo": "Canapé",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -14568,7 +14680,7 @@
    "text": "Ralph Steinman est décédé trois jours avant l'annonce. Le règlement l'interdit, mais il garde son prix : le jury l'ignorait.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physiology-or-medicine/",
    "theme": "sciences",
-   "photo": "Ralph Steinman",
+   "photo": "Cellule dendritique",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -14586,7 +14698,7 @@
    "text": "Linus Pauling reçoit celui de chimie en 1954, puis celui de la paix en 1962. Personne d'autre n'en a eu deux sans partager.",
    "url": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
    "theme": "sciences",
-   "photo": "Linus Pauling",
+   "photo": "Orange (fruit)",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -14604,7 +14716,7 @@
    "text": "Les noms des personnes proposées pour un prix Nobel ne sont dévoilés qu'un demi-siècle plus tard.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physiology-or-medicine/",
    "theme": "sciences",
-   "photo": "Alfred Nobel",
+   "photo": "Stockholm",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -14819,7 +14931,7 @@
    "text": "John Goodenough reçoit celui de chimie. Il est le lauréat le plus âgé, toutes catégories confondues.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-chemistry/",
    "theme": "sciences",
-   "photo": "John B. Goodenough",
+   "photo": "Accumulateur lithium-ion",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -14837,7 +14949,7 @@
    "text": "La médaille en or de Brian Schmidt apparaît toute noire aux rayons X. Il explique que c'est un cadeau du roi de Suède.",
    "url": "https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
    "theme": "sciences",
-   "photo": "Brian P. Schmidt",
+   "photo": "Aéroport",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -15066,7 +15178,7 @@
    "text": "James Naismith l'invente pour garder des athlètes en forme pendant la mauvaise saison. Il écrit 13 règles simples.",
    "url": "https://www.guinnessworldrecords.com/world-records/428813-first-basketball-game",
    "theme": "sport",
-   "photo": "James Naismith",
+   "photo": "Ballon de basket-ball",
    "source": {
     "name": "Guinness World Records",
     "language": "en"
@@ -15399,7 +15511,7 @@
    "text": "Le Japonais Yuichiro Miura l'atteint après deux opérations du cœur. Incapable de redescendre seul jusqu'en bas, il finit en hélicoptère.",
    "url": "https://www.guinnessworldrecords.com/news/2023/8/japanese-skier-went-on-incredible-journey-to-become-oldest-man-to-climb-everest-757622",
    "theme": "sport",
-   "photo": "Yuichiro Miura",
+   "photo": "Everest",
    "source": {
     "name": "Guinness World Records",
     "language": "en"
@@ -15506,7 +15618,7 @@
    "text": "Phil Neal joue tous les matchs de Liverpool d'octobre 1976 à septembre 1983.",
    "url": "https://www.liverpoolfc.com/history/liverpool-fc-records",
    "theme": "sport",
-   "photo": "Phil Neal",
+   "photo": "Anfield",
    "source": {
     "name": "le club de Liverpool",
     "language": "en"
@@ -15523,7 +15635,7 @@
    "text": "Bill Shankly n'en utilise pas plus pendant toute la saison à Liverpool. Deux d'entre eux ne font même que quelques matchs.",
    "url": "https://www.liverpoolfc.com/history/past-managers/bill-shankly-1959-1974",
    "theme": "sport",
-   "photo": "Bill Shankly",
+   "photo": "Anfield",
    "source": {
     "name": "le club de Liverpool",
     "language": "en"
@@ -15594,7 +15706,7 @@
    "text": "Le Croate Josip Skoblar les marque avec Marseille. Un record en championnat de France.",
    "url": "https://www.om.fr/fr/1965-1979-entre-grandeur-et-decadence",
    "theme": "sport",
-   "photo": "Josip Skoblar",
+   "photo": "Stade Vélodrome",
    "source": {
     "name": "l'Olympique de Marseille",
     "language": "fr"
@@ -15612,7 +15724,7 @@
    "text": "L'OM bat le Milan AC en finale. Une affaire de tentative de corruption, autour d'un match contre Valenciennes, lui coûte son titre national.",
    "url": "https://www.om.fr/fr/1993-1996-l-apres-munich",
    "theme": "sport",
-   "photo": "Basile Boli",
+   "photo": "Stade Vélodrome",
    "source": {
     "name": "l'Olympique de Marseille",
     "language": "fr"
@@ -15648,7 +15760,7 @@
    "text": "Avant de relancer les Jeux olympiques, il siffle Racing-Stade français, un match considéré aujourd'hui comme le premier championnat de France.",
    "url": "https://www.world.rugby/tournaments/olympics/history",
    "theme": "sport",
-   "photo": "Pierre de Coubertin",
+   "photo": "Sifflet",
    "source": {
     "name": "la Fédération internationale de rugby",
     "language": "en"
@@ -15755,7 +15867,7 @@
    "text": "L'arbitre se blesse, puis un juge de ligne. L'ancien joueur Jimmy Hill, arbitre diplômé, descend prendre le drapeau et Arsenal-Liverpool continue.",
    "url": "https://www.arsenal.com/feature/brian-glanville-on-highburys-strangest-moments-ax7Sg8m42xCr",
    "theme": "sport",
-   "photo": "Jimmy Hill",
+   "photo": "Arsenal Stadium",
    "source": {
     "name": "le club d'Arsenal",
     "language": "en"
@@ -15773,7 +15885,7 @@
    "text": "Robert Pirès veut passer le ballon à Thierry Henry au lieu de tirer. La balle bouge à peine, et l'arbitre donne un coup franc à l'adversaire.",
    "url": "https://www.arsenal.com/feature/brian-glanville-on-highburys-strangest-moments-ax7Sg8m42xCr",
    "theme": "sport",
-   "photo": "Robert Pirès",
+   "photo": "Arsenal Stadium",
    "source": {
     "name": "le club d'Arsenal",
     "language": "en"
@@ -15862,7 +15974,7 @@
    "text": "Pendant ses dix premières années. Il passe ensuite au noir, puis au bleu dans les années 1920.",
    "url": "https://www.fcbarcelona.com/en/club/identity/colours",
    "theme": "sport",
-   "photo": "Joan Gamper",
+   "photo": "Camp Nou",
    "source": {
     "name": "le FC Barcelone",
     "language": "en"
