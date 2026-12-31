@@ -1,5 +1,5 @@
 {
- "version": 29978924,
+ "version": 29979020,
  "facts": [
   {
    "id": "danse",
@@ -24462,6 +24462,1194 @@
    ],
    "more": "George Marshall (général)",
    "milestone": true
+  },
+  {
+   "id": "florins",
+   "date": "",
+   "title": "New York : Manhattan achetée pour soixante florins",
+   "text": "En 1626, les Hollandais obtiennent l'île des Amérindiens contre quelques étoffes et soixante florins. La ville s'appelle d'abord la Nouvelle-Amsterdam.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/4112b1e4-381b-48a1-93a8-9bb29465a412-echecs-hollandais-en-amerique",
+   "theme": "histoire",
+   "photo": "Lower Manhattan",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "acheta aux Indiens en 1626",
+    "et soixante florins"
+   ],
+   "more": "Nouvelle-Amsterdam"
+  },
+  {
+   "id": "urville",
+   "date": "",
+   "title": "Il revient de l'Antarctique et meurt dans un train",
+   "text": "Dumont d'Urville survit à trois longs voyages en mer. Il meurt avec sa famille à Meudon, le 8 mai 1842, dans un accident de chemin de fer.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/19e-siecle/c3f9f946-1d01-4ebd-bcb1-ba8b0a6f31d5-visages-et-images-exploration-19e-siecle/article/f110b253-c5fd-434d-8ecb-a35eeca0db83-jules-dumont-urville-en-oceanie",
+   "theme": "histoire",
+   "photo": "Catastrophe ferroviaire de Meudon",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "le dimanche 8 mai 1842",
+    "accident de chemin de fer"
+   ],
+   "more": "Jules Dumont d'Urville"
+  },
+  {
+   "id": "quilles",
+   "date": "",
+   "title": "En 1369, le roi interdit les quilles et les billes",
+   "text": "Charles V veut interdire tous les jeux dans son royaume : les dés, les quilles, les palets, la soule, les billes et même le jeu de paume.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/ba641a7c-587a-435c-83f6-ed504296bc69-jeux-princes-jeux-vilains/article/1a792ec7-768d-433c-843a-86262914fdc2-jeux-et-societes-moyen-age",
+   "theme": "histoire",
+   "photo": "Jeu de quilles",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Le 3 avril 1369",
+    "la pratique de tous les jeux"
+   ],
+   "more": "Charles V (roi de France)"
+  },
+  {
+   "id": "onzejours",
+   "date": "",
+   "title": "Lincoln est assassiné : Paris l'apprend onze jours après",
+   "text": "En avril 1865, la nouvelle traverse l'océan en bateau. Un an plus tard, un câble télégraphique relie l'Amérique à l'Europe, et tout va bien plus vite.",
+   "url": "https://essentiels.bnf.fr/fr/societe/medias/b301c6f3-73f9-4882-81c8-5b81d897a876-gazette-internet/article/8c441c75-52a7-45ae-b980-542e343d07c4-agence-havas-ancetre-afp",
+   "theme": "histoire",
+   "photo": "Câble télégraphique transatlantique",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "la nouvelle de l’assassinat du président Lincoln",
+    "onze jours pour atteindre Paris"
+   ],
+   "more": "Câble télégraphique transatlantique"
+  },
+  {
+   "id": "imprimerie",
+   "date": "",
+   "title": "En 1535, François Ier interdit d'imprimer des livres",
+   "text": "Le 13 janvier, après l'affaire des Placards, le roi défend d'imprimer le moindre livre. Il annule sa décision quelques jours plus tard, mais garde la censure.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/ccf48dc0-ff3c-4432-9b57-7e838f7a6721-francois-ier-entre-pouvoir-et-image/article/cdbda9aa-961a-4f62-97e3-af045f10b571-ordonnance-montpellier",
+   "theme": "histoire",
+   "photo": "Presse typographique",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "avait fait interdire le 13 janvier 1535",
+    "annulée quelques jours plus tard"
+   ],
+   "more": "Affaire des Placards"
+  },
+  {
+   "id": "journaux",
+   "date": "",
+   "title": "D'un seul décret, Bonaparte supprime 50 journaux",
+   "text": "Le 17 janvier 1800, le Premier Consul fait taire presque toute la presse de Paris. Il ne laisse vivre que 13 journaux.",
+   "url": "https://essentiels.bnf.fr/fr/societe/medias/b301c6f3-73f9-4882-81c8-5b81d897a876-gazette-internet/article/04d254e3-feed-436b-8a54-0564f764be87-liberte-la-presse-travers-siecles",
+   "theme": "histoire",
+   "photo": "Le Moniteur universel",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Le 17 janvier 1800",
+    "il n’en reste alors plus que 13"
+   ],
+   "more": "Le Moniteur universel"
+  },
+  {
+   "id": "sceau",
+   "date": "",
+   "title": "En France, on signe de son nom depuis 1554",
+   "text": "Avant, un sceau de cire suffisait pour valider un acte. Longtemps après, des artisans signent encore d'un dessin plutôt que de leur nom.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/38b980c2-9165-4265-8377-660ba1a87c1a-societe-feodale-10e-13e-siecles/article/06455a05-2bb9-4ba9-b81b-d0502a7e0c8c-signes-identite-et-noms-famille-moyen-age",
+   "theme": "histoire",
+   "photo": "Sceau",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "à partir de 1554, les sceaux",
+    "l'inscription autographe est reconnue"
+   ],
+   "more": "Signature"
+  },
+  {
+   "id": "rancon",
+   "date": "",
+   "title": "Le franc est né pour payer la rançon d'un roi",
+   "text": "Jean II le Bon est prisonnier des Anglais, qui réclament 3 millions d'écus, soit 12,5 tonnes d'or. Le franc est créé en décembre 1360, à son retour.",
+   "url": "https://essentiels.bnf.fr/fr/societe/economie/b5ea6c1b-57ed-4d55-b6ea-cad52a6938a9-franc/article/a409a9a4-51a2-4d44-bbc9-f95203ae1807-naissance-franc",
+   "theme": "histoire",
+   "photo": "Franc à cheval",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "une rançon de 3 millions d’écus",
+    "12,5 tonnes d’or"
+   ],
+   "more": "Franc à cheval"
+  },
+  {
+   "id": "lepreux",
+   "date": "",
+   "title": "Au Moyen Âge, on enterrait les lépreux de leur vivant",
+   "text": "C'était une cérémonie : le malade allait à l'église sur un brancard, sous un drap de mort. Il repartait avec des gants, une écuelle et une clochette.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/38b980c2-9165-4265-8377-660ba1a87c1a-societe-feodale-10e-13e-siecles/article/601c171e-509f-4129-ba1f-ab5781270e6d-famines-et-epidemies",
+   "theme": "histoire",
+   "photo": "Léproserie",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Il est conduit à l'église, en procession",
+    "une écuelle et une clochette"
+   ],
+   "more": "Léproserie"
+  },
+  {
+   "id": "groslot",
+   "date": "",
+   "title": "Louis XIV gagne le gros lot de la loterie",
+   "text": "En 1681, le roi remporte 100 000 francs à la loterie de Mme de Montespan. Il les remet en jeu pour ceux qui n'ont rien gagné.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/ba641a7c-587a-435c-83f6-ed504296bc69-jeux-princes-jeux-vilains/article/c41a1fa6-e2f4-49b1-8f7c-a3aa4d80a1f7-invention-la-loterie-royale",
+   "theme": "histoire",
+   "photo": "Château de Saint-Germain-en-Laye",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "En février 1681",
+    "ceux qui n'avaient rien eu"
+   ],
+   "more": "Loterie"
+  },
+  {
+   "id": "tripots",
+   "date": "",
+   "title": "À Paris, les tripots étaient tenus par des femmes",
+   "text": "Au XVIIIe siècle, 90 % des jeux d'argent clandestins de la capitale sont animés par des femmes, d'après les archives de la Bastille.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/ba641a7c-587a-435c-83f6-ed504296bc69-jeux-princes-jeux-vilains/article/40d2c64c-3541-4b8b-945b-d0c163fc0b07-jeux-clandestins-et-pratiques-policieres-sous-lumieres",
+   "theme": "histoire",
+   "photo": "Pharaon (jeu)",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Les archives de la Bastille montrent",
+    "jeux clandestins sont des femmes"
+   ],
+   "more": "Pharaon (jeu)"
+  },
+  {
+   "id": "echiquier",
+   "date": "",
+   "title": "Doubler un grain de blé 63 fois ruine un roi",
+   "text": "La légende de Sissa : un grain sur la première case de l'échiquier, puis le double à chaque case. Cela fait plus de 18 milliards de milliards de grains.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/e518d680-fb5b-4e9e-93bf-3b7c766a529f-jeu-echecs/article/9a159cd8-9cde-4f8c-a44e-7ac1d341ef56-origines-legendaires-jeu-echec",
+   "theme": "sciences",
+   "photo": "Problème de l'échiquier de Sissa",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Sissa demande juste un peu de blé",
+    "18 446 744 073 709 551 615 grains"
+   ],
+   "more": "Problème de l'échiquier de Sissa"
+  },
+  {
+   "id": "ebouriffe",
+   "date": "",
+   "title": "Ce livre pour enfants était un cadeau de Noël",
+   "text": "En 1844, le médecin allemand Heinrich Hoffmann dessine un cahier pour son fils de trois ans. Publié en 1845, « Pierre l'Ébouriffé » devient un classique.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/formes-et-usages-des-livres/62fa68d3-7712-4453-af25-6f555c56ac7a-livres-pour-enfants/article/4ad246fb-bcc6-4e1f-8dfe-d9ef2a73af87-livres-pour-bebes",
+   "theme": "arts",
+   "photo": "Der Struwwelpeter",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "un petit garçon de trois ans",
+    "a conçu à son intention"
+   ],
+   "more": "Der Struwwelpeter"
+  },
+  {
+   "id": "mouton",
+   "date": "",
+   "title": "En Mésopotamie, une étiquette pour un mouton mort",
+   "text": "Écrite sur de l'argile il y a des milliers d'années, elle dit : « un mouton du berger Rîbam-ili, qui est mort de froid ».",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/histoire-du-livre-occidental/3b231290-d752-4b73-a473-05d123a47689-premiers-supports-ecrit-dans-antiquite/article/97f6dbf7-1363-4041-862c-7e49b59a4d3e-argile-support-privilegie-ecriture-cuneiforme",
+   "theme": "histoire",
+   "photo": "Tablette d'argile",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "percée de deux trous de suspension",
+    "qui est mort de froid"
+   ],
+   "more": "Écriture cunéiforme"
+  },
+  {
+   "id": "thot",
+   "date": "",
+   "title": "Le dieu égyptien Thot gagne cinq jours contre la Lune",
+   "text": "Selon le mythe, la déesse Nout n'avait le droit d'accoucher dans aucun des douze mois. Thot gagne au jeu cinq jours de plus, et cinq dieux naissent.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/les-systemes-ecriture/bdf7550f-78f9-497f-85c5-e21c1dcadf2b-ecritures-dans-egypte-et-nubie-antiques/article/13093cd0-d92c-4119-9453-38c7e83d8ef0-thot-inventeur-ecriture",
+   "theme": "histoire",
+   "photo": "Papyrus d'Ani",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Alors Thot invita la Lune à un jeu",
+    "soit cinq jours"
+   ],
+   "more": "Thot"
+  },
+  {
+   "id": "erreur",
+   "date": "",
+   "title": "Colomb pensait l'Asie quatre fois plus proche",
+   "text": "Il comptait environ 4 440 kilomètres de mer entre les Canaries et l'Asie. Il y en a 19 600. L'Amérique était sur le chemin.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/f9591d79-5dbc-4a7c-bf81-adb808b32779-vers-nouveaux-horizons-15e-16e-siecles/article/d43681c7-14b9-418c-bc99-2dec72d425e7-christophe-colomb-amiral-la-mer-oceane",
+   "theme": "geographie",
+   "photo": "Christophe Colomb",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "correspondent environ à 4 440 kilomètres",
+    "plus de quatre fois ce qu'il avait pensé"
+   ],
+   "more": "Voyages de Christophe Colomb"
+  },
+  {
+   "id": "feux",
+   "date": "",
+   "title": "La Terre de Feu doit son nom à des feux de camp",
+   "text": "En passant le détroit au sud de l'Amérique, les marins de Magellan voient briller les foyers que les habitants allument pour se chauffer.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/f9591d79-5dbc-4a7c-bf81-adb808b32779-vers-nouveaux-horizons-15e-16e-siecles/article/5c5204b8-eab5-4906-8441-a0936452e705-grande-boucle-magellan",
+   "theme": "geographie",
+   "photo": "Terre de Feu",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "la côte sud s’éclairait de temps à autre",
+    "qu’ils lui donnèrent"
+   ],
+   "more": "Terre de Feu"
+  },
+  {
+   "id": "torres",
+   "date": "",
+   "title": "Un détroit d'Australie resté secret 150 ans",
+   "text": "L'Espagnol Torres passe entre l'Australie et la Nouvelle-Guinée en 1606. Son rapport reste caché dans les archives de Manille jusqu'en 1762.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/f8a888d3-8cb8-4a70-ac17-93dd9c676ebb-decouverte-australie",
+   "theme": "geographie",
+   "photo": "Détroit de Torres",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "n’en furent connus qu’en 1762",
+    "où il avait été gardé secret"
+   ],
+   "more": "Détroit de Torres"
+  },
+  {
+   "id": "fauxdetroit",
+   "date": "",
+   "title": "Un faux voyage trompe les géographes français",
+   "text": "Au XVIIIe siècle, ils croient au récit de l'amiral de Fonte. Il aurait trouvé un passage du Pacifique à la baie d'Hudson, qu'ils dessinent sur leurs cartes.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/1ed0b76e-824c-4f0a-b418-b09ab3d8a6fd-derniers-mythes-geographiques",
+   "theme": "geographie",
+   "photo": "Passage du Nord-Ouest",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "prétendu voyage de l’amiral de Fonte",
+    "géographes français du 18e siècle"
+   ],
+   "more": "Passage du Nord-Ouest"
+  },
+  {
+   "id": "longitude",
+   "date": "",
+   "title": "20 000 livres à qui saura où est le bateau",
+   "text": "En 1714, les marins ne savent pas calculer leur longitude. L'Angleterre promet une fortune, et des horloges très précises donneront la solution.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/493044be-6f34-4246-9814-d5582d233094-ameliorations-techniques-dans-marine-18e-siecle",
+   "theme": "sciences",
+   "photo": "Chronomètre de marine",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "En 1714, le Board of longitude",
+    "un prix de 20 000 livres"
+   ],
+   "more": "Chronomètre de marine"
+  },
+  {
+   "id": "maniguette",
+   "date": "",
+   "title": "Au Moyen Âge, une épice venait du « paradis »",
+   "text": "La « graine de paradis », ou maniguette, pousse en réalité en Afrique de l'Ouest. Quand les Européens l'apprennent, elle passe de mode.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/c801e491-2d9c-4ded-8f66-1f15f54aa7b7-vie-quotidienne-moyen-age/article/7b406b5c-d423-49af-8c9e-b50d955a84bf-imaginaire-et-aliments",
+   "theme": "nature",
+   "photo": "Maniguette",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "la maniguette, produite en réalité",
+    "ne mérite pas son nom"
+   ],
+   "more": "Maniguette"
+  },
+  {
+   "id": "shahjahan",
+   "date": "",
+   "title": "L'empereur du Taj Mahal finit prisonnier de son fils",
+   "text": "En 1658, Aurangzeb prend le fort d'Agra et y enferme son père, Shah Jahan. Le vieil empereur y reste captif jusqu'à sa mort, en 1666.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/37cc9ac6-b8d0-43fb-9b8e-b3f993442d0f-inde-moghole/article/5d287ade-b39c-42dd-9369-1cac0cde8097-jahangir-et-shah-jahan-1605-1658",
+   "theme": "histoire",
+   "photo": "Fort d'Agra",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Le 8 juin 1658",
+    "qui ne surviendra qu’en 1666"
+   ],
+   "more": "Shâh Jahân"
+  },
+  {
+   "id": "poeme",
+   "date": "",
+   "title": "Championne olympique grâce à un poème",
+   "text": "En 1948, les Jeux ont encore des concours d'art. La Finlandaise Aale Tynni est la seule femme à y avoir gagné l'or. Ces épreuves s'arrêtent ensuite.",
+   "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/article/55b1c4f6-7ac8-4fee-bc27-f3cdf1c074f7-pentathlon-muses",
+   "theme": "sport",
+   "photo": "Stade de Wembley (1923)",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "en 1948, l’écrivaine finlandaise",
+    "championne olympique artistique de l’histoire"
+   ],
+   "more": "Compétitions artistiques aux Jeux olympiques"
+  },
+  {
+   "id": "phaistos",
+   "date": "",
+   "title": "Le disque de Phaistos, un texte que nul ne sait lire",
+   "text": "Trouvé en Crète, ce disque d'argile de 16,5 cm porte 45 signes différents. Ils ont été marqués au poinçon, un peu comme avec des tampons.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/les-systemes-ecriture/2ba38831-5841-4cb0-92c6-86c608bff8b1-alphabets-grec-et-latin/article/26fe06a0-0ba4-468d-a544-364e61fe1136-enigme-lineaire-a",
+   "theme": "histoire",
+   "photo": "Disque de Phaistos",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "l'écriture du « disque de Phaïstos »",
+    "de nos textes imprimés"
+   ],
+   "more": "Disque de Phaistos"
+  },
+  {
+   "id": "baleiniers",
+   "date": "",
+   "title": "En 1684, 264 navires hollandais chassent la baleine",
+   "text": "C'est l'année record. La graisse est fondue sur place, au Spitzberg, au Groenland et sur l'île Jan Mayen.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/036cfd24-e3ca-438d-b8d5-fde27eaa3f13-marins-eaux-froides",
+   "theme": "histoire",
+   "photo": "Chasse à la baleine",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "À son apogée, en 1684",
+    "occupait 264 navires"
+   ],
+   "more": "Chasse à la baleine"
+  },
+  {
+   "id": "atlas",
+   "date": "",
+   "title": "Vers 1375, une carte du monde de trois mètres",
+   "text": "L'Atlas catalan est peint sur six feuilles de parchemin. En 1380, il est déjà dans la bibliothèque du roi de France, au Louvre.",
+   "url": "https://essentiels.bnf.fr/fr/sciences/la-terre-et-la-mer/b5a6b0cb-a51b-43f8-972a-83d7fd296e77-representer-terre-avant-16e-siecle/article/ade6953c-716d-4ca3-b1a8-f4d7a46e678d-atlas-catalan",
+   "theme": "geographie",
+   "photo": "Atlas catalan",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "constitué de 6 feuilles de parchemin",
+    "sur 3 mètres de large"
+   ],
+   "more": "Atlas catalan"
+  },
+  {
+   "id": "urnes",
+   "date": "",
+   "title": "Des voix enfermées cent ans sous l'Opéra de Paris",
+   "text": "En 1907, des disques de grands chanteurs sont mis dans des urnes, à ouvrir un siècle plus tard. Sorti en 2008, le premier est en excellent état.",
+   "url": "https://essentiels.bnf.fr/fr/arts/musique/9051e019-cb54-42d5-8acf-53b036943b8a-voix-ensevelies-l-opera/article/256d3a35-b6c6-4bc4-a68c-682fe7fe782b-1907-2008-long-sommeil-urnes-lopera",
+   "theme": "arts",
+   "photo": "Palais Garnier",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "ne soient ouvertes que cent ans plus tard",
+    "Le 17 septembre 2008"
+   ],
+   "more": "Palais Garnier"
+  },
+  {
+   "id": "stiegler",
+   "date": "",
+   "title": "Un journaliste bat le héros du « Tour du monde »",
+   "text": "Dans le roman de Jules Verne, il faut 80 jours. Gaston Stiegler, du journal « Le Matin », fait le tour de la Terre en 63 jours.",
+   "url": "https://essentiels.bnf.fr/fr/societe/medias/b301c6f3-73f9-4882-81c8-5b81d897a876-gazette-internet/article/dc668752-95cd-41a9-8160-c8cc9eb70ecc-naissance-un-journalisme-terrain",
+   "theme": "histoire",
+   "photo": "Le Tour du monde en quatre-vingts jours",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Gaston Stiegler fait mieux",
+    "tour du monde en 63 jours"
+   ],
+   "more": "Gaston Stiegler"
+  },
+  {
+   "id": "sallespaume",
+   "date": "",
+   "title": "Au XVIe siècle, Paris avait 250 salles de jeu de paume",
+   "text": "Tout le monde joue à cet ancêtre du tennis, des soldats aux rois. Trois siècles plus tard, il en reste moins de dix dans toute la France.",
+   "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/article/86775553-ba29-4e03-839d-4a2d5bf04739-jeu-paume-roi-jeux",
+   "theme": "sport",
+   "photo": "Jeu de paume",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Paris possédait à elle seule 250 salles",
+    "moins d’une dizaine pour la France entière"
+   ],
+   "more": "Jeu de paume"
+  },
+  {
+   "id": "quarante",
+   "date": "",
+   "title": "Au tennis, 40 est un 45 raccourci",
+   "text": "Les points viennent du jeu de paume et valent chacun 15 : 15, 30, 45, puis le jeu. À force de parler vite, 45 est devenu 40.",
+   "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/article/86775553-ba29-4e03-839d-4a2d5bf04739-jeu-paume-roi-jeux",
+   "theme": "sport",
+   "photo": "Raquette de tennis",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Chaque point vaut 15",
+    "45 s’est raccourci en 40"
+   ],
+   "more": "Jeu de paume"
+  },
+  {
+   "id": "points",
+   "date": "",
+   "title": "La ponctuation a été inventée dans une bibliothèque",
+   "text": "Les premiers signes datent du IIIe siècle avant notre ère. On les doit aux directeurs de la bibliothèque d'Alexandrie, en Égypte.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/ecriture-un-code/f6a96502-1075-4004-b8fc-eef2e28683bf-ponctuation/article/dc8f87a4-23fb-4729-b962-caec44fa9920-ponctuation-vue-par-ecrivains",
+   "theme": "arts",
+   "photo": "Bibliothèque d'Alexandrie",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Les premiers signes de ponctuation",
+    "bibliothèque d’Alexandrie"
+   ],
+   "more": "Ponctuation"
+  },
+  {
+   "id": "cable",
+   "date": "",
+   "title": "Le navire géant qui a relié l'Europe à l'Amérique",
+   "text": "Long de près de 300 mètres, le « Great Eastern » était fait pour des voyageurs. Il a posé le câble télégraphique ouvert en 1866.",
+   "url": "https://essentiels.bnf.fr/fr/societe/environnement/9fcf6cc8-5998-4ce7-9de8-7dee05f324b6-homme-et-mer/article/18012c25-d4ce-41da-99a9-6cb56a24b14b-revelation-merveilles-la-mer",
+   "theme": "sciences",
+   "photo": "SS Great Eastern",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "long de près de 300 mètres",
+    "qui sera inauguré en 1866"
+   ],
+   "more": "SS Great Eastern"
+  },
+  {
+   "id": "septcites",
+   "date": "",
+   "title": "On a cherché jusqu'en 1752 une île qui n'existe pas",
+   "text": "Selon la légende, sept évêques portugais s'étaient installés au Moyen Âge sur l'île des Sept-Cités, dans l'Atlantique. Personne ne l'a trouvée.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/f9591d79-5dbc-4a7c-bf81-adb808b32779-vers-nouveaux-horizons-15e-16e-siecles/article/d43681c7-14b9-418c-bc99-2dec72d425e7-christophe-colomb-amiral-la-mer-oceane",
+   "theme": "geographie",
+   "photo": "Antillia",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "une île mythique qui, selon la légende",
+    "sera lancée en 1752"
+   ],
+   "more": "Antillia"
+  },
+  {
+   "id": "pushball",
+   "date": "",
+   "title": "Un sport où le cheval pousse un ballon géant",
+   "text": "Le pushball à cheval se jouait au début du XXe siècle, sans étriers. Le cheval poussait le ballon de la tête et du poitrail.",
+   "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/article/97b8fe79-ae22-40e9-8e2d-33c5aea60246-ya-pas-photo-sport-en-images",
+   "theme": "sport",
+   "photo": "Polo",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Le pushball à cheval est un sport",
+    "poussant avec la tête"
+   ],
+   "more": "Polo"
+  },
+  {
+   "id": "devin",
+   "date": "",
+   "title": "Le philosophe Rousseau a aussi écrit un opéra",
+   "text": "« Le Devin du village » est composé en trois semaines, en 1752, et joué devant Louis XV. L'Opéra de Paris le reprend pendant soixante ans.",
+   "url": "https://essentiels.bnf.fr/fr/arts/musique/0bd2a412-50c6-4e05-87e6-550036a7a88a-baroque-et-classicisme-en-musique/article/6a493ac6-278e-454d-982f-a43837690646-devin-village",
+   "theme": "arts",
+   "photo": "Le Devin du village",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "composée en trois semaines",
+    "en présence de Louis XV"
+   ],
+   "more": "Le Devin du village"
+  },
+  {
+   "id": "mayas",
+   "date": "",
+   "title": "Les Mayas n'avaient pas prédit la fin du monde en 2012",
+   "text": "C'est un artiste américain, José Argüelles, qui a lancé cette date en 1987. Il est mort en 2011, un an avant le jour annoncé.",
+   "url": "https://essentiels.bnf.fr/fr/societe/spiritualites/05756754-2ed8-409e-99e7-5191aa01fdff-apocalypses-et-fins-monde/article/928c95b0-d5c2-498b-bb89-143b310cff29-fin-monde-selon-mesoamericains",
+   "theme": "histoire",
+   "photo": "Chichén Itzá",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "l’artiste américain José Argüelles",
+    "avaient prévu la fin du monde"
+   ],
+   "more": "Prédictions pour décembre 2012"
+  },
+  {
+   "id": "voyelles",
+   "date": "",
+   "title": "Les Grecs ont ajouté les voyelles à l'alphabet",
+   "text": "Ils ont pris l'alphabet des Phéniciens, qui n'écrivait que les consonnes. Les Latins s'en sont inspirés à leur tour, et nous après eux.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/les-systemes-ecriture/2ba38831-5841-4cb0-92c6-86c608bff8b1-alphabets-grec-et-latin/article/344d5bfe-0629-4fe8-b8ec-0a21b784475e-alphabet-grec-bref",
+   "theme": "histoire",
+   "photo": "Stèle de Nora",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "C’est en inventant les voyelles",
+    "l’alphabet phénicien"
+   ],
+   "more": "Alphabet grec"
+  },
+  {
+   "id": "faisan",
+   "date": "",
+   "title": "À Lille en 1454, un banquet avec des spectateurs",
+   "text": "Pendant le banquet du Faisan, des acteurs jouent l'histoire de Jason entre les plats. Sur les tables, il y a des villes et des châteaux en miniature.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/c801e491-2d9c-4ded-8f66-1f15f54aa7b7-vie-quotidienne-moyen-age/article/c9b376db-63c5-45a1-96ea-8c316a4b7280-festins-et-banquets",
+   "theme": "histoire",
+   "photo": "Banquet du Faisan",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "des centaines de convives et de spectateurs",
+    "tenu à Lille en 1454"
+   ],
+   "more": "Banquet du Faisan"
+  },
+  {
+   "id": "eveque",
+   "date": "",
+   "title": "Un savant décrivait le « poisson-évêque »",
+   "text": "Au XVIe siècle, Guillaume Rondelet décrit plus de 440 animaux marins. Au milieu des vrais, il place des sirènes et un poisson habillé en évêque.",
+   "url": "https://essentiels.bnf.fr/fr/societe/environnement/9fcf6cc8-5998-4ce7-9de8-7dee05f324b6-homme-et-mer/article/64231900-f3ca-4189-9cd7-d6dfcd5f51de-comment-naissent-monstres",
+   "theme": "nature",
+   "photo": "Monstre marin",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "monstres marins, poisson-évêque",
+    "qu’il présente comme réels"
+   ],
+   "more": "Guillaume Rondelet"
+  },
+  {
+   "id": "surnoms",
+   "date": "",
+   "title": "Beaucoup de noms de famille étaient des surnoms",
+   "text": "Leroux, Legrand, Dupont : on décrivait la personne ou l'endroit où elle vivait. Puis les enfants ont gardé le surnom de leurs parents.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/38b980c2-9165-4265-8377-660ba1a87c1a-societe-feodale-10e-13e-siecles/article/06455a05-2bb9-4ba9-b81b-d0502a7e0c8c-signes-identite-et-noms-famille-moyen-age",
+   "theme": "histoire",
+   "photo": "Registre paroissial",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "(le roux, le grand)",
+    "Il deviendra héréditaire"
+   ],
+   "more": "Nom de famille"
+  },
+  {
+   "id": "chiens",
+   "date": "",
+   "title": "Pourquoi un journaliste « fait les chiens écrasés »",
+   "text": "Dans l'argot des journaux, cela veut dire s'occuper des faits divers, les nouvelles jugées les moins importantes. Le mot « fait divers » date de 1838.",
+   "url": "https://essentiels.bnf.fr/fr/societe/medias/2976bcba-5115-409a-8191-d1e925cfea5a-genres-presse-presses-genre/article/d3e0053d-0acb-4f7f-a1f0-1352a5fd5a8b-irresistible-attraction-fait-divers",
+   "theme": "arts",
+   "photo": "Rotative",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "couvrir les faits divers c’est",
+    "les faits les moins importants"
+   ],
+   "more": "Fait divers"
+  },
+  {
+   "id": "gardes",
+   "date": "",
+   "title": "La plus vieille armée du monde est aussi la plus petite",
+   "text": "La Garde suisse protège le Vatican depuis 1506. Pour y entrer, il faut être un homme suisse et catholique, âgé de 19 à 30 ans.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/6/the-secrets-of-the-oldest-army-in-the-world-753619",
+   "theme": "histoire",
+   "photo": "Place Saint-Pierre",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "the oldest army in the world",
+    "was established in 1506"
+   ],
+   "more": "Garde suisse pontificale"
+  },
+  {
+   "id": "bouteille",
+   "date": "",
+   "title": "Une bouteille à la mer retrouvée 132 ans après",
+   "text": "Jetée d'un bateau allemand le 12 juin 1886, elle est ramassée sur une plage d'Australie. Le message demande de prévenir le consulat d'Allemagne.",
+   "url": "https://www.guinnessworldrecords.com/news/2018/3/worlds-oldest-message-in-a-bottle-confirmed-132-years-after-being-thrown-overb-517329",
+   "theme": "histoire",
+   "photo": "Bouteille à la mer",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "12 June 1886",
+    "contact the German consulate"
+   ],
+   "more": "Bouteille à la mer"
+  },
+  {
+   "id": "winnie",
+   "date": "",
+   "title": "La carte de Winnie l'ourson vendue 430 000 livres",
+   "text": "Dessinée en 1926 par E. H. Shepard, elle montre la forêt des Rêves bleus. Elle est pleine de fautes, comme si l'enfant du livre l'avait écrite.",
+   "url": "https://www.guinnessworldrecords.com/news/2018/7/winnie-the-pooh-map-breaks-record-for-most-expensive-book-illustration-sold-at-au-532719",
+   "theme": "arts",
+   "photo": "Forêt d'Ashdown",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "the 1926 drawing by Ernest Howard Shepard",
+    "fetched £430,000"
+   ],
+   "more": "Winnie l'ourson"
+  },
+  {
+   "id": "argentee",
+   "date": "",
+   "title": "Une fourmi court 108 fois sa taille en une seconde",
+   "text": "C'est la fourmi argentée du Sahara. À l'échelle de son corps, elle va bien plus vite que le guépard, qui fait 16 fois sa longueur.",
+   "url": "https://www.guinnessworldrecords.com/news/2019/11/worlds-fastest-ant-gallops-into-the-record-books-clocking-20-times-usain-bolts-598152",
+   "theme": "nature",
+   "photo": "Cataglyphis bombycina",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "108 times its own body length",
+    "achieves a \"meagre\" 16 body lengths"
+   ],
+   "more": "Cataglyphis bombycina"
+  },
+  {
+   "id": "drake",
+   "date": "",
+   "title": "Six hommes rament du Chili à l'Antarctique",
+   "text": "En décembre 2019, ils traversent le passage de Drake, l'une des mers les plus dures du monde. Il leur faut un peu plus de douze jours.",
+   "url": "https://www.guinnessworldrecords.com/news/2019/12/impossible-row-team-achieve-first-ever-row-across-the-drake-passage-604720",
+   "theme": "sport",
+   "photo": "Passage de Drake",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "rowed for 12 days 1 hour 45 minutes",
+    "human-powered crossing"
+   ],
+   "more": "Passage de Drake"
+  },
+  {
+   "id": "mangetout",
+   "date": "",
+   "title": "« Monsieur Mangetout » a mangé un avion",
+   "text": "Le Français Michel Lotito met deux ans à avaler un petit Cessna, découpé en morceaux. Il a aussi mangé 18 vélos. À ne surtout pas imiter !",
+   "url": "https://www.guinnessworldrecords.com/news/2022/10/the-man-who-ate-metal-monsieur-mangetouts-strange-diet-722640",
+   "theme": "arts",
+   "photo": "Cessna 150",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "ate an entire Cessna 150 airplane",
+    "had eaten 18 bicycles"
+   ],
+   "more": "Michel Lotito"
+  },
+  {
+   "id": "pot",
+   "date": "",
+   "title": "Un parc de 61 centimètres de large, aux États-Unis",
+   "text": "Mill Ends Park, à Portland, a la taille d'un pot de fleurs. L'emplacement était prévu pour un lampadaire, qui n'est jamais venu.",
+   "url": "https://www.guinnessworldrecords.com/news/2022/3/worlds-smallest-park-in-portland-usa-ready-for-st-patricks-day-695623",
+   "theme": "geographie",
+   "photo": "Mill Ends Park",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "with a diameter of 60.96 cm",
+    "a site for a lamppost"
+   ],
+   "more": "Mill Ends Park"
+  },
+  {
+   "id": "fantome",
+   "date": "",
+   "title": "Le plus vieux dessin de fantôme a environ 2 500 ans",
+   "text": "Il est gravé sur une tablette d'argile de Babylone. Le texte explique comment se débarrasser d'un fantôme qui ne veut pas partir.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/10/ancient-tablet-with-worlds-oldest-ghost-drawing-explained-by-man-who-deciphered-760305",
+   "theme": "arts",
+   "photo": "British Museum",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "oldest depiction of a ghost",
+    "a guide to exorcising ghosts"
+   ],
+   "more": "British Museum"
+  },
+  {
+   "id": "globetrotters",
+   "date": "",
+   "title": "Basket : les Globetrotters battent les champions blancs",
+   "text": "Le 19 février 1948, les meilleures ligues sont encore interdites aux Noirs. L'équipe de Harlem bat les Lakers 61 à 59, au dernier tir.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/10/how-harlem-globetrotters-fought-back-against-segregation-to-become-basketball-leg-759934",
+   "theme": "sport",
+   "photo": "Chicago Stadium",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "It is 19 February 1948",
+    "have just beaten the Minneapolis Lakers"
+   ],
+   "more": "Harlem Globetrotters"
+  },
+  {
+   "id": "etoilemickey",
+   "date": "",
+   "title": "Mickey a son étoile sur le trottoir d'Hollywood",
+   "text": "Il la reçoit le 13 novembre 1978, pour ses 50 ans. C'est le premier personnage imaginaire à avoir cet honneur.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/11/how-mickey-mouse-made-history-as-first-cartoon-on-hollywood-walk-of-fame-761235",
+   "theme": "arts",
+   "photo": "Steamboat Willie",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "since 13 November 1978",
+    "first ever fictional character"
+   ],
+   "more": "Hollywood Walk of Fame"
+  },
+  {
+   "id": "tournoi",
+   "date": "",
+   "title": "3 000 chevaliers au même tournoi, près de Paris",
+   "text": "Il a lieu en 1179 à Lagny-sur-Marne, en l'honneur du jeune roi Philippe Auguste. Disneyland Paris occupe aujourd'hui une partie des champs.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/11/the-unique-story-of-the-largest-medieval-tournament-ever-760768",
+   "theme": "histoire",
+   "photo": "Tournoi (Moyen Âge)",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "on All Saints Day in 1179",
+    "around 3,000 knights"
+   ],
+   "more": "Lagny-sur-Marne"
+  },
+  {
+   "id": "ceruse",
+   "date": "",
+   "title": "Un maquillage au plomb à la mode pendant 300 ans",
+   "text": "La céruse de Venise donnait un teint très blanc. Mais elle faisait tomber les cheveux et les dents, et abîmait la peau.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/2/beauty-to-die-for-the-history-of-the-most-toxic-makeup-737194",
+   "theme": "histoire",
+   "photo": "Céruse",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "Marketed from the 16th to the 19th century",
+    "loss of hair, eyebrows and teeth"
+   ],
+   "more": "Céruse"
+  },
+  {
+   "id": "cranes",
+   "date": "",
+   "title": "Des dizaines de crânes de chevaux sous un plancher",
+   "text": "On en a trouvé une quarantaine dans une maison anglaise du XVIIe siècle. Rite ou façon d'améliorer le son des pièces ? On ne sait pas.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/3/mystery-surrounds-record-number-of-horse-skulls-found-in-two-uk-buildings-740790",
+   "theme": "histoire",
+   "photo": "Bungay (Suffolk)",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "36-40 horse skulls found in the Bungay house",
+    "laid with great regularity between the joists"
+   ],
+   "more": "Bungay (Suffolk)"
+  },
+  {
+   "id": "oneill",
+   "date": "",
+   "title": "Football : deux buts dans un match, à 109 jours d'écart",
+   "text": "En décembre 2022, des supporters envahissent le terrain à Melbourne et tout s'arrête. Aiden O'Neill marque encore à la reprise, en avril.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/4/footballer-scores-record-breaking-goal-after-pitch-invasion-stops-match-744802",
+   "theme": "sport",
+   "photo": "Melbourne Rectangular Stadium",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "almost 109 days later",
+    "108 days 23 hours 59 minutes"
+   ],
+   "more": "Melbourne City FC"
+  },
+  {
+   "id": "braqueur",
+   "date": "",
+   "title": "États-Unis : à 91 ans, il braque une banque",
+   "text": "En 2003, J. L. Rountree tend au guichet une enveloppe marquée « vol ». La caissière lui demande deux fois s'il plaisante. Il est vite arrêté.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/4/i-decided-i-would-get-even-the-oldest-convicted-bank-robber-was-in-his-90s-744096",
+   "theme": "histoire",
+   "photo": "Coffre-fort",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "At 91 years old",
+    "making him the oldest convicted bank robber"
+   ],
+   "more": "Abilene (Texas)"
+  },
+  {
+   "id": "colis",
+   "date": "",
+   "title": "Aux États-Unis, on a envoyé des bébés par la poste",
+   "text": "En 1913, rien ne l'interdit. Des parents confient leur fils au facteur, avec 15 cents de timbres : il l'amène chez ses grands-parents, tout près.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/4/mail-order-babies-the-bizarre-history-behind-mailing-kids-744257",
+   "theme": "histoire",
+   "photo": "Service postal des États-Unis",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "For just 15 cents worth of stamps",
+    "the first child to be mailed"
+   ],
+   "more": "Service postal des États-Unis"
+  },
+  {
+   "id": "intrus",
+   "date": "",
+   "title": "À 14 ans, il s'introduit chez la reine Victoria",
+   "text": "Déguisé en ramoneur, Edward Jones entre au palais de Buckingham. En 1838, on l'arrête avec des sous-vêtements de la reine dans son pantalon.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/5/bizarre-story-of-boy-who-broke-a-record-by-stealing-the-queens-underwear",
+   "theme": "histoire",
+   "photo": "Palais de Buckingham",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "disguising himself as a chimney sweep",
+    "stuffed down his trousers"
+   ],
+   "more": "Palais de Buckingham"
+  },
+  {
+   "id": "heritier",
+   "date": "",
+   "title": "Royaume-Uni : 70 ans d'attente pour devenir roi",
+   "text": "Charles III devient le premier héritier du trône à trois ans, en 1952. Il attend 70 ans et 214 jours, un record dans son pays.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/5/no-one-in-history-has-waited-for-the-throne-longer-than-king-charles-iii-746548",
+   "theme": "histoire",
+   "photo": "Abbaye de Westminster",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "for 70 years 214 days",
+    "when he was three years old"
+   ],
+   "more": "Charles III (roi du Royaume-Uni)"
+  },
+  {
+   "id": "ascenseur",
+   "date": "",
+   "title": "New York : elle survit à 75 étages de chute",
+   "text": "Le 28 juillet 1945, un avion percute l'Empire State Building. L'ascenseur de Betty Lou Oliver tombe d'environ 300 mètres jusqu'au sous-sol.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670",
+   "theme": "histoire",
+   "photo": "Empire State Building",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "On 28 July 1945",
+    "plunged 75 storeys"
+   ],
+   "more": "Empire State Building"
+  },
+  {
+   "id": "tish",
+   "date": "",
+   "title": "Un poisson rouge gagné à la foire a vécu 43 ans",
+   "text": "Tish est gagné en 1956, en Angleterre. En vieillissant, ses écailles passent de l'orange à l'argenté. Il meurt en 1999.",
+   "url": "https://www.guinnessworldrecords.com/news/2023/8/oldest-goldfish-ever-lived-so-long-his-scales-turned-silver-756781",
+   "theme": "nature",
+   "photo": "Poisson rouge",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "lived to the remarkable age of 43",
+    "won as a prize at a fairground"
+   ],
+   "more": "Poisson rouge"
+  },
+  {
+   "id": "valentino",
+   "date": "",
+   "title": "À Hollywood, un mariage qui dure 20 minutes",
+   "text": "En 1919, l'actrice Jean Acker épouse Rudolph Valentino, regrette aussitôt et s'enferme dans la chambre. Il frappe à la porte, puis rentre chez lui.",
+   "url": "https://www.guinnessworldrecords.com/news/2024/01/why-hollywoods-shortest-ever-marriage-was-doomed-to-fail-after-just-20-minutes-763763",
+   "theme": "arts",
+   "photo": "Hollywood",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "she locked herself in the suite",
+    "knocking for 20 minutes"
+   ],
+   "more": "Rudolph Valentino"
+  },
+  {
+   "id": "barnum",
+   "date": "",
+   "title": "En 1855, un concours de beauté par photos",
+   "text": "Les Américaines refusent de défiler devant le public de Barnum. Il leur propose alors d'envoyer un portrait, et les visiteurs votent.",
+   "url": "https://www.guinnessworldrecords.com/news/2024/05/how-barnum-convinced-victorian-women-to-enter-first-beauty-pageant-with-instagra-769226",
+   "theme": "histoire",
+   "photo": "Barnum's American Museum",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "He allowed women to enter the contest",
+    "vote for their favourites"
+   ],
+   "more": "Barnum's American Museum"
+  },
+  {
+   "id": "fer",
+   "date": "",
+   "title": "Un astronaute a joué au golf sur la Lune",
+   "text": "En 1971, Alan Shepard fixe une tête de club sur un outil pour ramasser le sol. D'après les images, sa balle n'a fait qu'environ 36 mètres.",
+   "url": "https://www.guinnessworldrecords.com/news/2024/11/how-oldest-person-to-walk-on-the-moon-sparked-50-year-mystery-with-famous-golf-swing",
+   "theme": "sport",
+   "photo": "Balle de golf",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "the first person to ever play golf on the Moon",
+    "only went 40 yards"
+   ],
+   "more": "Apollo 14"
+  },
+  {
+   "id": "javelot",
+   "date": "",
+   "title": "Un lancer trop long a fait changer le javelot",
+   "text": "En 1984, l'Allemand Uwe Hohn le lance à 104,8 mètres. Deux ans après, le javelot est modifié pour voler moins loin et protéger le public.",
+   "url": "https://www.guinnessworldrecords.com/news/2024/8/why-jan-zeleznys-javelin-world-record-remains-unbroken-nearly-30-years-on",
+   "theme": "sport",
+   "photo": "Lancer du javelot",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "104.8 metres (343 ft 9 in)",
+    "the javelin was redesigned in 1986"
+   ],
+   "more": "Lancer du javelot"
+  },
+  {
+   "id": "fangio",
+   "date": "",
+   "title": "Formule 1 : Fangio battait des pilotes bien plus jeunes",
+   "text": "Ses rivaux, qui auraient pu être ses fils, l'appelaient « le Vieux ». Il est pourtant cinq fois champion du monde dans les années 1950.",
+   "url": "https://www.guinnessworldrecords.com/news/2015/8/60/1957-oldest-ever-f1-world-champion-393024",
+   "theme": "sport",
+   "photo": "Maserati 250F",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "World Champion five times",
+    "The Old Man"
+   ],
+   "more": "Juan Manuel Fangio"
   }
  ]
 }
