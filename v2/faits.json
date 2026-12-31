@@ -1,5 +1,5 @@
 {
- "version": 29975809,
+ "version": 29978680,
  "facts": [
   {
    "id": "danse",
@@ -16,7 +16,7 @@
   {
    "id": "ardents",
    "date": "1393",
-   "title": "Le bal qui prend feu",
+   "title": "Charles VI échappe au feu au bal des ardents",
    "text": "Le roi Charles VI et cinq compagnons se déguisent en « sauvages » enduits de poix : une torche les enflamme, quatre meurent, et le roi est sauvé par la robe de sa tante.",
    "url": "https://fr.wikipedia.org/wiki/Bal_des_ardents",
    "theme": "histoire",
@@ -46,7 +46,7 @@
   {
    "id": "jean1",
    "date": "1316",
-   "title": "Un roi de France de cinq jours",
+   "title": "Jean Ier, roi de France pendant cinq jours",
    "text": "Proclamé roi dès sa naissance, Jean Ier meurt cinq jours plus tard : il est le seul roi de France à avoir régné de sa naissance à sa mort.",
    "url": "https://fr.wikipedia.org/wiki/Jean_Ier_le_Posthume",
    "theme": "histoire",
@@ -58,7 +58,7 @@
   {
    "id": "faure",
    "date": "1899",
-   "title": "Mort d'un président à l'Élysée",
+   "title": "Le président Félix Faure meurt à l'Élysée",
    "text": "Félix Faure est pris d'un malaise fatal alors qu'il se trouve avec sa maîtresse, Marguerite Steinheil. Il reste le seul président de la République mort dans le palais.",
    "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Faure",
    "theme": "histoire",
@@ -100,7 +100,7 @@
   {
    "id": "vatel",
    "date": "1671",
-   "title": "Mort pour du poisson en retard",
+   "title": "Vatel, mort pour du poisson en retard",
    "text": "Vatel est maître d'hôtel d'une fête donnée pour Louis XIV à Chantilly. Croyant que le poisson n'arrivera pas, il se tue... au moment où la livraison approche du château, raconte Mme de Sévigné.",
    "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Vatel",
    "theme": "histoire",
@@ -111,7 +111,7 @@
   {
    "id": "charles8",
    "date": "1498",
-   "title": "Un roi se cogne à une porte et meurt",
+   "title": "Le roi Charles VIII se cogne à une porte et meurt",
    "text": "En allant voir une partie de jeu de paume au château d'Amboise, Charles VIII se cogne la tête contre une porte basse. Il meurt quelques heures plus tard, à 27 ans.",
    "url": "https://fr.wikipedia.org/wiki/Charles_VIII_(roi_de_France)",
    "theme": "histoire",
@@ -164,7 +164,7 @@
   {
    "id": "helder",
    "date": "1795",
-   "title": "Des cavaliers capturent une flotte",
+   "title": "Des cavaliers français capturent une flotte dans la glace",
    "text": "La mer gèle au nord d'Amsterdam et immobilise les navires hollandais : les hussards français avancent sur la glace et obtiennent leur reddition.",
    "url": "https://fr.wikipedia.org/wiki/Capture_de_la_flotte_hollandaise_au_Helder",
    "theme": "histoire",
@@ -224,7 +224,7 @@
   {
    "id": "tuiles",
    "date": "1788",
-   "title": "À Grenoble, l'émeute pleut des toits",
+   "title": "À Grenoble, les émeutiers lancent des tuiles",
    "text": "Un an avant la Révolution, des habitants montés sur les toits bombardent les soldats du roi avec des tuiles. On l'appelle la journée des Tuiles.",
    "url": "https://fr.wikipedia.org/wiki/Journ%C3%A9e_des_Tuiles",
    "theme": "histoire",
@@ -267,7 +267,7 @@
   {
    "id": "barret",
    "date": "1766",
-   "title": "Elle embarque déguisée en homme",
+   "title": "Jeanne Barret embarque déguisée en homme",
    "text": "Jeanne Barret se fait passer pour un valet nommé Jean et rejoint l'expédition de Bougainville. Elle deviendra la première femme à faire le tour du monde.",
    "url": "https://fr.wikipedia.org/wiki/Jeanne_Barret",
    "theme": "histoire",
@@ -354,7 +354,7 @@
   {
    "id": "trente",
    "date": "1351",
-   "title": "Une bataille à 30 contre 30",
+   "title": "Bretagne : une bataille à 30 contre 30",
    "text": "En pleine guerre de Succession de Bretagne, deux capitaines rivaux organisent un combat entre trente champions de chaque camp. Il ne changera rien à la guerre.",
    "url": "https://fr.wikipedia.org/wiki/Combat_des_Trente",
    "theme": "histoire",
@@ -377,7 +377,7 @@
   {
    "id": "marvingt",
    "date": "1909",
-   "title": "La « fiancée du danger » traverse la Manche",
+   "title": "Marie Marvingt traverse la Manche en ballon",
    "text": "Alpiniste, cycliste, nageuse et aviatrice, Marie Marvingt est la première femme à franchir la Manche par les airs du continent vers l'Angleterre.",
    "url": "https://fr.wikipedia.org/wiki/Marie_Marvingt",
    "theme": "histoire",
@@ -404,7 +404,7 @@
   {
    "id": "nicaise",
    "date": "1800",
-   "title": "Une bombe pour Bonaparte",
+   "title": "Un attentat à la bombe vise Bonaparte",
    "text": "La veille de Noël, des royalistes font exploser un tonneau de poudre caché sur une charrette, sur le trajet de Bonaparte vers l'Opéra. L'attentat échoue.",
    "url": "https://fr.wikipedia.org/wiki/Attentat_de_la_rue_Saint-Nicaise",
    "theme": "histoire",
@@ -415,7 +415,7 @@
   {
    "id": "charles6",
    "date": "1392",
-   "title": "Un roi attaque ses propres hommes",
+   "title": "Le roi Charles VI attaque ses propres hommes",
    "text": "En traversant la forêt du Mans avec son armée, Charles VI est pris d'une première crise de démence et se jette sur sa propre troupe.",
    "url": "https://fr.wikipedia.org/wiki/Charles_VI_(roi_de_France)",
    "theme": "histoire",
@@ -438,7 +438,7 @@
   {
    "id": "lyon",
    "date": "1796",
-   "title": "Le courrier de Lyon ne passera pas",
+   "title": "L'attaque du courrier de Lyon",
    "text": "Cinq hommes attaquent la malle-poste Paris-Lyon et tuent les deux postillons. Joseph Lesurques est exécuté : on y verra longtemps une erreur judiciaire.",
    "url": "https://fr.wikipedia.org/wiki/Affaire_du_courrier_de_Lyon",
    "theme": "histoire",
@@ -515,7 +515,7 @@
   {
    "id": "felicette",
    "date": "1963",
-   "title": "Une chatte française dans l'espace",
+   "title": "Félicette, une chatte française dans l'espace",
    "text": "Félicette décolle du Sahara à bord d'une fusée Véronique et revient vivante 13 minutes plus tard. C'est le seul chat à avoir survécu à un vol spatial.",
    "url": "https://fr.wikipedia.org/wiki/F%C3%A9licette",
    "theme": "sciences",
@@ -556,7 +556,7 @@
   {
    "id": "landru",
    "date": "1922",
-   "title": "La fin du « Barbe-Bleue de Gambais »",
+   "title": "La fin de Landru, le « Barbe-Bleue de Gambais »",
    "text": "C'est le surnom de Landru, l'un des plus célèbres tueurs en série français. Il est décapité à Versailles.",
    "url": "https://fr.wikipedia.org/wiki/Henri_D%C3%A9sir%C3%A9_Landru",
    "theme": "histoire",
@@ -580,8 +580,8 @@
   {
    "id": "oiseau",
    "date": "1927",
-   "title": "L'Oiseau blanc ne répond plus",
-   "text": "Nungesser et Coli tentent Paris-New York sans escale et disparaissent. Moins de deux semaines plus tard, Lindbergh réussit dans l'autre sens.",
+   "title": "L'avion de Nungesser et Coli ne répond plus",
+   "text": "Partis à bord de l'Oiseau blanc, ils tentent Paris-New York sans escale et disparaissent. Moins de deux semaines plus tard, Lindbergh réussit dans l'autre sens.",
    "url": "https://fr.wikipedia.org/wiki/L%27Oiseau_blanc",
    "theme": "histoire",
    "quote": [
@@ -591,7 +591,7 @@
   {
    "id": "bleriot",
    "date": "1909",
-   "title": "Un fabricant de lanternes survole la Manche",
+   "title": "Louis Blériot traverse la Manche en avion",
    "text": "Louis Blériot, constructeur de lanternes d'automobiles et d'avions, est le premier à traverser la Manche en avion.",
    "url": "https://fr.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
    "theme": "histoire",
@@ -603,7 +603,7 @@
   {
    "id": "canons",
    "date": "1918",
-   "title": "Paris bombardé à 120 km de distance",
+   "title": "Un canon allemand bombarde Paris à 120 km",
    "text": "Sept canons allemands géants tirent 367 obus sur Paris et ses environs, et tuent 256 personnes. Leur but : terroriser la population.",
    "url": "https://fr.wikipedia.org/wiki/Pariser_Kanonen",
    "theme": "histoire",
@@ -673,7 +673,7 @@
   {
    "id": "stlouis",
    "date": "1226",
-   "title": "Un roi de France de 12 ans",
+   "title": "Saint Louis, roi de France à 12 ans",
    "text": "Louis IX hérite de la couronne à la mort de son père. Sa mère, Blanche de Castille, dirige le royaume à sa place. On l'appellera Saint Louis.",
    "url": "https://fr.wikipedia.org/wiki/Louis_IX",
    "theme": "histoire",
@@ -684,7 +684,7 @@
   {
    "id": "bres",
    "date": "1875",
-   "title": "Une Française devient docteure en médecine",
+   "title": "Madeleine Brès, première Française docteure en médecine",
    "text": "Madeleine Brès est la première Française à avoir fait des études de médecine. Sa thèse porte sur le lait maternel.",
    "url": "https://fr.wikipedia.org/wiki/Madeleine_Br%C3%A8s",
    "theme": "sciences",
@@ -708,7 +708,7 @@
   {
    "id": "mirabeau",
    "date": "1791",
-   "title": "Entré au Panthéon, puis mis dehors",
+   "title": "Mirabeau entre au Panthéon, puis en est retiré",
    "text": "Mirabeau est le premier grand homme accueilli au Panthéon. On l'en retire après avoir découvert ses relations secrètes avec le roi.",
    "url": "https://fr.wikipedia.org/wiki/Panth%C3%A9on_(Paris)",
    "theme": "histoire",
@@ -743,7 +743,7 @@
   {
    "id": "morris",
    "date": "1930",
-   "title": "Le procès du pantalon",
+   "title": "Violette Morris et le procès du pantalon",
    "text": "Championne de lancer, de football et de course automobile, Violette Morris s'habille en homme et perd ses licences. Elle attaque sa fédération... et perd.",
    "url": "https://fr.wikipedia.org/wiki/Violette_Morris",
    "theme": "sport",
@@ -778,7 +778,7 @@
   {
    "id": "montparnasse",
    "date": "1895",
-   "title": "Le train qui n'a pas su s'arrêter",
+   "title": "Un train traverse la façade de la gare Montparnasse",
    "text": "L'express venu de Granville provoque un accident spectaculaire à la gare Montparnasse. Une personne est tuée. C'est l'un des accidents de train français les plus connus.",
    "url": "https://fr.wikipedia.org/wiki/Accident_ferroviaire_de_la_gare_Montparnasse",
    "theme": "histoire",
@@ -801,7 +801,7 @@
   {
    "id": "belleville",
    "date": "XIVe siècle",
-   "title": "La légende d'une baronne pirate",
+   "title": "Jeanne de Belleville, la légende d'une baronne pirate",
    "text": "Selon les récits, la baronne bretonne Jeanne de Belleville se fait pirate pour se venger. Au XIXe siècle, on la surnomme « la Lionne sanglante ».",
    "url": "https://fr.wikipedia.org/wiki/Jeanne_de_Belleville",
    "theme": "histoire",
@@ -846,7 +846,7 @@
   {
    "id": "deschanel",
    "date": "1920",
-   "title": "Le président tombe du train",
+   "title": "Le président Deschanel tombe du train",
    "text": "Paul Deschanel fait une chute d'un train en pleine nuit, en mai. Malade, il démissionne en septembre, sept mois après son arrivée à l'Élysée.",
    "url": "https://fr.wikipedia.org/wiki/Paul_Deschanel",
    "theme": "histoire",
@@ -858,7 +858,7 @@
   {
    "id": "cage",
    "date": "",
-   "title": "Un morceau de musique sans aucune note",
+   "title": "4′33″, un morceau de musique sans aucune note",
    "text": "Dans 4′33″ de John Cage, le musicien ne joue rien. La musique, ce sont les bruits de la salle pendant ce temps.",
    "url": "https://fr.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3",
    "theme": "arts",
@@ -881,7 +881,7 @@
   {
    "id": "christie",
    "date": "",
-   "title": "La romancière la plus traduite au monde",
+   "title": "Agatha Christie, romancière la plus traduite au monde",
    "text": "Agatha Christie a publié 66 romans. Elle en a aussi écrit des sentimentaux, sous le nom de Mary Westmacott.",
    "url": "https://fr.wikipedia.org/wiki/Agatha_Christie",
    "theme": "arts",
@@ -892,7 +892,7 @@
   {
    "id": "banksy",
    "date": "2018",
-   "title": "Le tableau qui se détruit à peine vendu",
+   "title": "Un tableau de Banksy se détruit à peine vendu",
    "text": "Juste après le coup de marteau, une œuvre de Banksy part en morceaux. L'artiste affirme avoir caché une déchiqueteuse dans le cadre.",
    "url": "https://fr.wikipedia.org/wiki/La_Petite_Fille_au_ballon",
    "theme": "arts",
@@ -918,7 +918,7 @@
   {
    "id": "meegeren",
    "date": "",
-   "title": "Le faussaire aux millions",
+   "title": "Van Meegeren, le faussaire aux millions",
    "text": "Le Néerlandais Han van Meegeren aurait extorqué au moins 25 millions de dollars avec ses faux tableaux. Sa vie est liée au nom de Vermeer.",
    "url": "https://fr.wikipedia.org/wiki/Han_van_Meegeren",
    "theme": "arts",
@@ -972,7 +972,7 @@
   {
    "id": "picasso",
    "date": "",
-   "title": "Près de 50 000 œuvres pour un seul homme",
+   "title": "Picasso a créé près de 50 000 œuvres",
    "text": "Picasso a produit 1 885 tableaux, mais aussi 2 880 céramiques, 342 tapisseries et environ 30 000 estampes.",
    "url": "https://fr.wikipedia.org/wiki/Pablo_Picasso",
    "theme": "arts",
@@ -984,7 +984,7 @@
   {
    "id": "sagrada",
    "date": "1882",
-   "title": "La basilique jamais terminée par Gaudí",
+   "title": "La Sagrada Família, jamais terminée par Gaudí",
    "text": "Le chantier de la Sagrada Família commence en 1882 à Barcelone. Son architecte la laisse inachevée, ce qui n'empêche pas des millions de visites par an.",
    "url": "https://fr.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
    "theme": "arts",
@@ -1007,8 +1007,8 @@
   {
    "id": "anniversaire",
    "date": "",
-   "title": "La chanson la plus connue en anglais",
-   "text": "C'est « Joyeux anniversaire », d'après le Livre Guinness des records. Ses paroles existent dans au moins dix-huit langues.",
+   "title": "« Joyeux anniversaire », chanson la plus connue en anglais",
+   "text": "C'est ce que dit le Livre Guinness des records. Ses paroles existent dans au moins dix-huit langues.",
    "url": "https://fr.wikipedia.org/wiki/Joyeux_Anniversaire",
    "theme": "arts",
    "quote": [
@@ -1043,7 +1043,7 @@
   {
    "id": "david",
    "date": "1501",
-   "title": "Un chef-d'œuvre dans un bloc abandonné",
+   "title": "Le David de Michel-Ange vient d'un bloc abandonné",
    "text": "Michel-Ange sculpte son David dans un marbre sur lequel d'autres avaient échoué. Il contourne même un défaut de la pierre.",
    "url": "https://fr.wikipedia.org/wiki/David_(Michel-Ange)",
    "theme": "arts",
@@ -1054,7 +1054,7 @@
   {
    "id": "urinoir",
    "date": "1917",
-   "title": "Un urinoir entre dans l'histoire de l'art",
+   "title": "Un urinoir devient une œuvre d'art",
    "text": "Signé « R. Mutt », il est attribué à Marcel Duchamp. Une exposition de New York le refuse, puis il disparaît : on n'en connaît que des répliques.",
    "url": "https://fr.wikipedia.org/wiki/Fontaine_(Duchamp)",
    "theme": "arts",
@@ -1084,7 +1084,7 @@
   {
    "id": "verne",
    "date": "",
-   "title": "Un premier roman, un énorme succès",
+   "title": "Jules Verne perce dès son premier roman",
    "text": "Jules Verne écrit d'abord du théâtre. Il ne perce qu'en 1863, avec « Cinq Semaines en ballon ».",
    "url": "https://fr.wikipedia.org/wiki/Jules_Verne",
    "theme": "arts",
@@ -1096,7 +1096,7 @@
   {
    "id": "perle",
    "date": "",
-   "title": "La Joconde du Nord est une inconnue",
+   "title": "On ignore qui est la Jeune Fille à la perle",
    "text": "On ne sait pas qui est « La Jeune Fille à la perle ». Peut-être l'une des filles du peintre, Vermeer.",
    "url": "https://fr.wikipedia.org/wiki/La_Jeune_Fille_%C3%A0_la_perle",
    "theme": "arts",
@@ -1219,7 +1219,7 @@
   {
    "id": "monet",
    "date": "1874",
-   "title": "Un tableau donne son nom à un mouvement",
+   "title": "Un tableau de Monet donne son nom à l'impressionnisme",
    "text": "C'est « Impression, Soleil levant », de Claude Monet. Le mot « impressionnisme » vient de son titre.",
    "url": "https://fr.wikipedia.org/wiki/Impression,_Soleil_levant",
    "theme": "arts",
@@ -1242,7 +1242,7 @@
   {
    "id": "salvator",
    "date": "2017",
-   "title": "Le tableau le plus cher du monde",
+   "title": "« Salvator Mundi », le tableau le plus cher du monde",
    "text": "Le « Salvator Mundi » part à 450 millions de dollars, commission comprise. On n'est même pas sûr que Léonard de Vinci l'ait peint en entier.",
    "url": "https://fr.wikipedia.org/wiki/Salvator_Mundi_(version_Cook)",
    "theme": "arts",
@@ -1353,7 +1353,7 @@
   {
    "id": "rushmore",
    "date": "1941",
-   "title": "Quatre présidents taillés dans la montagne",
+   "title": "Le mont Rushmore : quatre présidents taillés dans la roche",
    "text": "Au mont Rushmore, leurs portraits de granite mesurent 18 mètres de haut. Il a fallu quatorze ans pour les réaliser.",
    "url": "https://fr.wikipedia.org/wiki/Mont_Rushmore",
    "theme": "arts",
@@ -1389,7 +1389,7 @@
   {
    "id": "parasite",
    "date": "2020",
-   "title": "Un film coréen bouscule les Oscars",
+   "title": "« Parasite », un film coréen, bouscule les Oscars",
    "text": "« Parasite », de Bong Joon-ho, est le premier film non anglophone à recevoir l'Oscar du meilleur film.",
    "url": "https://fr.wikipedia.org/wiki/Oscars_du_cin%C3%A9ma",
    "theme": "arts",
@@ -1402,7 +1402,7 @@
   {
    "id": "psychose",
    "date": "1998",
-   "title": "Un film refait plan par plan",
+   "title": "« Psychose » refait plan par plan",
    "text": "Gus Van Sant tourne une nouvelle version de « Psychose », sorti en 1960, en suivant l'original d'Alfred Hitchcock plan pour plan.",
    "url": "https://fr.wikipedia.org/wiki/Psychose_(film)",
    "theme": "arts",
@@ -1426,7 +1426,7 @@
   {
    "id": "tintin",
    "date": "",
-   "title": "Hergé ne s'appelait pas Hergé",
+   "title": "Hergé, l'auteur de Tintin, ne s'appelait pas Hergé",
    "text": "Le créateur de Tintin s'appelait Georges Remi. Ses albums s'étaient vendus à 270 millions d'exemplaires en 2019.",
    "url": "https://fr.wikipedia.org/wiki/Les_Aventures_de_Tintin",
    "theme": "arts",
@@ -1438,7 +1438,7 @@
   {
    "id": "sydney",
    "date": "1973",
-   "title": "Un voilier ou un coquillage ?",
+   "title": "L'opéra de Sydney : un voilier ou un coquillage ?",
    "text": "Chacun voit ce qu'il veut dans l'opéra de Sydney, imaginé par le Danois Jørn Utzon et inauguré par la reine Élisabeth II.",
    "url": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_de_Sydney",
    "theme": "arts",
@@ -1463,7 +1463,7 @@
   {
    "id": "potter",
    "date": "",
-   "title": "La série de livres la plus vendue de l'histoire",
+   "title": "Harry Potter, série de livres la plus vendue",
    "text": "Début 2018, Harry Potter dépassait les 500 millions d'exemplaires, en 80 langues. Le premier tome était sorti en 1997.",
    "url": "https://fr.wikipedia.org/wiki/Harry_Potter",
    "theme": "arts",
@@ -1500,7 +1500,7 @@
   {
    "id": "bohemian",
    "date": "1975",
-   "title": "Un tube de Queen sans refrain",
+   "title": "« Bohemian Rhapsody », un tube de Queen sans refrain",
    "text": "« Bohemian Rhapsody », écrite par Freddie Mercury, passe de l'opéra au hard rock en six parties. Il s'en est vendu environ 15 millions.",
    "url": "https://fr.wikipedia.org/wiki/Bohemian_Rhapsody",
    "theme": "arts",
@@ -1538,7 +1538,7 @@
   {
    "id": "toystory",
    "date": "1995",
-   "title": "Le premier long métrage de Pixar",
+   "title": "« Toy Story », premier long métrage de Pixar",
    "text": "« Toy Story » est le premier long métrage du studio en images de synthèse. Il rapporte près de 362 millions de dollars.",
    "url": "https://fr.wikipedia.org/wiki/Toy_Story",
    "theme": "arts",
@@ -1551,7 +1551,7 @@
   {
    "id": "sixtine",
    "date": "",
-   "title": "On élit les papes sous un plafond de Michel-Ange",
+   "title": "On élit les papes dans la chapelle Sixtine",
    "text": "Les cardinaux votent dans la chapelle Sixtine, au Vatican. Michel-Ange a peint sa voûte entre 1508 et 1512.",
    "url": "https://fr.wikipedia.org/wiki/Chapelle_Sixtine",
    "theme": "arts",
@@ -1563,7 +1563,7 @@
   {
    "id": "atomium",
    "date": "1958",
-   "title": "Un atome de fer géant à Bruxelles ?",
+   "title": "L'Atomium, un atome de fer géant à Bruxelles ?",
    "text": "Pas tout à fait : l'Atomium représente la structure d'un cristal de fer, agrandie 165 milliards de fois.",
    "url": "https://fr.wikipedia.org/wiki/Atomium",
    "theme": "arts",
@@ -1575,7 +1575,7 @@
   {
    "id": "menines",
    "date": "1656",
-   "title": "Le peintre s'est glissé dans son tableau",
+   "title": "Vélasquez s'est peint dans « Les Ménines »",
    "text": "Dans « Les Ménines », Vélasquez se montre en train de peindre. Le roi et la reine n'apparaissent que dans un miroir, au fond.",
    "url": "https://fr.wikipedia.org/wiki/Les_M%C3%A9nines",
    "theme": "arts",
@@ -1612,7 +1612,7 @@
   {
    "id": "fluteenchantee",
    "date": "1791",
-   "title": "Le dernier opéra de Mozart",
+   "title": "« La Flûte enchantée », dernier opéra de Mozart",
    "text": "« La Flûte enchantée » est jouée dans une petite salle en bois près de Vienne. Mozart meurt quelques semaines après la première.",
    "url": "https://fr.wikipedia.org/wiki/La_Fl%C3%BBte_enchant%C3%A9e",
    "theme": "arts",
@@ -1625,7 +1625,7 @@
   {
    "id": "kahlo",
    "date": "1940",
-   "title": "Elle épouse deux fois le même peintre",
+   "title": "Frida Kahlo épouse deux fois Diego Rivera",
    "text": "Frida Kahlo se marie avec Diego Rivera en 1929, puis à nouveau en 1940.",
    "url": "https://fr.wikipedia.org/wiki/Frida_Kahlo",
    "theme": "arts",
@@ -1674,7 +1674,7 @@
   {
    "id": "klimt",
    "date": "",
-   "title": "Un baiser recouvert de vraies feuilles d'or",
+   "title": "« Le Baiser » de Klimt est couvert de vraies feuilles d'or",
    "text": "Gustav Klimt s'est probablement peint lui-même dans « Le Baiser », avec sa compagne Emilie Flöge.",
    "url": "https://fr.wikipedia.org/wiki/Le_Baiser_(Klimt)",
    "theme": "arts",
@@ -1698,7 +1698,7 @@
   {
    "id": "tolkien",
    "date": "1937",
-   "title": "Une suite réclamée, douze ans de travail",
+   "title": "« Le Seigneur des anneaux », douze ans de travail",
    "text": "L'éditeur du « Hobbit » veut un deuxième livre. Tolkien écrit « Le Seigneur des anneaux », qui paraît enfin en 1954 et 1955.",
    "url": "https://fr.wikipedia.org/wiki/Le_Seigneur_des_anneaux",
    "theme": "arts",
@@ -1919,7 +1919,7 @@
   {
    "id": "hendrix",
    "date": "",
-   "title": "Un gaucher sur une guitare de droitier",
+   "title": "Jimi Hendrix, gaucher sur une guitare de droitier",
    "text": "Jimi Hendrix retournait souvent l'instrument et remontait les cordes pour jouer de la main gauche.",
    "url": "https://fr.wikipedia.org/wiki/Jimi_Hendrix",
    "theme": "arts",
@@ -1931,7 +1931,7 @@
   {
    "id": "django",
    "date": "",
-   "title": "Un génie de la guitare à la main brûlée",
+   "title": "Django Reinhardt, génie de la guitare à la main brûlée",
    "text": "À 18 ans, Django Reinhardt est blessé dans l'incendie de sa roulotte. Il invente une nouvelle façon de jouer.",
    "url": "https://fr.wikipedia.org/wiki/Django_Reinhardt",
    "theme": "arts",
@@ -1979,8 +1979,8 @@
   {
    "id": "colette",
    "date": "",
-   "title": "La première Française à recevoir des obsèques nationales",
-   "text": "C'est l'écrivaine Colette, morte en 1954.",
+   "title": "Colette, première Française honorée d'obsèques nationales",
+   "text": "L'écrivaine est morte en 1954.",
    "url": "https://fr.wikipedia.org/wiki/Colette",
    "theme": "arts",
    "quote": [
@@ -1991,8 +1991,8 @@
   {
    "id": "vernetraduit",
    "date": "",
-   "title": "L'auteur français le plus traduit au monde",
-   "text": "C'est Jules Verne, avec 4 751 traductions recensées. Il n'est devancé que par Agatha Christie.",
+   "title": "Jules Verne, l'auteur français le plus traduit au monde",
+   "text": "On recense 4 751 traductions de ses œuvres. Il n'est devancé que par Agatha Christie.",
    "url": "https://fr.wikipedia.org/wiki/Jules_Verne",
    "theme": "arts",
    "quote": [
@@ -2027,7 +2027,7 @@
   {
    "id": "candide",
    "date": "",
-   "title": "Voltaire se cache derrière un faux traducteur",
+   "title": "Dans « Candide », Voltaire se cache derrière un faux traducteur",
    "text": "« Candide » paraît en 1759 comme la traduction d'un livre du docteur Ralph. Ce docteur n'existe pas.",
    "url": "https://fr.wikipedia.org/wiki/Candide",
    "theme": "arts",
@@ -2064,7 +2064,7 @@
   {
    "id": "nympheas",
    "date": "",
-   "title": "Environ 250 tableaux pour un seul bassin",
+   "title": "Monet a peint environ 250 « Nymphéas »",
    "text": "Claude Monet peint ses nénuphars de Giverny pendant 31 ans, en partie avec une cataracte.",
    "url": "https://fr.wikipedia.org/wiki/Les_Nymph%C3%A9as",
    "theme": "arts",
@@ -2076,7 +2076,7 @@
   {
    "id": "samothrace",
    "date": "",
-   "title": "Un chef-d'œuvre sans tête ni bras",
+   "title": "La Victoire de Samothrace n'a ni tête ni bras",
    "text": "La Victoire de Samothrace accueille les visiteurs du Louvre en haut du grand escalier depuis 1884.",
    "url": "https://fr.wikipedia.org/wiki/Victoire_de_Samothrace",
    "theme": "arts",
@@ -2112,8 +2112,8 @@
   {
    "id": "thriller",
    "date": "",
-   "title": "L'album le plus vendu de l'histoire",
-   "text": "C'est « Thriller », de Michael Jackson : environ 70 millions d'exemplaires.",
+   "title": "« Thriller », l'album le plus vendu de l'histoire",
+   "text": "L'album de Michael Jackson s'est vendu à environ 70 millions d'exemplaires.",
    "url": "https://fr.wikipedia.org/wiki/Michael_Jackson",
    "theme": "arts",
    "quote": [
@@ -2149,7 +2149,7 @@
   {
    "id": "stephalle",
    "date": "",
-   "title": "Elle était mannequin avant d'être artiste",
+   "title": "Niki de Saint Phalle était d'abord mannequin",
    "text": "Niki de Saint Phalle n'a jamais suivi d'école d'art. Elle a appris seule.",
    "url": "https://fr.wikipedia.org/wiki/Niki_de_Saint_Phalle",
    "theme": "arts",
@@ -2687,7 +2687,7 @@
   {
    "id": "antarctique",
    "date": "",
-   "title": "Un continent sous 1,6 km de glace",
+   "title": "L'Antarctique est sous 1,6 km de glace",
    "text": "C'est l'épaisseur moyenne de la couche qui recouvre 98 % de l'Antarctique. Ce qu'il y a dessous reste mal connu.",
    "url": "https://fr.wikipedia.org/wiki/Antarctique",
    "theme": "geographie",
@@ -2700,7 +2700,7 @@
   {
    "id": "atacama",
    "date": "",
-   "title": "Un désert parfois sans pluie pendant 400 ans",
+   "title": "Atacama, un désert parfois sans pluie pendant 400 ans",
    "text": "Dans l'Atacama, en Amérique du Sud, certains secteurs peuvent rester plus de quatre siècles sans aucune précipitation.",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert_d%27Atacama",
    "theme": "geographie",
@@ -2712,7 +2712,7 @@
   {
    "id": "mariannes",
    "date": "1960",
-   "title": "Deux hommes à près de 11 km sous la mer",
+   "title": "Fosse des Mariannes : deux hommes à près de 11 km sous la mer",
    "text": "Le Suisse Jacques Piccard et l'Américain Don Walsh sont les premiers à descendre au fond de la fosse des Mariannes.",
    "url": "https://fr.wikipedia.org/wiki/Fosse_des_Mariannes",
    "theme": "geographie",
@@ -2724,7 +2724,7 @@
   {
    "id": "istanbul",
    "date": "",
-   "title": "Une ville sur deux continents",
+   "title": "Istanbul, une ville sur deux continents",
    "text": "Istanbul est à cheval sur l'Europe et l'Asie. Elle s'est appelée Byzance, puis Constantinople. Et la capitale de la Turquie est Ankara.",
    "url": "https://fr.wikipedia.org/wiki/Istanbul",
    "theme": "geographie",
@@ -2737,7 +2737,7 @@
   {
    "id": "baikal",
    "date": "",
-   "title": "Un lac avec 20 % de l'eau douce du monde",
+   "title": "Le lac Baïkal a 20 % de l'eau douce du monde",
    "text": "Le Baïkal, en Sibérie, contient à lui seul environ un cinquième de l'eau douce de surface de la planète. Il est aussi le plus profond et le plus ancien.",
    "url": "https://fr.wikipedia.org/wiki/Lac_Ba%C3%AFkal",
    "theme": "geographie",
@@ -2755,7 +2755,7 @@
   {
    "id": "lesotho",
    "date": "",
-   "title": "Un pays entier au-dessus de 1 400 mètres",
+   "title": "Le Lesotho est entièrement au-dessus de 1 400 mètres",
    "text": "Le Lesotho est aussi entièrement entouré par un seul pays, l'Afrique du Sud.",
    "url": "https://fr.wikipedia.org/wiki/Lesotho",
    "theme": "geographie",
@@ -2768,7 +2768,7 @@
   {
    "id": "maunakea",
    "date": "",
-   "title": "Une montagne plus haute que l'Everest",
+   "title": "Le Mauna Kea, une montagne plus haute que l'Everest",
    "text": "Si l'on compte sa partie sous la mer, le volcan Mauna Kea, à Hawaï, le dépasse. Son nom veut dire « montagne blanche ».",
    "url": "https://fr.wikipedia.org/wiki/Mauna_Kea",
    "theme": "geographie",
@@ -2797,7 +2797,7 @@
   {
    "id": "nemo",
    "date": "",
-   "title": "L'endroit le plus loin de toute terre",
+   "title": "Le point Nemo, l'endroit le plus loin de toute terre",
    "text": "Dans le Pacifique sud, le point Nemo doit son nom au capitaine de Jules Verne. Ses environs servent de cimetière à vaisseaux spatiaux.",
    "url": "https://fr.wikipedia.org/wiki/Point_Nemo",
    "theme": "geographie",
@@ -2815,7 +2815,7 @@
   {
    "id": "surtsey",
    "date": "1963",
-   "title": "Une île sort de la mer",
+   "title": "L'île de Surtsey sort de la mer, en Islande",
    "text": "Surtsey naît d'une éruption au large de l'Islande. Depuis, la mer et le vent la grignotent, et le public n'a pas le droit d'y aller.",
    "url": "https://fr.wikipedia.org/wiki/Surtsey",
    "theme": "geographie",
@@ -2828,8 +2828,8 @@
   {
    "id": "vatican",
    "date": "",
-   "title": "Un pays de 764 habitants",
-   "text": "C'est le Vatican, au dernier compte de 2023. Avec 0,439 km², il est à la fois le plus petit État du monde et le moins peuplé.",
+   "title": "Le Vatican n'a que 764 habitants",
+   "text": "C'est le dernier compte, en 2023. Avec 0,439 km², il est à la fois le plus petit État du monde et le moins peuplé.",
    "url": "https://fr.wikipedia.org/wiki/Vatican",
    "theme": "geographie",
    "quote": [
@@ -2841,7 +2841,7 @@
   {
    "id": "bouvet",
    "date": "",
-   "title": "L'île norvégienne près de l'Antarctique",
+   "title": "Bouvet, une île norvégienne près de l'Antarctique",
    "text": "L'île Bouvet est inhabitée et perdue dans l'Atlantique sud. Elle porte le nom du Français qui l'a découverte.",
    "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_Bouvet",
    "theme": "geographie",
@@ -2854,7 +2854,7 @@
   {
    "id": "baerle",
    "date": "",
-   "title": "Un village éparpillé entre deux pays",
+   "title": "Baerle, un village éparpillé entre deux pays",
    "text": "À Baerle, des parcelles belges sont dispersées au milieu du territoire néerlandais. Le village est à la fois belge et néerlandais.",
    "url": "https://fr.wikipedia.org/wiki/Baerle-Duc",
    "theme": "geographie",
@@ -2889,7 +2889,7 @@
   {
    "id": "llanfair",
    "date": "",
-   "title": "Un village dont le nom a 58 caractères",
+   "title": "Au pays de Galles, un nom de village de 58 caractères",
    "text": "Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch se trouve au pays de Galles. C'est le plus long nom de ville d'Europe.",
    "url": "https://fr.wikipedia.org/wiki/Llanfair%C2%ADpwll%C2%ADgwyn%C2%ADgyll%C2%ADgo%C2%ADgery%C2%ADchwyrn%C2%ADdrobwll%C2%ADllan%C2%ADtysilio%C2%ADgogo%C2%ADgoch",
    "theme": "geographie",
@@ -2900,7 +2900,7 @@
   {
    "id": "amazone",
    "date": "",
-   "title": "Un cinquième de l'eau des fleuves du monde",
+   "title": "L'Amazone : un cinquième de l'eau des fleuves du monde",
    "text": "C'est ce que l'Amazone déverse à elle seule. Son débit égale celui des six fleuves suivants réunis.",
    "url": "https://fr.wikipedia.org/wiki/Amazone_(fleuve)",
    "theme": "geographie",
@@ -2925,7 +2925,7 @@
   {
    "id": "nauru",
    "date": "",
-   "title": "La plus petite république du monde",
+   "title": "Nauru, la plus petite république du monde",
    "text": "Nauru est une île du Pacifique de 21,3 km². Elle compte environ 12 000 habitants.",
    "url": "https://fr.wikipedia.org/wiki/Nauru",
    "theme": "geographie",
@@ -2950,7 +2950,7 @@
   {
    "id": "kaliningrad",
    "date": "",
-   "title": "Un morceau de Russie coupé de la Russie",
+   "title": "Kaliningrad, un morceau de Russie coupé de la Russie",
    "text": "Kaliningrad est coincée entre la Pologne, la Lituanie et la mer Baltique, à 663 km du reste du pays. Elle s'appelait Königsberg.",
    "url": "https://fr.wikipedia.org/wiki/Kaliningrad",
    "theme": "geographie",
@@ -2975,7 +2975,7 @@
   {
    "id": "kiribati",
    "date": "",
-   "title": "Un pays minuscule, une mer immense",
+   "title": "Les Kiribati : un pays minuscule, une mer immense",
    "text": "Les Kiribati n'ont que 811 km² de terres, mais leurs îles sont si dispersées qu'ils revendiquent 3,5 millions de km² d'océan.",
    "url": "https://fr.wikipedia.org/wiki/Kiribati",
    "theme": "geographie",
@@ -2988,7 +2988,7 @@
   {
    "id": "tristan",
    "date": "",
-   "title": "L'île habitée la plus isolée du monde",
+   "title": "Tristan da Cunha, l'île habitée la plus isolée du monde",
    "text": "Pas d'aéroport à Tristan da Cunha : il faut environ une semaine de bateau depuis l'Afrique du Sud. La terre la plus proche est à 2 418 km.",
    "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_Tristan_da_Cunha",
    "theme": "geographie",
@@ -3000,8 +3000,8 @@
   {
    "id": "paques",
    "date": "1722",
-   "title": "Un navigateur y accoste le jour de Pâques",
-   "text": "C'est le Néerlandais Jakob Roggeveen qui visite l'île de Pâques, célèbre pour ses statues géantes. On y compte 1 042 moaï.",
+   "title": "L'île de Pâques est abordée un jour de Pâques",
+   "text": "Le Néerlandais Jakob Roggeveen visite cette île célèbre pour ses statues géantes. On y compte 1 042 moaï.",
    "url": "https://fr.wikipedia.org/wiki/%C3%8Ele_de_P%C3%A2ques",
    "theme": "geographie",
    "day": "04-05",
@@ -3013,7 +3013,7 @@
   {
    "id": "monaco",
    "date": "",
-   "title": "Le pays le plus densément peuplé du monde",
+   "title": "Monaco, le pays le plus densément peuplé du monde",
    "text": "Monaco ne fait que 2,08 km², en partie gagnés sur la mer. On y compte plus de 18 000 habitants au kilomètre carré.",
    "url": "https://fr.wikipedia.org/wiki/Monaco",
    "theme": "geographie",
@@ -3038,7 +3038,7 @@
   {
    "id": "titicaca",
    "date": "",
-   "title": "De gros bateaux à 3 812 mètres d'altitude",
+   "title": "De gros bateaux à 3 812 mètres, sur le lac Titicaca",
    "text": "Entre le Pérou et la Bolivie, le Titicaca est le plus haut lac du monde où naviguent de grands navires commerciaux.",
    "url": "https://fr.wikipedia.org/wiki/Lac_Titicaca",
    "theme": "geographie",
@@ -3050,7 +3050,7 @@
   {
    "id": "tuvalu",
    "date": "",
-   "title": "Un pays que la mer pourrait rendre inhabitable",
+   "title": "La mer pourrait rendre les Tuvalu inhabitables",
    "text": "Tuvalu est fait de neuf atolls du Pacifique. Avec la montée des eaux, il pourrait être le premier État sans territoire habitable, d'ici 2050.",
    "url": "https://fr.wikipedia.org/wiki/Tuvalu",
    "theme": "geographie",
@@ -3063,7 +3063,7 @@
   {
    "id": "krakatoa",
    "date": "",
-   "title": "Le volcan qui a eu un enfant",
+   "title": "Le volcan Krakatoa a eu un « enfant »",
    "text": "Le Krakatoa explose en 1883. Au XXe siècle, une nouvelle île sort au même endroit : Anak Krakatau, « l'enfant du Krakatoa ».",
    "url": "https://fr.wikipedia.org/wiki/Krakatoa",
    "theme": "geographie",
@@ -3075,7 +3075,7 @@
   {
    "id": "tambora",
    "date": "1815",
-   "title": "Un volcan perd près de 1 500 mètres d'un coup",
+   "title": "Le volcan Tambora perd près de 1 500 mètres d'un coup",
    "text": "Le Tambora, en Indonésie, passe d'environ 4 300 à 2 850 mètres. C'est l'éruption la plus violente des temps historiques.",
    "url": "https://fr.wikipedia.org/wiki/Tambora",
    "theme": "geographie",
@@ -3099,7 +3099,7 @@
   {
    "id": "islande",
    "date": "",
-   "title": "Une île entre deux plaques de la Terre",
+   "title": "L'Islande est posée entre deux plaques de la Terre",
    "text": "L'Islande est posée là où se rejoignent la plaque nord-américaine et la plaque eurasienne. Elle doit à cette position ses nombreux volcans.",
    "url": "https://fr.wikipedia.org/wiki/Islande",
    "theme": "geographie",
@@ -3112,7 +3112,7 @@
   {
    "id": "gibraltar",
    "date": "",
-   "title": "14,3 km entre l'Espagne et le Maroc",
+   "title": "Gibraltar : 14,3 km entre l'Espagne et le Maroc",
    "text": "Le détroit de Gibraltar est le seul passage maritime naturel entre l'Atlantique et la Méditerranée.",
    "url": "https://fr.wikipedia.org/wiki/D%C3%A9troit_de_Gibraltar",
    "theme": "geographie",
@@ -3124,7 +3124,7 @@
   {
    "id": "danube",
    "date": "",
-   "title": "Quatre capitales sur un même fleuve",
+   "title": "Le Danube traverse quatre capitales",
    "text": "Le Danube baigne Vienne, Bratislava, Budapest et Belgrade. Il traverse ou longe dix pays.",
    "url": "https://fr.wikipedia.org/wiki/Danube",
    "theme": "geographie",
@@ -3136,7 +3136,7 @@
   {
    "id": "saintmarin",
    "date": "",
-   "title": "La plus ancienne république du monde",
+   "title": "Saint-Marin, la plus ancienne république du monde",
    "text": "Saint-Marin est un tout petit État entouré par l'Italie, d'environ 34 000 habitants. C'est la république qui dure depuis le plus longtemps sans interruption.",
    "url": "https://fr.wikipedia.org/wiki/Saint-Marin",
    "theme": "geographie",
@@ -3161,7 +3161,7 @@
   {
    "id": "panama",
    "date": "1914",
-   "title": "Un canal pour éviter 13 000 km",
+   "title": "Le canal de Panama évite 13 000 km",
    "text": "Entre New York et San Francisco, un bateau fait 9 500 km par le canal de Panama. En passant par le cap Horn, il en ferait 22 500.",
    "url": "https://fr.wikipedia.org/wiki/Canal_de_Panama",
    "theme": "geographie",
@@ -3174,7 +3174,7 @@
   {
    "id": "centralia",
    "date": "1962",
-   "title": "Un feu brûle sous la ville depuis 1962",
+   "title": "Un feu brûle toujours sous la ville de Centralia",
    "text": "À Centralia, aux États-Unis, une mine de charbon a pris feu et ne s'éteint pas. Il restait 5 habitants en 2020.",
    "url": "https://fr.wikipedia.org/wiki/Centralia_(Pennsylvanie)",
    "theme": "geographie",
@@ -3186,7 +3186,7 @@
   {
    "id": "dmz",
    "date": "1953",
-   "title": "Une frontière devenue refuge pour les animaux",
+   "title": "La frontière entre les Corées, refuge pour les animaux",
    "text": "Entre les deux Corées, une bande large de 4 km est vide d'habitants. Certaines espèces y sont à l'abri.",
    "url": "https://fr.wikipedia.org/wiki/Zone_cor%C3%A9enne_d%C3%A9militaris%C3%A9e",
    "theme": "geographie",
@@ -3200,7 +3200,7 @@
   {
    "id": "hillier",
    "date": "",
-   "title": "Un lac rose vif en Australie",
+   "title": "Le lac Hillier, rose vif, en Australie",
    "text": "Le lac Hillier est très salé. Pour d'autres lacs roses de la région, la couleur vient de micro-organismes.",
    "url": "https://fr.wikipedia.org/wiki/Lac_Hillier",
    "theme": "geographie",
@@ -3434,7 +3434,7 @@
   {
    "id": "verdon",
    "date": "",
-   "title": "Un canyon de 700 mètres de profondeur en Provence",
+   "title": "Les gorges du Verdon, profondes de 700 mètres",
    "text": "Les gorges du Verdon s'étirent sur 25 kilomètres. C'est la rivière qui les a creusées.",
    "url": "https://fr.wikipedia.org/wiki/Gorges_du_Verdon",
    "theme": "geographie",
@@ -3446,7 +3446,7 @@
   {
    "id": "loire",
    "date": "",
-   "title": "Le plus long fleuve entièrement français",
+   "title": "La Loire, plus long fleuve entièrement français",
    "text": "La Loire parcourt 1 006 kilomètres, de l'Ardèche à l'Atlantique.",
    "url": "https://fr.wikipedia.org/wiki/Loire",
    "theme": "geographie",
@@ -3458,7 +3458,7 @@
   {
    "id": "puydedome",
    "date": "",
-   "title": "Un volcan de 11 000 ans près de Clermont-Ferrand",
+   "title": "Le puy de Dôme, un volcan de 11 000 ans",
    "text": "Le puy de Dôme est l'un des plus jeunes volcans de la chaîne des Puys.",
    "url": "https://fr.wikipedia.org/wiki/Puy_de_D%C3%B4me",
    "theme": "geographie",
@@ -3494,8 +3494,8 @@
   {
    "id": "aneto",
    "date": "",
-   "title": "Le plus haut sommet des Pyrénées est en Espagne",
-   "text": "C'est le pic d'Aneto, à 3 404 mètres.",
+   "title": "L'Aneto, plus haut sommet des Pyrénées, est en Espagne",
+   "text": "Il s'élève à 3 404 mètres.",
    "url": "https://fr.wikipedia.org/wiki/Aneto",
    "theme": "geographie",
    "quote": [
@@ -3518,7 +3518,7 @@
   {
    "id": "padirac",
    "date": "",
-   "title": "Une rivière coule à 103 mètres sous terre",
+   "title": "À Padirac, une rivière coule à 103 mètres sous terre",
    "text": "Au fond du gouffre de Padirac, dans le Lot, elle a creusé ses galeries depuis un à deux millions d'années.",
    "url": "https://fr.wikipedia.org/wiki/Gouffre_de_Padirac",
    "theme": "geographie",
@@ -3530,8 +3530,8 @@
   {
    "id": "etna",
    "date": "",
-   "title": "Près de 80 éruptions en un siècle",
-   "text": "C'est le score de l'Etna, en Sicile, au XXe siècle. C'est le plus haut volcan actif d'Europe.",
+   "title": "Etna : près de 80 éruptions en un siècle",
+   "text": "C'est son score au XXe siècle. L'Etna, en Sicile, est le plus haut volcan actif d'Europe.",
    "url": "https://fr.wikipedia.org/wiki/Etna",
    "theme": "geographie",
    "quote": [
@@ -3542,8 +3542,8 @@
   {
    "id": "fournaise",
    "date": "",
-   "title": "Une éruption tous les neuf mois",
-   "text": "C'est la moyenne du piton de la Fournaise, à La Réunion, sur les dix dernières années.",
+   "title": "Le piton de la Fournaise entre en éruption tous les neuf mois",
+   "text": "C'est la moyenne sur les dix dernières années pour ce volcan de La Réunion.",
    "url": "https://fr.wikipedia.org/wiki/Piton_de_la_Fournaise",
    "theme": "geographie",
    "quote": [
@@ -3578,7 +3578,7 @@
   {
    "id": "serengeti",
    "date": "",
-   "title": "Des millions d'animaux en marche deux fois par an",
+   "title": "Au Serengeti, des millions d'animaux migrent",
    "text": "Des gnous, des zèbres et des gazelles de Thomson traversent ainsi le Serengeti, en Tanzanie.",
    "url": "https://fr.wikipedia.org/wiki/Parc_national_du_Serengeti",
    "theme": "geographie",
@@ -3629,7 +3629,7 @@
   {
    "id": "tordesillas",
    "date": "",
-   "title": "Deux royaumes se partagent le monde",
+   "title": "L'Espagne et le Portugal se partagent le monde",
    "text": "En 1494, l'Espagne et le Portugal signent un traité à Tordesillas pour se répartir les terres à découvrir.",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tordesillas",
    "theme": "geographie",
@@ -3640,8 +3640,8 @@
   {
    "id": "troisgorges",
    "date": "",
-   "title": "La centrale électrique d'eau la plus puissante du monde",
-   "text": "C'est le barrage des Trois-Gorges, en Chine. Sa retenue s'étire sur 600 kilomètres.",
+   "title": "Trois-Gorges, le barrage le plus puissant du monde",
+   "text": "Ce barrage se trouve en Chine. Sa retenue s'étire sur 600 kilomètres.",
    "url": "https://fr.wikipedia.org/wiki/Barrage_des_Trois-Gorges",
    "theme": "geographie",
    "quote": [
@@ -3652,8 +3652,8 @@
   {
    "id": "chantiermidi",
    "date": "",
-   "title": "Le plus grand chantier du XVIIe siècle ?",
-   "text": "C'est ce que pensaient ses contemporains du canal du Midi, qui relie Toulouse à la Méditerranée.",
+   "title": "Le canal du Midi, plus grand chantier du XVIIe siècle ?",
+   "text": "C'est ce que pensaient ses contemporains. Il relie Toulouse à la Méditerranée.",
    "url": "https://fr.wikipedia.org/wiki/Canal_du_Midi",
    "theme": "geographie",
    "quote": [
@@ -4147,7 +4147,7 @@
   {
    "id": "trieste",
    "date": "23 janvier 1960",
-   "title": "Deux hommes descendent à plus de 10 900 mètres",
+   "title": "Le « Trieste » descend à plus de 10 900 mètres sous la mer",
    "text": "À bord du Trieste, Jacques Piccard et Don Walsh plongent au fond de la fosse des Mariannes.",
    "url": "https://fr.wikipedia.org/wiki/Trieste_(bathyscaphe)",
    "theme": "geographie",
@@ -4159,7 +4159,7 @@
   {
    "id": "zanzibar",
    "date": "1896",
-   "title": "Une guerre de 38 minutes",
+   "title": "La guerre de Zanzibar a duré 38 minutes",
    "text": "Le Royaume-Uni bombarde Zanzibar après un désaccord sur le nouveau sultan. C'est le record de la guerre la plus courte de l'histoire.",
    "url": "https://fr.wikipedia.org/wiki/Bombardement_de_Zanzibar",
    "theme": "histoire",
@@ -4184,7 +4184,7 @@
   {
    "id": "emeus",
    "date": "1932",
-   "title": "Des mitrailleuses contre des oiseaux",
+   "title": "L'Australie envoie des mitrailleuses contre les émeus",
    "text": "En Australie, des soldats sont envoyés réduire le nombre d'émeus. Les deux campagnes sont un échec.",
    "url": "https://fr.wikipedia.org/wiki/Guerre_des_%C3%A9meus",
    "theme": "histoire",
@@ -4196,7 +4196,7 @@
   {
    "id": "onoda",
    "date": "1974",
-   "title": "Le soldat qui n'a pas cru à la fin de la guerre",
+   "title": "Hirō Onoda, le soldat qui n'a pas cru à la fin de la guerre",
    "text": "Le Japonais Hirō Onoda refuse de croire à la capitulation de 1945. Il continue le combat sur une île des Philippines jusqu'en 1974.",
    "url": "https://fr.wikipedia.org/wiki/Hir%C5%8D_Onoda",
    "theme": "histoire",
@@ -4208,7 +4208,7 @@
   {
    "id": "yamaguchi",
    "date": "1945",
-   "title": "Il a survécu aux deux bombes atomiques",
+   "title": "Un Japonais a survécu aux deux bombes atomiques",
    "text": "Tsutomu Yamaguchi est la seule personne reconnue comme ayant survécu à Hiroshima et à Nagasaki. Il est mort en 2010, à 93 ans.",
    "url": "https://fr.wikipedia.org/wiki/Tsutomu_Yamaguchi",
    "theme": "histoire",
@@ -4221,7 +4221,7 @@
   {
    "id": "jessop",
    "date": "",
-   "title": "Elle a survécu au Titanic et au Britannic",
+   "title": "Violet Jessop a survécu au Titanic et au Britannic",
    "text": "Violet Jessop était à bord des deux navires quand ils ont coulé, en 1912 et en 1916. Elle a travaillé 44 ans en mer.",
    "url": "https://fr.wikipedia.org/wiki/Violet_Constance_Jessop",
    "theme": "histoire",
@@ -4245,7 +4245,7 @@
   {
    "id": "celeste",
    "date": "1872",
-   "title": "Un navire retrouvé sans personne à bord",
+   "title": "La « Mary Celeste », retrouvée sans personne à bord",
    "text": "La Mary Celeste est découverte au large des Açores, cargaison presque intacte. On n'a jamais su où était passé l'équipage.",
    "url": "https://fr.wikipedia.org/wiki/Mary_Celeste",
    "theme": "histoire",
@@ -4293,7 +4293,7 @@
   {
    "id": "terrecuite",
    "date": "1974",
-   "title": "Des paysans découvrent une armée enterrée",
+   "title": "Chine : des paysans découvrent une armée de terre cuite",
    "text": "En Chine, près de 8 000 soldats et chevaux en terre cuite protégeaient la tombe du premier empereur. Presque tous les visages sont différents.",
    "url": "https://fr.wikipedia.org/wiki/Arm%C3%A9e_de_terre_cuite",
    "theme": "histoire",
@@ -4317,7 +4317,7 @@
   {
    "id": "toungouska",
    "date": "1908",
-   "title": "L'explosion qui brise des vitres à 200 km",
+   "title": "En Sibérie, une explosion brise des vitres à 200 km",
    "text": "Elle se produit au-dessus d'une région presque vide de Sibérie. Des nuits anormalement claires suivent, jusqu'à l'ouest de l'Eurasie.",
    "url": "https://fr.wikipedia.org/wiki/%C3%89v%C3%A9nement_de_la_Toungouska",
    "theme": "histoire",
@@ -4330,7 +4330,7 @@
   {
    "id": "endurance",
    "date": "",
-   "title": "Une épave retrouvée par 3 000 m de fond",
+   "title": "L'épave de l'« Endurance » retrouvée par 3 000 m de fond",
    "text": "L'Endurance, le navire de l'explorateur Shackleton, avait été écrasé par les glaces de l'Antarctique. On ne l'a revu qu'en 2022.",
    "url": "https://fr.wikipedia.org/wiki/Endurance_(bateau)",
    "theme": "histoire",
@@ -4366,7 +4366,7 @@
   {
    "id": "amundsen",
    "date": "1911",
-   "title": "Il annonce le pôle Nord et part au pôle Sud",
+   "title": "Amundsen annonce le pôle Nord et part au pôle Sud",
    "text": "Roald Amundsen fait semblant de préparer un voyage vers le nord. Le 14 décembre 1911, il est le premier à atteindre le pôle Sud.",
    "url": "https://fr.wikipedia.org/wiki/Roald_Amundsen",
    "theme": "histoire",
@@ -4391,7 +4391,7 @@
   {
    "id": "wojtek",
    "date": "",
-   "title": "Un ours dans l'armée polonaise",
+   "title": "Wojtek, un ours dans l'armée polonaise",
    "text": "Wojtek, un ours brun de Syrie né en 1942, accompagne l'armée polonaise pendant la Seconde Guerre mondiale. Il meurt en 1963.",
    "url": "https://fr.wikipedia.org/wiki/Wojtek",
    "theme": "histoire",
@@ -4403,7 +4403,7 @@
   {
    "id": "essex",
    "date": "1820",
-   "title": "Un cachalot coule un baleinier",
+   "title": "Le baleinier « Essex » coulé par un cachalot",
    "text": "L'Essex, un navire américain qui chassait la baleine, est attaqué et envoyé par le fond par un cachalot de 25 mètres.",
    "url": "https://fr.wikipedia.org/wiki/Grand_cachalot",
    "theme": "histoire",
@@ -4464,7 +4464,7 @@
   {
    "id": "toutankh",
    "date": "",
-   "title": "Un pharaon de 9 ans",
+   "title": "Toutânkhamon, pharaon à 9 ans",
    "text": "Toutânkhamon monte sur le trône encore enfant et meurt vers 18 ans. Il doit sa célébrité à sa tombe et à son trésor, découverts en 1922.",
    "url": "https://fr.wikipedia.org/wiki/Tout%C3%A2nkhamon",
    "theme": "histoire",
@@ -4476,7 +4476,7 @@
   {
    "id": "phare",
    "date": "",
-   "title": "Un phare en service pendant presque 1 700 ans",
+   "title": "Le phare d'Alexandrie a servi pendant presque 1 700 ans",
    "text": "Celui d'Alexandrie, en Égypte, mesurait au moins 100 mètres. Des tremblements de terre en sont venus à bout au XIVe siècle.",
    "url": "https://fr.wikipedia.org/wiki/Phare_d%27Alexandrie",
    "theme": "histoire",
@@ -4501,7 +4501,7 @@
   {
    "id": "pirate",
    "date": "",
-   "title": "Une cheffe pirate à la tête de 300 jonques",
+   "title": "Ching Shih, cheffe pirate à la tête de 300 jonques",
    "text": "Au début du XIXe siècle, Ching Shih commande des dizaines de milliers de pirates en mer de Chine. Elle finit par faire entrer ses équipages dans l'administration.",
    "url": "https://fr.wikipedia.org/wiki/Ching_Shih",
    "theme": "histoire",
@@ -4513,7 +4513,7 @@
   {
    "id": "sansete",
    "date": "1816",
-   "title": "L'année sans été",
+   "title": "L'année sans été, à cause du volcan Tambora",
    "text": "Un volcan indonésien, le Tambora, a explosé en 1815. L'année suivante, le soleil se montre à peine en Europe et les récoltes pourrissent.",
    "url": "https://fr.wikipedia.org/wiki/Ann%C3%A9e_sans_%C3%A9t%C3%A9",
    "theme": "histoire",
@@ -4525,7 +4525,7 @@
   {
    "id": "otzi",
    "date": "1991",
-   "title": "Un homme de 5 000 ans sort d'un glacier",
+   "title": "Ötzi, un homme de 5 000 ans, sort d'un glacier",
    "text": "Ötzi est découvert par hasard dans les Alpes, à 3 210 mètres d'altitude. L'enquête a montré que cet homme avait été tué.",
    "url": "https://fr.wikipedia.org/wiki/%C3%96tzi",
    "theme": "histoire",
@@ -4551,7 +4551,7 @@
   {
    "id": "angkor",
    "date": "",
-   "title": "Un temple dessiné sur un drapeau",
+   "title": "Le temple d'Angkor est dessiné sur un drapeau",
    "text": "Angkor Vat figure sur le drapeau du Cambodge. Ce temple du XIIe siècle a d'abord été hindou, puis bouddhiste.",
    "url": "https://fr.wikipedia.org/wiki/Angkor_Vat",
    "theme": "histoire",
@@ -4575,7 +4575,7 @@
   {
    "id": "hatchep",
    "date": "",
-   "title": "Une femme pharaon",
+   "title": "Hatchepsout, une femme pharaon",
    "text": "Hatchepsout monte sur le trône d'Égypte vers 1479 avant J.-C. Elle règne en même temps que Thoutmôsis III, le fils de son époux.",
    "url": "https://fr.wikipedia.org/wiki/Hatchepsout",
    "theme": "histoire",
@@ -4587,7 +4587,7 @@
   {
    "id": "biblio",
    "date": "",
-   "title": "Un zoo à la bibliothèque",
+   "title": "Il y avait un zoo à la bibliothèque d'Alexandrie",
    "text": "Celle d'Alexandrie avait aussi un observatoire et des jardins. On ignore encore pourquoi elle a disparu.",
    "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_d%27Alexandrie",
    "theme": "histoire",
@@ -4599,7 +4599,7 @@
   {
    "id": "atlantropa",
    "date": "",
-   "title": "Il voulait faire baisser la Méditerranée",
+   "title": "Un architecte voulait faire baisser la Méditerranée",
    "text": "Dans les années 1920, l'architecte allemand Herman Sörgel imagine des barrages géants, dont un à Gibraltar, pour créer de nouvelles terres.",
    "url": "https://fr.wikipedia.org/wiki/Atlantropa",
    "theme": "histoire",
@@ -5567,7 +5567,7 @@
   {
    "id": "baleine",
    "date": "",
-   "title": "Aucun animal connu n'a été plus gros qu'elle",
+   "title": "La baleine bleue, le plus gros animal connu",
    "text": "La baleine bleue pèse en moyenne 130 tonnes. Dans l'état actuel des connaissances, elle bat même les dinosaures.",
    "url": "https://fr.wikipedia.org/wiki/Baleine_bleue",
    "theme": "nature",
@@ -5585,7 +5585,7 @@
   {
    "id": "axolotl",
    "date": "",
-   "title": "L'animal qui répare son cerveau",
+   "title": "L'axolotl peut réparer son cerveau",
    "text": "L'axolotl peut refaire pousser un œil perdu et recréer certaines parties de son cerveau. Et il passe en général sa vie entière à l'état de larve.",
    "url": "https://fr.wikipedia.org/wiki/Axolotl",
    "theme": "nature",
@@ -5596,7 +5596,7 @@
   {
    "id": "komodo",
    "date": "",
-   "title": "Des bébés dragons réfugiés dans les arbres",
+   "title": "Les bébés dragons de Komodo se réfugient dans les arbres",
    "text": "Le dragon de Komodo est le plus grand lézard vivant. Ses petits doivent grimper aux arbres pour échapper aux adultes cannibales.",
    "url": "https://fr.wikipedia.org/wiki/Dragon_de_Komodo",
    "theme": "nature",
@@ -5608,7 +5608,7 @@
   {
    "id": "guepard",
    "date": "",
-   "title": "112 km/h, mais quelques secondes",
+   "title": "Le guépard court à 112 km/h, mais quelques secondes",
    "text": "Le guépard est considéré comme l'animal terrestre le plus rapide du monde. Il ne tient sa vitesse maximale que quelques secondes.",
    "url": "https://fr.wikipedia.org/wiki/Gu%C3%A9pard",
    "theme": "nature",
@@ -5632,7 +5632,7 @@
   {
    "id": "ornitho",
    "date": "",
-   "title": "On a cru que cet animal était une blague",
+   "title": "On a cru que l'ornithorynque était une blague",
    "text": "Un bec de canard, une queue de castor, des œufs et du venin : en découvrant l'ornithorynque, bien des naturalistes européens ont cru à une plaisanterie.",
    "url": "https://fr.wikipedia.org/wiki/Ornithorynque",
    "theme": "nature",
@@ -5650,7 +5650,7 @@
   {
    "id": "pando",
    "date": "",
-   "title": "Une forêt qui n'est qu'un seul arbre",
+   "title": "Pando, une forêt qui n'est qu'un seul arbre",
    "text": "Dans l'Utah, Pando réunit plus de 40 000 peupliers, tous clones les uns des autres. Son nom veut dire « je m'étends » en latin.",
    "url": "https://fr.wikipedia.org/wiki/Pando_(arbre)",
    "theme": "nature",
@@ -5667,7 +5667,7 @@
   {
    "id": "rafflesia",
    "date": "",
-   "title": "La plus grande fleur du monde est un parasite",
+   "title": "La rafflesia, plus grande fleur du monde, est un parasite",
    "text": "Rafflesia arnoldii n'a pas de chlorophylle : elle vit aux dépens d'une autre plante.",
    "url": "https://fr.wikipedia.org/wiki/Rafflesia_arnoldii",
    "theme": "nature",
@@ -5678,7 +5678,7 @@
   {
    "id": "rattaupe",
    "date": "",
-   "title": "Un petit rongeur qui dépasse 30 ans",
+   "title": "Le rat-taupe nu peut dépasser 30 ans",
    "text": "Le rat-taupe nu d'Afrique de l'Est peut vivre plus de 30 ans en captivité. Il est aussi remarquable pour sa résistance aux cancers.",
    "url": "https://fr.wikipedia.org/wiki/Rat-taupe_nu",
    "theme": "nature",
@@ -5689,7 +5689,7 @@
   {
    "id": "requin",
    "date": "",
-   "title": "Un requin qui peut vivre plus de 250 ans",
+   "title": "Le requin du Groenland peut vivre plus de 250 ans",
    "text": "Le requin du Groenland est le vertébré qui vit le plus longtemps : son espérance de vie est estimée entre 272 et 510 ans.",
    "url": "https://fr.wikipedia.org/wiki/Requin_du_Groenland",
    "theme": "nature",
@@ -5707,7 +5707,7 @@
   {
    "id": "sterne",
    "date": "",
-   "title": "L'oiseau qui vit deux étés par an",
+   "title": "La sterne arctique vit deux étés par an",
    "text": "La sterne arctique passe des régions arctiques aux abords de l'Antarctique et retour, souvent 70 000 km par an. Elle vole huit mois sur douze.",
    "url": "https://fr.wikipedia.org/wiki/Sterne_arctique",
    "theme": "nature",
@@ -5719,7 +5719,7 @@
   {
    "id": "sequoia",
    "date": "",
-   "title": "L'arbre le plus gros n'est pas le plus haut",
+   "title": "Le séquoia géant est l'arbre le plus gros, pas le plus haut",
    "text": "Le séquoia géant de Californie est l'arbre le plus grand en volume. Son cousin, le séquoia à feuilles d'if, le dépasse en hauteur.",
    "url": "https://fr.wikipedia.org/wiki/S%C3%A9quoia_g%C3%A9ant",
    "theme": "nature",
@@ -5790,7 +5790,7 @@
   {
    "id": "tardigrade",
    "date": "",
-   "title": "Cette bestiole survit dans l'espace",
+   "title": "Le tardigrade survit dans l'espace",
    "text": "Le tardigrade mesure environ un millimètre au plus. Il supporte des températures de −272 à +150 °C et même le vide spatial.",
    "url": "https://fr.wikipedia.org/wiki/Tardigrada",
    "theme": "nature",
@@ -5820,7 +5820,7 @@
   {
    "id": "narval",
    "date": "",
-   "title": "La corne de licorne était une dent",
+   "title": "La corne de licorne était une dent de narval",
    "text": "Jusqu'au XVIIIe siècle, on attribuait à la licorne la longue dent torsadée du narval. Elle peut mesurer 3 m.",
    "url": "https://fr.wikipedia.org/wiki/Narval",
    "theme": "nature",
@@ -5868,8 +5868,8 @@
   {
    "id": "chauvesouris",
    "date": "",
-   "title": "Une espèce de mammifère sur cinq vole",
-   "text": "Ce sont les chauves-souris, avec près de 1 400 espèces. Elles sont les seuls mammifères à vraiment voler : les autres ne font que planer.",
+   "title": "Une espèce de mammifère sur cinq est une chauve-souris",
+   "text": "Il en existe près de 1 400 espèces. Elles sont les seuls mammifères à vraiment voler : les autres ne font que planer.",
    "url": "https://fr.wikipedia.org/wiki/Chiroptera",
    "theme": "nature",
    "quote": [
@@ -5880,7 +5880,7 @@
   {
    "id": "ambre",
    "date": "",
-   "title": "Un parfum sorti de l'intestin d'un cachalot",
+   "title": "L'ambre gris, un parfum sorti d'un cachalot",
    "text": "L'ambre gris se forme dans son ventre. Cette matière très parfumée est parfois retrouvée flottant sur l'océan.",
    "url": "https://fr.wikipedia.org/wiki/Ambre_gris",
    "theme": "nature",
@@ -5891,7 +5891,7 @@
   {
    "id": "tanuki",
    "date": "",
-   "title": "Le « chien » qui hiberne",
+   "title": "Le tanuki, un « chien » qui hiberne",
    "text": "Le chien viverrin est plus proche du renard. Il est le seul de sa famille à hiberner, et il fait le mort quand on l'attaque.",
    "url": "https://fr.wikipedia.org/wiki/Nyctereutes",
    "theme": "nature",
@@ -5903,7 +5903,7 @@
   {
    "id": "manchot",
    "date": "",
-   "title": "Une plongée à 535 m, sans bouteille",
+   "title": "Le manchot empereur plonge à 535 mètres",
    "text": "Le manchot empereur peut rester 18 minutes sous l'eau pour chasser. C'est le plus grand des manchots.",
    "url": "https://fr.wikipedia.org/wiki/Manchot_empereur",
    "theme": "nature",
@@ -5926,7 +5926,7 @@
   {
    "id": "cachalot",
    "date": "",
-   "title": "L'animal le plus bruyant du monde",
+   "title": "Le cachalot, animal le plus bruyant du monde",
    "text": "Les clics du cachalot sont les sons les plus forts produits par un animal. Ils lui servent à communiquer et à se repérer entre congénères.",
    "url": "https://fr.wikipedia.org/wiki/Grand_cachalot",
    "theme": "nature",
@@ -5950,7 +5950,7 @@
   {
    "id": "thylacine",
    "date": "",
-   "title": "Un « tigre » avec une poche",
+   "title": "Le thylacine, un « tigre » avec une poche",
    "text": "Le tigre de Tasmanie n'était ni un tigre ni un loup, mais un marsupial au pelage tigré. L'espèce est considérée comme éteinte depuis 1936.",
    "url": "https://fr.wikipedia.org/wiki/Thylacine",
    "theme": "nature",
@@ -5962,7 +5962,7 @@
   {
    "id": "archeo",
    "date": "",
-   "title": "Un dinosaure à plumes, longtemps pris pour un oiseau",
+   "title": "L'archéoptéryx, dinosaure à plumes pris pour un oiseau",
    "text": "L'archéoptéryx, long de moins de 60 cm, est le premier fossile découvert avec des plumes bien conservées. Sa place exacte reste discutée.",
    "url": "https://fr.wikipedia.org/wiki/Archaeopteryx",
    "theme": "nature",
@@ -5998,7 +5998,7 @@
   {
    "id": "coelacanthe",
    "date": "1938",
-   "title": "Un poisson qui a peu changé en 350 millions d'années",
+   "title": "Le cœlacanthe a peu changé en 350 millions d'années",
    "text": "Le premier cœlacanthe recensé est pêché en 1938 au large de l'Afrique. Il porte encore le vestige d'un poumon, hérité de ses ancêtres.",
    "url": "https://fr.wikipedia.org/wiki/Coelacanthiformes",
    "theme": "nature",
@@ -6082,8 +6082,8 @@
   {
    "id": "elena",
    "date": "",
-   "title": "Le plus petit oiseau pèse moins de 2 grammes",
-   "text": "C'est le mâle du colibri d'Elena, qui vit à Cuba. Il mesure 5 à 6 centimètres.",
+   "title": "Le colibri d'Elena pèse moins de 2 grammes",
+   "text": "C'est le poids du mâle, le plus petit oiseau du monde. Il vit à Cuba et mesure 5 à 6 centimètres.",
    "url": "https://fr.wikipedia.org/wiki/Colibri_d%27Elena",
    "theme": "nature",
    "quote": [
@@ -6106,7 +6106,7 @@
   {
    "id": "fennec",
    "date": "",
-   "title": "De grandes oreilles contre la chaleur",
+   "title": "Le fennec a de grandes oreilles contre la chaleur",
    "text": "Le fennec s'en sert pour se rafraîchir et pour repérer ses proies. C'est aussi la plus petite espèce sauvage de la famille des chiens.",
    "url": "https://fr.wikipedia.org/wiki/Fennec",
    "theme": "nature",
@@ -6142,7 +6142,7 @@
   {
    "id": "picvert",
    "date": "",
-   "title": "Un pic qui mange surtout par terre",
+   "title": "Le pic vert mange surtout par terre",
    "text": "Le pic vert descend au sol chercher des fourmis, qu'il attrape avec sa langue longue et collante. Son cri ressemble à un ricanement.",
    "url": "https://fr.wikipedia.org/wiki/Pic_vert",
    "theme": "nature",
@@ -6154,7 +6154,7 @@
   {
    "id": "kakapo",
    "date": "",
-   "title": "Le seul perroquet qui ne vole pas",
+   "title": "Le kakapo, seul perroquet qui ne vole pas",
    "text": "Le kakapo vit la nuit, en Nouvelle-Zélande. C'est aussi le plus lourd de tous les perroquets.",
    "url": "https://fr.wikipedia.org/wiki/Strigops_kakapo",
    "theme": "nature",
@@ -6166,7 +6166,7 @@
   {
    "id": "bombardier",
    "date": "",
-   "title": "Un insecte qui tire un liquide bouillant",
+   "title": "Le coléoptère bombardier tire un liquide bouillant",
    "text": "Le coléoptère bombardier mélange deux produits dans son abdomen et vise ses ennemis. Avalé par un crapaud, il peut se faire recracher vivant.",
    "url": "https://fr.wikipedia.org/wiki/Col%C3%A9opt%C3%A8re_bombardier",
    "theme": "nature",
@@ -6178,7 +6178,7 @@
   {
    "id": "welwitschia",
    "date": "",
-   "title": "Deux feuilles pour plus de mille ans",
+   "title": "La welwitschia : deux feuilles pour plus de mille ans",
    "text": "La welwitschia n'a que deux grandes feuilles, qui poussent toute sa vie. Certaines plantes ont entre 1 000 et 2 000 ans.",
    "url": "https://fr.wikipedia.org/wiki/Welwitschia_mirabilis",
    "theme": "nature",
@@ -6190,7 +6190,7 @@
   {
    "id": "ginkgo",
    "date": "",
-   "title": "Un arbre seul au monde",
+   "title": "Le ginkgo, un arbre seul au monde",
    "text": "Le ginkgo est le dernier survivant d'une lignée apparue il y a plus de 270 millions d'années. Il a passé les glaciations dans le sud de la Chine.",
    "url": "https://fr.wikipedia.org/wiki/Ginkgo_biloba",
    "theme": "nature",
@@ -6278,8 +6278,8 @@
   {
    "id": "repozone",
    "date": "16 septembre 1987",
-   "title": "Signature du protocole de Montréal",
-   "text": "Il protège la couche d'ozone.",
+   "title": "Le protocole de Montréal protège la couche d'ozone",
+   "text": "Cet accord est signé dans la ville canadienne de Montréal.",
    "url": "https://fr.wikipedia.org/wiki/Protocole_de_Montr%C3%A9al",
    "theme": "nature",
    "day": "09-16",
@@ -6318,7 +6318,7 @@
   {
    "id": "pigeonmigrateur",
    "date": "",
-   "title": "Des milliards d'oiseaux, puis plus un seul",
+   "title": "La tourte voyageuse : des milliards d'oiseaux, puis plus un seul",
    "text": "La tourte voyageuse peuplait l'Amérique du Nord. Elle est exterminée en quelques dizaines d'années, et la dernière meurt dans un zoo en 1914.",
    "url": "https://fr.wikipedia.org/wiki/Tourte_voyageuse",
    "theme": "nature",
@@ -6330,7 +6330,7 @@
   {
    "id": "rhytine",
    "date": "",
-   "title": "Découverte en 1741, disparue en 1768",
+   "title": "La rhytine, découverte en 1741, disparue en 1768",
    "text": "La rhytine de Steller, un grand mammifère marin, n'a survécu que vingt-sept ans à sa rencontre avec les naturalistes.",
    "url": "https://fr.wikipedia.org/wiki/Rhytine_de_Steller",
    "theme": "nature",
@@ -6366,8 +6366,8 @@
   {
    "id": "diable",
    "date": "",
-   "title": "Le plus grand marsupial carnivore du monde",
-   "text": "C'est le diable de Tasmanie. Il doit ce rang à la disparition du thylacine.",
+   "title": "Le diable de Tasmanie, plus grand marsupial carnivore",
+   "text": "Il doit ce rang à la disparition du thylacine.",
    "url": "https://fr.wikipedia.org/wiki/Diable_de_Tasmanie",
    "theme": "nature",
    "quote": [
@@ -6425,8 +6425,8 @@
   {
    "id": "tigre",
    "date": "",
-   "title": "Le plus grand félin sauvage n'est pas le lion",
-   "text": "C'est le tigre. Comme la plupart des félins, il vit le plus souvent seul.",
+   "title": "Le tigre, et non le lion, est le plus grand félin sauvage",
+   "text": "Comme la plupart des félins, il vit le plus souvent seul.",
    "url": "https://fr.wikipedia.org/wiki/Tigre",
    "theme": "nature",
    "quote": [
@@ -6437,7 +6437,7 @@
   {
    "id": "castor",
    "date": "",
-   "title": "Le plus gros rongeur d'Europe revient de loin",
+   "title": "Le castor, plus gros rongeur d'Europe, revient de loin",
    "text": "Le castor a failli disparaître. Protégé, notamment en France, il reconquiert une partie des cours d'eau.",
    "url": "https://fr.wikipedia.org/wiki/Castor_fiber",
    "theme": "nature",
@@ -6460,8 +6460,8 @@
   {
    "id": "autruche",
    "date": "",
-   "title": "Le plus grand oiseau du monde ne vole pas",
-   "text": "C'est l'autruche d'Afrique, un oiseau coureur.",
+   "title": "L'autruche, plus grand oiseau du monde, ne vole pas",
+   "text": "L'autruche d'Afrique est un oiseau coureur.",
    "url": "https://fr.wikipedia.org/wiki/Autruche_d%27Afrique",
    "theme": "nature",
    "quote": [
@@ -6497,7 +6497,7 @@
   {
    "id": "abeillemiel",
    "date": "",
-   "title": "Un pollinisateur présent sur six continents",
+   "title": "L'abeille européenne vit sur six continents",
    "text": "L'abeille européenne occupe désormais tous les continents, sauf l'Antarctique.",
    "url": "https://fr.wikipedia.org/wiki/Apis_mellifera",
    "theme": "nature",
@@ -6545,7 +6545,7 @@
   {
    "id": "wollemi",
    "date": "",
-   "title": "Un arbre resté inconnu jusqu'en 1994",
+   "title": "Le pin de Wollemi, un arbre inconnu jusqu'en 1994",
    "text": "Le pin de Wollemi pousse dans des gorges, à 200 km de Sydney. Il y en a moins d'une centaine.",
    "url": "https://fr.wikipedia.org/wiki/Wollemia_nobilis",
    "theme": "nature",
@@ -6855,7 +6855,7 @@
   {
    "id": "harfang",
    "date": "",
-   "title": "Cette chouette blanche est un hibou",
+   "title": "Le harfang, une chouette blanche, est un hibou",
    "text": "Le harfang des neiges a de petites aigrettes repliées sur la tête, presque invisibles.",
    "url": "https://fr.wikipedia.org/wiki/Harfang_des_neiges",
    "theme": "nature",
@@ -6879,7 +6879,7 @@
   {
    "id": "hyeneos",
    "date": "",
-   "title": "Elle digère même les os",
+   "title": "La hyène tachetée digère même les os",
    "text": "La hyène tachetée est surtout un chasseur puissant, capable de courir à 60 km/h.",
    "url": "https://fr.wikipedia.org/wiki/Hy%C3%A8ne_tachet%C3%A9e",
    "theme": "nature",
@@ -6891,8 +6891,8 @@
   {
    "id": "pangolin",
    "date": "",
-   "title": "Le seul mammifère couvert d'écailles",
-   "text": "C'est le pangolin. Il en existe huit espèces, en Afrique et en Asie.",
+   "title": "Le pangolin, seul mammifère couvert d'écailles",
+   "text": "Il en existe huit espèces, en Afrique et en Asie.",
    "url": "https://fr.wikipedia.org/wiki/Manidae",
    "theme": "nature",
    "quote": [
@@ -6903,7 +6903,7 @@
   {
    "id": "echidne",
    "date": "",
-   "title": "Un mammifère qui pond des œufs",
+   "title": "L'échidné, un mammifère qui pond des œufs",
    "text": "L'échidné a ce point commun avec l'ornithorynque. Il n'en reste que quatre espèces.",
    "url": "https://fr.wikipedia.org/wiki/%C3%89chidn%C3%A9",
    "theme": "nature",
@@ -6962,7 +6962,7 @@
   {
    "id": "orangoutan",
    "date": "",
-   "title": "Le grand singe qui préfère vivre seul",
+   "title": "L'orang-outan, le grand singe qui préfère vivre seul",
    "text": "Les orangs-outans sont les seuls grands singes à ne pas vivre en groupe.",
    "url": "https://fr.wikipedia.org/wiki/Orang-outan",
    "theme": "nature",
@@ -6986,7 +6986,7 @@
   {
    "id": "okapi",
    "date": "",
-   "title": "Le cousin de la girafe vit dans la forêt",
+   "title": "L'okapi, cousin de la girafe, vit dans la forêt",
    "text": "L'okapi est la seule autre branche de la famille. Il ne vit qu'en République démocratique du Congo.",
    "url": "https://fr.wikipedia.org/wiki/Okapi",
    "theme": "nature",
@@ -6998,7 +6998,7 @@
   {
    "id": "capybara",
    "date": "",
-   "title": "Le plus gros rongeur du monde pèse jusqu'à 91 kilos",
+   "title": "Le capybara, plus gros rongeur, pèse jusqu'à 91 kilos",
    "text": "Le capybara vit en Amérique du Sud. C'est aussi un très bon nageur.",
    "url": "https://fr.wikipedia.org/wiki/Hydrochoerus_hydrochaeris",
    "theme": "nature",
@@ -7010,7 +7010,7 @@
   {
    "id": "opossum",
    "date": "",
-   "title": "Un marsupial en Amérique du Nord",
+   "title": "L'opossum, un marsupial en Amérique du Nord",
    "text": "L'opossum de Virginie est le seul que l'on trouve au nord du Mexique.",
    "url": "https://fr.wikipedia.org/wiki/Didelphis_virginiana",
    "theme": "nature",
@@ -7022,7 +7022,7 @@
   {
    "id": "pterosaure",
    "date": "",
-   "title": "Des reptiles volants de 12 m d'envergure",
+   "title": "Des ptérosaures avaient 12 m d'envergure",
    "text": "Les plus grands ptérosaures pesaient peut-être plus de 300 kilos.",
    "url": "https://fr.wikipedia.org/wiki/Pterosauria",
    "theme": "nature",
@@ -7035,7 +7035,7 @@
   {
    "id": "ourscavernes",
    "date": "",
-   "title": "Un ours géant qui mangeait surtout des plantes",
+   "title": "L'ours des cavernes mangeait surtout des plantes",
    "text": "L'ours des cavernes s'est éteint il y a environ 24 000 ans. On a retrouvé la plupart de ses os dans des grottes.",
    "url": "https://fr.wikipedia.org/wiki/Ursus_spelaeus",
    "theme": "nature",
@@ -7047,7 +7047,7 @@
   {
    "id": "condor",
    "date": "",
-   "title": "3 mètres d'envergure au-dessus des montagnes",
+   "title": "Le condor des Andes a 3 mètres d'envergure",
    "text": "Le condor des Andes est le plus grand oiseau volant terrestre du monde.",
    "url": "https://fr.wikipedia.org/wiki/Condor_des_Andes",
    "theme": "nature",
@@ -7093,7 +7093,7 @@
   {
    "id": "faucon",
    "date": "",
-   "title": "Le rapace le plus rapide ne fait pas de nid",
+   "title": "Le faucon pèlerin ne fait pas de nid",
    "text": "Le faucon pèlerin, imbattable en piqué, niche surtout sur des falaises.",
    "url": "https://fr.wikipedia.org/wiki/Faucon_p%C3%A8lerin",
    "theme": "nature",
@@ -7105,7 +7105,7 @@
   {
    "id": "kiwi",
    "date": "",
-   "title": "L'oiseau qui porte le nom d'un fruit",
+   "title": "Le kiwi, un oiseau qui porte le nom d'un fruit",
    "text": "L'oiseau ne vole pas et ne vit qu'en Nouvelle-Zélande. Le fruit, lui, est originaire de Chine.",
    "url": "https://fr.wikipedia.org/wiki/Apterygiformes",
    "theme": "nature",
@@ -7116,8 +7116,8 @@
   {
    "id": "vipere",
    "date": "",
-   "title": "Les plus longs crochets de tous les serpents",
-   "text": "Ce sont ceux de la vipère du Gabon. C'est aussi elle qui produit le plus de venin.",
+   "title": "La vipère du Gabon a les plus longs crochets du monde",
+   "text": "C'est aussi le serpent qui produit le plus de venin.",
    "url": "https://fr.wikipedia.org/wiki/Vip%C3%A8re_du_Gabon",
    "theme": "nature",
    "quote": [
@@ -7128,7 +7128,7 @@
   {
    "id": "galapago",
    "date": "",
-   "title": "Une tortue de 422 kilos",
+   "title": "Aux Galápagos, une tortue de 422 kilos",
    "text": "Le record vient des tortues géantes des Galápagos. En moyenne, elles pèsent autour de 220 kilos.",
    "url": "https://fr.wikipedia.org/wiki/Tortue_g%C3%A9ante_des_Gal%C3%A1pagos",
    "theme": "nature",
@@ -7139,7 +7139,7 @@
   {
    "id": "yeux",
    "date": "",
-   "title": "Il regarde dans deux directions à la fois",
+   "title": "Le caméléon regarde dans deux directions à la fois",
    "text": "Les yeux du caméléon bougent chacun de leur côté.",
    "url": "https://fr.wikipedia.org/wiki/Chamaeleonidae",
    "theme": "nature",
@@ -7150,7 +7150,7 @@
   {
    "id": "cygne",
    "date": "",
-   "title": "Un oiseau de 10 kilos capable de voler",
+   "title": "Le cygne pèse 10 kilos, et il vole",
    "text": "Le cygne tuberculé est l'un des plus lourds. Son nom vient de la bosse qu'il a sur le bec.",
    "url": "https://fr.wikipedia.org/wiki/Cygne_tubercul%C3%A9",
    "theme": "nature",
@@ -7162,7 +7162,7 @@
   {
    "id": "paresseux",
    "date": "",
-   "title": "Il passe sa vie la tête en bas",
+   "title": "Le paresseux passe sa vie la tête en bas",
    "text": "Le paresseux est presque toujours suspendu à l'envers dans les arbres. Des cousins géants ont existé en Amérique.",
    "url": "https://fr.wikipedia.org/wiki/Paresseux",
    "theme": "nature",
@@ -7186,7 +7186,7 @@
   {
    "id": "morse",
    "date": "",
-   "title": "Jusqu'à deux tonnes sur la banquise",
+   "title": "Le morse pèse jusqu'à deux tonnes",
    "text": "Le morse vit dans l'Arctique, environ 40 ans. Seul l'éléphant de mer est plus gros, dans sa famille d'animaux.",
    "url": "https://fr.wikipedia.org/wiki/Morse_(animal)",
    "theme": "nature",
@@ -7198,7 +7198,7 @@
   {
    "id": "rorqual",
    "date": "",
-   "title": "Le deuxième plus grand animal de la planète",
+   "title": "Le rorqual commun, deuxième plus grand animal",
    "text": "Le rorqual commun mesure environ 20 mètres. Seule la baleine bleue le dépasse.",
    "url": "https://fr.wikipedia.org/wiki/Rorqual_commun",
    "theme": "nature",
@@ -7210,7 +7210,7 @@
   {
    "id": "rennes",
    "date": "",
-   "title": "Des rennes sauvages sur une île française",
+   "title": "Des rennes sauvages vivent aux îles Kerguelen",
    "text": "On les a introduits aux Kerguelen, dans le sud de l'océan Indien. Ils y vivent toujours.",
    "url": "https://fr.wikipedia.org/wiki/Rangifer_tarandus",
    "theme": "nature",
@@ -7233,8 +7233,8 @@
   {
    "id": "casoar",
    "date": "",
-   "title": "Peut-être le premier oiseau élevé par l'homme",
-   "text": "C'est le casoar, un grand oiseau coureur.",
+   "title": "Le casoar, peut-être le premier oiseau élevé par l'homme",
+   "text": "C'est un grand oiseau coureur.",
    "url": "https://fr.wikipedia.org/wiki/Casoar_%C3%A0_casque",
    "theme": "nature",
    "quote": [
@@ -7267,7 +7267,7 @@
   {
    "id": "silure",
    "date": "",
-   "title": "Un poisson de rivière de 130 kilos",
+   "title": "Le silure, un poisson de rivière de 130 kilos",
    "text": "Le silure peut dépasser 2,85 m. C'est le plus grand poisson d'eau douce d'Europe et d'Asie.",
    "url": "https://fr.wikipedia.org/wiki/Silure_glane",
    "theme": "nature",
@@ -7279,7 +7279,7 @@
   {
    "id": "goliath",
    "date": "",
-   "title": "La plus grande grenouille du monde pèse 3 kilos",
+   "title": "La grenouille goliath, plus grande du monde, pèse 3 kilos",
    "text": "La grenouille goliath vit en Afrique. Elle peut mesurer 30 cm.",
    "url": "https://fr.wikipedia.org/wiki/Conraua_goliath",
    "theme": "nature",
@@ -7291,7 +7291,7 @@
   {
    "id": "araigneeeau",
    "date": "",
-   "title": "Une araignée qui vit sous l'eau",
+   "title": "L'argyronète, une araignée qui vit sous l'eau",
    "text": "L'argyronète s'y fabrique une cloche remplie d'air. C'est la seule araignée vraiment aquatique.",
    "url": "https://fr.wikipedia.org/wiki/Argyroneta_aquatica",
    "theme": "nature",
@@ -7315,7 +7315,7 @@
   {
    "id": "versoie",
    "date": "",
-   "title": "Un fil de soie de plus d'un kilomètre",
+   "title": "Le ver à soie file plus d'un kilomètre de fil",
    "text": "Le ver à soie tisse son cocon d'un seul fil, long de 800 à 1 500 mètres.",
    "url": "https://fr.wikipedia.org/wiki/Bombyx_du_m%C3%BBrier",
    "theme": "nature",
@@ -7327,7 +7327,7 @@
   {
    "id": "bombyxsauvage",
    "date": "",
-   "title": "Un papillon qui n'existe pas à l'état sauvage",
+   "title": "Le papillon du ver à soie n'existe pas à l'état sauvage",
    "text": "Le bombyx du mûrier est né de l'élevage. Sa chenille est le ver à soie.",
    "url": "https://fr.wikipedia.org/wiki/Bombyx_du_m%C3%BBrier",
    "theme": "nature",
@@ -7339,7 +7339,7 @@
   {
    "id": "cigales",
    "date": "",
-   "title": "Elles sortent de terre tous les 13 ou 17 ans",
+   "title": "Des cigales sortent de terre tous les 13 ou 17 ans",
    "text": "Les cigales périodiques d'Amérique du Nord apparaissent alors en très grand nombre.",
    "url": "https://fr.wikipedia.org/wiki/Magicicada",
    "theme": "nature",
@@ -7350,7 +7350,7 @@
   {
    "id": "versdeterre",
    "date": "",
-   "title": "Les vers d'un hectare pèsent six ou sept vaches",
+   "title": "Les vers de terre d'un hectare pèsent six ou sept vaches",
    "text": "En Europe, cela fait près de deux tonnes de vers de terre par hectare.",
    "url": "https://fr.wikipedia.org/wiki/Lumbricina",
    "theme": "nature",
@@ -7398,7 +7398,7 @@
   {
    "id": "archer",
    "date": "",
-   "title": "Il chasse en crachant de l'eau",
+   "title": "Le poisson archer chasse en crachant de l'eau",
    "text": "Le poisson archer envoie un jet d'eau sur sa proie.",
    "url": "https://fr.wikipedia.org/wiki/Toxotes_jaculatrix",
    "theme": "nature",
@@ -7409,7 +7409,7 @@
   {
    "id": "torpille",
    "date": "",
-   "title": "Une raie qui envoie des décharges électriques",
+   "title": "La torpille, une raie qui envoie des décharges électriques",
    "text": "La torpille s'en sert pour se défendre ou pour attraper ses proies.",
    "url": "https://fr.wikipedia.org/wiki/Torpedo",
    "theme": "nature",
@@ -7421,7 +7421,7 @@
   {
    "id": "periophtalme",
    "date": "",
-   "title": "Un poisson qui sort de l'eau",
+   "title": "Le périophtalme, un poisson qui sort de l'eau",
    "text": "Le périophtalme passe du temps sur la vase, et même sur les branches de la mangrove.",
    "url": "https://fr.wikipedia.org/wiki/Periophthalmus",
    "theme": "nature",
@@ -7445,7 +7445,7 @@
   {
    "id": "protee",
    "date": "",
-   "title": "On le surnomme « poisson humain »",
+   "title": "Le protée est surnommé « poisson humain »",
    "text": "Le protée vit dans des grottes, dans le noir. Il doit ce nom à sa peau, qui ressemble à la nôtre.",
    "url": "https://fr.wikipedia.org/wiki/Prot%C3%A9e_anguillard",
    "theme": "nature",
@@ -7457,7 +7457,7 @@
   {
    "id": "espadon",
    "date": "",
-   "title": "Un tiers de sa longueur, c'est son bec",
+   "title": "Le bec de l'espadon fait un tiers de sa longueur",
    "text": "L'espadon peut dépasser deux mètres et 100 kilos.",
    "url": "https://fr.wikipedia.org/wiki/Espadon",
    "theme": "nature",
@@ -7493,7 +7493,7 @@
   {
    "id": "esturgeon",
    "date": "",
-   "title": "Le poisson du caviar peut dépasser 7 mètres",
+   "title": "L'esturgeon, poisson du caviar, peut dépasser 7 mètres",
    "text": "Certains esturgeons, comme le béluga, atteignent 7,5 m et 1 570 kilos.",
    "url": "https://fr.wikipedia.org/wiki/Acipenseridae",
    "theme": "nature",
@@ -7505,7 +7505,7 @@
   {
    "id": "anguille",
    "date": "",
-   "title": "Elle grandit en rivière et se reproduit en mer",
+   "title": "L'anguille grandit en rivière et se reproduit en mer",
    "text": "L'anguille d'Europe fait le trajet dans les deux sens au cours de sa vie.",
    "url": "https://fr.wikipedia.org/wiki/Anguilla_anguilla",
    "theme": "nature",
@@ -7529,8 +7529,8 @@
   {
    "id": "crabearaignee",
    "date": "",
-   "title": "Le plus grand cousin des insectes est un crabe",
-   "text": "C'est le crabe-araignée géant du Japon. Aucun crustacé, insecte ou araignée vivant n'est plus grand.",
+   "title": "Le crabe-araignée géant, plus grand cousin des insectes",
+   "text": "Il vit au Japon. Aucun crustacé, insecte ou araignée vivant n'est plus grand.",
    "url": "https://fr.wikipedia.org/wiki/Macrocheira_kaempferi",
    "theme": "nature",
    "quote": [
@@ -7587,7 +7587,7 @@
   {
    "id": "coccinelle",
    "date": "",
-   "title": "Le nombre de points ne donne pas l'âge",
+   "title": "Les points d'une coccinelle ne donnent pas son âge",
    "text": "Une coccinelle en a de 2 à 24, selon son espèce.",
    "url": "https://fr.wikipedia.org/wiki/Coccinellidae",
    "theme": "nature",
@@ -7644,7 +7644,7 @@
   {
    "id": "arumtitan",
    "date": "",
-   "title": "Une plante en fleur haute de 3 mètres",
+   "title": "L'arum titan, une plante en fleur haute de 3 mètres",
    "text": "L'ensemble de fleurs de l'arum titan est l'un des plus hauts du monde.",
    "url": "https://fr.wikipedia.org/wiki/Arum_titan",
    "theme": "nature",
@@ -7656,7 +7656,7 @@
   {
    "id": "nenuphar",
    "date": "",
-   "title": "Des feuilles assez solides pour les oiseaux",
+   "title": "Le nénuphar géant porte des oiseaux",
    "text": "Sur le nénuphar géant d'Amazonie, ils se posent pour pêcher.",
    "url": "https://fr.wikipedia.org/wiki/Victoria_amazonica",
    "theme": "nature",
@@ -7668,7 +7668,7 @@
   {
    "id": "lovelace",
    "date": "",
-   "title": "La première programmeuse, avant l'ordinateur",
+   "title": "Ada Lovelace, première programmeuse avant l'ordinateur",
    "text": "Ada Lovelace, fille du poète Lord Byron, décrit au XIXe siècle le premier programme informatique publié. La machine était celle de Charles Babbage.",
    "url": "https://fr.wikipedia.org/wiki/Ada_Lovelace",
    "theme": "sciences",
@@ -7679,7 +7679,7 @@
   {
    "id": "turing",
    "date": "",
-   "title": "Le héros secret de la guerre des codes",
+   "title": "Alan Turing, héros secret de la guerre des codes",
    "text": "Les machines d'Alan Turing aident à décrypter des milliers de messages allemands par jour. Le public ne l'apprend que dans les années 1970.",
    "url": "https://fr.wikipedia.org/wiki/Alan_Turing",
    "theme": "sciences",
@@ -7704,7 +7704,7 @@
   {
    "id": "betelgeuse",
    "date": "",
-   "title": "Cette étoile avalerait la Terre",
+   "title": "L'étoile Bételgeuse avalerait la Terre",
    "text": "Placée au centre du Système solaire, Bételgeuse s'étendrait au moins au-delà de l'orbite de Mars. Elle finira par exploser.",
    "url": "https://fr.wikipedia.org/wiki/B%C3%A9telgeuse",
    "theme": "sciences",
@@ -7717,7 +7717,7 @@
   {
    "id": "poix",
    "date": "",
-   "title": "L'expérience où il ne se passe presque rien",
+   "title": "La goutte de poix, une expérience où il ne se passe presque rien",
    "text": "Des scientifiques regardent couler de la poix, un liquide si visqueux qu'il semble solide. Il faut de nombreuses années.",
    "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_de_la_goutte_de_poix",
    "theme": "sciences",
@@ -7728,8 +7728,8 @@
   {
    "id": "tache",
    "date": "",
-   "title": "Une tempête plus grosse que la Terre",
-   "text": "C'est la Grande Tache rouge de Jupiter. Ses vents soufflent à environ 700 km/h, et celle que l'on voit s'est formée vers 1850.",
+   "title": "Sur Jupiter, une tempête plus grosse que la Terre",
+   "text": "C'est la Grande Tache rouge. Ses vents soufflent à environ 700 km/h, et celle que l'on voit s'est formée vers 1850.",
    "url": "https://fr.wikipedia.org/wiki/Grande_Tache_rouge",
    "theme": "sciences",
    "quote": [
@@ -7757,7 +7757,7 @@
   {
    "id": "anticythere",
    "date": "1901",
-   "title": "Un calculateur grec au fond de la mer",
+   "title": "Anticythère : un calculateur grec au fond de la mer",
    "text": "Une épave livre un mécanisme antique de bronze à dizaines d'engrenages, capable de calculer la position des astres. On n'en connaît qu'un seul.",
    "url": "https://fr.wikipedia.org/wiki/Machine_d%27Anticyth%C3%A8re",
    "theme": "sciences",
@@ -7769,7 +7769,7 @@
   {
    "id": "curie",
    "date": "",
-   "title": "La seule femme aux deux prix Nobel",
+   "title": "Marie Curie, seule femme aux deux prix Nobel",
    "text": "Marie Curie reçoit celui de physique en 1903, puis celui de chimie en 1911. Personne d'autre n'a été récompensé dans deux domaines scientifiques.",
    "url": "https://fr.wikipedia.org/wiki/Marie_Curie",
    "theme": "sciences",
@@ -7813,7 +7813,7 @@
   {
    "id": "penicilline",
    "date": "1928",
-   "title": "La moisissure qui soigne",
+   "title": "La pénicilline, une moisissure qui soigne",
    "text": "Alexander Fleming redécouvre la pénicilline, produite par des moisissures. Elle n'est utilisée comme traitement qu'à partir de 1941.",
    "url": "https://fr.wikipedia.org/wiki/P%C3%A9nicilline",
    "theme": "sciences",
@@ -7844,7 +7844,7 @@
   {
    "id": "petrov",
    "date": "1983",
-   "title": "L'homme qui n'a pas cru son ordinateur",
+   "title": "Stanislav Petrov n'a pas cru son ordinateur",
    "text": "Le système soviétique signale des missiles américains. L'officier Stanislav Petrov juge que c'est une fausse alerte. Il a raison.",
    "url": "https://fr.wikipedia.org/wiki/Stanislav_Petrov",
    "theme": "sciences",
@@ -7885,7 +7885,7 @@
   {
    "id": "ignobel",
    "date": "",
-   "title": "Un prix pour les recherches les plus loufoques",
+   "title": "Les Ig-Nobel priment les recherches les plus loufoques",
    "text": "Chaque année, les prix Ig-Nobel distinguent dix travaux qui font rire, puis réfléchir. De vrais lauréats du Nobel participent à la cérémonie.",
    "url": "https://fr.wikipedia.org/wiki/Prix_Ig-Nobel",
    "theme": "sciences",
@@ -7897,7 +7897,7 @@
   {
    "id": "halley",
    "date": "",
-   "title": "Rendez-vous avec la comète en 2061",
+   "title": "Rendez-vous avec la comète de Halley en 2061",
    "text": "Edmond Halley avait prédit le retour de cette comète pour 1758. Elle est revenue comme prévu. Son dernier passage date de 1986.",
    "url": "https://fr.wikipedia.org/wiki/Com%C3%A8te_de_Halley",
    "theme": "sciences",
@@ -7969,7 +7969,7 @@
   {
    "id": "aerogel",
    "date": "1931",
-   "title": "Un matériau né d'un pari",
+   "title": "L'aérogel, un solide très léger né d'un pari",
    "text": "Il fallait remplacer le liquide d'un gel par du gaz sans qu'il se rétracte. Steven Kistler y arrive et crée l'aérogel, un solide très léger.",
    "url": "https://fr.wikipedia.org/wiki/A%C3%A9rogel",
    "theme": "sciences",
@@ -7981,7 +7981,7 @@
   {
    "id": "radium",
    "date": "1917",
-   "title": "Les ouvrières empoisonnées par les montres",
+   "title": "Les ouvrières empoisonnées par le radium des montres",
    "text": "Aux États-Unis, elles peignent des aiguilles lumineuses avec du radium et tombent gravement malades. Cinq d'entre elles attaquent leur employeur.",
    "url": "https://fr.wikipedia.org/wiki/Radium_Girls",
    "theme": "sciences",
@@ -7993,7 +7993,7 @@
   {
    "id": "curiosity",
    "date": "2012",
-   "title": "Un robot de 899 kg sur Mars",
+   "title": "Le robot Curiosity, 899 kg, se pose sur Mars",
    "text": "Curiosity roule sur la planète rouge. L'une de ses caméras a été en partie conçue et fabriquée en France.",
    "url": "https://fr.wikipedia.org/wiki/Curiosity_(astromobile)",
    "theme": "sciences",
@@ -8004,7 +8004,7 @@
   {
    "id": "voyager",
    "date": "2026",
-   "title": "Une sonde à un jour-lumière de la Terre",
+   "title": "La sonde Voyager 1 est à un jour-lumière de la Terre",
    "text": "Lancée en 1977, Voyager 1 est le premier objet humain à dépasser cette distance : ses signaux mettent 24 heures à nous arriver.",
    "url": "https://fr.wikipedia.org/wiki/Voyager_1",
    "theme": "sciences",
@@ -8079,7 +8079,7 @@
   {
    "id": "tcheliabinsk",
    "date": "2013",
-   "title": "Un rocher d'au moins 6 000 tonnes explose dans le ciel",
+   "title": "Un météore explose dans le ciel de Tcheliabinsk",
    "text": "Son onde de choc fait des dégâts importants à Tcheliabinsk, en Russie. Un fragment d'environ 600 kg est retrouvé presque intact dans un lac gelé.",
    "url": "https://fr.wikipedia.org/wiki/M%C3%A9t%C3%A9ore_de_Tcheliabinsk",
    "theme": "sciences",
@@ -8104,7 +8104,7 @@
   {
    "id": "gamma",
    "date": "1967",
-   "title": "Des éclairs géants découverts par accident",
+   "title": "Les sursauts gamma découverts par accident",
    "text": "Les sursauts gamma semblent être les événements les plus lumineux de l'Univers après le Big Bang. On en observe environ un par jour, venus d'autres galaxies.",
    "url": "https://fr.wikipedia.org/wiki/Sursaut_gamma",
    "theme": "sciences",
@@ -8128,7 +8128,7 @@
   {
    "id": "lhc",
    "date": "",
-   "title": "Une machine de 27 km sous la frontière franco-suisse",
+   "title": "Le LHC, une machine de 27 km sous la frontière franco-suisse",
    "text": "Le LHC est l'accélérateur de particules le plus puissant jamais construit. Il occupe le tunnel circulaire de son prédécesseur.",
    "url": "https://fr.wikipedia.org/wiki/Grand_collisionneur_de_hadrons",
    "theme": "sciences",
@@ -8141,7 +8141,7 @@
   {
    "id": "higgs",
    "date": "2012",
-   "title": "Une particule attendue pendant 48 ans",
+   "title": "Le boson de Higgs, une particule attendue pendant 48 ans",
    "text": "L'existence du boson de Higgs est proposée en 1964. Il faut attendre 2012 et le LHC, un accélérateur géant, pour la confirmer.",
    "url": "https://fr.wikipedia.org/wiki/Boson_de_Higgs",
    "theme": "sciences",
@@ -8165,7 +8165,7 @@
   {
    "id": "mains",
    "date": "",
-   "title": "Il conseillait de se laver les mains, on l'a rejeté",
+   "title": "Semmelweis conseillait de se laver les mains, on l'a rejeté",
    "text": "Au XIXe siècle, le médecin Ignace Semmelweis montre que ce geste sauve des femmes après l'accouchement. Ses confrères refusent de le croire.",
    "url": "https://fr.wikipedia.org/wiki/Ignace_Philippe_Semmelweis",
    "theme": "sciences",
@@ -8177,7 +8177,7 @@
   {
    "id": "lamarr",
    "date": "",
-   "title": "Une star de cinéma derrière une idée du sans-fil",
+   "title": "Hedy Lamarr, star de cinéma derrière une idée du sans-fil",
    "text": "Hedy Lamarr invente avec un compositeur un moyen de coder des transmissions. Le principe sert aujourd'hui aux téléphones portables.",
    "url": "https://fr.wikipedia.org/wiki/Hedy_Lamarr",
    "theme": "sciences",
@@ -8189,8 +8189,8 @@
   {
    "id": "terechkova",
    "date": "1963",
-   "title": "Une femme seule dans l'espace",
-   "text": "Valentina Terechkova est la première à y aller. En près de trois jours, elle fait 48 fois le tour de la Terre.",
+   "title": "Valentina Terechkova, première femme dans l'espace",
+   "text": "En près de trois jours, elle fait 48 fois le tour de la Terre.",
    "url": "https://fr.wikipedia.org/wiki/Valentina_Terechkova",
    "theme": "sciences",
    "day": "06-16",
@@ -8215,7 +8215,7 @@
   {
    "id": "europe",
    "date": "",
-   "title": "Un océan caché sous la glace d'une lune ?",
+   "title": "Un océan sous la glace d'Europe, lune de Jupiter ?",
    "text": "Europe, une lune de Jupiter, a la surface la plus lisse connue. Des indices suggèrent dessous un océan d'environ 100 km de profondeur.",
    "url": "https://fr.wikipedia.org/wiki/Europe_(lune)",
    "theme": "sciences",
@@ -8227,7 +8227,7 @@
   {
    "id": "titan",
    "date": "",
-   "title": "Une lune où il pleut du méthane",
+   "title": "Sur Titan, il pleut du méthane",
    "text": "Titan tourne autour de Saturne. C'est la seule lune connue avec une atmosphère dense, et on y a découvert des lacs d'hydrocarbures.",
    "url": "https://fr.wikipedia.org/wiki/Titan_(lune)",
    "theme": "sciences",
@@ -8239,7 +8239,7 @@
   {
    "id": "olympus",
    "date": "",
-   "title": "Un volcan de plus de 21 km de haut",
+   "title": "Sur Mars, un volcan de plus de 21 km de haut",
    "text": "Olympus Mons se trouve sur Mars. C'est l'un des plus hauts reliefs connus du Système solaire.",
    "url": "https://fr.wikipedia.org/wiki/Olympus_Mons",
    "theme": "sciences",
@@ -8251,8 +8251,8 @@
   {
    "id": "jupiter",
    "date": "",
-   "title": "Une planète plus grosse que toutes les autres réunies",
-   "text": "C'est Jupiter, environ onze fois plus large que la Terre. Et elle tourne sur elle-même en moins de dix heures.",
+   "title": "Jupiter est plus grosse que toutes les autres planètes réunies",
+   "text": "Elle est environ onze fois plus large que la Terre. Et elle tourne sur elle-même en moins de dix heures.",
    "url": "https://fr.wikipedia.org/wiki/Jupiter_(plan%C3%A8te)",
    "theme": "sciences",
    "quote": [
@@ -8263,7 +8263,7 @@
   {
    "id": "johnson",
    "date": "",
-   "title": "Des « ordinateurs » en chair et en os",
+   "title": "À la NASA, les « ordinateurs » étaient des femmes",
    "text": "C'était le surnom des mathématiciennes de la NASA. L'une d'elles, Katherine Johnson, a calculé des trajectoires pour les premiers astronautes américains.",
    "url": "https://fr.wikipedia.org/wiki/Katherine_Johnson",
    "theme": "sciences",
@@ -8287,7 +8287,7 @@
   {
    "id": "neptune",
    "date": "1846",
-   "title": "Une planète trouvée par le calcul",
+   "title": "La planète Neptune a été trouvée par le calcul",
    "text": "Le Français Urbain Le Verrier calcule où doit se trouver Neptune. Un astronome la repère à un degré seulement de l'endroit prévu.",
    "url": "https://fr.wikipedia.org/wiki/Neptune_(plan%C3%A8te)",
    "theme": "sciences",
@@ -8767,7 +8767,7 @@
   {
    "id": "fermat",
    "date": "",
-   "title": "Un problème résolu après plus de trois siècles",
+   "title": "Le théorème de Fermat, résolu après plus de trois siècles",
    "text": "Pierre de Fermat l'avait énoncé dans la marge d'un livre. Andrew Wiles en donne la preuve en 1994.",
    "url": "https://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat",
    "theme": "sciences",
@@ -8819,7 +8819,7 @@
   {
    "id": "androm",
    "date": "",
-   "title": "Une galaxie visible sans télescope",
+   "title": "La galaxie d'Andromède se voit sans télescope",
    "text": "Andromède se trouve à environ 2,55 millions d'années-lumière. On peut la voir à l'œil nu depuis l'hémisphère nord.",
    "url": "https://fr.wikipedia.org/wiki/Galaxie_d%27Androm%C3%A8de",
    "theme": "sciences",
@@ -8843,7 +8843,7 @@
   {
    "id": "proxima",
    "date": "",
-   "title": "L'étoile la plus proche est à plus de 4 années-lumière",
+   "title": "Proxima, étoile la plus proche, est à plus de 4 années-lumière",
    "text": "Proxima du Centaure est notre voisine la plus proche, après le Soleil.",
    "url": "https://fr.wikipedia.org/wiki/Proxima_Centauri",
    "theme": "sciences",
@@ -8867,7 +8867,7 @@
   {
    "id": "exoplanetes",
    "date": "",
-   "title": "Plus de 8 000 planètes autour d'autres étoiles",
+   "title": "Plus de 8 000 exoplanètes autour d'autres étoiles",
    "text": "C'est ce que l'on en connaissait en février 2026. Les premières n'ont été détectées que dans les années 1990.",
    "url": "https://fr.wikipedia.org/wiki/Exoplan%C3%A8te",
    "theme": "sciences",
@@ -8891,7 +8891,7 @@
   {
    "id": "tailleiss",
    "date": "",
-   "title": "Une station de 420 tonnes dans l'espace",
+   "title": "La Station spatiale internationale pèse 420 tonnes",
    "text": "La Station spatiale internationale mesure 109 mètres d'envergure. C'est le plus grand objet jamais construit dans l'espace.",
    "url": "https://fr.wikipedia.org/wiki/Station_spatiale_internationale",
    "theme": "sciences",
@@ -8915,7 +8915,7 @@
   {
    "id": "apollo13",
    "date": "",
-   "title": "Une explosion sur la route de la Lune",
+   "title": "Apollo 13 : une explosion sur la route de la Lune",
    "text": "Un réservoir d'oxygène explose à bord d'Apollo 13. L'équipage renonce à la Lune et rentre sur Terre.",
    "url": "https://fr.wikipedia.org/wiki/Apollo_13",
    "theme": "sciences",
@@ -8952,7 +8952,7 @@
   {
    "id": "mendel",
    "date": "",
-   "title": "Le père de la génétique était moine",
+   "title": "Mendel, le père de la génétique, était moine",
    "text": "Gregor Mendel a découvert comment les gènes passent d'une génération à l'autre.",
    "url": "https://fr.wikipedia.org/wiki/Gregor_Mendel",
    "theme": "sciences",
@@ -8977,7 +8977,7 @@
   {
    "id": "edison",
    "date": "",
-   "title": "Plus de mille brevets pour un seul homme",
+   "title": "Thomas Edison a déposé plus de mille brevets",
    "text": "Thomas Edison est aussi l'un des principaux inventeurs du cinéma et de l'enregistrement du son.",
    "url": "https://fr.wikipedia.org/wiki/Thomas_Edison",
    "theme": "sciences",
@@ -9000,7 +9000,7 @@
   {
    "id": "aspirine",
    "date": "",
-   "title": "120 milliards de comprimés par an",
+   "title": "120 milliards de comprimés d'aspirine par an",
    "text": "C'est la consommation mondiale d'aspirine, soit environ 40 000 tonnes.",
    "url": "https://fr.wikipedia.org/wiki/Acide_ac%C3%A9tylsalicylique",
    "theme": "sciences",
@@ -9362,7 +9362,7 @@
   {
    "id": "huygens",
    "date": "14 janvier 2005",
-   "title": "Un engin se pose sur une lune de Saturne",
+   "title": "La sonde Huygens se pose sur Titan, lune de Saturne",
    "text": "Huygens atterrit sur Titan. C'est toujours l'atterrissage le plus lointain jamais réussi.",
    "url": "https://fr.wikipedia.org/wiki/Huygens_(sonde_spatiale)",
    "theme": "sciences",
@@ -9402,7 +9402,7 @@
   {
    "id": "chessboxing",
    "date": "",
-   "title": "Un sport qui mélange échecs et boxe",
+   "title": "Le chessboxing mélange échecs et boxe",
    "text": "Le chessboxing a d'abord été imaginé par l'auteur de BD Enki Bilal, en 1992. De vrais combats existent depuis les années 2000.",
    "url": "https://fr.wikipedia.org/wiki/Chessboxing",
    "theme": "sport",
@@ -9427,7 +9427,7 @@
   {
    "id": "fosbury",
    "date": "1968",
-   "title": "Il saute dos à la barre et gagne tout",
+   "title": "Dick Fosbury saute dos à la barre et gagne tout",
    "text": "Dick Fosbury devient champion olympique de saut en hauteur à Mexico avec son rouleau dorsal. Depuis, sa technique a remplacé l'ancienne.",
    "url": "https://fr.wikipedia.org/wiki/Dick_Fosbury",
    "theme": "sport",
@@ -9445,7 +9445,7 @@
   {
    "id": "pietri",
    "date": "1908",
-   "title": "Premier du marathon, puis disqualifié",
+   "title": "Dorando Pietri, premier du marathon puis disqualifié",
    "text": "Aux Jeux de Londres, l'Italien Dorando Pietri franchit la ligne en tête. On lui retire la victoire : il a été aidé dans les derniers hectomètres.",
    "url": "https://fr.wikipedia.org/wiki/Dorando_Pietri",
    "theme": "sport",
@@ -9463,7 +9463,7 @@
   {
    "id": "zatopek",
    "date": "1952",
-   "title": "Il gagne le premier marathon de sa vie",
+   "title": "Emil Zátopek gagne le premier marathon de sa vie",
    "text": "Aux Jeux d'Helsinki, Emil Zátopek remporte le 5 000 m, le 10 000 m, puis le marathon, qu'il n'avait jamais couru. Personne n'a refait ce triplé.",
    "url": "https://fr.wikipedia.org/wiki/Emil_Z%C3%A1topek",
    "theme": "sport",
@@ -9492,7 +9492,7 @@
   {
    "id": "comaneci",
    "date": "1976",
-   "title": "Un 10 parfait à 14 ans",
+   "title": "Nadia Comăneci : un 10 parfait en gymnastique à 14 ans",
    "text": "À Montréal, la Roumaine Nadia Comăneci obtient la première note parfaite de l'histoire de la gymnastique olympique.",
    "url": "https://fr.wikipedia.org/wiki/Nadia_Com%C4%83neci",
    "theme": "sport",
@@ -9510,7 +9510,7 @@
   {
    "id": "bradbury",
    "date": "2002",
-   "title": "Champion parce que les autres sont tombés",
+   "title": "Steven Bradbury, champion car les autres sont tombés",
    "text": "Le patineur australien Steven Bradbury devient champion olympique, en partie grâce aux chutes et disqualifications de ses rivaux lors de trois courses.",
    "url": "https://fr.wikipedia.org/wiki/Steven_Bradbury",
    "theme": "sport",
@@ -9547,7 +9547,7 @@
   {
    "id": "bolt",
    "date": "",
-   "title": "Trois records du monde pendant les mêmes Jeux",
+   "title": "Usain Bolt bat trois records du monde aux mêmes Jeux",
    "text": "Usain Bolt est le seul athlète à l'avoir fait. Il détient aussi le record du 100 m, en 9 s 58.",
    "url": "https://fr.wikipedia.org/wiki/Usain_Bolt",
    "theme": "sport",
@@ -9559,7 +9559,7 @@
   {
    "id": "isner",
    "date": "2010",
-   "title": "Un match de tennis de 11 heures",
+   "title": "John Isner gagne un match de tennis de 11 heures",
    "text": "À Wimbledon, John Isner bat Nicolas Mahut au bout de trois jours et de 183 jeux. Score du dernier set : 70 à 68.",
    "url": "https://fr.wikipedia.org/wiki/Match_Isner_-_Mahut_lors_du_tournoi_de_Wimbledon_2010",
    "theme": "sport",
@@ -9576,7 +9576,7 @@
   {
    "id": "eagle",
    "date": "1988",
-   "title": "Dernier, mais célèbre dans le monde entier",
+   "title": "Eddie l'Aigle, dernier en saut à ski mais célèbre",
    "text": "Premier sauteur à ski olympique britannique, Eddie « l'aigle » finit dernier de ses deux épreuves à Calgary. Il reste un symbole de l'échec héroïque.",
    "url": "https://fr.wikipedia.org/wiki/Michael_Edwards_(saut_%C3%A0_ski)",
    "theme": "sport",
@@ -9624,7 +9624,7 @@
   {
    "id": "coubertin",
    "date": "",
-   "title": "Il a dessiné les anneaux olympiques",
+   "title": "Pierre de Coubertin a dessiné les anneaux olympiques",
    "text": "Pierre de Coubertin a relancé les Jeux, mais il est aussi l'auteur de leur symbole. Il a présidé le Comité olympique jusqu'en 1925.",
    "url": "https://fr.wikipedia.org/wiki/Pierre_de_Coubertin",
    "theme": "sport",
@@ -9635,7 +9635,7 @@
   {
    "id": "bannister",
    "date": "",
-   "title": "Le premier à courir le mile sous 4 minutes",
+   "title": "Roger Bannister, premier à courir le mile sous 4 minutes",
    "text": "Le Britannique Roger Bannister est le premier athlète à passer sous cette barre. Un mile mesure un peu plus de 1,6 km.",
    "url": "https://fr.wikipedia.org/wiki/Roger_Bannister",
    "theme": "sport",
@@ -9647,7 +9647,7 @@
   {
    "id": "ali",
    "date": "1967",
-   "title": "Privé de boxe pour avoir refusé la guerre",
+   "title": "Mohamed Ali privé de boxe pour avoir refusé la guerre",
    "text": "Mohamed Ali refuse d'être enrôlé pour le Viêt Nam. Il perd son titre mondial et sa licence de boxe pendant près de quatre ans.",
    "url": "https://fr.wikipedia.org/wiki/Mohamed_Ali",
    "theme": "sport",
@@ -9659,7 +9659,7 @@
   {
    "id": "owens",
    "date": "1935",
-   "title": "Un saut que personne n'égale pendant 25 ans",
+   "title": "Jesse Owens : un saut en longueur inégalé pendant 25 ans",
    "text": "Jesse Owens bondit à 8,13 mètres en longueur. L'année suivante, il gagne quatre médailles d'or aux Jeux de Berlin.",
    "url": "https://fr.wikipedia.org/wiki/Jesse_Owens",
    "theme": "sport",
@@ -9671,7 +9671,7 @@
   {
    "id": "bernard",
    "date": "2009",
-   "title": "Un record de France, mais pas du monde",
+   "title": "Alain Bernard : record de France, mais pas du monde",
    "text": "Alain Bernard est le premier à nager le 100 m en moins de 47 secondes. Son temps n'est pas homologué comme record du monde, mais compte en France.",
    "url": "https://fr.wikipedia.org/wiki/Alain_Bernard",
    "theme": "sport",
@@ -9684,7 +9684,7 @@
   {
    "id": "bikila",
    "date": "1960",
-   "title": "Premier médaillé olympique éthiopien",
+   "title": "Abebe Bikila, premier médaillé olympique éthiopien",
    "text": "Abebe Bikila gagne le marathon des Jeux de 1960. Quatre ans plus tard, il recommence.",
    "url": "https://fr.wikipedia.org/wiki/Abebe_Bikila",
    "theme": "sport",
@@ -9696,7 +9696,7 @@
   {
    "id": "rimet",
    "date": "1970",
-   "title": "Trois victoires, et la Coupe est à toi",
+   "title": "Football : le Brésil garde la Coupe après trois victoires",
    "text": "Champion pour la troisième fois, le Brésil reçoit définitivement la Coupe Jules Rimet. Un nouveau trophée est mis en jeu dès l'édition suivante.",
    "url": "https://fr.wikipedia.org/wiki/Troph%C3%A9e_de_la_Coupe_du_monde_de_football",
    "theme": "sport",
@@ -9732,7 +9732,7 @@
   {
    "id": "mondial30",
    "date": "1930",
-   "title": "Une équipe rate son bateau pour la Coupe du monde",
+   "title": "L'Égypte rate son bateau pour la Coupe du monde",
    "text": "L'Égypte manque le départ et doit renoncer au tout premier Mondial, en Uruguay. Pour les Européens, l'aller seul prend deux semaines de bateau.",
    "url": "https://fr.wikipedia.org/wiki/Coupe_du_monde_de_football_1930",
    "theme": "sport",
@@ -9756,7 +9756,7 @@
   {
    "id": "merckx",
    "date": "",
-   "title": "625 courses gagnées par un seul cycliste",
+   "title": "Eddy Merckx a gagné 625 courses de vélo",
    "text": "Le Belge Eddy Merckx était surnommé « le Cannibale ». Il a aussi remporté cinq fois le Tour de France.",
    "url": "https://fr.wikipedia.org/wiki/Eddy_Merckx",
    "theme": "sport",
@@ -9767,7 +9767,7 @@
   {
    "id": "phelps",
    "date": "",
-   "title": "28 médailles olympiques pour un seul homme",
+   "title": "Michael Phelps a gagné 28 médailles olympiques",
    "text": "Le nageur américain Michael Phelps en a gagné 23 en or. En 2008, il remporte les huit épreuves auxquelles il participe.",
    "url": "https://fr.wikipedia.org/wiki/Michael_Phelps",
    "theme": "sport",
@@ -9792,7 +9792,7 @@
   {
    "id": "riner",
    "date": "",
-   "title": "154 combats gagnés d'affilée",
+   "title": "Teddy Riner a gagné 154 combats de judo d'affilée",
    "text": "C'est la série du judoka français Teddy Riner. Il avait commencé le judo à 5 ans.",
    "url": "https://fr.wikipedia.org/wiki/Teddy_Riner",
    "theme": "sport",
@@ -9804,7 +9804,7 @@
   {
    "id": "bonaly",
    "date": "",
-   "title": "Un salto arrière, réception sur un pied",
+   "title": "Surya Bonaly : un salto en patins, réception sur un pied",
    "text": "Cette figure de patinage porte le nom de celle qui l'a créée : la Française Surya Bonaly.",
    "url": "https://fr.wikipedia.org/wiki/Surya_Bonaly",
    "theme": "sport",
@@ -9828,7 +9828,7 @@
   {
    "id": "biathlon",
    "date": "",
-   "title": "Skier vite, puis viser calmement",
+   "title": "Le biathlon : skier vite, puis viser calmement",
    "text": "Le biathlon mélange ski de fond et tir à la carabine. Il est d'origine militaire et figure aux Jeux olympiques depuis 1960.",
    "url": "https://fr.wikipedia.org/wiki/Biathlon",
    "theme": "sport",
@@ -9853,7 +9853,7 @@
   {
    "id": "sables",
    "date": "",
-   "title": "250 km à pied dans le désert",
+   "title": "Marathon des Sables : 250 km à pied dans le désert",
    "text": "Le Marathon des Sables se court au Maroc en six étapes. Les participants doivent transporter toute leur nourriture.",
    "url": "https://fr.wikipedia.org/wiki/Marathon_des_Sables",
    "theme": "sport",
@@ -9866,7 +9866,7 @@
   {
    "id": "bogues",
    "date": "",
-   "title": "1,60 mètre et joueur de NBA",
+   "title": "Muggsy Bogues, 1,60 mètre et joueur de NBA",
    "text": "Muggsy Bogues est le plus petit joueur de l'histoire du championnat américain de basket.",
    "url": "https://fr.wikipedia.org/wiki/Muggsy_Bogues",
    "theme": "sport",
@@ -9878,7 +9878,7 @@
   {
    "id": "ostermeyer",
    "date": "1948",
-   "title": "Pianiste et double championne olympique",
+   "title": "Micheline Ostermeyer, pianiste et championne olympique",
    "text": "La Française Micheline Ostermeyer gagne deux médailles d'or et une de bronze aux Jeux de Londres. Elle joue aussi du piano.",
    "url": "https://fr.wikipedia.org/wiki/Micheline_Ostermeyer",
    "theme": "sport",
@@ -9890,7 +9890,7 @@
   {
    "id": "milon",
    "date": "",
-   "title": "Vainqueur parce que personne n'est venu",
+   "title": "Le lutteur Milon gagne car personne n'est venu",
    "text": "Le lutteur grec Milon de Crotone gagne un jour faute d'adversaire. Les Grecs appelaient cela une « victoire sans poussière ».",
    "url": "https://fr.wikipedia.org/wiki/Milon_de_Crotone",
    "theme": "sport",
@@ -9902,7 +9902,7 @@
   {
    "id": "lenglen",
    "date": "",
-   "title": "181 victoires d'affilée au tennis",
+   "title": "Suzanne Lenglen : 181 victoires d'affilée au tennis",
    "text": "C'est la série de la Française Suzanne Lenglen, surnommée « la Divine ». Un court de Roland-Garros porte son nom.",
    "url": "https://fr.wikipedia.org/wiki/Suzanne_Lenglen",
    "theme": "sport",
@@ -9914,7 +9914,7 @@
   {
    "id": "fontaine",
    "date": "1958",
-   "title": "13 buts en une seule Coupe du monde",
+   "title": "Just Fontaine : 13 buts en une seule Coupe du monde",
    "text": "Le Français Just Fontaine les marque en Suède, où la France atteint la demi-finale.",
    "url": "https://fr.wikipedia.org/wiki/Just_Fontaine",
    "theme": "sport",
@@ -9926,7 +9926,7 @@
   {
    "id": "yachine",
    "date": "1963",
-   "title": "Le seul gardien de but Ballon d'or",
+   "title": "Lev Yachine, seul gardien de but Ballon d'or",
    "text": "Lev Yachine jouait tout en noir pour l'URSS. On l'appelait « l'Araignée noire ».",
    "url": "https://fr.wikipedia.org/wiki/Lev_Yachine",
    "theme": "sport",
@@ -9962,7 +9962,7 @@
   {
    "id": "poing",
    "date": "1968",
-   "title": "Un poing levé sur le podium",
+   "title": "Jeux de Mexico : un poing levé sur le podium",
    "text": "À Mexico, les Américains Tommie Smith et John Carlos protestent ainsi contre les discriminations envers les Noirs. Le troisième homme, blanc, porte un badge pour les soutenir.",
    "url": "https://fr.wikipedia.org/wiki/Tommie_Smith",
    "theme": "sport",
@@ -9974,7 +9974,7 @@
   {
    "id": "vendee",
    "date": "",
-   "title": "Autour du monde, seul et sans escale",
+   "title": "Le Vendée Globe : autour du monde, seul et sans escale",
    "text": "Le Vendée Globe part et arrive aux Sables-d'Olonne. Le record est de 64 jours, mais les plus lents peuvent mettre plus de 150 jours.",
    "url": "https://fr.wikipedia.org/wiki/Vend%C3%A9e_Globe",
    "theme": "sport",
@@ -9987,8 +9987,8 @@
   {
    "id": "tabei",
    "date": "1975",
-   "title": "La première femme au sommet de l'Everest",
-   "text": "C'est l'alpiniste japonaise Junko Tabei, le 16 mai 1975, à 35 ans.",
+   "title": "Junko Tabei, première femme au sommet de l'Everest",
+   "text": "L'alpiniste japonaise y arrive le 16 mai 1975, à 35 ans.",
    "url": "https://fr.wikipedia.org/wiki/Junko_Tabei",
    "theme": "sport",
    "day": "05-16",
@@ -10000,7 +10000,7 @@
   {
    "id": "hillary",
    "date": "",
-   "title": "Le pôle Nord, le pôle Sud et l'Everest",
+   "title": "Edmund Hillary a atteint les deux pôles et l'Everest",
    "text": "Edmund Hillary est la première personne à avoir atteint les trois. Il était néo-zélandais.",
    "url": "https://fr.wikipedia.org/wiki/Edmund_Hillary",
    "theme": "sport",
@@ -10012,7 +10012,7 @@
   {
    "id": "rudolph",
    "date": "1960",
-   "title": "Trois médailles d'or en sprint à Rome",
+   "title": "Wilma Rudolph : trois médailles d'or en sprint à Rome",
    "text": "À 20 ans, l'Américaine Wilma Rudolph gagne le 100 mètres, le 200 mètres et le relais.",
    "url": "https://fr.wikipedia.org/wiki/Wilma_Rudolph",
    "theme": "sport",
@@ -10024,7 +10024,7 @@
   {
    "id": "longo",
    "date": "",
-   "title": "38 records du monde à vélo",
+   "title": "Jeannie Longo a battu 38 records du monde à vélo",
    "text": "La cycliste Jeannie Longo a aussi participé aux Jeux olympiques de 1984 à 2008.",
    "url": "https://fr.wikipedia.org/wiki/Jeannie_Longo",
    "theme": "sport",
@@ -10048,7 +10048,7 @@
   {
    "id": "calcio",
    "date": "",
-   "title": "27 joueurs par équipe, et presque aucune règle",
+   "title": "Le calcio florentin : 27 joueurs et presque aucune règle",
    "text": "Le calcio florentin mêle jeu de balle et lutte. Né à la Renaissance, il oppose encore chaque année quatre quartiers de Florence.",
    "url": "https://fr.wikipedia.org/wiki/Calcio_florentin",
    "theme": "sport",
@@ -10072,7 +10072,7 @@
   {
    "id": "kabaddi",
    "date": "",
-   "title": "Un sport où il faut retenir son souffle",
+   "title": "Le kabaddi, un sport où il faut retenir son souffle",
    "text": "Au kabaddi, l'attaquant devait répéter le mot « kabaddi » dans le camp adverse, de façon à ne pas pouvoir reprendre son souffle.",
    "url": "https://fr.wikipedia.org/wiki/Kabaddi",
    "theme": "sport",
@@ -10133,7 +10133,7 @@
   {
    "id": "bossaball",
    "date": "2004",
-   "title": "Du volley avec un trampoline de chaque côté",
+   "title": "Le bossaball, du volley avec des trampolines",
    "text": "Le bossaball, inventé en Belgique, se joue sur un terrain gonflable. Il emprunte aussi au football et à la gymnastique.",
    "url": "https://fr.wikipedia.org/wiki/Bossaball",
    "theme": "sport",
@@ -10527,7 +10527,7 @@
   {
    "id": "panenkapen",
    "date": "",
-   "title": "Le penalty tout en douceur",
+   "title": "La panenka, un penalty tout en douceur",
    "text": "En 1976, Antonín Panenka pique son ballon au centre du but et offre l'Euro à la Tchécoslovaquie. Le geste porte son nom.",
    "url": "https://fr.wikipedia.org/wiki/Panenka",
    "theme": "sport",
@@ -10553,7 +10553,7 @@
   {
    "id": "poupou",
    "date": "",
-   "title": "Huit podiums, jamais de maillot jaune",
+   "title": "Raymond Poulidor : huit podiums du Tour, jamais en jaune",
    "text": "Raymond Poulidor n'a pas porté une seule fois le maillot jaune du Tour. Il y détient pourtant le record de podiums.",
    "url": "https://fr.wikipedia.org/wiki/Raymond_Poulidor",
    "theme": "sport",
@@ -10565,7 +10565,7 @@
   {
    "id": "beamon",
    "date": "",
-   "title": "Un saut trop long pour l'appareil de mesure",
+   "title": "Bob Beamon saute trop loin pour l'appareil de mesure",
    "text": "En 1968, Bob Beamon saute 8,90 m. Le viseur n'est pas prévu pour ça : les officiels sortent le décamètre.",
    "url": "https://fr.wikipedia.org/wiki/Bob_Beamon",
    "theme": "sport",
@@ -10589,7 +10589,7 @@
   {
    "id": "messner",
    "date": "",
-   "title": "Le premier à gravir les 14 plus hauts sommets",
+   "title": "Messner, premier à gravir les 14 plus hauts sommets",
    "text": "Tous dépassent 8 000 mètres. L'Italien Reinhold Messner termine la série en octobre 1986.",
    "url": "https://fr.wikipedia.org/wiki/Reinhold_Messner",
    "theme": "sport",
@@ -10601,7 +10601,7 @@
   {
    "id": "baumgartner",
    "date": "",
-   "title": "Plus vite que le son, sans avion",
+   "title": "Felix Baumgartner tombe plus vite que le son",
    "text": "En 2012, Felix Baumgartner saute de près de 39 km d'altitude. Il atteint 1 357,6 km/h en chute libre.",
    "url": "https://fr.wikipedia.org/wiki/Felix_Baumgartner",
    "theme": "sport",
@@ -10613,7 +10613,7 @@
   {
    "id": "mayol",
    "date": "",
-   "title": "100 mètres sous l'eau sans respirer",
+   "title": "Jacques Mayol, à 100 mètres sous l'eau sans respirer",
    "text": "Jacques Mayol est le premier à atteindre cette profondeur, en 1976. Il s'aidait d'une méditation inspirée du yoga.",
    "url": "https://fr.wikipedia.org/wiki/Jacques_Mayol",
    "theme": "sport",
@@ -10625,7 +10625,7 @@
   {
    "id": "gretzky",
    "date": "",
-   "title": "Un numéro que plus aucun club ne peut donner",
+   "title": "Hockey : plus personne ne peut porter le 99 de Gretzky",
    "text": "Le 99 de Wayne Gretzky a été retiré dans toutes les équipes de la grande ligue nord-américaine de hockey sur glace.",
    "url": "https://fr.wikipedia.org/wiki/Wayne_Gretzky",
    "theme": "sport",
@@ -10663,7 +10663,7 @@
   {
    "id": "latynina",
    "date": "",
-   "title": "Un record de médailles tenu pendant 48 ans",
+   "title": "Larissa Latynina, un record de médailles tenu 48 ans",
    "text": "La gymnaste Larissa Latynina en a gagné 18 aux Jeux. Michael Phelps ne la dépasse qu'en 2012.",
    "url": "https://fr.wikipedia.org/wiki/Larissa_Latynina",
    "theme": "sport",
@@ -10674,7 +10674,7 @@
   {
    "id": "dityatin",
    "date": "",
-   "title": "Huit médailles en une seule édition des Jeux",
+   "title": "Le gymnaste Dityatin gagne huit médailles aux mêmes Jeux",
    "text": "Le gymnaste Aleksandr Dityatin réussit l'exploit à Moscou, en 1980. Seul Michael Phelps l'a égalé.",
    "url": "https://fr.wikipedia.org/wiki/Aleksandr_Dityatin",
    "theme": "sport",
@@ -10687,7 +10687,7 @@
   {
    "id": "bubka",
    "date": "",
-   "title": "35 records du monde pour un perchiste",
+   "title": "Le perchiste Sergueï Bubka a battu 35 records du monde",
    "text": "Sergueï Bubka est aussi le premier à franchir six mètres. C'était en 1985, à Paris.",
    "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Bubka",
    "theme": "sport",
@@ -10699,7 +10699,7 @@
   {
    "id": "tyson",
    "date": "",
-   "title": "Champion du monde des lourds à 20 ans",
+   "title": "Mike Tyson, champion du monde des lourds à 20 ans",
    "text": "Mike Tyson reste le plus jeune boxeur à avoir gagné ce titre. Il avait 20 ans, 4 mois et 23 jours.",
    "url": "https://fr.wikipedia.org/wiki/Mike_Tyson",
    "theme": "sport",
@@ -10711,7 +10711,7 @@
   {
    "id": "borg",
    "date": "",
-   "title": "Il prend sa retraite à 26 ans",
+   "title": "Le tennisman Björn Borg prend sa retraite à 26 ans",
    "text": "Björn Borg a déjà gagné onze tournois du Grand Chelem quand il s'arrête d'un coup.",
    "url": "https://fr.wikipedia.org/wiki/Bj%C3%B6rn_Borg",
    "theme": "sport",
@@ -10723,7 +10723,7 @@
   {
    "id": "navratilova",
    "date": "",
-   "title": "74 matchs de tennis gagnés à la suite",
+   "title": "Martina Navrátilová gagne 74 matchs de tennis à la suite",
    "text": "Martina Navrátilová a aussi remporté 59 titres du Grand Chelem, en comptant le double.",
    "url": "https://fr.wikipedia.org/wiki/Martina_Navr%C3%A1tilov%C3%A1",
    "theme": "sport",
@@ -10748,7 +10748,7 @@
   {
    "id": "kelly",
    "date": "",
-   "title": "Le même tournoi de surf gagné 30 ans plus tard",
+   "title": "Kelly Slater regagne un tournoi de surf 30 ans plus tard",
    "text": "Kelly Slater remporte le Pipeline à 50 ans, trente ans après sa première victoire là-bas.",
    "url": "https://fr.wikipedia.org/wiki/Kelly_Slater",
    "theme": "sport",
@@ -10760,7 +10760,7 @@
   {
    "id": "kahanamoku",
    "date": "",
-   "title": "Champion de natation, surfeur et acteur",
+   "title": "Duke Kahanamoku, champion de natation, surfeur et acteur",
    "text": "L'Hawaïen Duke Kahanamoku est champion olympique du 100 mètres nage libre en 1912, puis encore en 1920.",
    "url": "https://fr.wikipedia.org/wiki/Duke_Kahanamoku",
    "theme": "sport",
@@ -10772,7 +10772,7 @@
   {
    "id": "bjorndalen",
    "date": "",
-   "title": "À 41 ans, il gagne encore en Coupe du monde",
+   "title": "Biathlon : à 41 ans, Bjørndalen gagne en Coupe du monde",
    "text": "Le biathlète norvégien Ole Einar Bjørndalen compte 115 victoires avec les relais.",
    "url": "https://fr.wikipedia.org/wiki/Ole_Einar_Bj%C3%B8rndalen",
    "theme": "sport",
@@ -10784,7 +10784,7 @@
   {
    "id": "fischer",
    "date": "",
-   "title": "Champion d'échecs des États-Unis à 14 ans",
+   "title": "Bobby Fischer, champion d'échecs américain à 14 ans",
    "text": "Bobby Fischer devient champion du monde en 1972, contre le Soviétique Boris Spassky, en pleine guerre froide.",
    "url": "https://fr.wikipedia.org/wiki/Bobby_Fischer",
    "theme": "sport",
@@ -10796,7 +10796,7 @@
   {
    "id": "webbellis",
    "date": "",
-   "title": "Un trophée au nom d'une légende",
+   "title": "La Coupe du monde de rugby porte le nom d'une légende",
    "text": "William Webb Ellis aurait inventé le rugby. C'est une légende, mais la Coupe du monde de rugby porte bien son nom.",
    "url": "https://fr.wikipedia.org/wiki/Coupe_Webb_Ellis",
    "theme": "sport",
@@ -10822,7 +10822,7 @@
   {
    "id": "quinze",
    "date": "",
-   "title": "Un tournoi gagné sans changer un seul joueur",
+   "title": "Rugby : la France gagne le Tournoi sans changer un joueur",
    "text": "En 1977, les mêmes quinze Français jouent les quatre matchs du Tournoi en entier. Ils réussissent le grand chelem.",
    "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Rives",
    "theme": "sport",
@@ -10859,7 +10859,7 @@
   {
    "id": "sotomayor",
    "date": "",
-   "title": "89 fois au-dessus de 2,35 m",
+   "title": "Javier Sotomayor a sauté 89 fois plus de 2,35 m",
    "text": "Le Cubain Javier Sotomayor est aussi passé 21 fois au-dessus de 2,40 m, en saut en hauteur.",
    "url": "https://fr.wikipedia.org/wiki/Javier_Sotomayor",
    "theme": "sport",
@@ -10871,7 +10871,7 @@
   {
    "id": "blanco",
    "date": "",
-   "title": "Le « Pelé du rugby » est né au Venezuela",
+   "title": "Serge Blanco, le « Pelé du rugby », est né au Venezuela",
    "text": "Serge Blanco, l'une des légendes du XV de France, a vu le jour à Caracas.",
    "url": "https://fr.wikipedia.org/wiki/Serge_Blanco",
    "theme": "sport",
@@ -10883,7 +10883,7 @@
   {
    "id": "thorpe",
    "date": "",
-   "title": "Champion du monde de natation à 15 ans",
+   "title": "Ian Thorpe, champion du monde de natation à 15 ans",
    "text": "L'Australien Ian Thorpe gagne le 400 mètres nage libre en 1998. Il est alors le plus jeune champion du monde de l'histoire.",
    "url": "https://fr.wikipedia.org/wiki/Ian_Thorpe",
    "theme": "sport",
@@ -10895,7 +10895,7 @@
   {
    "id": "destivelle",
    "date": "",
-   "title": "Seule, en hiver, sur trois faces nord",
+   "title": "Catherine Destivelle, seule en hiver sur trois faces nord",
    "text": "Catherine Destivelle est la première femme à gravir ainsi les trois grandes faces nord des Alpes.",
    "url": "https://fr.wikipedia.org/wiki/Catherine_Destivelle",
    "theme": "sport",
@@ -10907,7 +10907,7 @@
   {
    "id": "aikidosans",
    "date": "",
-   "title": "Un art martial presque sans compétition",
+   "title": "L'aïkido, un art martial presque sans compétition",
    "text": "En aïkido, une seule école organise des combats officiels.",
    "url": "https://fr.wikipedia.org/wiki/A%C3%AFkido",
    "theme": "sport",
@@ -10945,7 +10945,7 @@
   {
    "id": "deuxcourses",
    "date": "",
-   "title": "Il finit une course et repart huit heures après",
+   "title": "Anquetil finit une course et repart huit heures après",
    "text": "En 1965, Jacques Anquetil gagne le Dauphiné libéré, puis enchaîne avec Bordeaux-Paris. Il la gagne aussi.",
    "url": "https://fr.wikipedia.org/wiki/Jacques_Anquetil",
    "theme": "sport",
@@ -10957,7 +10957,7 @@
   {
    "id": "indurain",
    "date": "",
-   "title": "Cinq Tours de France gagnés d'affilée",
+   "title": "Miguel Indurain gagne cinq Tours de France d'affilée",
    "text": "L'Espagnol Miguel Indurain est le seul à avoir réussi cette série.",
    "url": "https://fr.wikipedia.org/wiki/Miguel_Indurain",
    "theme": "sport",
@@ -11361,7 +11361,7 @@
   {
    "id": "sartre",
    "date": "1964",
-   "title": "Il refuse le prix Nobel",
+   "title": "Jean-Paul Sartre refuse le prix Nobel",
    "text": "Jean-Paul Sartre dit non au Nobel de littérature. Il refusait depuis toujours les honneurs officiels.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-literature/",
    "theme": "arts",
@@ -11397,7 +11397,7 @@
   {
    "id": "deuxcoups",
    "date": "",
-   "title": "Une perle peinte en deux coups de pinceau",
+   "title": "Vermeer peint une perle en deux coups de pinceau",
    "text": "Celle de Vermeer n'a même pas d'attache. Elle est trop grosse pour être vraie : c'est sans doute une imitation.",
    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring",
    "theme": "arts",
@@ -11415,7 +11415,7 @@
   {
    "id": "chardonneret",
    "date": "1654",
-   "title": "Un petit oiseau et une énorme explosion",
+   "title": "Le peintre du « Chardonneret » meurt dans une explosion",
    "text": "Carel Fabritius peint « Le Chardonneret ». La même année, il est tué à 32 ans quand un entrepôt de poudre explose à Delft.",
    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/605-the-goldfinch/",
    "theme": "arts",
@@ -11433,7 +11433,7 @@
   {
    "id": "taureau",
    "date": "",
-   "title": "Ce taureau célèbre n'a jamais existé",
+   "title": "Le taureau de Paulus Potter n'a jamais existé",
    "text": "Le peintre Paulus Potter l'a composé à partir de plusieurs bêtes. Ses cornes ont deux ans, ses dents trois ou quatre.",
    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/136-the-bull/",
    "theme": "arts",
@@ -11451,7 +11451,7 @@
   {
    "id": "manteau",
    "date": "1632",
-   "title": "Le mort du tableau avait volé un manteau",
+   "title": "Rembrandt a peint un voleur de manteau pendu",
    "text": "Dans « La Leçon d'anatomie », Rembrandt peint un vrai condamné, Aris Kindt. Il venait d'être pendu.",
    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/146-the-anatomy-lesson-of-dr-nicolaes-tulp/",
    "theme": "arts",
@@ -11469,7 +11469,7 @@
   {
    "id": "clocher",
    "date": "",
-   "title": "Vermeer a déplacé un clocher",
+   "title": "Vermeer a déplacé un clocher dans sa « Vue de Delft »",
    "text": "Dans sa « Vue de Delft », il pousse la flèche de l'église vers le centre. En vrai, elle était un peu plus à droite.",
    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/92-view-of-delft/",
    "theme": "arts",
@@ -11487,7 +11487,7 @@
   {
    "id": "boule",
    "date": "1944",
-   "title": "Des morceaux de tableau dans une boule de neige",
+   "title": "Un tableau de Munch dans une boule de neige",
    "text": "À la mort d'Edvard Munch, une boule de neige dégelée en révèle. Le peintre gardait beaucoup d'œuvres dehors.",
    "url": "https://www.munch.no/en/edvard-munch/10-things-you-may-not-know-about-edvard-munch/",
    "theme": "arts",
@@ -11649,7 +11649,7 @@
   {
    "id": "steen",
    "date": "",
-   "title": "Le peintre s'est mis dans le rôle du mauvais père",
+   "title": "Jan Steen s'est peint en mauvais père",
    "text": "Dans ce tableau, Jan Steen apprend en riant à un enfant à fumer la pipe. Il illustre un proverbe sur le mauvais exemple.",
    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/742-as-the-old-sing-so-pipe-the-young/",
    "theme": "arts",
@@ -11667,7 +11667,7 @@
   {
    "id": "souriciere",
    "date": "1952",
-   "title": "Une pièce jouée plus de 30 000 fois",
+   "title": "« La Souricière », une pièce jouée plus de 30 000 fois",
    "text": "« La Souricière », d'Agatha Christie, est à l'affiche à Londres depuis cette année-là. Seul le Covid l'a interrompue.",
    "url": "https://www.guinnessworldrecords.com/world-records/69569-longest-theatrical-run",
    "theme": "arts",
@@ -11685,7 +11685,7 @@
   {
    "id": "fantasticks",
    "date": "2002",
-   "title": "Un spectacle s'arrête après 42 ans",
+   "title": "« The Fantasticks » s'arrête après 42 ans à New York",
    "text": "La comédie musicale « The Fantasticks » a été jouée 17 162 fois dans le même petit théâtre de New York.",
    "url": "https://www.guinnessworldrecords.com/world-records/longest-theatrical-run-of-a-musical",
    "theme": "arts",
@@ -11703,7 +11703,7 @@
   {
    "id": "bertrand",
    "date": "1732",
-   "title": "Une librairie ouverte depuis 1732",
+   "title": "À Lisbonne, la plus vieille librairie du monde",
    "text": "Bertrand, à Lisbonne, est la plus ancienne du monde encore en activité. C'est devenu une chaîne de magasins.",
    "url": "https://www.guinnessworldrecords.com/news/2018/10/5-page-turning-book-facts",
    "theme": "arts",
@@ -11721,7 +11721,7 @@
   {
    "id": "jikji",
    "date": "1377",
-   "title": "Un livre imprimé avant celui de Gutenberg",
+   "title": "Le Jikji, un livre imprimé avant celui de Gutenberg",
    "text": "Le Jikji, un recueil bouddhiste coréen, est le plus vieux livre connu imprimé avec des caractères en métal. La Bible de Gutenberg arrive plus de 70 ans après.",
    "url": "https://www.guinnessworldrecords.com/news/2026/3/literary-records-to-blow-your-mind-this-world-book-day-from-best-sellers-to-record-theft",
    "theme": "arts",
@@ -11739,7 +11739,7 @@
   {
    "id": "voleur",
    "date": "",
-   "title": "Le voleur de livres était le bibliothécaire",
+   "title": "Danemark : le voleur de livres était le bibliothécaire",
    "text": "Pendant des années, Frede Møller-Kristensen vole la bibliothèque royale du Danemark, où il travaille. Il n'est jamais pris de son vivant.",
    "url": "https://www.guinnessworldrecords.com/news/2026/3/literary-records-to-blow-your-mind-this-world-book-day-from-best-sellers-to-record-theft",
    "theme": "arts",
@@ -11757,7 +11757,7 @@
   {
    "id": "shining",
    "date": "",
-   "title": "148 prises pour une seule scène",
+   "title": "« Shining » : 148 prises pour une seule scène",
    "text": "Dans « Shining », Stanley Kubrick fait rejouer la discussion entre le cuisinier et le petit Danny jusqu'à ce qu'elle soit parfaite.",
    "url": "https://www.guinnessworldrecords.com/news/2022/4/five-movie-facts-we-bet-you-dont-know-696357",
    "theme": "arts",
@@ -11792,7 +11792,7 @@
   {
    "id": "robe",
    "date": "2011",
-   "title": "4,6 millions de dollars pour une robe",
+   "title": "4,6 millions de dollars pour une robe de Marilyn Monroe",
    "text": "C'est celle que porte Marilyn Monroe au-dessus de la grille du métro, dans « Sept ans de réflexion ».",
    "url": "https://www.guinnessworldrecords.com/news/2022/4/five-movie-facts-we-bet-you-dont-know-696357",
    "theme": "arts",
@@ -11810,7 +11810,7 @@
   {
    "id": "flute",
    "date": "",
-   "title": "Une flûte de 9 000 ans qui marche encore",
+   "title": "En Chine, une flûte de 9 000 ans qui marche encore",
    "text": "Trouvée en Chine, elle est taillée dans un os de patte de grue. Des archéologues ont réussi à y jouer un air.",
    "url": "https://www.guinnessworldrecords.com/world-records/72981-oldest-playable-instrument",
    "theme": "arts",
@@ -11828,7 +11828,7 @@
   {
    "id": "pochoir",
    "date": "",
-   "title": "Une main peinte il y a 67 800 ans",
+   "title": "En Indonésie, une main peinte il y a 67 800 ans",
    "text": "Au moins ! Ce pochoir trouvé dans une grotte d'Indonésie est bien plus vieux que Lascaux. Un doigt semble avoir été changé en griffe.",
    "url": "https://www.guinnessworldrecords.com/news/2026/4/record-breaking-works-of-art-that-have-shaped-our-world-from-da-vinci-to-banksy",
    "theme": "arts",
@@ -11864,7 +11864,7 @@
   {
    "id": "potter24",
    "date": "2007",
-   "title": "345 833 livres vendus par heure",
+   "title": "Harry Potter : 345 833 livres vendus par heure",
    "text": "C'est le rythme du dernier « Harry Potter » aux États-Unis, le jour de sa sortie. Il s'en vend 8,3 millions en 24 heures.",
    "url": "https://www.guinnessworldrecords.com/news/2018/10/5-page-turning-book-facts",
    "theme": "arts",
@@ -11935,7 +11935,7 @@
   {
    "id": "sargasses",
    "date": "",
-   "title": "Une mer sans aucun rivage",
+   "title": "La mer des Sargasses n'a aucun rivage",
    "text": "La mer des Sargasses est entièrement dans l'Atlantique. Elle doit son nom à des algues qui flottent en surface.",
    "url": "https://oceanservice.noaa.gov/facts/sargassosea.html",
    "theme": "geographie",
@@ -12007,7 +12007,7 @@
   {
    "id": "pas",
    "date": "",
-   "title": "Des pas vieux de 3,6 millions d'années",
+   "title": "En Tanzanie, des traces de pas de 3,6 millions d'années",
    "text": "Ces empreintes fossilisées ont été retrouvées en Tanzanie, dans la région du cratère du Ngorongoro.",
    "url": "https://whc.unesco.org/fr/list/39",
    "theme": "geographie",
@@ -12043,7 +12043,7 @@
   {
    "id": "halong",
    "date": "",
-   "title": "Une baie avec 1 133 îles",
+   "title": "La baie d'Ha Long compte 1 133 îles",
    "text": "La baie d'Ha Long, au Viet Nam, est semée d'îles et de pitons calcaires qui sortent de la mer.",
    "url": "https://whc.unesco.org/fr/list/672",
    "theme": "geographie",
@@ -12060,7 +12060,7 @@
   {
    "id": "namib",
    "date": "",
-   "title": "Un désert qui vit du brouillard",
+   "title": "Le désert du Namib vit du brouillard",
    "text": "Dans l'erg du Namib, en Namibie, le brouillard venu de l'océan est la principale source d'eau pour les animaux.",
    "url": "https://whc.unesco.org/fr/list/1430",
    "theme": "geographie",
@@ -12078,7 +12078,7 @@
   {
    "id": "okavango",
    "date": "",
-   "title": "Un fleuve qui n'atteint jamais la mer",
+   "title": "L'Okavango, un fleuve qui n'atteint jamais la mer",
    "text": "Au Botswana, les eaux de l'Okavango forment un immense delta, puis se perdent dans les sables du désert du Kalahari.",
    "url": "https://whc.unesco.org/fr/list/1432",
    "theme": "geographie",
@@ -12114,7 +12114,7 @@
   {
    "id": "ilulissat",
    "date": "",
-   "title": "Un glacier qui avance de 40 m par jour",
+   "title": "Au Groenland, un glacier avance de 40 m par jour",
    "text": "C'est le Sermeq Kujalleq, au Groenland. Chaque année, il lâche plus de 46 km³ de glace dans la mer.",
    "url": "https://whc.unesco.org/fr/list/1149",
    "theme": "geographie",
@@ -12132,7 +12132,7 @@
   {
    "id": "lalibela",
    "date": "",
-   "title": "Onze églises taillées d'un seul bloc",
+   "title": "Lalibela : onze églises taillées dans la roche",
    "text": "À Lalibela, en Éthiopie, on n'a pas empilé de pierres : les églises ont été creusées directement dans la roche.",
    "url": "https://whc.unesco.org/fr/list/18",
    "theme": "geographie",
@@ -12168,7 +12168,7 @@
   {
    "id": "baleines",
    "date": "",
-   "title": "Des fossiles de baleines en plein désert",
+   "title": "En Égypte, des fossiles de baleines en plein désert",
    "text": "En Égypte, la vallée de Wadi al-Hitan est pleine de fossiles de baleines. Ils racontent comment un animal terrestre est retourné à la mer.",
    "url": "https://whc.unesco.org/fr/list/1186",
    "theme": "geographie",
@@ -12204,7 +12204,7 @@
   {
    "id": "sel",
    "date": "",
-   "title": "Des chapelles sculptées dans le sel",
+   "title": "En Pologne, des chapelles sculptées dans une mine de sel",
    "text": "En Pologne, les mines de Wieliczka et Bochnia cachent sous terre des chapelles, des statues et des centaines de kilomètres de galeries.",
    "url": "https://whc.unesco.org/fr/list/32",
    "theme": "geographie",
@@ -12222,7 +12222,7 @@
   {
    "id": "iguazu",
    "date": "",
-   "title": "2 700 mètres de chutes d'eau à la frontière",
+   "title": "Iguazú : 2 700 mètres de chutes d'eau à la frontière",
    "text": "Les chutes d'Iguazú, entre l'Argentine et le Brésil, forment un demi-cercle haut de 80 mètres, divisé en multiples cascades.",
    "url": "https://whc.unesco.org/fr/list/303",
    "theme": "geographie",
@@ -12240,7 +12240,7 @@
   {
    "id": "zambeze",
    "date": "",
-   "title": "Des chutes dont la brume se voit à 20 km",
+   "title": "Chutes Victoria : une brume visible à 20 km",
    "text": "Aux chutes Victoria, le Zambèze, large de plus de 2 km, plonge dans des gorges et soulève une brume irisée.",
    "url": "https://whc.unesco.org/fr/list/509",
    "theme": "geographie",
@@ -12258,7 +12258,7 @@
   {
    "id": "geants",
    "date": "",
-   "title": "40 000 colonnes de pierre au bord de la mer",
+   "title": "La Chaussée des Géants compte 40 000 colonnes de pierre",
    "text": "Des légendes y voient le chemin de géants entre l'Irlande du Nord et l'Écosse. La Chaussée des Géants est en fait née de volcans.",
    "url": "https://whc.unesco.org/fr/list/369",
    "theme": "geographie",
@@ -12276,7 +12276,7 @@
   {
    "id": "aldabra",
    "date": "",
-   "title": "Une île avec 152 000 tortues géantes",
+   "title": "L'atoll d'Aldabra abrite 152 000 tortues géantes",
    "text": "L'atoll d'Aldabra est si difficile d'accès qu'il est resté à l'abri des humains. C'est la plus grande population de tortues géantes au monde.",
    "url": "https://whc.unesco.org/fr/list/185",
    "theme": "geographie",
@@ -12294,7 +12294,7 @@
   {
    "id": "socotra",
    "date": "",
-   "title": "Des escargots introuvables ailleurs",
+   "title": "L'île de Socotra a des escargots introuvables ailleurs",
    "text": "Sur l'archipel de Socotra, dans l'océan Indien, 95 % des espèces d'escargots terrestres et 90 % des reptiles n'existent nulle part ailleurs.",
    "url": "https://whc.unesco.org/fr/list/1263",
    "theme": "geographie",
@@ -12312,7 +12312,7 @@
   {
    "id": "canaima",
    "date": "",
-   "title": "La plus haute chute d'eau à l'air libre",
+   "title": "Le Salto Ángel, plus haute chute d'eau à l'air libre",
    "text": "Elle tombe de près de 1 000 mètres au Venezuela, dans un parc couvert à 65 % de montagnes plates comme des tables.",
    "url": "https://whc.unesco.org/fr/list/701",
    "theme": "geographie",
@@ -12330,7 +12330,7 @@
   {
    "id": "canyon",
    "date": "",
-   "title": "2 milliards d'années en tranches",
+   "title": "Le Grand Canyon montre 2 milliards d'années en tranches",
    "text": "Le Grand Canyon, creusé par le fleuve Colorado sur près de 1 500 mètres de profondeur, montre l'histoire de la Terre couche par couche.",
    "url": "https://whc.unesco.org/fr/list/75",
    "theme": "geographie",
@@ -12384,7 +12384,7 @@
   {
    "id": "hier",
    "date": "",
-   "title": "Une ligne pour revenir à hier",
+   "title": "Une ligne dans le Pacifique pour revenir à hier",
    "text": "En traversant la ligne de changement de date vers l'est, on recule d'un jour. Elle zigzague pour contourner des frontières.",
    "url": "https://oceanservice.noaa.gov/facts/international-date-line.html",
    "theme": "geographie",
@@ -12456,7 +12456,7 @@
   {
    "id": "kiribatidate",
    "date": "1995",
-   "title": "Un pays déplace la ligne de changement de date",
+   "title": "Les Kiribati déplacent la ligne de changement de date",
    "text": "Aux Kiribati, toutes les îles n'étaient pas le même jour. Le gouvernement a donc décalé la ligne, qui fait maintenant un grand détour.",
    "url": "https://www.guinnessworldrecords.com/world-records/89815-most-easterly-country",
    "theme": "geographie",
@@ -12474,7 +12474,7 @@
   {
    "id": "finlande",
    "date": "",
-   "title": "40 000 îles qui sortent de l'eau",
+   "title": "En Finlande, 40 000 îles sortent lentement de l'eau",
    "text": "Cet archipel de Finlande s'élève encore lentement. Le sol remonte depuis que le poids des glaces a disparu.",
    "url": "https://www.guinnessworldrecords.com/world-records/93039-most-islands-for-an-archipelago",
    "theme": "geographie",
@@ -12492,7 +12492,7 @@
   {
    "id": "courte",
    "date": "",
-   "title": "Une rue de 2,05 mètres",
+   "title": "En Écosse, une rue de 2,05 mètres",
    "text": "Ebenezer Place, en Écosse, est la plus courte du monde.",
    "url": "https://www.guinnessworldrecords.com/world-records/shortest-street",
    "theme": "geographie",
@@ -12510,7 +12510,7 @@
   {
    "id": "pente",
    "date": "",
-   "title": "La rue la plus raide du monde",
+   "title": "La rue la plus raide du monde est en Nouvelle-Zélande",
    "text": "Baldwin Street, en Nouvelle-Zélande, monte à 34,8 %. Une rue galloise a un virage encore plus raide, mais on mesure au milieu de la route.",
    "url": "https://www.guinnessworldrecords.com/world-records/62907-steepest-street-road",
    "theme": "geographie",
@@ -12528,7 +12528,7 @@
   {
    "id": "volcourt",
    "date": "",
-   "title": "Un vol régulier de deux minutes",
+   "title": "En Écosse, un vol régulier dure deux minutes",
    "text": "Il relie deux îles écossaises séparées de 2,74 km. Le record est de 53 secondes.",
    "url": "https://www.guinnessworldrecords.com/world-records/63191-shortest-domestic-scheduled-flight",
    "theme": "geographie",
@@ -12582,7 +12582,7 @@
   {
    "id": "shibam",
    "date": "",
-   "title": "Le « Manhattan du désert » est en terre",
+   "title": "Shibam, le « Manhattan du désert », est en terre",
    "text": "Shibam, au Yémen, est une ville du XVIe siècle avec des maisons de sept étages. Elles sont en brique crue séchée au soleil.",
    "url": "https://whc.unesco.org/fr/list/192",
    "theme": "geographie",
@@ -12600,7 +12600,7 @@
   {
    "id": "eiders",
    "date": "",
-   "title": "Des îles où l'on construit des nids aux canards",
+   "title": "En Norvège, on construit des nids aux canards",
    "text": "Sur l'archipel de Vega, en Norvège, les habitants abritent les eiders sauvages. En échange, ils récoltent leur duvet.",
    "url": "https://whc.unesco.org/fr/list/1143",
    "theme": "geographie",
@@ -12672,8 +12672,8 @@
   {
    "id": "sansglacier",
    "date": "",
-   "title": "Un seul continent n'a aucun glacier",
-   "text": "C'est l'Australie. L'Antarctique en concentre 91 % à lui seul.",
+   "title": "L'Australie, seul continent sans glacier",
+   "text": "L'Antarctique, lui, en concentre 91 % à lui seul.",
    "url": "https://www.usgs.gov/faqs/where-are-earths-glaciers-located",
    "theme": "geographie",
    "photo": "Uluru",
@@ -12848,7 +12848,7 @@
   {
    "id": "bikini",
    "date": "1946",
-   "title": "67 essais nucléaires sur une île du Pacifique",
+   "title": "67 essais nucléaires sur l'atoll de Bikini",
    "text": "Les États-Unis les réalisent sur l'atoll de Bikini jusqu'en 1958, après avoir déplacé les habitants.",
    "url": "https://whc.unesco.org/fr/list/1339",
    "theme": "histoire",
@@ -12866,7 +12866,7 @@
   {
    "id": "potosi",
    "date": "",
-   "title": "Une ville-usine au XVIe siècle",
+   "title": "Potosí, une ville-usine au XVIe siècle en Bolivie",
    "text": "À Potosí, en Bolivie, on extrait l'argent avec des moulins à eau. L'endroit est alors considéré comme le plus grand complexe industriel du monde.",
    "url": "https://whc.unesco.org/fr/list/420",
    "theme": "histoire",
@@ -12884,7 +12884,7 @@
   {
    "id": "petra",
    "date": "",
-   "title": "Une ville à moitié taillée dans la roche",
+   "title": "Pétra, une ville à moitié taillée dans la roche",
    "text": "Pétra, en Jordanie, se trouve entre la mer Rouge et la mer Morte. C'était un carrefour des caravanes dans l'Antiquité.",
    "url": "https://whc.unesco.org/fr/list/326",
    "theme": "histoire",
@@ -12920,7 +12920,7 @@
   {
    "id": "cappadoce",
    "date": "",
-   "title": "Des villes entières sous la terre",
+   "title": "En Cappadoce, des villes entières sous la terre",
    "text": "En Cappadoce, en Turquie, la roche abrite des maisons, des églises et même des villes souterraines. Les plus anciennes traces datent du IVe siècle.",
    "url": "https://whc.unesco.org/fr/list/357",
    "theme": "histoire",
@@ -12974,7 +12974,7 @@
   {
    "id": "interdit",
    "date": "",
-   "title": "Hitler leur interdit leur prix Nobel",
+   "title": "Hitler interdit à des Allemands leur prix Nobel",
    "text": "Trois savants allemands doivent refuser. Plus tard, ils recevront le diplôme et la médaille, mais pas l'argent.",
    "url": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
    "theme": "histoire",
@@ -12992,7 +12992,7 @@
   {
    "id": "chaise",
    "date": "2010",
-   "title": "Un prix Nobel posé sur une chaise vide",
+   "title": "Liu Xiaobo absent : son Nobel est posé sur une chaise vide",
    "text": "Le Chinois Liu Xiaobo, défenseur des droits humains, est en prison. À Oslo, sa médaille et son diplôme l'attendent sur sa chaise.",
    "url": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
    "theme": "histoire",
@@ -13064,7 +13064,7 @@
   {
    "id": "echange",
    "date": "1975",
-   "title": "Ils repartent avec la médaille de l'autre",
+   "title": "Deux prix Nobel repartent avec la médaille de l'autre",
    "text": "Un Russe et un Américain partagent un prix d'économie, mais les médailles sont inversées. En pleine guerre froide, l'échange prend quatre ans.",
    "url": "https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
    "theme": "histoire",
@@ -13082,7 +13082,7 @@
   {
    "id": "cuevamains",
    "date": "",
-   "title": "Une grotte couverte de mains",
+   "title": "En Argentine, une grotte couverte de mains peintes",
    "text": "En Argentine, des gens ont laissé l'empreinte de leurs mains sur la roche, comme au pochoir. Les peintures ont entre 9 500 et 13 000 ans.",
    "url": "https://whc.unesco.org/fr/list/936",
    "theme": "histoire",
@@ -13100,7 +13100,7 @@
   {
    "id": "skellig",
    "date": "",
-   "title": "Des moines sur un rocher en plein océan",
+   "title": "En Irlande, des moines sur un rocher en plein océan",
    "text": "Au large de l'Irlande, des religieux se sont installés sur l'île pointue de Skellig Michael. Leur monastère est classé à l'Unesco.",
    "url": "https://whc.unesco.org/fr/list/757",
    "theme": "histoire",
@@ -13136,7 +13136,7 @@
   {
    "id": "ebstorf",
    "date": "1830",
-   "title": "Une carte du monde oubliée dans un débarras",
+   "title": "Une carte du monde oubliée dans un débarras en Allemagne",
    "text": "Une religieuse la retrouve en Allemagne. Peinte sur trente peaux de chèvres, elle mesure plus de 3,5 mètres.",
    "url": "https://essentiels.bnf.fr/fr/sciences/la-terre-et-la-mer/b5a6b0cb-a51b-43f8-972a-83d7fd296e77-representer-terre-avant-16e-siecle/article/1a7877d7-1308-4e6a-be87-6278dddc80eb-mappemonde-ebstorf",
    "theme": "histoire",
@@ -13225,8 +13225,8 @@
   {
    "id": "salamandrefeu",
    "date": "",
-   "title": "L'animal qui passait pour éteindre le feu",
-   "text": "C'est la salamandre. François Ier en a fait son emblème.",
+   "title": "La salamandre passait pour éteindre le feu",
+   "text": "François Ier en a fait son emblème.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/ccf48dc0-ff3c-4432-9b57-7e838f7a6721-francois-ier-entre-pouvoir-et-image/article/430a9a24-500f-4f05-be95-5030cb87076a-salamandre-francois-ier",
    "theme": "histoire",
    "photo": "Salamandra salamandra",
@@ -13243,7 +13243,7 @@
   {
    "id": "routedesindes",
    "date": "1501",
-   "title": "Une carte au péril de sa vie",
+   "title": "Portugal : la carte des Indes, secret puni de mort",
    "text": "Selon un agent vénitien, le roi du Portugal punit de mort ceux qui envoient à l'étranger une carte de la route des Indes.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/f9591d79-5dbc-4a7c-bf81-adb808b32779-vers-nouveaux-horizons-15e-16e-siecles/article/19bcbd83-2522-4d2b-91e4-166243e4f43f-regne-secret",
    "theme": "histoire",
@@ -13279,7 +13279,7 @@
   {
    "id": "monarque",
    "date": "",
-   "title": "Quatre générations pour un aller-retour",
+   "title": "Le papillon monarque migre sur quatre générations",
    "text": "Les papillons monarques migrent du Mexique au Canada, puis reviennent. Comment les derniers retrouvent la forêt de départ reste un mystère.",
    "url": "https://whc.unesco.org/fr/list/1290",
    "theme": "nature",
@@ -13296,8 +13296,8 @@
   {
    "id": "poulpe",
    "date": "",
-   "title": "Trois cœurs et du sang bleu",
-   "text": "C'est le poulpe. Son sang contient du cuivre au lieu du fer, d'où la couleur. Et son cerveau a la forme d'un donut.",
+   "title": "Le poulpe a trois cœurs et du sang bleu",
+   "text": "Son sang contient du cuivre au lieu du fer, d'où la couleur. Et son cerveau a la forme d'un donut.",
    "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
    "theme": "nature",
    "photo": "Poulpe",
@@ -13314,7 +13314,7 @@
   {
    "id": "couveuse",
    "date": "",
-   "title": "Elle couve ses œufs plus de quatre ans",
+   "title": "Une pieuvre couve ses œufs plus de quatre ans",
    "text": "Une pieuvre des grands fonds a été observée 53 mois sur sa ponte. Les chercheurs ne l'ont jamais vue ni la quitter, ni manger.",
    "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html",
    "theme": "nature",
@@ -13332,7 +13332,7 @@
   {
    "id": "taupe",
    "date": "",
-   "title": "Une étoile au bout du nez",
+   "title": "Une taupe a une étoile au bout du nez",
    "text": "La taupe à nez étoilé a 22 petits tentacules autour des narines. Elle repère et avale une proie en 230 millièmes de seconde en moyenne.",
    "url": "https://www.nhm.ac.uk/discover/star-nosed-moles-have-a-hand-on-their-face.html",
    "theme": "nature",
@@ -13350,7 +13350,7 @@
   {
    "id": "anneaux",
    "date": "",
-   "title": "Une petite pieuvre très dangereuse",
+   "title": "La pieuvre à anneaux bleus, petite et très dangereuse",
    "text": "Le venin de la pieuvre à anneaux bleus paralyse les muscles. Il n'existe aucun antidote.",
    "url": "https://www.nhm.ac.uk/discover/blue-ringed-octopus-small-vibrant-deadly.html",
    "theme": "nature",
@@ -13367,7 +13367,7 @@
   {
    "id": "nain",
    "date": "",
-   "title": "Un éléphant d'un mètre de haut",
+   "title": "En Sicile vivait un éléphant d'un mètre de haut",
    "text": "Il a vécu sur les îles de Sicile et de Malte. Ce mini-éléphant disparu pouvait dépasser 68 ans.",
    "url": "https://www.nhm.ac.uk/discover/news/2021/november/worlds-smallest-elephants-led-long-lives.html",
    "theme": "nature",
@@ -13402,7 +13402,7 @@
   {
    "id": "terre",
    "date": "",
-   "title": "Des milliards de microbes dans une cuillère",
+   "title": "Des milliards de microbes dans une cuillère de terre",
    "text": "Une cuillère à café de terre peut contenir plus de microbes qu'il n'y a de personnes sur la planète.",
    "url": "https://www.nhm.ac.uk/discover/life-in-soil.html",
    "theme": "nature",
@@ -13420,7 +13420,7 @@
   {
    "id": "sable",
    "date": "",
-   "title": "Du sable en caca de poisson",
+   "title": "Un poisson-perroquet fait du sable avec son caca",
    "text": "Le grand poisson-perroquet à bosse rejette du sable blanc : parfois plus de cent kilos par an.",
    "url": "https://oceanservice.noaa.gov/facts/sand.html",
    "theme": "nature",
@@ -13474,7 +13474,7 @@
   {
    "id": "gelee",
    "date": "",
-   "title": "Ni cerveau, ni cœur, ni sang",
+   "title": "La méduse n'a ni cerveau, ni cœur, ni sang",
    "text": "La méduse s'en passe très bien. Elle est faite d'eau à 95 %.",
    "url": "https://oceanservice.noaa.gov/facts/jellyfish.html",
    "theme": "nature",
@@ -13491,7 +13491,7 @@
   {
    "id": "etoile",
    "date": "",
-   "title": "De l'eau de mer à la place du sang",
+   "title": "L'étoile de mer a de l'eau de mer à la place du sang",
    "text": "L'étoile de mer la fait circuler dans son corps pour se nourrir. Et malgré son nom anglais, « starfish », ce n'est pas un poisson.",
    "url": "https://oceanservice.noaa.gov/facts/starfish.html",
    "theme": "nature",
@@ -13509,7 +13509,7 @@
   {
    "id": "limule",
    "date": "",
-   "title": "Ce « crabe » est un cousin des araignées",
+   "title": "La limule, un « crabe » cousin des araignées",
    "text": "La limule, appelée « crabe fer à cheval » en anglais, est plus proche des araignées et des scorpions que des crabes.",
    "url": "https://oceanservice.noaa.gov/facts/horseshoe-crab.html",
    "theme": "nature",
@@ -13527,7 +13527,7 @@
   {
    "id": "barge",
    "date": "2022",
-   "title": "Onze jours de vol sans une pause",
+   "title": "Une barge rousse vole onze jours sans une pause",
    "text": "Une jeune barge rousse de 5 mois relie l'Alaska à la Tasmanie : environ 13 560 km sans manger ni se poser.",
    "url": "https://www.guinnessworldrecords.com/world-records/86385-longest-non-stop-migration-by-a-bird",
    "theme": "nature",
@@ -13544,7 +13544,7 @@
   {
    "id": "jonathan",
    "date": "",
-   "title": "Une tortue née vers 1832",
+   "title": "La tortue Jonathan est née vers 1832",
    "text": "Jonathan vit sur l'île de Sainte-Hélène. Le Guinness lui donnait au moins 194 ans en 2026 : c'est le plus vieil animal terrestre connu.",
    "url": "https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal",
    "theme": "nature",
@@ -13562,7 +13562,7 @@
   {
    "id": "baleineboreale",
    "date": "",
-   "title": "Une baleine qui peut vivre 200 ans",
+   "title": "La baleine boréale peut vivre 200 ans",
    "text": "La baleine boréale passe toute l'année dans l'Arctique. C'est le mammifère marin qui vit le plus longtemps.",
    "url": "https://oceanservice.noaa.gov/facts/bowhead.html",
    "theme": "nature",
@@ -13597,7 +13597,7 @@
   {
    "id": "concombre",
    "date": "",
-   "title": "Il expulse ses organes pour se défendre",
+   "title": "Le concombre de mer expulse ses organes pour se défendre",
    "text": "Certains concombres de mer éjectent une partie de leurs entrailles sur leurs ennemis. Elles repoussent rapidement.",
    "url": "https://oceanservice.noaa.gov/facts/seacuke.html",
    "theme": "nature",
@@ -13615,7 +13615,7 @@
   {
    "id": "eponge",
    "date": "",
-   "title": "Un couple enfermé à vie dans une éponge",
+   "title": "Des crevettes vivent en couple, enfermées dans une éponge",
    "text": "Deux petits crustacés s'installent dans cette éponge de verre, grandissent, puis ne peuvent plus en sortir. Leurs petits, eux, s'échappent.",
    "url": "https://oceanservice.noaa.gov/facts/glass-sponge.html",
    "theme": "nature",
@@ -13651,7 +13651,7 @@
   {
    "id": "cuboz",
    "date": "",
-   "title": "L'animal marin le plus venimeux est une méduse",
+   "title": "Une méduse est l'animal marin le plus venimeux",
    "text": "C'est la cuboméduse d'Australie, selon la NOAA. Ses tentacules mesurent jusqu'à 3 mètres, et contrairement à la plupart des méduses, elle sait nager.",
    "url": "https://oceanservice.noaa.gov/facts/box-jellyfish.html",
    "theme": "nature",
@@ -13686,7 +13686,7 @@
   {
    "id": "nautile",
    "date": "",
-   "title": "Il se déplace en avalant et recrachant de l'eau",
+   "title": "Le nautile avance en avalant et recrachant de l'eau",
    "text": "Le nautile avance par propulsion. Sa coquille à compartiments le fait monter ou descendre, un peu comme un sous-marin.",
    "url": "https://oceanservice.noaa.gov/facts/nautilus.html",
    "theme": "nature",
@@ -13740,7 +13740,7 @@
   {
    "id": "lamproie",
    "date": "",
-   "title": "Un poisson à la bouche en ventouse",
+   "title": "La lamproie, un poisson à la bouche en ventouse",
    "text": "La lamproie marine s'accroche aux autres poissons avec ses dents pointues, puis se nourrit de leur sang. Elle n'a pas d'écailles.",
    "url": "https://oceanservice.noaa.gov/facts/sea-lamprey.html",
    "theme": "nature",
@@ -13758,7 +13758,7 @@
   {
    "id": "balane",
    "date": "",
-   "title": "Une des colles les plus fortes de la nature",
+   "title": "La balane, un crustacé à la colle ultra-forte",
    "text": "Les balanes, de petits crustacés, s'en servent pour se fixer aux rochers, aux bateaux et même aux baleines. Des chercheurs veulent la copier.",
    "url": "https://oceanservice.noaa.gov/facts/barnacles.html",
    "theme": "nature",
@@ -13776,7 +13776,7 @@
   {
    "id": "baudroie",
    "date": "",
-   "title": "Il fusionne avec sa femelle pour la vie",
+   "title": "La baudroie mâle fusionne avec sa femelle pour la vie",
    "text": "Chez certaines baudroies abyssales, le mâle fait quelques centimètres et la femelle un mètre. Il s'accroche à elle et vit de son sang.",
    "url": "https://www.nhm.ac.uk/discover/life-in-earths-most-extreme-environments.html",
    "theme": "nature",
@@ -13848,7 +13848,7 @@
   {
    "id": "kea",
    "date": "",
-   "title": "Un perroquet qui vit en montagne",
+   "title": "Le kéa, un perroquet qui vit en montagne",
    "text": "Le kéa habite en Nouvelle-Zélande. Selon l'Unesco, c'est le seul perroquet alpin du monde.",
    "url": "https://whc.unesco.org/fr/list/551",
    "theme": "nature",
@@ -13865,7 +13865,7 @@
   {
    "id": "luth",
    "date": "",
-   "title": "85 minutes sans respirer",
+   "title": "La tortue luth reste 85 minutes sans respirer",
    "text": "La tortue luth plonge jusqu'à 1 200 mètres. C'est la plus grande des tortues, et la seule tortue marine sans carapace dure.",
    "url": "https://www.fisheries.noaa.gov/species/leatherback-turtle",
    "theme": "nature",
@@ -13883,7 +13883,7 @@
   {
    "id": "boreale",
    "date": "",
-   "title": "Elle casse la glace avec sa tête",
+   "title": "La baleine boréale casse la glace avec sa tête",
    "text": "La baleine boréale traverse 20 cm de banquise grâce à son crâne épais. Elle pourrait vivre plus de 200 ans.",
    "url": "https://www.fisheries.noaa.gov/species/bowhead-whale",
    "theme": "nature",
@@ -13901,7 +13901,7 @@
   {
    "id": "beluga",
    "date": "",
-   "title": "Le canari des mers est une baleine blanche",
+   "title": "Le béluga, une baleine blanche dite « canari des mers »",
    "text": "Les marins ont donné ce surnom au béluga. Il siffle, couine, gazouille et peut même meugler.",
    "url": "https://www.fisheries.noaa.gov/species/beluga-whale",
    "theme": "nature",
@@ -13919,7 +13919,7 @@
   {
    "id": "trompe",
    "date": "",
-   "title": "Un nez gonflable pour impressionner ses rivaux",
+   "title": "L'éléphant de mer gonfle son nez face à ses rivaux",
    "text": "L'éléphant de mer mâle s'en sert pour amplifier ses cris de menace. En migration, certains parcourent plus de 20 000 km.",
    "url": "https://www.fisheries.noaa.gov/species/northern-elephant-seal",
    "theme": "nature",
@@ -13937,8 +13937,8 @@
   {
    "id": "manta",
    "date": "",
-   "title": "Une raie de près de 8 mètres de large",
-   "text": "C'est la raie manta géante, la plus grande du monde. Elle se nourrit pourtant surtout de plancton.",
+   "title": "La raie manta fait près de 8 mètres de large",
+   "text": "La raie manta géante est la plus grande du monde. Elle se nourrit pourtant surtout de plancton.",
    "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
    "theme": "nature",
    "photo": "Raie manta océanique",
@@ -13973,7 +13973,7 @@
   {
    "id": "queue",
    "date": "",
-   "title": "Reconnue à sa queue, comme à une empreinte",
+   "title": "La baleine à bosse se reconnaît à sa queue",
    "text": "Chaque baleine à bosse a une queue au motif unique. Les scientifiques s'en servent pour identifier les animaux un par un.",
    "url": "https://www.fisheries.noaa.gov/species/humpback-whale",
    "theme": "nature",
@@ -14009,7 +14009,7 @@
   {
    "id": "vaquita",
    "date": "",
-   "title": "Il ne vit que dans un seul coin de mer",
+   "title": "Le vaquita ne vit que dans un seul coin de mer",
    "text": "Le vaquita est le mammifère marin au territoire le plus petit. On ne le trouve que dans le nord du golfe de Californie, au Mexique.",
    "url": "https://www.fisheries.noaa.gov/species/vaquita",
    "theme": "nature",
@@ -14027,7 +14027,7 @@
   {
    "id": "grise",
    "date": "",
-   "title": "16 000 km par an, à la nage",
+   "title": "La baleine grise nage 16 000 km par an",
    "text": "La baleine grise fait une des plus longues migrations de tous les mammifères. Certaines dépassent même les 22 000 km.",
    "url": "https://www.fisheries.noaa.gov/species/gray-whale",
    "theme": "nature",
@@ -14188,7 +14188,7 @@
   {
    "id": "bloop",
    "date": "1997",
-   "title": "Un bruit géant et mystérieux dans l'océan",
+   "title": "Le « Bloop », un bruit géant et mystérieux dans l'océan",
    "text": "Des micros sous-marins l'enregistrent à plus de 3 000 km de distance. En 2005, on trouve le coupable : un iceberg qui se détache d'un glacier.",
    "url": "https://oceanservice.noaa.gov/facts/bloop.html",
    "theme": "sciences",
@@ -14206,7 +14206,7 @@
   {
    "id": "radiodurans",
    "date": "",
-   "title": "Une des bactéries les plus coriaces",
+   "title": "Une bactérie résiste à des rayons mortels",
    "text": "Deinococcus radiodurans résiste à des doses de rayons mortelles pour presque tout le vivant. Son secret : elle répare très bien son ADN.",
    "url": "https://www.nhm.ac.uk/discover/life-in-earths-most-extreme-environments.html",
    "theme": "sciences",
@@ -14224,7 +14224,7 @@
   {
    "id": "stromato",
    "date": "",
-   "title": "Des « cailloux » bâtis par des êtres vivants",
+   "title": "Les stromatolites, des « cailloux » faits par des êtres vivants",
    "text": "Les stromatolites sont des monticules bâtis par des colonies d'algues. Elles comptent parmi les plus anciennes formes de vie sur Terre.",
    "url": "https://whc.unesco.org/fr/list/578",
    "theme": "sciences",
@@ -14242,7 +14242,7 @@
   {
    "id": "uranuscote",
    "date": "",
-   "title": "Une planète couchée sur le côté",
+   "title": "Uranus, une planète couchée sur le côté",
    "text": "Uranus tourne comme une boule qui roule. L'hiver y plonge la moitié de la planète dans le noir pendant 21 ans.",
    "url": "https://science.nasa.gov/uranus/facts/",
    "theme": "sciences",
@@ -14260,7 +14260,7 @@
   {
    "id": "shakespeare",
    "date": "",
-   "title": "Des lunes sorties de Shakespeare",
+   "title": "Les lunes d'Uranus portent des noms de Shakespeare",
    "text": "Celles d'Uranus portent des noms de personnages de Shakespeare et du poète Alexander Pope. Ailleurs, on a surtout choisi la mythologie.",
    "url": "https://science.nasa.gov/uranus/facts/",
    "theme": "sciences",
@@ -14296,7 +14296,7 @@
   {
    "id": "anneauxfins",
    "date": "",
-   "title": "Des anneaux immenses, mais très fins",
+   "title": "Les anneaux de Saturne, immenses mais très fins",
    "text": "Ceux de Saturne s'étendent jusqu'à 282 000 km de la planète. Les principaux ne font pourtant qu'une dizaine de mètres d'épaisseur.",
    "url": "https://science.nasa.gov/saturn/facts/",
    "theme": "sciences",
@@ -14314,7 +14314,7 @@
   {
    "id": "mercurejour",
    "date": "",
-   "title": "Un jour qui dure deux ans",
+   "title": "Sur Mercure, un jour dure deux ans",
    "text": "Sur Mercure, il s'écoule 176 jours terrestres entre deux levers de soleil. La planète fait le tour du Soleil en 88 jours.",
    "url": "https://science.nasa.gov/mercury/facts/",
    "theme": "sciences",
@@ -14332,8 +14332,8 @@
   {
    "id": "chaude",
    "date": "",
-   "title": "La plus chaude n'est pas la plus proche du Soleil",
-   "text": "C'est Vénus, et non Mercure. Son atmosphère épaisse garde la chaleur : 467 °C au sol, assez pour faire fondre le plomb.",
+   "title": "Vénus est plus chaude que Mercure",
+   "text": "Mercure est pourtant plus proche du Soleil. Mais l'atmosphère épaisse de Vénus garde la chaleur : 467 °C au sol, assez pour faire fondre le plomb.",
    "url": "https://science.nasa.gov/venus/venus-facts/",
    "theme": "sciences",
    "photo": "Vénus (planète)",
@@ -14350,7 +14350,7 @@
   {
    "id": "encelade",
    "date": "",
-   "title": "Une lune qui crache son océan",
+   "title": "Encelade, une lune de Saturne qui crache son océan",
    "text": "Encelade, autour de Saturne, projette de l'eau glacée dans l'espace. Ces particules forment même un des anneaux de la planète.",
    "url": "https://science.nasa.gov/saturn/moons/enceladus/",
    "theme": "sciences",
@@ -14368,7 +14368,7 @@
   {
    "id": "io",
    "date": "",
-   "title": "Des centaines de volcans sur une lune",
+   "title": "Io, une lune de Jupiter aux centaines de volcans",
    "text": "Io, qui tourne autour de Jupiter, est le monde le plus volcanique du Système solaire. On y trouve même des lacs de lave.",
    "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/",
    "theme": "sciences",
@@ -14458,7 +14458,7 @@
   {
    "id": "seize",
    "date": "",
-   "title": "16 levers de soleil par jour",
+   "title": "Dans l'ISS, 16 levers de soleil par jour",
    "text": "C'est ce que voit passer la Station spatiale internationale. Elle fait le tour de la Terre en 90 minutes environ.",
    "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
    "theme": "sciences",
@@ -14476,7 +14476,7 @@
   {
    "id": "noire",
    "date": "",
-   "title": "La comète la plus célèbre est presque noire",
+   "title": "La comète de Halley est presque noire",
    "text": "Celle de Halley ne renvoie que 3 % de la lumière qu'elle reçoit. C'est l'un des objets les plus sombres du Système solaire.",
    "url": "https://science.nasa.gov/solar-system/comets/1p-halley/",
    "theme": "sciences",
@@ -14512,7 +14512,7 @@
   {
    "id": "disque",
    "date": "1977",
-   "title": "Un message aux extraterrestres en 55 langues",
+   "title": "Voyager emporte un message aux extraterrestres",
    "text": "Les sondes Voyager emportent un disque avec des saluts, de la musique et des chants de baleines. La première langue entendue était parlée il y a environ 6 000 ans.",
    "url": "https://science.nasa.gov/mission/voyager/golden-record-contents/",
    "theme": "sciences",
@@ -14530,7 +14530,7 @@
   {
    "id": "bragg",
    "date": "1915",
-   "title": "Prix Nobel à 25 ans, avec son père",
+   "title": "Lawrence Bragg, prix Nobel à 25 ans avec son père",
    "text": "Lawrence Bragg est encore aujourd'hui le plus jeune lauréat en physique.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physics/",
    "theme": "sciences",
@@ -14548,8 +14548,8 @@
   {
    "id": "freud",
    "date": "",
-   "title": "Proposé 32 fois, jamais prix Nobel",
-   "text": "C'est Sigmund Freud, le père de la psychanalyse. En 1929, un expert juge que son travail n'a pas de valeur scientifique prouvée.",
+   "title": "Freud, proposé 32 fois, n'a jamais eu le prix Nobel",
+   "text": "En 1929, un expert juge que le travail du père de la psychanalyse n'a pas de valeur scientifique prouvée.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physiology-or-medicine/",
    "theme": "sciences",
    "photo": "Sigmund Freud",
@@ -14566,7 +14566,7 @@
   {
    "id": "steinman",
    "date": "2011",
-   "title": "Un prix Nobel donné à un mort, sans le savoir",
+   "title": "Ralph Steinman, prix Nobel donné à un mort sans le savoir",
    "text": "Ralph Steinman est décédé trois jours avant l'annonce. Le règlement l'interdit, mais il garde son prix : le jury l'ignorait.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physiology-or-medicine/",
    "theme": "sciences",
@@ -14584,7 +14584,7 @@
   {
    "id": "pauling",
    "date": "",
-   "title": "Deux prix Nobel pour lui tout seul",
+   "title": "Linus Pauling a gagné deux prix Nobel à lui tout seul",
    "text": "Linus Pauling reçoit celui de chimie en 1954, puis celui de la paix en 1962. Personne d'autre n'en a eu deux sans partager.",
    "url": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
    "theme": "sciences",
@@ -14602,7 +14602,7 @@
   {
    "id": "secret",
    "date": "",
-   "title": "Un secret gardé pendant 50 ans",
+   "title": "Les candidats au Nobel restent secrets pendant 50 ans",
    "text": "Les noms des personnes proposées pour un prix Nobel ne sont dévoilés qu'un demi-siècle plus tard.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physiology-or-medicine/",
    "theme": "sciences",
@@ -14620,7 +14620,7 @@
   {
    "id": "mimas",
    "date": "",
-   "title": "Une lune qui ressemble à l'Étoile de la mort",
+   "title": "Mimas, une lune qui ressemble à l'Étoile de la mort",
    "text": "Mimas, autour de Saturne, porte un cratère géant qui couvre un tiers de sa face. On dirait la station de Star Wars.",
    "url": "https://science.nasa.gov/saturn/moons/mimas/",
    "theme": "sciences",
@@ -14638,7 +14638,7 @@
   {
    "id": "triton",
    "date": "",
-   "title": "Une grande lune qui tourne à l'envers",
+   "title": "Triton, une grande lune de Neptune, tourne à l'envers",
    "text": "Triton fait le tour de Neptune dans le sens contraire de la rotation de la planète. C'est la seule grande lune à faire ça.",
    "url": "https://science.nasa.gov/neptune/moons/triton/",
    "theme": "sciences",
@@ -14656,7 +14656,7 @@
   {
    "id": "phobos",
    "date": "",
-   "title": "Cette lune fonce vers sa planète, doucement",
+   "title": "La lune Phobos fonce vers Mars, doucement",
    "text": "Phobos se rapproche de Mars de 1,8 mètre par siècle. Dans 50 millions d'années, elle devrait s'écraser ou se casser en anneau.",
    "url": "https://science.nasa.gov/mars/moons/phobos/",
    "theme": "sciences",
@@ -14674,7 +14674,7 @@
   {
    "id": "hyperion",
    "date": "",
-   "title": "Une lune en forme de patate",
+   "title": "Hypérion, une lune de Saturne en forme de patate",
    "text": "Hypérion, autour de Saturne, n'est pas ronde. Elle culbute dans l'espace de façon imprévisible.",
    "url": "https://science.nasa.gov/saturn/moons/hyperion/",
    "theme": "sciences",
@@ -14691,7 +14691,7 @@
   {
    "id": "haumea",
    "date": "",
-   "title": "Une planète naine en ballon de rugby",
+   "title": "Hauméa, une planète naine en ballon de rugby",
    "text": "Hauméa tourne sur elle-même en 4 heures. Cette vitesse la déforme.",
    "url": "https://science.nasa.gov/dwarf-planets/haumea/",
    "theme": "sciences",
@@ -14727,7 +14727,7 @@
   {
    "id": "ceres",
    "date": "",
-   "title": "Le mot « céréale » a de la famille dans l'espace",
+   "title": "L'astre Cérès et le mot « céréale » sont de la même famille",
    "text": "La planète naine Cérès porte le nom de la déesse romaine des moissons. Le mot « céréale » vient du même nom.",
    "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/",
    "theme": "sciences",
@@ -14745,7 +14745,7 @@
   {
    "id": "jourjupiter",
    "date": "",
-   "title": "La plus grosse planète a le jour le plus court",
+   "title": "Jupiter, la plus grosse planète, a le jour le plus court",
    "text": "Jupiter tourne sur elle-même en 9,9 heures. Aucune autre planète du Système solaire ne va aussi vite.",
    "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
    "theme": "sciences",
@@ -14763,7 +14763,7 @@
   {
    "id": "ganymede",
    "date": "",
-   "title": "Une lune plus grosse qu'une planète",
+   "title": "Ganymède, une lune plus grosse que Mercure",
    "text": "Ganymède, autour de Jupiter, dépasse Mercure en taille. C'est aussi la seule lune connue à avoir son propre champ magnétique.",
    "url": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/",
    "theme": "sciences",
@@ -14781,7 +14781,7 @@
   {
    "id": "miranda",
    "date": "",
-   "title": "Une lune façon Frankenstein",
+   "title": "Miranda, une lune d'Uranus façon Frankenstein",
    "text": "Miranda, autour d'Uranus, a l'air recousue à partir de morceaux mal assortis. Les scientifiques ne sont pas d'accord sur la raison.",
    "url": "https://science.nasa.gov/uranus/moons/miranda/",
    "theme": "sciences",
@@ -14799,7 +14799,7 @@
   {
    "id": "makemake",
    "date": "2005",
-   "title": "Un astre surnommé « lapin de Pâques »",
+   "title": "L'astre Makémaké a été surnommé « lapin de Pâques »",
    "text": "Il est découvert quelques jours après la fête. Cette planète naine s'appelle maintenant Makémaké.",
    "url": "https://science.nasa.gov/dwarf-planets/makemake/",
    "theme": "sciences",
@@ -14817,7 +14817,7 @@
   {
    "id": "goodenough",
    "date": "2019",
-   "title": "Prix Nobel à 97 ans",
+   "title": "John Goodenough, prix Nobel à 97 ans",
    "text": "John Goodenough reçoit celui de chimie. Il est le lauréat le plus âgé, toutes catégories confondues.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-chemistry/",
    "theme": "sciences",
@@ -14905,8 +14905,8 @@
   {
    "id": "ordesfous",
    "date": "",
-   "title": "L'or des fous n'est pas de l'or",
-   "text": "C'est souvent de la pyrite. Sous une pointe en métal, elle s'effrite, alors que l'or se marque.",
+   "title": "La pyrite, l'« or des fous », n'est pas de l'or",
+   "text": "Sous une pointe en métal, la pyrite s'effrite, alors que l'or se marque.",
    "url": "https://www.usgs.gov/faqs/what-fools-gold",
    "theme": "sciences",
    "photo": "Pyrite",
@@ -14957,7 +14957,7 @@
   {
    "id": "gaia",
    "date": "",
-   "title": "Un télescope a suivi deux milliards d'astres",
+   "title": "Le télescope Gaia a suivi deux milliards d'astres",
    "text": "De 2014 à 2025, l'européen Gaia a dressé une carte en 3D de notre galaxie.",
    "url": "https://www.esa.int/what-we-do/explore-discover-space/our-galaxy",
    "theme": "sciences",
@@ -14975,7 +14975,7 @@
   {
    "id": "kanakuri",
    "date": "1912",
-   "title": "Un marathon bouclé 54 ans plus tard",
+   "title": "Le Japonais Kanakuri finit son marathon 54 ans plus tard",
    "text": "Le Japonais Shiso Kanakuri s'effondre pendant la course olympique de Stockholm et rentre chez lui sans le dire. Il revient la finir en 1967.",
    "url": "https://www.guinnessworldrecords.com/world-records/585341-longest-time-to-complete-a-marathon",
    "theme": "sport",
@@ -15029,7 +15029,7 @@
   {
    "id": "swahn",
    "date": "1920",
-   "title": "Médaillé olympique à 72 ans",
+   "title": "Oscar Swahn, médaillé olympique à 72 ans",
    "text": "Le Suédois Oscar Swahn gagne l'argent au tir, aux Jeux d'Anvers. Son fils Alfred participe à ses côtés.",
    "url": "https://www.guinnessworldrecords.com/world-records/103843-oldest-olympic-medallist",
    "theme": "sport",
@@ -15047,7 +15047,7 @@
   {
    "id": "connolly",
    "date": "1896",
-   "title": "Le premier champion depuis 1 500 ans",
+   "title": "James Connolly, premier champion olympique moderne",
    "text": "L'Américain James Connolly gagne la première épreuve des Jeux modernes, à Athènes. Avant lui, le dernier champion connu date de l'an 369.",
    "url": "https://www.guinnessworldrecords.com/world-records/540463-first-modern-olympic-champion",
    "theme": "sport",
@@ -15082,7 +15082,7 @@
   {
    "id": "maracana",
    "date": "1950",
-   "title": "Près de 200 000 personnes dans un stade",
+   "title": "Près de 200 000 personnes au stade Maracanã",
    "text": "C'est le record du Guinness, au Maracanã de Rio, pour Brésil-Uruguay. Les chiffres varient selon les sources.",
    "url": "https://www.guinnessworldrecords.com/world-records/64257-largest-attendance-at-a-stadium",
    "theme": "sport",
@@ -15099,7 +15099,7 @@
   {
    "id": "cricket",
    "date": "1939",
-   "title": "Le match arrêté pour ne pas rater le bateau",
+   "title": "Un match de cricket arrêté pour ne pas rater le bateau",
    "text": "Afrique du Sud-Angleterre, au cricket : après dix jours, toujours pas de vainqueur. Mais le bateau des Anglais doit partir.",
    "url": "https://www.guinnessworldrecords.com/world-records/longest-test-match-(male)",
    "theme": "sport",
@@ -15135,8 +15135,8 @@
   {
    "id": "georgia",
    "date": "1916",
-   "title": "222 points à zéro",
-   "text": "C'est un match de football américain entre universités. Les perdants, les Bulldogs de Cumberland, ne marquent pas un seul point.",
+   "title": "Football américain : 222 points à zéro",
+   "text": "Dans ce match entre universités, les Bulldogs de Cumberland ne marquent pas un seul point.",
    "url": "https://www.guinnessworldrecords.com/products/books/bonus-content/superlative-states",
    "theme": "sport",
    "photo": "Match de football américain Cumberland - Georgia Tech",
@@ -15153,7 +15153,7 @@
   {
    "id": "penalties",
    "date": "2005",
-   "title": "48 tirs au but pour finir un match",
+   "title": "Football : 48 tirs au but pour finir un match",
    "text": "En finale de la Coupe de Namibie, certains joueurs doivent tirer trois fois. Score de la séance : 17 à 16.",
    "url": "https://www.guinnessworldrecords.com/world-records/longest-penalty-shootout",
    "theme": "sport",
@@ -15171,7 +15171,7 @@
   {
    "id": "but",
    "date": "1995",
-   "title": "Un but en 3,69 secondes",
+   "title": "Football : un but en 3,69 secondes",
    "text": "L'Australien Damian Mori voit le gardien trop avancé et tire dès le coup d'envoi, depuis le milieu du terrain.",
    "url": "https://www.guinnessworldrecords.com/world-records/72575-fastest-goal-football-video",
    "theme": "sport",
@@ -15205,7 +15205,7 @@
   {
    "id": "cent",
    "date": "1962",
-   "title": "100 points à lui tout seul",
+   "title": "Basket : Wilt Chamberlain marque 100 points à lui seul",
    "text": "Wilt Chamberlain les marque en un match pour les Warriors, contre les Knicks de New York. C'est toujours le record de la NBA.",
    "url": "https://www.guinnessworldrecords.com/world-records/64635-most-points-scored-by-an-individual-in-an-nba-game",
    "theme": "sport",
@@ -15240,7 +15240,7 @@
   {
    "id": "sauce",
    "date": "",
-   "title": "Des combats dans la sauce froide",
+   "title": "En Angleterre, on lutte dans la sauce froide",
    "text": "En Angleterre, un championnat du monde de lutte se dispute dans une piscine gonflable remplie de sauce : jusqu'à 2 000 litres.",
    "url": "https://www.guinnessworldrecords.com/news/2019/9/world-gravy-wrestling-championships-591178",
    "theme": "sport",
@@ -15256,7 +15256,7 @@
   {
    "id": "gestring",
    "date": "1936",
-   "title": "Championne olympique à 13 ans",
+   "title": "Marjorie Gestring, championne olympique à 13 ans",
    "text": "L'Américaine Marjorie Gestring gagne le concours de plongeon des Jeux de Berlin. C'est la plus jeune à avoir gagné une épreuve individuelle.",
    "url": "https://www.guinnessworldrecords.com/world-records/youngest-olympic-gold-medallist-individual-discipline",
    "theme": "sport",
@@ -15274,7 +15274,7 @@
   {
    "id": "rouges36",
    "date": "2011",
-   "title": "36 cartons rouges dans un seul match",
+   "title": "Football : 36 cartons rouges dans un seul match",
    "text": "En Argentine, une bagarre générale éclate dans un match de cinquième division. L'arbitre expulse tout le monde, remplaçants compris.",
    "url": "https://www.guinnessworldrecords.com/world-records/64281-most-red-cards-in-a-football-match",
    "theme": "sport",
@@ -15292,7 +15292,7 @@
   {
    "id": "fromage",
    "date": "",
-   "title": "Ils dévalent une colline derrière un fromage",
+   "title": "En Angleterre, on dévale une colline derrière un fromage",
    "text": "En Angleterre, on court après un fromage de 3,6 kg lancé dans une pente très raide. La plus ancienne trace écrite de cette course date de 1836.",
    "url": "https://www.guinnessworldrecords.com/world-records/755460-longest-running-cheese-rolling-race",
    "theme": "sport",
@@ -15309,8 +15309,8 @@
   {
    "id": "fleche",
    "date": "1673",
-   "title": "Un trophée disputé depuis 1673",
-   "text": "C'est une flèche en argent, remise au vainqueur d'un concours de tir à l'arc anglais. L'original est au musée, le gagnant emporte une copie.",
+   "title": "Tir à l'arc : une flèche en argent disputée depuis 1673",
+   "text": "Elle récompense le vainqueur d'un concours anglais. L'original est au musée, le gagnant emporte une copie.",
    "url": "https://www.guinnessworldrecords.com/world-records/411356-oldest-sports-trophy",
    "theme": "sport",
    "photo": "Arc (arme)",
@@ -15326,7 +15326,7 @@
   {
    "id": "suni",
    "date": "2007",
-   "title": "Un marathon couru dans l'espace",
+   "title": "Sunita Williams court un marathon dans l'espace",
    "text": "L'astronaute Sunita Williams participe au marathon de Boston depuis la Station spatiale, attachée à un tapis roulant. Pendant sa course, elle fait au moins deux fois le tour de la Terre.",
    "url": "https://www.guinnessworldrecords.com/world-records/fastest-time-to-complete-a-marathon-in-orbit",
    "theme": "sport",
@@ -15380,7 +15380,7 @@
   {
    "id": "hiver",
    "date": "1924",
-   "title": "Les premiers Jeux d'hiver sont français",
+   "title": "Les premiers Jeux olympiques d'hiver sont français",
    "text": "Ils ont lieu à Chamonix et ne comptent que 16 épreuves. On y voit 247 hommes, et seulement 11 femmes.",
    "url": "https://www.guinnessworldrecords.com/world-records/first-winter-olympic-games",
    "theme": "sport",
@@ -15398,7 +15398,7 @@
   {
    "id": "miura",
    "date": "2013",
-   "title": "Au sommet de l'Everest à 80 ans",
+   "title": "Yuichiro Miura au sommet de l'Everest à 80 ans",
    "text": "Le Japonais Yuichiro Miura l'atteint après deux opérations du cœur. Incapable de redescendre seul jusqu'en bas, il finit en hélicoptère.",
    "url": "https://www.guinnessworldrecords.com/news/2023/8/japanese-skier-went-on-incredible-journey-to-become-oldest-man-to-climb-everest-757622",
    "theme": "sport",
@@ -15416,7 +15416,7 @@
   {
    "id": "vieille",
    "date": "1904",
-   "title": "L'or olympique, sans aucun adversaire",
+   "title": "Tir à l'arc : l'or olympique sans aucun adversaire",
    "text": "Aux Jeux de Saint-Louis, une seule équipe féminine s'inscrit au tir à l'arc. Eliza Pollock devient ainsi championne à 63 ans.",
    "url": "https://www.guinnessworldrecords.com/world-records/692420-oldest-olympic-gold-medallist-female",
    "theme": "sport",
@@ -15433,7 +15433,7 @@
   {
    "id": "sandygate",
    "date": "1860",
-   "title": "On joue sur ce terrain depuis 1860",
+   "title": "Le plus ancien terrain de football est à Sheffield",
    "text": "Sandygate, à Sheffield, est le plus ancien terrain de football du monde. Le premier match s'y est joué un 26 décembre.",
    "url": "https://www.guinnessworldrecords.com/world-records/75073-oldest-football-ground",
    "theme": "sport",
@@ -15451,7 +15451,7 @@
   {
    "id": "gazon",
    "date": "",
-   "title": "Le dernier grand tournoi sur herbe",
+   "title": "Wimbledon, dernier grand tournoi de tennis sur herbe",
    "text": "Wimbledon, créé en 1877, est le seul des quatre tournois majeurs à se jouer encore sur la surface d'origine du tennis.",
    "url": "https://www.guinnessworldrecords.com/world-records/oldest-surviving-tennis-tournament",
    "theme": "sport",
@@ -15469,7 +15469,7 @@
   {
    "id": "ynwa",
    "date": "1963",
-   "title": "Un hymne de foot venu de Broadway",
+   "title": "« You'll Never Walk Alone », hymne de foot venu de Broadway",
    "text": "« You'll Never Walk Alone » sort d'une comédie musicale américaine de 1945. Les supporters de Liverpool la chantent depuis les années 1960.",
    "url": "https://www.liverpoolfc.com/history/why-youll-never-walk-alone-is-liverpool-fcs-anthem",
    "theme": "sport",
@@ -15505,7 +15505,7 @@
   {
    "id": "neal",
    "date": "",
-   "title": "417 matchs de suite sans en rater un",
+   "title": "Phil Neal joue 417 matchs de suite avec Liverpool",
    "text": "Phil Neal joue tous les matchs de Liverpool d'octobre 1976 à septembre 1983.",
    "url": "https://www.liverpoolfc.com/history/liverpool-fc-records",
    "theme": "sport",
@@ -15522,7 +15522,7 @@
   {
    "id": "quatorze",
    "date": "1966",
-   "title": "Champions avec 14 joueurs seulement",
+   "title": "Liverpool champion avec 14 joueurs seulement",
    "text": "Bill Shankly n'en utilise pas plus pendant toute la saison à Liverpool. Deux d'entre eux ne font même que quelques matchs.",
    "url": "https://www.liverpoolfc.com/history/past-managers/bill-shankly-1959-1974",
    "theme": "sport",
@@ -15575,7 +15575,7 @@
   {
    "id": "minots",
    "date": "1981",
-   "title": "Des gamins sauvent l'OM",
+   "title": "Marseille : des gamins sauvent l'OM",
    "text": "Le club est en liquidation et licencie ses joueurs. Des jeunes, les « Minots », prennent la relève et ne perdent aucun des six derniers matchs.",
    "url": "https://www.om.fr/fr/1979-1986-de-l-enfer-au-pied-du-paradis",
    "theme": "sport",
@@ -15593,7 +15593,7 @@
   {
    "id": "skoblar",
    "date": "1971",
-   "title": "44 buts en une seule saison",
+   "title": "Josip Skoblar marque 44 buts en une seule saison",
    "text": "Le Croate Josip Skoblar les marque avec Marseille. Un record en championnat de France.",
    "url": "https://www.om.fr/fr/1965-1979-entre-grandeur-et-decadence",
    "theme": "sport",
@@ -15611,7 +15611,7 @@
   {
    "id": "omva",
    "date": "1993",
-   "title": "Champion d'Europe, mais privé du titre français",
+   "title": "L'OM champion d'Europe, mais privé du titre français",
    "text": "L'OM bat le Milan AC en finale. Une affaire de tentative de corruption, autour d'un match contre Valenciennes, lui coûte son titre national.",
    "url": "https://www.om.fr/fr/1993-1996-l-apres-munich",
    "theme": "sport",
@@ -15665,7 +15665,7 @@
   {
    "id": "unmatch",
    "date": "1908",
-   "title": "Un tournoi olympique en un seul match",
+   "title": "Rugby : un tournoi olympique en un seul match",
    "text": "La France renonce, faute d'équipe. Il ne reste que l'Australie et la Cornouailles, battue 32 à 3 au rugby.",
    "url": "https://www.world.rugby/tournaments/olympics/history",
    "theme": "sport",
@@ -15683,7 +15683,7 @@
   {
    "id": "presses",
    "date": "1900",
-   "title": "Arrivés la veille, repartis après le match",
+   "title": "Les rugbymen anglais arrivent la veille et repartent aussitôt",
    "text": "L'équipe anglaise de rugby quitte les Jeux de Paris aussitôt après avoir affronté la France. Son match contre l'Allemagne n'aura jamais lieu.",
    "url": "https://www.world.rugby/tournaments/olympics/history",
    "theme": "sport",
@@ -15701,7 +15701,7 @@
   {
    "id": "cardiff",
    "date": "1927",
-   "title": "La Coupe d'Angleterre part au pays de Galles",
+   "title": "Football : la Coupe d'Angleterre part au pays de Galles",
    "text": "Cardiff bat Arsenal 1 à 0 à Wembley. C'est la seule fois où le trophée a quitté l'Angleterre.",
    "url": "https://www.arsenal.com/feature/herbert-chapman-the-great-innovator-adKqw1D6SGK3",
    "theme": "sport",
@@ -15719,7 +15719,7 @@
   {
    "id": "potdepart",
    "date": "1926",
-   "title": "Il rejoue après son pot de départ",
+   "title": "Un joueur d'Arsenal rejoue après son pot de départ",
    "text": "Jock Rutherford reçoit un service à thé pour sa retraite, puis revient à Arsenal. À 41 ans, il devient le joueur le plus âgé de l'histoire du club.",
    "url": "https://www.arsenal.com/feature/100-years-on-the-incredible-story-of-our-oldest-player-aleJH2h0ZeiM",
    "theme": "sport",
@@ -15736,7 +15736,7 @@
   {
    "id": "fauxsifflet",
    "date": "1955",
-   "title": "Un faux coup de sifflet, un vrai but",
+   "title": "Arsenal : un faux coup de sifflet, un vrai but",
    "text": "Denis Evans, d'Arsenal, croit le match fini et tire dans son propre but. Le sifflet venait du public : le but est accordé.",
    "url": "https://www.arsenal.com/feature/brian-glanville-on-highburys-strangest-moments-ax7Sg8m42xCr",
    "theme": "sport",
@@ -15754,7 +15754,7 @@
   {
    "id": "jimmyhill",
    "date": "1972",
-   "title": "Un arbitre de touche sorti du public",
+   "title": "Football : un arbitre de touche sorti du public",
    "text": "L'arbitre se blesse, puis un juge de ligne. L'ancien joueur Jimmy Hill, arbitre diplômé, descend prendre le drapeau et Arsenal-Liverpool continue.",
    "url": "https://www.arsenal.com/feature/brian-glanville-on-highburys-strangest-moments-ax7Sg8m42xCr",
    "theme": "sport",
@@ -15772,7 +15772,7 @@
   {
    "id": "pires",
    "date": "2005",
-   "title": "Le penalty à deux qui tourne mal",
+   "title": "Arsenal : le penalty à deux qui tourne mal",
    "text": "Robert Pirès veut passer le ballon à Thierry Henry au lieu de tirer. La balle bouge à peine, et l'arbitre donne un coup franc à l'adversaire.",
    "url": "https://www.arsenal.com/feature/brian-glanville-on-highburys-strangest-moments-ax7Sg8m42xCr",
    "theme": "sport",
@@ -15825,7 +15825,7 @@
   {
    "id": "masia",
    "date": "1702",
-   "title": "L'école du Barça était une ferme",
+   "title": "La Masia, l'école du Barça, était une ferme",
    "text": "La Masia date de 1702. Avant d'accueillir de jeunes joueurs, elle a servi d'atelier de maquettes.",
    "url": "https://www.fcbarcelona.com/en/club/identity/la-masia",
    "theme": "sport",
