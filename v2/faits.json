@@ -1,5 +1,5 @@
 {
- "version": 29978898,
+ "version": 29978924,
  "facts": [
   {
    "id": "danse",
@@ -17500,7 +17500,7 @@
    "text": "Emprisonné et enlevé pour ses idées, il devint président de la Corée du Sud. Sa « politique du rayon de soleil » lui valut le prix Nobel de la paix.",
    "url": "https://www.nobelprize.org/prizes/peace/2000/dae-jung/facts/",
    "theme": "histoire",
-   "photo": "Zone coréenne démilitarisée",
+   "photo": "Panmunjeom",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -17600,7 +17600,7 @@
    "text": "Le « New York Times » se moque de l'inventeur Robert Goddard : sans air à pousser, dit-il, pas de poussée. C'est le journal qui avait tort.",
    "url": "https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/",
    "theme": "sciences",
-   "photo": "Moteur-fusée",
+   "photo": "Vol spatial",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -17677,7 +17677,7 @@
    "text": "Sa découverte de 2005, faite avec Drew Weissman, a ouvert la voie aux vaccins contre le Covid-19. Elle a reçu le prix Nobel en 2023.",
    "url": "https://www.nobelprize.org/prizes/medicine/2023/kariko/facts/",
    "theme": "sciences",
-   "photo": "Vaccin à ARN",
+   "photo": "Vaccin",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -17697,7 +17697,7 @@
    "text": "Il est considéré comme le principal architecte de l'accord du Vendredi saint, signé en 1998. Il a reçu le prix Nobel de la paix la même année.",
    "url": "https://www.nobelprize.org/prizes/peace/1998/hume/facts/",
    "theme": "histoire",
-   "photo": "Mur de la paix",
+   "photo": "Derry",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -17706,7 +17706,7 @@
     "Born: 18 January 1937, Londonderry",
     "1/2 Civil Rights Campaigner and European In the Easter of 1998, Northern Ireland's largest political parties signed a peace agreement which became known as the Good Friday agreement."
    ],
-   "more": "John Hume",
+   "more": "John Hume (homme politique)",
    "milestone": true
   },
   {
@@ -17736,7 +17736,7 @@
    "text": "Le vaisseau soviétique Progress 1 apporte du matériel, du carburant et de l'air frais aux deux occupants de Saliout 6.",
    "url": "https://www.nasa.gov/history/45-years-ago-progress-1-begins-the-era-of-space-station-resupply/",
    "theme": "sciences",
-   "photo": "Progress (véhicule spatial)",
+   "photo": "Cosmodrome de Baïkonour",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -17744,7 +17744,7 @@
    "quote": [
     "The first resupply spacecraft, Progress 1, lifted off on Jan. 20, 1978, to maintain the Soviet Union’s Salyut 6 space station and its two-person resident crew."
    ],
-   "more": "Progress 1",
+   "more": "Saliout 6",
    "milestone": true
   },
   {
@@ -17755,7 +17755,7 @@
    "text": "Il montra comment notre corps fabrique lui-même le cholestérol, à partir d'une molécule toute simple : l'acide acétique, celui du vinaigre.",
    "url": "https://www.nobelprize.org/prizes/medicine/1964/bloch/facts/",
    "theme": "sciences",
-   "photo": "Cholestérol",
+   "photo": "Vinaigre",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -17852,7 +17852,7 @@
    "text": "Entré à 13 ans dans l'IRA, l'armée des indépendantistes irlandais, il finit par défendre les droits humains. Il reçut le Nobel de la paix en 1974.",
    "url": "https://www.nobelprize.org/prizes/peace/1974/macbride/facts/",
    "theme": "histoire",
-   "photo": "Amnesty International",
+   "photo": "Bougie",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -17912,7 +17912,7 @@
    "text": "Avec Richard Axel, elle découvrit les capteurs du nez qui reconnaissent les odeurs. Ils ont reçu le prix Nobel en 2004.",
    "url": "https://www.nobelprize.org/prizes/medicine/2004/buck/facts/",
    "theme": "sciences",
-   "photo": "Nez",
+   "photo": "Parfum",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -17940,7 +17940,7 @@
    "quote": [
     "The Beatles perform their last live gig, a 42-minute concert on the rooftop of Apple Corps Headquarters in London."
    ],
-   "more": "Concert des Beatles sur le toit d'Apple Corps",
+   "more": "Let It Be (film)",
    "milestone": true
   },
   {
@@ -17989,7 +17989,7 @@
    "text": "Le cargo soviétique Progress 1 commence à transvaser son carburant dans la station Saliout 6. L'opération se termine le lendemain.",
    "url": "https://www.nasa.gov/history/45-years-ago-progress-1-begins-the-era-of-space-station-resupply/",
    "theme": "sciences",
-   "photo": "Saliout 6",
+   "photo": "Cosmodrome de Baïkonour",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18258,7 +18258,7 @@
    "text": "Parmi elles, Valentina Terechkova sera la première femme dans l'espace, un an plus tard.",
    "url": "https://www.nasa.gov/history/sally-ride-first-american-woman-in-space/",
    "theme": "histoire",
-   "photo": "Vostok (véhicule spatial)",
+   "photo": "Vostok 6",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18336,7 +18336,7 @@
    "text": "Il ne se fiait pas trop aux ordinateurs : il exigea que la mathématicienne Katherine Johnson refasse les calculs elle-même.",
    "url": "https://www.nasa.gov/history/the-1960s-from-dream-to-reality-in-10-years/",
    "theme": "sciences",
-   "photo": "Mercury-Atlas 6",
+   "photo": "Atlas LV-3B",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18355,7 +18355,7 @@
    "text": "Il remarqua que des poulets nourris presque sans graisse saignaient longtemps. Il leur manquait cette vitamine, qui aide le sang à coaguler.",
    "url": "https://www.nobelprize.org/prizes/medicine/1943/dam/facts/",
    "theme": "sciences",
-   "photo": "Vitamine K",
+   "photo": "Poulet",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -18375,7 +18375,7 @@
    "text": "Veterok et Ougoliok restent plus de 20 jours en orbite. C'est toujours le record pour des chiens.",
    "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
    "theme": "nature",
-   "photo": "Cosmos 110",
+   "photo": "Chien",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18383,7 +18383,7 @@
    "quote": [
     "Back in the Soviet Union, the dogs Veterok (“Breeze”) and Ugoyok (“Little Piece Of Coal”) were launched aboard Kosmos 110 by the Soviet Union on February 22, 1966."
    ],
-   "more": "Cosmos 110",
+   "more": "Laïka",
    "milestone": true
   },
   {
@@ -18452,7 +18452,7 @@
    "text": "En 1955, ce chimiste italien trouva comment ranger les molécules dans le bon sens. On put alors fabriquer de nouvelles matières, souples ou textiles.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1963/natta/facts/",
    "theme": "sciences",
-   "photo": "Polypropylène",
+   "photo": "Matière plastique",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -18645,7 +18645,7 @@
    "text": "Il a aidé à trouver comment nos cellules savent si c'est le jour ou la nuit. Il a partagé le prix Nobel en 2017.",
    "url": "https://www.nobelprize.org/prizes/medicine/2017/rosbash/facts/",
    "theme": "sciences",
-   "photo": "Rythme circadien",
+   "photo": "Lever de soleil",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -18685,7 +18685,7 @@
    "text": "Le vaisseau soviétique emporte aussi des souris et un cochon d'Inde. C'est l'une des répétitions avant le premier vol humain.",
    "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
    "theme": "nature",
-   "photo": "Vostok (véhicule spatial)",
+   "photo": "Chien",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18743,7 +18743,7 @@
    "text": "Dans le monde de l'infiniment petit, une particule peut franchir une barrière normalement infranchissable. Il le montra en 1958 : c'est l'effet tunnel.",
    "url": "https://www.nobelprize.org/prizes/physics/1973/esaki/facts/",
    "theme": "sciences",
-   "photo": "Diode à effet tunnel",
+   "photo": "Semi-conducteur",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -18782,7 +18782,7 @@
    "text": "Il écrivit ses premiers grands travaux pendant qu'il travaillait au bureau des brevets de Berne. Son prix Nobel récompense ses idées sur la lumière.",
    "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/facts/",
    "theme": "sciences",
-   "photo": "Effet photoélectrique",
+   "photo": "Berne",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19018,7 +19018,7 @@
    "text": "Avec Explorer 1, ce satellite montra que la Terre est entourée de particules piégées par son champ magnétique.",
    "url": "https://www.nasa.gov/history/a-short-history-of-earths-radiation-belts/",
    "theme": "sciences",
-   "photo": "Ceinture de Van Allen",
+   "photo": "Cap Canaveral",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -19096,7 +19096,7 @@
    "text": "Marcos Pontes passe huit jours dans la Station spatiale internationale. Le nom de sa mission rend hommage à un pionnier brésilien de l'aviation.",
    "url": "https://www.nasa.gov/history/space-station-20th-space-flight-participants/",
    "theme": "sciences",
-   "photo": "Soyouz TMA-8",
+   "photo": "Cosmodrome de Baïkonour",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -19115,7 +19115,7 @@
    "text": "L'ancien vice-président américain partagea le prix Nobel de la paix 2007 avec les scientifiques du GIEC.",
    "url": "https://www.nobelprize.org/prizes/peace/2007/gore/facts/",
    "theme": "nature",
-   "photo": "Réchauffement climatique",
+   "photo": "Fonte des glaciers",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19172,7 +19172,7 @@
    "text": "Il est passé à New York par Martin Cooper, ingénieur chez Motorola, avec un appareil tenu à la main.",
    "url": "https://www.nasa.gov/history/50-years-ago-skylab-space-station-rolls-out-to-the-launch-pad/",
    "theme": "sciences",
-   "photo": "Motorola DynaTAC",
+   "photo": "Téléphone mobile",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -19210,7 +19210,7 @@
    "text": "La Canadienne Frances Phipps est la première femme à y arriver.",
    "url": "https://www.nasa.gov/history/50-years-ago-three-months-until-apollo-15/",
    "theme": "geographie",
-   "photo": "Pôle Nord",
+   "photo": "Ours blanc",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -19403,7 +19403,7 @@
    "text": "Il vit qu'ils préfèrent couver des œufs exagérés : plus gros, plus tachetés, plus colorés que les vrais.",
    "url": "https://www.nobelprize.org/prizes/medicine/1973/tinbergen/facts/",
    "theme": "nature",
-   "photo": "Œuf (biologie)",
+   "photo": "Goéland argenté",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19443,7 +19443,7 @@
    "text": "Un accident avait privé leur vaisseau d'air et de courant, en route vers la Lune. Ils se posent dans l'océan Pacifique après six jours de vol.",
    "url": "https://www.nasa.gov/history/apollo-13-crew-returns-to-houston/",
    "theme": "sciences",
-   "photo": "Apollo 13",
+   "photo": "Module de commande et de service Apollo",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -19559,7 +19559,7 @@
    "text": "Il eut l'idée que l'énergie se transmet par petits paquets, les « quanta ». C'est la base de la physique quantique.",
    "url": "https://www.nobelprize.org/prizes/physics/1918/planck/facts/",
    "theme": "sciences",
-   "photo": "Corps noir",
+   "photo": "Lampe à incandescence",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19598,7 +19598,7 @@
    "text": "En 1895, il envoya des signaux sans fil à plusieurs kilomètres. Il reçut le prix Nobel de physique en 1909.",
    "url": "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/",
    "theme": "sciences",
-   "photo": "Télégraphie sans fil",
+   "photo": "Radiodiffusion",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19618,7 +19618,7 @@
    "text": "Vers 1980, il trouva comment changer un petit morceau d'ADN à un endroit choisi. Prix Nobel de chimie en 1993.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1993/smith/facts/",
    "theme": "sciences",
-   "photo": "Acide désoxyribonucléique",
+   "photo": "Biologie moléculaire",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19627,7 +19627,7 @@
     "Born: 26 April 1932, Blackpool",
     "Around 1980, Michael Smith developed a method by which combined DNA building blocks could be artificially bonded with DNA molecules that were then inserted into an organism where they were copied."
    ],
-   "more": "Michael Smith (chimiste)",
+   "more": "Mutagenèse dirigée",
    "milestone": true
   },
   {
@@ -19658,7 +19658,7 @@
    "text": "Il démissionne après avoir perdu un référendum. Il dirigeait la France depuis plus de dix ans.",
    "url": "https://www.nasa.gov/history/55-years-ago-three-months-until-the-moon-landing/",
    "theme": "histoire",
-   "photo": "Palais de l'Élysée",
+   "photo": "Colombey-les-Deux-Églises",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -19677,7 +19677,7 @@
    "text": "Il trouva une forme d'hydrogène deux fois plus lourde que la normale, le deutérium. On s'en sert dans le nucléaire.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1934/urey/facts/",
    "theme": "sciences",
-   "photo": "Eau lourde",
+   "photo": "Réacteur nucléaire",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19794,7 +19794,7 @@
    "text": "Son vol dure 15 minutes, 23 jours après celui de Youri Gagarine. Il monte et redescend, sans faire le tour de la Terre.",
    "url": "https://www.nasa.gov/history/mercury-seven-astronaut-biographies/",
    "theme": "sciences",
-   "photo": "Mercury-Redstone 3",
+   "photo": "PGM-11 Redstone",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -19930,7 +19930,7 @@
    "text": "Avec des rayons X, elle trouva la forme de la pénicilline, puis celle de la vitamine B12, la plus compliquée des vitamines.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/",
    "theme": "sciences",
-   "photo": "Vitamine B12",
+   "photo": "Cristallographie aux rayons X",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20028,7 +20028,7 @@
    "text": "Ses flashs de lumière durent quelques milliardièmes de milliardième de seconde. Ils permettent de suivre les électrons.",
    "url": "https://www.nobelprize.org/prizes/physics/2023/krausz/facts/",
    "theme": "sciences",
-   "photo": "Impulsion laser",
+   "photo": "Laser",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20135,7 +20135,7 @@
    "quote": [
     "On May 22, 1952, two Philippine monkeys, Patricia and Mike, were enclosed in an Aerobee nose section at Holloman Air Force Base."
    ],
-   "more": "Animaux dans l'espace"
+   "more": "Laïka"
   },
   {
    "id": "j0523",
@@ -20165,7 +20165,7 @@
    "text": "C'est le deuxième Américain en orbite. Il a remplacé Deke Slayton, écarté par les médecins pour un problème au cœur.",
    "url": "https://www.nasa.gov/history/60-years-ago-scott-carpenter-orbits-the-earth-aboard-aurora-7/",
    "theme": "sciences",
-   "photo": "Mercury-Atlas 7",
+   "photo": "Programme Mercury",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -20184,7 +20184,7 @@
    "text": "Le président américain l'annonce au Congrès. À cette date, un seul Américain est allé dans l'espace, pendant 15 minutes.",
    "url": "https://www.nasa.gov/history/55-years-ago-the-first-flight-of-the-lunar-landing-research-vehicle/",
    "theme": "histoire",
-   "photo": "Programme Apollo",
+   "photo": "Module lunaire Apollo",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -20242,7 +20242,7 @@
    "text": "Able et Baker voyagent dans la pointe d'un missile américain, à 480 km d'altitude. On les récupère en bon état.",
    "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
    "theme": "nature",
-   "photo": "Miss Baker",
+   "photo": "Saïmiri",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -20250,7 +20250,7 @@
    "quote": [
     "Able, an American-born rhesus monkey, and Baker, a South American squirrel monkey, followed on May 28, 1959, aboard an Army Jupiter missile."
    ],
-   "more": "Miss Baker",
+   "more": "Saïmiri",
    "milestone": true
   },
   {
@@ -20281,7 +20281,7 @@
    "text": "Elle réunit au départ dix pays d'Europe, dont la France. On l'appelle aussi l'ESA.",
    "url": "https://www.nasa.gov/history/45-years-ago-us-soviet-docking-two-months-away/",
    "theme": "histoire",
-   "photo": "Agence spatiale européenne",
+   "photo": "Ariane 5",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -20300,7 +20300,7 @@
    "text": "La secousse, au large des côtes, fait près de 70 000 morts. Une énorme masse de glace et de roche recouvre la ville de Yungay.",
    "url": "https://www.nasa.gov/history/50-years-ago-apollo-14-and-15-preparations-2/",
    "theme": "geographie",
-   "photo": "Yungay",
+   "photo": "Huascarán",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -20377,7 +20377,7 @@
    "text": "Il montra que l'intérieur des vaisseaux envoie un signal qui les détend. Ce signal est un gaz, le monoxyde d'azote.",
    "url": "https://www.nobelprize.org/prizes/medicine/1998/furchgott/facts/",
    "theme": "sciences",
-   "photo": "Vaisseau sanguin",
+   "photo": "Hématie",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20436,7 +20436,7 @@
    "text": "Il abandonna ses études d'architecture pour écrire. Istanbul, sa ville, est au cœur de ses livres. Il reçut le prix Nobel en 2006.",
    "url": "https://www.nobelprize.org/prizes/literature/2006/pamuk/facts/",
    "theme": "arts",
-   "photo": "Istanbul",
+   "photo": "Bosphore",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20456,7 +20456,7 @@
    "text": "En 1953, avec James Watson, il décrivit une longue double hélice, comme une échelle tordue. Elle peut se copier elle-même.",
    "url": "https://www.nobelprize.org/prizes/medicine/1962/crick/facts/",
    "theme": "sciences",
-   "photo": "Acide désoxyribonucléique",
+   "photo": "Cavendish Laboratory",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20580,7 +20580,7 @@
    "quote": [
     "On June 14, 1949, a second V-2 flight carrying a live Air Force Aeromedical Laboratory monkey, Albert II, attained an altitude of 83 miles."
    ],
-   "more": "Animaux dans l'espace",
+   "more": "Macaque rhésus",
    "milestone": true
   },
   {
@@ -20631,7 +20631,7 @@
    "text": "Ils voulaient espionner le parti démocrate, à Washington. Ce scandale poussera le président Nixon à démissionner deux ans plus tard.",
    "url": "https://www.nasa.gov/history/50-years-ago-six-months-until-apollo-17/",
    "theme": "histoire",
-   "photo": "Watergate (complexe)",
+   "photo": "Watergate",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -20725,7 +20725,7 @@
    "text": "Le ribosome est la petite usine à protéines de nos cellules. Cette Israélienne a partagé le prix Nobel de chimie en 2009.",
    "url": "https://www.nobelprize.org/prizes/chemistry/2009/yonath/facts/",
    "theme": "sciences",
-   "photo": "Ribosome",
+   "photo": "Jérusalem",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20745,7 +20745,7 @@
    "text": "L'ancien président finlandais a aidé à régler des conflits en Namibie, au Kosovo et en Indonésie. Prix Nobel de la paix en 2008.",
    "url": "https://www.nobelprize.org/prizes/peace/2008/ahtisaari/facts/",
    "theme": "histoire",
-   "photo": "Helsinki",
+   "photo": "Cathédrale luthérienne d'Helsinki",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20785,7 +20785,7 @@
    "text": "En travaillant à des températures très basses, il trouva l'une des grandes lois de la physique. Prix Nobel de chimie en 1920.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1920/nernst/facts/",
    "theme": "sciences",
-   "photo": "Zéro absolu",
+   "photo": "Azote liquide",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20825,7 +20825,7 @@
    "text": "Nolan Bushnell et Ted Dabney fondent l'entreprise en Californie. La même année, elle sort le célèbre jeu Pong.",
    "url": "https://www.nasa.gov/history/50-years-ago-six-months-until-apollo-17/",
    "theme": "arts",
-   "photo": "Pong",
+   "photo": "Atari 2600",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -20882,7 +20882,7 @@
    "text": "Il réussit à coller ensemble des morceaux d'ADN venus de deux êtres différents. Prix Nobel de chimie en 1980.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1980/berg/facts/",
    "theme": "sciences",
-   "photo": "Génie génétique",
+   "photo": "Électrophorèse sur gel d'agarose",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21058,7 +21058,7 @@
    "text": "En 1937, il découvrit qu'à très basse température, l'hélium liquide coule sans aucun frottement. On parle de superfluidité.",
    "url": "https://www.nobelprize.org/prizes/physics/1978/kapitsa/facts/",
    "theme": "sciences",
-   "photo": "Superfluidité",
+   "photo": "Hélium",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21116,7 +21116,7 @@
    "text": "Le Norvégien Thor Heyerdahl et son équipage relient le Maroc à la Barbade en 57 jours, à bord du Râ II.",
    "url": "https://www.nasa.gov/history/50-years-ago-apollo-14-and-15-preparations/",
    "theme": "geographie",
-   "photo": "Papyrus",
+   "photo": "Cyperus papyrus",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21174,7 +21174,7 @@
    "text": "Les Danoises battent les Italiennes 2 à 0. Ce tournoi n'était pas organisé par la FIFA, qui attendra 1991 pour créer le sien.",
    "url": "https://www.nasa.gov/history/50-years-ago-apollo-14-and-15-preparations/",
    "theme": "sport",
-   "photo": "Football féminin",
+   "photo": "Ballon de football",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21212,7 +21212,7 @@
    "text": "Un vaisseau Apollo s'est accroché à un vaisseau Soyouz. C'est la fin de la course à l'espace entre les deux pays.",
    "url": "https://www.nasa.gov/missions/apollo-soyuz-test-project-overview/",
    "theme": "histoire",
-   "photo": "Apollo-Soyouz",
+   "photo": "Module de commande et de service Apollo",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21251,7 +21251,7 @@
    "text": "La sonde Cassini profite d'une éclipse du Soleil par Saturne. La NASA avait prévenu tout le monde : c'était « le jour où la Terre a souri ».",
    "url": "https://www.nasa.gov/history/20-years-ago-first-image-of-earth-from-mars-and-other-postcards-of-home/",
    "theme": "sciences",
-   "photo": "The Day the Earth Smiled",
+   "photo": "Saturne (planète)",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21289,7 +21289,7 @@
    "text": "Journaliste à 17 ans, il fut ambulancier pendant la guerre. En 1954, année de son prix Nobel, il survécut à deux accidents d'avion.",
    "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/facts/",
    "theme": "arts",
-   "photo": "Marlin",
+   "photo": "Makaire bleu",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21309,7 +21309,7 @@
    "text": "Avec son équipe, il trouva dans une bactérie du sol le premier antibiotique efficace contre la tuberculose.",
    "url": "https://www.nobelprize.org/prizes/medicine/1952/waksman/facts/",
    "theme": "sciences",
-   "photo": "Streptomycine",
+   "photo": "Streptomyces",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21329,7 +21329,7 @@
    "text": "Eileen Collins et son équipage emportent Chandra, un télescope qui observe les rayons X des trous noirs et des étoiles explosées.",
    "url": "https://www.nasa.gov/history/25-years-ago-sts-93-launch-of-the-chandra-x-ray-observatory/",
    "theme": "sciences",
-   "photo": "Chandra (observatoire spatial)",
+   "photo": "Chandra X-ray Observatory",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21387,7 +21387,7 @@
    "text": "L'auteur irlandais de « Pygmalion » reçut le prix Nobel de littérature, puis un Oscar en 1939 pour le film tiré de sa pièce.",
    "url": "https://www.nobelprize.org/prizes/literature/1925/shaw/facts/",
    "theme": "arts",
-   "photo": "Oscars du cinéma",
+   "photo": "Théâtre",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21447,7 +21447,7 @@
    "text": "Le président Eisenhower signe la loi qui fonde l'agence spatiale, moins d'un an après le premier satellite soviétique.",
    "url": "https://www.nasa.gov/history/national-aeronautics-and-space-act-of-1958-unamended/",
    "theme": "histoire",
-   "photo": "National Aeronautics and Space Administration",
+   "photo": "Vehicle Assembly Building",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21466,7 +21466,7 @@
    "text": "Entrée comme bénévole à l'Institut Pasteur, cette Parisienne a identifié le VIH en 1983 avec ses collègues. Prix Nobel en 2008.",
    "url": "https://www.nobelprize.org/prizes/medicine/2008/barre-sinoussi/facts/",
    "theme": "sciences",
-   "photo": "Virus de l'immunodéficience humaine",
+   "photo": "Institut Pasteur",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21505,7 +21505,7 @@
    "text": "Elle commence à minuit passé d'une minute, aux États-Unis. Son premier clip est « Video Killed the Radio Star ».",
    "url": "https://www.nasa.gov/history/40-years-ago-preparations-for-sts-2-columbias-return-to-space/",
    "theme": "arts",
-   "photo": "MTV",
+   "photo": "Télévision",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21599,7 +21599,7 @@
    "text": "Il laissait traîner ses cultures de bactéries près de sa table. En 1928, une moisissure s'y installa et empêcha les bactéries de pousser.",
    "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/",
    "theme": "sciences",
-   "photo": "Pénicilline",
+   "photo": "Penicillium",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21619,7 +21619,7 @@
    "text": "Ce diplomate américain obtint un cessez-le-feu entre Israéliens et Arabes, après la guerre de 1948.",
    "url": "https://www.nobelprize.org/prizes/peace/1950/bunche/facts/",
    "theme": "histoire",
-   "photo": "Siège de l'Organisation des Nations unies",
+   "photo": "Siège des Nations unies",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21659,7 +21659,7 @@
    "text": "Dans les années 1950, il montra que les éléments qui composent la Terre ont été fabriqués au cœur des étoiles.",
    "url": "https://www.nobelprize.org/prizes/physics/1983/fowler/facts/",
    "theme": "sciences",
-   "photo": "Nucléosynthèse stellaire",
+   "photo": "Nébuleuse d'Orion",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21718,7 +21718,7 @@
    "text": "L'IBM PC fonctionne avec le système DOS de Microsoft. Beaucoup de nos ordinateurs actuels sont ses descendants.",
    "url": "https://www.nasa.gov/history/40-years-ago-preparations-for-sts-2-columbias-return-to-space/",
    "theme": "sciences",
-   "photo": "IBM PC",
+   "photo": "Compatible PC",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21757,7 +21757,7 @@
    "text": "Environ 17 000 ouvriers cessent le travail. C'est le début du mouvement Solidarité, qui fera vaciller le pouvoir communiste.",
    "url": "https://www.nasa.gov/history/40-years-ago-preparations-continue-for-sts-1-3/",
    "theme": "histoire",
-   "photo": "Chantier naval de Gdańsk",
+   "photo": "Chantiers navals de Gdańsk",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21776,7 +21776,7 @@
    "text": "En 1924, ce physicien français affirma qu'un électron est à la fois une particule et une onde. Prix Nobel en 1929.",
    "url": "https://www.nobelprize.org/prizes/physics/1929/broglie/facts/",
    "theme": "sciences",
-   "photo": "Dualité onde-corpuscule",
+   "photo": "Vague",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21796,7 +21796,7 @@
    "text": "Dans les années 1890, il utilisa un miroir pour fixer les couleurs sans aucun colorant. Trop compliqué, le procédé n'a pas pris.",
    "url": "https://www.nobelprize.org/prizes/physics/1908/lippmann/facts/",
    "theme": "arts",
-   "photo": "Procédé Lippmann",
+   "photo": "Autochrome",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21968,7 +21968,7 @@
    "text": "En 1937, il décrivit la suite de réactions qui permet à nos cellules de tirer de l'énergie des aliments : le « cycle de Krebs ».",
    "url": "https://www.nobelprize.org/prizes/medicine/1953/krebs/facts/",
    "theme": "sciences",
-   "photo": "Cycle de Krebs",
+   "photo": "Pain",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21988,7 +21988,7 @@
    "text": "Née dans une famille albanaise, elle partit enseigner à Calcutta, puis choisit de vivre parmi les plus pauvres. Prix Nobel de la paix en 1979.",
    "url": "https://www.nobelprize.org/prizes/peace/1979/teresa/facts/",
    "theme": "histoire",
-   "photo": "Missionnaires de la Charité",
+   "photo": "Calcutta",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22047,7 +22047,7 @@
    "text": "En 1929, malgré l'interdiction de son chef, ce médecin glissa un tube fin dans une veine de son bras, jusqu'au cœur. Prix Nobel en 1956.",
    "url": "https://www.nobelprize.org/prizes/medicine/1956/forssmann/facts/",
    "theme": "sciences",
-   "photo": "Cathétérisme cardiaque",
+   "photo": "Salle d'opération",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22067,7 +22067,7 @@
    "text": "En 1902, il expliqua qu'un élément radioactif se change tout seul en un autre. L'idée était révolutionnaire.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1908/rutherford/facts/",
    "theme": "sciences",
-   "photo": "Radioactivité",
+   "photo": "Uranium",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22095,7 +22095,7 @@
    "quote": [
     "On August 31, 1950, another V-2 was launched and carried an unanaesthetized mouse that was photographed in flight and did not survive impact."
    ],
-   "more": "Animaux dans l'espace"
+   "more": "Souris grise"
   },
   {
    "id": "j0901",
@@ -22105,7 +22105,7 @@
    "text": "À Reykjavik, il bat le Soviétique Boris Spassky. C'est le premier Américain à gagner ce titre, en pleine guerre froide.",
    "url": "https://www.nasa.gov/history/50-years-ago-three-months-until-apollo-17/",
    "theme": "sport",
-   "photo": "Championnat du monde d'échecs 1972",
+   "photo": "Échiquier",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -22358,7 +22358,7 @@
    "text": "Il étudiait la digestion, ce qui lui valut le prix Nobel en 1904. Ses expériences avec des chiens sont restées célèbres.",
    "url": "https://www.nobelprize.org/prizes/medicine/1904/pavlov/facts/",
    "theme": "sciences",
-   "photo": "Réflexe conditionné",
+   "photo": "Labrador (chien)",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22396,7 +22396,7 @@
    "text": "Ce savant hongrois étudia aussi comment nos cellules tirent leur énergie des aliments. Il reçut le prix Nobel en 1937.",
    "url": "https://www.nobelprize.org/prizes/medicine/1937/szent-gyorgyi/facts/",
    "theme": "sciences",
-   "photo": "Vitamine C",
+   "photo": "Orange (fruit)",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22434,7 +22434,7 @@
    "text": "Cette femme d'affaires née en Iran passe neuf jours dans la Station spatiale internationale. Elle y tient un blog et fait des expériences.",
    "url": "https://www.nasa.gov/history/space-station-20th-space-flight-participants/",
    "theme": "sciences",
-   "photo": "Soyouz TMA-9",
+   "photo": "Cosmodrome de Baïkonour",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -22665,7 +22665,7 @@
    "text": "William Morton peut ainsi lui arracher une dent sans douleur. L'anesthésie va changer la chirurgie.",
    "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/",
    "theme": "sciences",
-   "photo": "Éther diéthylique",
+   "photo": "Dentiste",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -22673,7 +22673,7 @@
    "quote": [
     "Anesthetic ether is used for the first time by American dentist William Morton"
    ],
-   "more": "William Morton",
+   "more": "William Thomas Green Morton",
    "milestone": true
   },
   {
@@ -22684,7 +22684,7 @@
    "text": "Le parc ouvre près d'Orlando, seize ans après le Disneyland de Californie.",
    "url": "https://www.nasa.gov/history/50-years-ago-preparations-continue-for-apollo-16-and-17-skylab/",
    "theme": "arts",
-   "photo": "Walt Disney World Resort",
+   "photo": "Château de Cendrillon",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -22820,7 +22820,7 @@
    "text": "En 1957, il découvrit une enzyme qui fait entrer du potassium dans la cellule et en fait sortir du sodium. Nos nerfs en ont besoin.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1997/skou/facts/",
    "theme": "sciences",
-   "photo": "Pompe sodium-potassium",
+   "photo": "Banane",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22860,7 +22860,7 @@
    "text": "Ce Norvégien traversa le Groenland. Il créa ensuite un passeport pour les réfugiés sans patrie, et reçut le Nobel de la paix en 1922.",
    "url": "https://www.nobelprize.org/prizes/peace/1922/nansen/facts/",
    "theme": "histoire",
-   "photo": "Fram (bateau)",
+   "photo": "Fram (navire)",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22880,7 +22880,7 @@
    "text": "Ses livres se passent souvent dans la région bordelaise. Il soutint la Résistance pendant la guerre et reçut le prix Nobel en 1952.",
    "url": "https://www.nobelprize.org/prizes/literature/1952/mauriac/facts/",
    "theme": "arts",
-   "photo": "Malagar (maison de Mauriac)",
+   "photo": "Bordeaux",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22900,7 +22900,7 @@
    "text": "C'est la première fois que les Jeux ont lieu en Amérique latine.",
    "url": "https://www.nasa.gov/history/55-years-ago-nine-months-before-the-moon-landing/",
    "theme": "sport",
-   "photo": "Jeux olympiques d'été de 1968",
+   "photo": "Estadio Olímpico Universitario",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -22975,7 +22975,7 @@
    "text": "Le roman de cet écrivain allemand, paru en 1959, se passe à Dantzig, sa ville natale. Il reçut le prix Nobel en 1999.",
    "url": "https://www.nobelprize.org/prizes/literature/1999/grass/facts/",
    "theme": "arts",
-   "photo": "Gdańsk",
+   "photo": "Tambour (instrument)",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22995,7 +22995,7 @@
    "text": "Steve McQueen y joue un policier de San Francisco. Sa poursuite en voiture dans les rues en pente est devenue un modèle du genre.",
    "url": "https://www.nasa.gov/history/55-years-ago-nine-months-before-the-moon-landing/",
    "theme": "arts",
-   "photo": "Ford Mustang",
+   "photo": "Lombard Street (San Francisco)",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -23053,7 +23053,7 @@
    "text": "En 1932, il prouva qu'il existe dans les atomes une particule sans charge électrique, presque aussi lourde que le proton. Prix Nobel en 1935.",
    "url": "https://www.nobelprize.org/prizes/physics/1935/chadwick/facts/",
    "theme": "sciences",
-   "photo": "Neutron",
+   "photo": "Réacteur nucléaire",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23073,7 +23073,7 @@
    "text": "En 2004, avec Konstantin Novoselov, il obtint du graphène à partir de graphite. Il est très fin, très solide et presque transparent.",
    "url": "https://www.nobelprize.org/prizes/physics/2010/geim/facts/",
    "theme": "sciences",
-   "photo": "Graphène",
+   "photo": "Graphite",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23113,7 +23113,7 @@
    "text": "Ce Suisse étudia comment les noyaux des atomes réagissent à un aimant. Il fut aussi le premier directeur du CERN, à Genève.",
    "url": "https://www.nobelprize.org/prizes/physics/1952/bloch/facts/",
    "theme": "sciences",
-   "photo": "Organisation européenne pour la recherche nucléaire",
+   "photo": "Compact Muon Solenoid",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23152,7 +23152,7 @@
    "text": "Il trouva comment séparer ce qui vient de la nature et ce qui vient de l'homme dans le réchauffement. Prix Nobel en 2021.",
    "url": "https://www.nobelprize.org/prizes/physics/2021/hasselmann/facts/",
    "theme": "nature",
-   "photo": "Réchauffement climatique",
+   "photo": "Glacier",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23354,7 +23354,7 @@
    "quote": [
     "Flooding of the Arno River in Florence, Italy, destroys countless works of art."
    ],
-   "more": "Inondation de Florence de 1966",
+   "more": "Arno (fleuve)",
    "milestone": true
   },
   {
@@ -23482,7 +23482,7 @@
    "text": "C'est un record du monde. Leur photo montre clairement que la Terre est courbe. Leur ballon s'appelle Explorer II.",
    "url": "https://www.nasa.gov/history/90-years-of-our-changing-views-of-earth/",
    "theme": "sciences",
-   "photo": "Stratosphère",
+   "photo": "Ballon stratosphérique",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -23559,7 +23559,7 @@
    "text": "Il montra que, pendant un effort, le corps ouvre plus de vaisseaux très fins pour nourrir les muscles. Au repos, beaucoup sont fermés.",
    "url": "https://www.nobelprize.org/prizes/medicine/1920/krogh/facts/",
    "theme": "sciences",
-   "photo": "Capillaire sanguin",
+   "photo": "Hématie",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23638,7 +23638,7 @@
    "text": "En 1926, il en tira d'une sorte de haricot. Il prouva ainsi que ces outils du vivant sont des protéines. Prix Nobel en 1946.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1946/sumner/facts/",
    "theme": "sciences",
-   "photo": "Pois sabre",
+   "photo": "Canavalia ensiformis",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23678,7 +23678,7 @@
    "text": "Le moteur s'est coupé aussitôt. La fusée se repose sur son socle, puis la tour de secours s'envole toute seule.",
    "url": "https://www.nasa.gov/history/70-years-ago-first-redstone-launch-from-cape-canaveral/",
    "theme": "sciences",
-   "photo": "Mercury-Redstone 1",
+   "photo": "Programme Mercury",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -23686,7 +23686,7 @@
    "quote": [
     "The first launch attempt of a Mercury-Redstone, designated MR-1, on Nov. 21, 1960, did not go according to plan."
    ],
-   "more": "Mercury-Redstone 1"
+   "more": "Programme Mercury"
   },
   {
    "id": "j1122",
@@ -23696,7 +23696,7 @@
    "text": "C'est le seul double album du groupe. Son vrai nom est « The Beatles », et sa pochette est toute blanche.",
    "url": "https://www.nasa.gov/history/55-years-ago-eight-months-before-the-moon-landing/",
    "theme": "arts",
-   "photo": "The Beatles (album)",
+   "photo": "Abbey Road Studios",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -23715,7 +23715,7 @@
    "text": "Instituteur, il ne pouvait pas entrer à l'université faute de latin et de grec. Il finit professeur et prix Nobel de physique, en 1910.",
    "url": "https://www.nobelprize.org/prizes/physics/1910/waals/facts/",
    "theme": "sciences",
-   "photo": "Leyde",
+   "photo": "Université de Leyde",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23754,7 +23754,7 @@
    "text": "Son adversaire, Roberto Durán, abandonne en plein combat. On lui a prêté ces mots, restés célèbres : « No más », « ça suffit ».",
    "url": "https://www.nasa.gov/history/40-years-ago-five-months-until-sts-1-launch/",
    "theme": "sport",
-   "photo": "Boxe anglaise",
+   "photo": "Gant de boxe",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -23792,7 +23792,7 @@
    "text": "Elle a commencé par la poésie. Son livre le plus connu est « La Végétarienne ». Elle a reçu le prix Nobel de littérature en 2024.",
    "url": "https://www.nobelprize.org/prizes/literature/2024/han/facts/",
    "theme": "arts",
-   "photo": "Gwangju",
+   "photo": "Séoul",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23870,7 +23870,7 @@
    "text": "En 1993, avec Gary Ruvkun, il découvrit les micro-ARN. Ils aident chaque cellule à choisir les gènes qu'elle utilise.",
    "url": "https://www.nobelprize.org/prizes/medicine/2024/ambros/facts/",
    "theme": "sciences",
-   "photo": "MicroARN",
+   "photo": "Caenorhabditis elegans",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23890,7 +23890,7 @@
    "text": "La sonde soviétique Mars 3 cesse d'émettre au bout de 20 secondes. Le petit robot qu'elle portait n'a jamais pu sortir.",
    "url": "https://www.nasa.gov/history/50-years-ago-mariner-9-launches-to-orbit-mars/",
    "theme": "sciences",
-   "photo": "Mars 3",
+   "photo": "Mars (planète)",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -23929,7 +23929,7 @@
    "text": "Elle apporte le module Unity, qui sera accroché au module russe Zarya, lancé deux semaines avant. Le chantier commence.",
    "url": "https://www.nasa.gov/history/20-years-ago-sts-88-adds-unity-to-iss/",
    "theme": "sciences",
-   "photo": "Unity (module spatial)",
+   "photo": "Unity (ISS)",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -23937,7 +23937,7 @@
    "quote": [
     "The first Space Shuttle mission to the International Space Station (ISS), STS-88 made a spectacular night launch on Dec. 4, 1998, just two weeks after the Russian-built module Zarya made it safely to orbit."
    ],
-   "more": "Unity (module spatial)",
+   "more": "Unity (ISS)",
    "milestone": true
   },
   {
@@ -23968,7 +23968,7 @@
    "text": "Il a créé des réseaux de neurones artificiels capables d'apprendre, un peu comme le cerveau. Prix Nobel de physique en 2024.",
    "url": "https://www.nobelprize.org/prizes/physics/2024/hinton/facts/",
    "theme": "sciences",
-   "photo": "Réseau de neurones artificiels",
+   "photo": "Superordinateur",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -24111,7 +24111,7 @@
    "quote": [
     "Gordo, a squirrel monkey, was catapulted 600 miles high in a Jupiter rocket, also on December 13, 1958, one year after the Soviets launched Laika."
    ],
-   "more": "Animaux dans l'espace",
+   "more": "Saïmiri",
    "milestone": true
   },
   {
@@ -24141,7 +24141,7 @@
    "text": "Le créateur de Mickey avait 65 ans. Son dernier grand dessin animé, « Le Livre de la jungle », sortira l'année suivante.",
    "url": "https://www.nasa.gov/humans-in-space/55-years-ago-two-months-until-apollo-1/",
    "theme": "arts",
-   "photo": "Château de la Belle au bois dormant (Disney)",
+   "photo": "Disneyland",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -24259,7 +24259,7 @@
    "text": "Les trois astronautes d'Apollo 8 vont tourner autour d'elle sans s'y poser. C'est aussi le premier vol habité de la fusée Saturn V.",
    "url": "https://www.nasa.gov/humans-in-space/apollo-9-crew-completes-first-command-and-lunar-module-docking-in-space/",
    "theme": "sciences",
-   "photo": "Apollo 8",
+   "photo": "Saturn V",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -24278,7 +24278,7 @@
    "text": "Damka et Krassavka devaient aller en orbite. La fusée soviétique tombe en panne, mais leur cabine revient au sol et on les retrouve vivantes.",
    "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
    "theme": "nature",
-   "photo": "Vostok (véhicule spatial)",
+   "photo": "Chien",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -24286,7 +24286,7 @@
    "quote": [
     "On December 22, 1960, soviet scientists attempted to launch Damka (“Little Lady”) and Krasavka (“Beauty”) on a Korabl Sputnik."
    ],
-   "more": "Animaux dans l'espace"
+   "more": "Laïka"
   },
   {
    "id": "j1223",
@@ -24373,7 +24373,7 @@
    "text": "La capsule d'Apollo 8 tombe dans l'océan Pacifique juste avant le lever du soleil. Un porte-avions récupère les trois astronautes.",
    "url": "https://www.nasa.gov/centers-and-facilities/kennedy/a-bold-step-apollo-8-sends-first-human-flight-beyond-earth/",
    "theme": "sciences",
-   "photo": "Apollo 8",
+   "photo": "Module de commande et de service Apollo",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -24392,7 +24392,7 @@
    "text": "Sa méthode, la PCR, multiplie un petit bout d'ADN en très grand nombre. Elle a servi aux tests du Covid-19 et aide la police.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1993/mullis/facts/",
    "theme": "sciences",
-   "photo": "Réaction en chaîne par polymérase",
+   "photo": "Thermocycleur",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -24412,7 +24412,7 @@
    "text": "En 1998, il découvrit chez la souris un détecteur qui repère les bactéries et réveille nos défenses. Prix Nobel en 2011.",
    "url": "https://www.nobelprize.org/prizes/medicine/2011/beutler/facts/",
    "theme": "sciences",
-   "photo": "Système immunitaire inné",
+   "photo": "Leucocyte",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -24460,7 +24460,7 @@
     "Born: 31 December 1880, Uniontown",
     "for proposing and supervising the plan for the economic recovery of Europe"
    ],
-   "more": "George Marshall",
+   "more": "George Marshall (général)",
    "milestone": true
   }
  ]
