@@ -1,5 +1,5 @@
 {
- "version": 29978732,
+ "version": 29978771,
  "facts": [
   {
    "id": "danse",
@@ -918,7 +918,7 @@
   {
    "id": "meegeren",
    "date": "",
-   "title": "Van Meegeren, le faussaire aux millions",
+   "title": "Van Meegeren, le faussaire qui a gagné des millions avec ses tableaux",
    "text": "Le Néerlandais Han van Meegeren aurait extorqué au moins 25 millions de dollars avec ses faux tableaux. Sa vie est liée au nom de Vermeer.",
    "url": "https://fr.wikipedia.org/wiki/Han_van_Meegeren",
    "theme": "arts",
@@ -1881,7 +1881,7 @@
   {
    "id": "chtis",
    "date": "",
-   "title": "20 489 303 entrées pour les Ch'tis",
+   "title": "« Bienvenue chez les Ch'tis » a attiré 20 millions de spectateurs",
    "text": "En 2008, « Bienvenue chez les Ch'tis » bat « La Grande Vadrouille » et devient le plus gros succès français en France.",
    "url": "https://fr.wikipedia.org/wiki/Bienvenue_chez_les_Ch%27tis",
    "theme": "arts",
@@ -7599,7 +7599,7 @@
   {
    "id": "frelon",
    "date": "",
-   "title": "Le frelon asiatique est arrivé vers 2004",
+   "title": "Le frelon asiatique est arrivé en France vers 2004",
    "text": "Introduit en France, il s'est ensuite répandu dans une bonne partie de l'Europe.",
    "url": "https://fr.wikipedia.org/wiki/Vespa_velutina",
    "theme": "nature",
@@ -10663,7 +10663,7 @@
   {
    "id": "latynina",
    "date": "",
-   "title": "Larissa Latynina, un record de médailles tenu 48 ans",
+   "title": "Larissa Latynina, un record de médailles olympiques tenu 48 ans",
    "text": "La gymnaste Larissa Latynina en a gagné 18 aux Jeux. Michael Phelps ne la dépasse qu'en 2012.",
    "url": "https://fr.wikipedia.org/wiki/Larissa_Latynina",
    "theme": "sport",
@@ -10945,7 +10945,7 @@
   {
    "id": "deuxcourses",
    "date": "",
-   "title": "Anquetil finit une course et repart huit heures après",
+   "title": "Le cycliste Anquetil finit une course et repart huit heures après",
    "text": "En 1965, Jacques Anquetil gagne le Dauphiné libéré, puis enchaîne avec Bordeaux-Paris. Il la gagne aussi.",
    "url": "https://fr.wikipedia.org/wiki/Jacques_Anquetil",
    "theme": "sport",
@@ -11523,7 +11523,7 @@
   {
    "id": "rolle",
    "date": "",
-   "title": "Munch porte plainte contre le chien du voisin",
+   "title": "Le peintre Munch porte plainte contre le chien du voisin",
    "text": "Rolle l'avait mordu à la jambe. Le voisin reçoit une amende et le chien doit porter une muselière.",
    "url": "https://www.munch.no/en/edvard-munch/edvard-munch-and-the-dog-rolle-the-story-of-a-classic-norwegian-neighbor-quarrel/",
    "theme": "arts",
@@ -12490,7 +12490,7 @@
   {
    "id": "courte",
    "date": "",
-   "title": "En Écosse, une rue de 2,05 mètres",
+   "title": "En Écosse, une rue longue de 2,05 mètres",
    "text": "Ebenezer Place, en Écosse, est la plus courte du monde.",
    "url": "https://www.guinnessworldrecords.com/world-records/shortest-street",
    "theme": "geographie",
@@ -12741,7 +12741,7 @@
   {
    "id": "tamboramorts",
    "date": "",
-   "title": "L'éruption la plus meurtrière depuis 1500",
+   "title": "Tambora, l'éruption volcanique la plus meurtrière depuis 1500",
    "text": "En 1815, celle du Tambora, en Indonésie, fait 92 000 morts. La plupart meurent de faim.",
    "url": "https://www.usgs.gov/faqs/which-volcanic-eruptions-were-deadliest",
    "theme": "geographie",
@@ -12900,7 +12900,7 @@
   {
    "id": "muraille",
    "date": "",
-   "title": "La Grande Muraille a d'abord été recollée",
+   "title": "La Grande Muraille de Chine relie des murs plus anciens",
    "text": "Vers 220 avant J.-C., l'empereur Qin Shi Huang fait relier des bouts de fortifications qui existaient déjà. Les travaux continuent jusqu'aux Ming.",
    "url": "https://whc.unesco.org/fr/list/438",
    "theme": "histoire",
@@ -14492,7 +14492,7 @@
   {
    "id": "crateres",
    "date": "",
-   "title": "Des artistes sur Mercure",
+   "title": "Les cratères de Mercure portent des noms d'artistes",
    "text": "Les cratères de cette planète portent des noms de musiciens, de peintres ou d'auteurs. L'un d'eux honore Dr. Seuss, un auteur pour enfants.",
    "url": "https://science.nasa.gov/mercury/facts/",
    "theme": "sciences",
@@ -15502,7 +15502,7 @@
   {
    "id": "neal",
    "date": "",
-   "title": "Phil Neal joue 417 matchs de suite avec Liverpool",
+   "title": "Le footballeur Phil Neal joue 417 matchs de suite avec Liverpool",
    "text": "Phil Neal joue tous les matchs de Liverpool d'octobre 1976 à septembre 1983.",
    "url": "https://www.liverpoolfc.com/history/liverpool-fc-records",
    "theme": "sport",
@@ -15786,7 +15786,7 @@
   {
    "id": "whitehart",
    "date": "",
-   "title": "En guerre, Arsenal joue chez son rival",
+   "title": "Football : pendant la guerre, Arsenal joue chez son rival",
    "text": "Son stade sert à la défense contre les bombardements. Le club reçoit donc ses adversaires à White Hart Lane, le terrain de Tottenham.",
    "url": "https://www.arsenal.com/feature/29.-highbury-transformed-in-wartime-aFBct6m3EVZZ",
    "theme": "sport",
