@@ -1,5 +1,5 @@
 {
- "version": 29978834,
+ "version": 29978872,
  "facts": [
   {
    "id": "danse",
@@ -16002,6 +16002,1362 @@
     "qu'un tour était achevé"
    ],
    "more": "Circus Maximus"
+  },
+  {
+   "id": "trulli",
+   "date": "",
+   "title": "En Italie, des maisons au toit pointu bâties sans mortier",
+   "text": "À Alberobello, dans le sud de l'Italie, les trulli sont faits de pierres ramassées dans les champs voisins et simplement empilées. La technique remonte à la préhistoire.",
+   "url": "https://whc.unesco.org/fr/list/787",
+   "theme": "geographie",
+   "photo": "Trullo",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "construction sans mortier, technique héritée de la préhistoire",
+    "ramassés dans les champs voisins"
+   ],
+   "more": "Trullo"
+  },
+  {
+   "id": "gobekli",
+   "date": "",
+   "title": "En Turquie, des monuments bâtis avant l'agriculture",
+   "text": "Entre 9600 et 8200 avant notre ère, des chasseurs-cueilleurs ont dressé à Göbekli Tepe des piliers en forme de T, sculptés d'animaux sauvages.",
+   "url": "https://whc.unesco.org/fr/list/1572",
+   "theme": "histoire",
+   "photo": "Göbekli Tepe",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "groupes de chasseurs-cueilleurs",
+    "entre 9600 et 8200 avant notre ère",
+    "en forme de T sont sculptés"
+   ],
+   "more": "Göbekli Tepe"
+  },
+  {
+   "id": "varsovie",
+   "date": "",
+   "title": "Le vieux Varsovie a été reconstruit après la guerre",
+   "text": "En 1944, plus de 85 % du centre historique de Varsovie est détruit par les troupes nazies. Les habitants rebâtissent églises, palais et place du marché en cinq ans.",
+   "url": "https://whc.unesco.org/fr/list/30",
+   "theme": "histoire",
+   "photo": "Vieille ville de Varsovie",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "plus de 85 %",
+    "campagne de reconstruction sur cinq ans"
+   ],
+   "more": "Vieille ville de Varsovie"
+  },
+  {
+   "id": "borobudur",
+   "date": "",
+   "title": "À Java, un temple aux 72 bouddhas sous cloche",
+   "text": "Au sommet du temple de Borobudur, en Indonésie, 72 cloches de pierre ajourées, les stupas, abritent chacune une statue du Bouddha.",
+   "url": "https://whc.unesco.org/fr/list/592",
+   "theme": "geographie",
+   "photo": "Borobudur",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "72 stupas ajourés abritent autant de statues du Bouddha"
+   ],
+   "more": "Borobudur"
+  },
+  {
+   "id": "sigiriya",
+   "date": "",
+   "title": "Au Sri Lanka, on entrait au palais par la gueule d'un lion",
+   "text": "À Sigiriya, un roi du Ve siècle a bâti sa capitale sur un rocher haut de 180 mètres. Des escaliers y montaient en passant dans la gueule d'un lion colossal.",
+   "url": "https://whc.unesco.org/fr/list/202",
+   "theme": "geographie",
+   "photo": "Sigirîya",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "pierre rouge haut de 180",
+    "débouchent dans la gueule d'un lion colossal"
+   ],
+   "more": "Sigirîya"
+  },
+  {
+   "id": "pontdugard",
+   "date": "",
+   "title": "Le pont du Gard portait de l'eau",
+   "text": "Haut de 50 mètres, le pont du Gard faisait franchir une rivière à l'aqueduc romain de Nîmes, long de près de 50 km.",
+   "url": "https://whc.unesco.org/fr/list/344",
+   "theme": "histoire",
+   "photo": "Pont du Gard",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "l'aqueduc de Nîmes, long de près de 50",
+    "ce pont de 50"
+   ],
+   "more": "Pont du Gard"
+  },
+  {
+   "id": "djenne",
+   "date": "",
+   "title": "Au Mali, une ville de terre bâtie à l'abri des crues",
+   "text": "À Djenné, près de 2 000 maisons traditionnelles sont conservées. Elles sont posées sur de petites collines, pour rester au sec quand l'eau monte chaque année.",
+   "url": "https://whc.unesco.org/fr/list/116",
+   "theme": "geographie",
+   "photo": "Djenné",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "dont près de 2 000 ont été préservées",
+    "adaptées aux inondations saisonnières"
+   ],
+   "more": "Djenné"
+  },
+  {
+   "id": "grandzimbabwe",
+   "date": "",
+   "title": "Une cité de pierre liée à la légende de la reine de Saba",
+   "text": "Le Grand Zimbabwe aurait été, selon la légende, la capitale de la reine de Saba. Ses murs sont en fait l'œuvre des Shona, un peuple d'Afrique, entre le XIe et le XVe siècle.",
+   "url": "https://whc.unesco.org/fr/list/364",
+   "theme": "histoire",
+   "photo": "Grand Zimbabwe",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "selon une légende séculaire",
+    "civilisation bantoue des Shona entre le"
+   ],
+   "more": "Grand Zimbabwe"
+  },
+  {
+   "id": "vredefort",
+   "date": "",
+   "title": "En Afrique du Sud, la trace d'une météorite géante",
+   "text": "Près de Johannesburg, le dôme de Vredefort est la cicatrice laissée par une très grosse météorite, tombée il y a environ 2 milliards d'années.",
+   "url": "https://whc.unesco.org/fr/list/1162",
+   "theme": "sciences",
+   "photo": "Dôme de Vredefort",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "météorite de très grande taille",
+    "2 023 millions"
+   ],
+   "more": "Dôme de Vredefort"
+  },
+  {
+   "id": "bisons",
+   "date": "",
+   "title": "Au Canada, on chassait le bison avec une falaise",
+   "text": "Pendant près de 6 000 ans, des peuples autochtones ont poussé des troupeaux de bisons vers le bord d'un précipice, puis dépecé les bêtes en contrebas.",
+   "url": "https://whc.unesco.org/fr/list/158",
+   "theme": "histoire",
+   "photo": "Précipice à bisons Head-Smashed-In",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "pendant près de six millénaires",
+    "pourchassaient les troupeaux vers le précipice"
+   ],
+   "more": "Précipice à bisons Head-Smashed-In"
+  },
+  {
+   "id": "ansemeadows",
+   "date": "",
+   "title": "Des Vikings ont vécu en Amérique avant Colomb",
+   "text": "À Terre-Neuve, au Canada, on a retrouvé les restes de maisons vikings en mottes de tourbe. Elles datent du XIe siècle, bien avant le voyage de Colomb en 1492.",
+   "url": "https://whc.unesco.org/fr/list/4",
+   "theme": "histoire",
+   "photo": "L'Anse aux Meadows",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "établissement viking du XIe siècle",
+    "première présence européenne en Amérique du Nord"
+   ],
+   "more": "L'Anse aux Meadows"
+  },
+  {
+   "id": "messel",
+   "date": "",
+   "title": "Des fossiles avec leur dernier repas dans le ventre",
+   "text": "À Messel, en Allemagne, des mammifères de l'époque éocène, il y a des dizaines de millions d'années, sont si bien conservés qu'on retrouve le contenu de leur estomac.",
+   "url": "https://whc.unesco.org/fr/list/720",
+   "theme": "sciences",
+   "photo": "Site fossilifère de Messel",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "contenu de l'estomac d'animaux",
+    "entre – 57 et – 36 millions"
+   ],
+   "more": "Site fossilifère de Messel"
+  },
+  {
+   "id": "kiji",
+   "date": "",
+   "title": "En Russie, de grandes églises tout en bois sur une île",
+   "text": "Sur l'île de Kiji, au milieu du lac Onega, deux églises du XVIIIe siècle et leur clocher octogonal sont construits en bois.",
+   "url": "https://whc.unesco.org/fr/list/544",
+   "theme": "arts",
+   "photo": "Pogost de Kiji",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "deux églises en bois du XVIIIe siècle et un clocher octogonal"
+   ],
+   "more": "Pogost de Kiji"
+  },
+  {
+   "id": "rjukan",
+   "date": "",
+   "title": "En Norvège, une usine tirait des engrais de l'air",
+   "text": "Au début du XXe siècle, à Rjukan et Notodden, on fabriquait des engrais avec l'azote de l'air, grâce à l'électricité tirée des chutes d'eau.",
+   "url": "https://whc.unesco.org/fr/list/1486",
+   "theme": "sciences",
+   "photo": "Rjukan",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "engrais chimiques à partir de l’azote présent dans l’air",
+    "centrales hydroélectriques"
+   ],
+   "more": "Rjukan"
+  },
+  {
+   "id": "macquarie",
+   "date": "",
+   "title": "Une île faite de roches venues des profondeurs",
+   "text": "Sur l'île Macquarie, entre l'Australie et l'Antarctique, affleurent des roches montées de 6 km sous le fond de l'océan.",
+   "url": "https://whc.unesco.org/fr/list/629",
+   "theme": "sciences",
+   "photo": "Île Macquarie",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "roches en provenance du manteau terrestre (6 km au-dessous du fond de l’océan)"
+   ],
+   "more": "Île Macquarie"
+  },
+  {
+   "id": "grandebarriere",
+   "date": "",
+   "title": "En Australie, le plus grand ensemble de coraux du monde",
+   "text": "La Grande Barrière s'étend au large de l'Australie. La zone protégée couvre 348 000 km², soit plus de la moitié de la France métropolitaine.",
+   "url": "https://whc.unesco.org/fr/list/154",
+   "theme": "nature",
+   "photo": "Grande Barrière de corail",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "le plus étendu du monde",
+    "348 000 km²"
+   ],
+   "more": "Grande Barrière de corail"
+  },
+  {
+   "id": "meteores",
+   "date": "",
+   "title": "En Grèce, des monastères perchés sur des colonnes de roche",
+   "text": "Aux Météores, des moines se sont installés sur des pitons presque inaccessibles dès le XIe siècle. Au XVe, on y comptait vingt-quatre monastères.",
+   "url": "https://whc.unesco.org/fr/list/455",
+   "theme": "geographie",
+   "photo": "Météores",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "dès le XIe siècle",
+    "vingt-quatre monastères avaient été bâtis"
+   ],
+   "more": "Météores"
+  },
+  {
+   "id": "haeinsa",
+   "date": "",
+   "title": "En Corée, 80 000 planches de bois gardent un texte sacré",
+   "text": "Au temple de Haeinsa, les textes bouddhistes sont gravés sur 80 000 tablettes de bois. Elles datent du XIIIe siècle.",
+   "url": "https://whc.unesco.org/fr/list/737",
+   "theme": "histoire",
+   "photo": "Tripitaka Koreana",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "80 000 tablettes de bois entre 1237 et 1248"
+   ],
+   "more": "Tripitaka Koreana"
+  },
+  {
+   "id": "dujiangyan",
+   "date": "",
+   "title": "En Chine, un système d'irrigation sert depuis 2 200 ans",
+   "text": "Commencé au IIIe siècle avant J.-C., l'ouvrage de Dujiangyan règle toujours les eaux de la rivière Min et arrose les plaines de Chengdu.",
+   "url": "https://whc.unesco.org/fr/list/1001",
+   "theme": "sciences",
+   "photo": "Système d'irrigation de Dujiangyan",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "a commencé au IIIe siècle av. J.-C",
+    "continue de réguler les eaux"
+   ],
+   "more": "Système d'irrigation de Dujiangyan"
+  },
+  {
+   "id": "mostar",
+   "date": "",
+   "title": "En Bosnie, un pont ottoman détruit puis rebâti",
+   "text": "Le vieux pont de Mostar a été détruit pendant la guerre des années 1990. Il a été reconstruit avec l'aide de spécialistes réunis par l'Unesco.",
+   "url": "https://whc.unesco.org/fr/list/946",
+   "theme": "histoire",
+   "photo": "Stari Most",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "Lors des conflits des années 1990",
+    "Le vieux pont a été reconstruit"
+   ],
+   "more": "Stari Most"
+  },
+  {
+   "id": "plitvice",
+   "date": "",
+   "title": "En Croatie, l'eau construit elle-même ses barrages",
+   "text": "À Plitvice, l'eau dépose du calcaire depuis des milliers d'années. Il forme des barrages naturels, qui retiennent une série de lacs et de cascades.",
+   "url": "https://whc.unesco.org/fr/list/98",
+   "theme": "geographie",
+   "photo": "Parc national des lacs de Plitvice",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "formant des barrages naturels",
+    "se poursuivent de nos jours"
+   ],
+   "more": "Parc national des lacs de Plitvice"
+  },
+  {
+   "id": "carcassonne",
+   "date": "",
+   "title": "La cité de Carcassonne doit beaucoup au XIXe siècle",
+   "text": "La ville fortifiée de Carcassonne est médiévale, mais elle a été longuement restaurée par l'architecte Viollet-le-Duc, au XIXe siècle.",
+   "url": "https://whc.unesco.org/fr/list/345",
+   "theme": "histoire",
+   "photo": "Cité de Carcassonne",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "longue campagne de restauration menée par Viollet-le-Duc"
+   ],
+   "more": "Cité de Carcassonne"
+  },
+  {
+   "id": "nazca",
+   "date": "",
+   "title": "Au Pérou, des dessins de plusieurs kilomètres au sol",
+   "text": "Dans la région de Nazca, des lignes tracées dans le désert dessinent des animaux, des plantes et des figures géométriques. Leur but reste discuté.",
+   "url": "https://whc.unesco.org/fr/list/700",
+   "theme": "histoire",
+   "photo": "Géoglyphes de Nazca",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "figures géométriques de plusieurs kilomètres de long",
+    "On suppose qu'ils auraient eu une fonction rituelle"
+   ],
+   "more": "Géoglyphes de Nazca"
+  },
+  {
+   "id": "grandcanal",
+   "date": "",
+   "title": "En Chine, un canal commencé il y a 2 500 ans",
+   "text": "Le Grand Canal relie Pékin au sud du pays. Ses premiers tronçons datent du Ve siècle avant J.-C. Il servait à transporter le riz.",
+   "url": "https://whc.unesco.org/fr/list/1443",
+   "theme": "histoire",
+   "photo": "Grand Canal (Chine)",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "Entrepris par secteurs dès le Ve siècle av. J.-C",
+    "approvisionnement en riz"
+   ],
+   "more": "Grand Canal (Chine)"
+  },
+  {
+   "id": "matera",
+   "date": "",
+   "title": "En Italie, une ville creusée dans la roche",
+   "text": "À Matera, les Sassi sont des maisons creusées dans la pierre. L'endroit est habité depuis le paléolithique, l'âge de la pierre taillée.",
+   "url": "https://whc.unesco.org/fr/list/670",
+   "theme": "geographie",
+   "photo": "Matera",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "habitations troglodytiques",
+    "remonte au paléolithique"
+   ],
+   "more": "Matera"
+  },
+  {
+   "id": "potala",
+   "date": "",
+   "title": "Le palais du dalaï-lama était à 3 700 mètres d'altitude",
+   "text": "À Lhassa, au Tibet, le Potala était le palais d'hiver des dalaï-lamas. Il en existe un autre pour l'été, le Norbulingka.",
+   "url": "https://whc.unesco.org/fr/list/707",
+   "theme": "geographie",
+   "photo": "Palais du Potala",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "palais d'hiver du dalaï-lama",
+    "3 700",
+    "Norbulingka, le palais d'été"
+   ],
+   "more": "Palais du Potala"
+  },
+  {
+   "id": "hippocampe",
+   "date": "",
+   "title": "Chez l'hippocampe, c'est le mâle qui porte les petits",
+   "text": "L'hippocampe et ses cousins les dragons de mer sont les seuls animaux chez qui le mâle est enceint et met les petits au monde.",
+   "url": "https://oceanservice.noaa.gov/facts/seahorse.html",
+   "theme": "nature",
+   "photo": "Hippocampe (poisson)",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "the only species in which the male gets pregnant and gives birth"
+   ],
+   "more": "Hippocampe (poisson)"
+  },
+  {
+   "id": "kelp",
+   "date": "",
+   "title": "Des algues qui poussent de 45 centimètres par jour",
+   "text": "Le kelp est une algue brune géante. Dans de bonnes conditions, il grandit de 45 cm par jour et forme de vraies forêts sous la mer.",
+   "url": "https://oceanservice.noaa.gov/facts/kelp.html",
+   "theme": "nature",
+   "photo": "Forêt de kelp",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "kelp can grow up to 18 inches per day"
+   ],
+   "more": "Forêt de kelp"
+  },
+  {
+   "id": "tribord",
+   "date": "",
+   "title": "Bâbord et tribord évitent de confondre gauche et droite",
+   "text": "Sur un bateau, bâbord est à gauche quand on regarde vers l'avant, et tribord à droite. Ces côtés ne changent pas, même si on se retourne.",
+   "url": "https://oceanservice.noaa.gov/facts/port-starboard.html",
+   "theme": "sciences",
+   "photo": "Bâbord et tribord",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Since port and starboard never change",
+    "port and starboard refer to the left and right sides"
+   ],
+   "more": "Bâbord et tribord"
+  },
+  {
+   "id": "noeudmarin",
+   "date": "",
+   "title": "Les bateaux comptent en nœuds à cause d'une corde",
+   "text": "Au XVIIe siècle, les marins laissaient filer une corde à nœuds derrière le navire. Le nombre de nœuds déroulés donnait la vitesse.",
+   "url": "https://oceanservice.noaa.gov/facts/nautical-mile-knot.html",
+   "theme": "sciences",
+   "photo": "Loch (bateau)",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "The term knot dates from the 17th century",
+    "The common log was a rope with knots at regular intervals"
+   ],
+   "more": "Loch (bateau)"
+  },
+  {
+   "id": "scelerates",
+   "date": "",
+   "title": "Les vagues géantes n'étaient pas une légende de marins",
+   "text": "Les vagues scélérates font plus de deux fois la taille de leurs voisines. Les scientifiques n'admettent leur existence que depuis quelques dizaines d'années.",
+   "url": "https://oceanservice.noaa.gov/facts/roguewaves.html",
+   "theme": "sciences",
+   "photo": "Vague scélérate",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "only been accepted as real by scientists over the past few decades",
+    "greater than twice the size of surrounding waves"
+   ],
+   "more": "Vague scélérate"
+  },
+  {
+   "id": "carcasse",
+   "date": "",
+   "title": "Une baleine morte nourrit le fond de la mer des années",
+   "text": "Quand une baleine meurt et coule, son squelette peut faire vivre tout un petit monde au fond de l'océan pendant des dizaines d'années.",
+   "url": "https://oceanservice.noaa.gov/facts/whale-fall.html",
+   "theme": "nature",
+   "photo": "Carcasse de baleine",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "can support rich communities for years to decades"
+   ],
+   "more": "Carcasse de baleine"
+  },
+  {
+   "id": "poissonlion",
+   "date": "",
+   "title": "Le poisson-lion envahit l'Atlantique, sans doute à cause d'aquariums",
+   "text": "Ce poisson vient des océans Indien et Pacifique. Des particuliers auraient jeté les leurs à la mer pendant plus de 25 ans.",
+   "url": "https://oceanservice.noaa.gov/facts/lionfish.html",
+   "theme": "nature",
+   "photo": "Pterois",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Lionfish are native to the Indo-Pacific",
+    "dumping unwanted lionfish from home aquariums"
+   ],
+   "more": "Pterois"
+  },
+  {
+   "id": "otarie",
+   "date": "",
+   "title": "Phoque ou otarie ? Il suffit de regarder les oreilles",
+   "text": "L'otarie a de petites oreilles visibles et marche sur ses nageoires. Le phoque n'a que de petits trous et rampe sur le ventre.",
+   "url": "https://oceanservice.noaa.gov/facts/seal-sealion.html",
+   "theme": "nature",
+   "photo": "Otariidae",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "sea lions have small flaps for outer ears",
+    "wriggle on their bellies on land"
+   ],
+   "more": "Otariidae"
+  },
+  {
+   "id": "merbleue",
+   "date": "",
+   "title": "La mer est bleue parce que l'eau avale le rouge",
+   "text": "L'eau absorbe les couleurs rouges de la lumière et laisse passer le bleu. Au-delà de 1 000 mètres de fond, il n'y a plus de lumière du tout.",
+   "url": "https://oceanservice.noaa.gov/facts/oceanblue.html",
+   "theme": "sciences",
+   "photo": "Mer",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "water absorbs colors in the red part of the light spectrum",
+    "no light penetrates deeper than 3,280 feet"
+   ],
+   "more": "Mer"
+  },
+  {
+   "id": "chevaux",
+   "date": "",
+   "title": "D'où viennent les « latitudes des chevaux » ?",
+   "text": "Vers 30° de latitude, le vent manque souvent. Selon la légende, des marins bloqués et à court d'eau y jetaient leurs chevaux à la mer.",
+   "url": "https://oceanservice.noaa.gov/facts/horse-latitudes.html",
+   "theme": "geographie",
+   "photo": "Caravelle (navire)",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "about 30 degrees north and south of the equator",
+    "According to legend"
+   ],
+   "more": "Latitudes des chevaux"
+  },
+  {
+   "id": "ziphius",
+   "date": "",
+   "title": "Une baleine a plongé pendant 3 heures et 42 minutes",
+   "text": "La baleine à bec de Cuvier détient le record connu de plongée : 222 minutes. Elle a aussi été suivie jusqu'à près de 3 000 mètres de fond.",
+   "url": "https://www.fisheries.noaa.gov/species/cuviers-beaked-whale",
+   "theme": "nature",
+   "photo": "Baleine de Cuvier",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "was 9,816 feet",
+    "the longest known dive lasted 222 minutes"
+   ],
+   "more": "Baleine de Cuvier"
+  },
+  {
+   "id": "capuchon",
+   "date": "",
+   "title": "Un phoque allaité seulement trois à cinq jours",
+   "text": "Le phoque à capuchon a l'allaitement le plus court des mammifères. Le mâle, lui, gonfle son nez comme un ballon rouge pour plaire ou menacer.",
+   "url": "https://www.fisheries.noaa.gov/species/hooded-seal",
+   "theme": "nature",
+   "photo": "Phoque à capuchon",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "only three to five days after birth, the shortest weaning period of any mammal",
+    "bright red balloon"
+   ],
+   "more": "Phoque à capuchon"
+  },
+  {
+   "id": "franche",
+   "date": "",
+   "title": "Une baleine appelée « la bonne », parce que facile à chasser",
+   "text": "En anglais, la baleine franche est la « right whale », la bonne baleine : une fois tuée, elle flottait. Il en reste moins de 400 dans l'Atlantique Nord.",
+   "url": "https://www.fisheries.noaa.gov/species/north-atlantic-right-whale",
+   "theme": "nature",
+   "photo": "Baleine franche de l'Atlantique nord",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "because they floated when they were killed",
+    "382 (+/-11)"
+   ],
+   "more": "Baleine franche de l'Atlantique nord"
+  },
+  {
+   "id": "imbriquee",
+   "date": "",
+   "title": "Cette tortue marine se nourrit surtout d'éponges",
+   "text": "La tortue imbriquée est la seule tortue de mer capable de vivre d'un menu fait surtout d'éponges. Son bec va les chercher dans les fentes.",
+   "url": "https://www.fisheries.noaa.gov/species/hawksbill-turtle",
+   "theme": "nature",
+   "photo": "Tortue imbriquée",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "the only species of sea turtle that can survive on a diet consisting mainly of sponges"
+   ],
+   "more": "Tortue imbriquée"
+  },
+  {
+   "id": "olivatre",
+   "date": "",
+   "title": "Des milliers de tortues pondent ensemble sur la plage",
+   "text": "Les tortues olivâtres arrivent toutes en même temps pour pondre. On appelle cela une « arribada ». Une plage du Mexique en accueille environ 450 000.",
+   "url": "https://www.fisheries.noaa.gov/species/olive-ridley-turtle",
+   "theme": "nature",
+   "photo": "Tortue olivâtre",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "thousands of females come ashore together to nest",
+    "an estimated 450,000 nesting female turtles"
+   ],
+   "more": "Tortue olivâtre"
+  },
+  {
+   "id": "homard",
+   "date": "",
+   "title": "Un homard change de carapace plus de vingt fois en grandissant",
+   "text": "Le homard américain mue 20 à 25 fois avant de devenir adulte, en cinq à huit ans. Certains pourraient vivre jusqu'à 100 ans.",
+   "url": "https://www.fisheries.noaa.gov/species/american-lobster",
+   "theme": "nature",
+   "photo": "Homard américain",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Lobsters molt about 20 to 25 times over a period of 5 to 8 years",
+    "may live to be 100 years old"
+   ],
+   "more": "Homard américain"
+  },
+  {
+   "id": "fletan",
+   "date": "",
+   "title": "Le flétan du Pacifique, un poisson plat grand comme une porte",
+   "text": "Le plus grand des poissons plats peut dépasser 2,40 mètres de long et 1,50 mètre de large. On le surnomme « porte de grange ».",
+   "url": "https://www.fisheries.noaa.gov/species/pacific-halibut",
+   "theme": "nature",
+   "photo": "Flétan du Pacifique",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Pacific halibut is the largest species of flatfish",
+    "length of more than 8 feet and a width of more than 5 feet"
+   ],
+   "more": "Flétan du Pacifique"
+  },
+  {
+   "id": "piltdown",
+   "date": "",
+   "title": "Un faux homme préhistorique a trompé les savants 40 ans",
+   "text": "Présenté en 1912, l'« homme de Piltdown » devait être un ancêtre de l'homme. En 1953, on découvre un crâne humain et une mâchoire d'orang-outan.",
+   "url": "https://www.nhm.ac.uk/discover/piltdown-man-hoax.html",
+   "theme": "histoire",
+   "photo": "Homme de Piltdown",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "were deliberate fakes",
+    "The skull was human and the jaw was from an orangutan"
+   ],
+   "more": "Homme de Piltdown"
+  },
+  {
+   "id": "momieschats",
+   "date": "",
+   "title": "Des momies de chats égyptiens vendues comme engrais",
+   "text": "En 1890, 20 tonnes de momies de chats sont expédiées à Liverpool, soit environ 180 000 animaux. Elles y sont vendues comme engrais.",
+   "url": "https://www.nhm.ac.uk/discover/animal-mummies.html",
+   "theme": "histoire",
+   "photo": "Momie animale",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "20 tonnes of cat mummies",
+    "sold off for fertilizer"
+   ],
+   "more": "Momie animale"
+  },
+  {
+   "id": "archelon",
+   "date": "",
+   "title": "La plus grande tortue connue mesurait 4,60 mètres",
+   "text": "Archelon nageait dans les mers au temps des dinosaures. Elle pesait autour de 2 à 3 tonnes.",
+   "url": "https://www.nhm.ac.uk/discover/giant-prehistoric-turtles.html",
+   "theme": "nature",
+   "photo": "Archelon",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "It measures 4.6 metres long",
+    "2.2 to 3.2 tonnes"
+   ],
+   "more": "Archelon"
+  },
+  {
+   "id": "khepri",
+   "date": "",
+   "title": "En Égypte, un scarabée faisait rouler le Soleil",
+   "text": "Le scarabée pousse une boule de bouse. Les Égyptiens y voyaient le dieu Khépri, qui fait rouler le Soleil dans le ciel chaque jour.",
+   "url": "https://www.nhm.ac.uk/discover/interesting-beetles.html",
+   "theme": "histoire",
+   "photo": "Scarabée sacré",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "people associating them with Khepri rolling the Sun across the sky each day"
+   ],
+   "more": "Scarabée sacré"
+  },
+  {
+   "id": "estomacmiel",
+   "date": "",
+   "title": "L'abeille a un deuxième estomac pour le nectar",
+   "text": "L'abeille à miel digère avec un estomac et transporte le nectar dans un autre, jusqu'à la ruche. Le miel naît ensuite dans les rayons.",
+   "url": "https://www.nhm.ac.uk/discover/what-is-honey.html",
+   "theme": "nature",
+   "photo": "Apis mellifera",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "Honeybees have two ‘stomachs’"
+   ],
+   "more": "Apis mellifera"
+  },
+  {
+   "id": "ceinture",
+   "date": "",
+   "title": "Entre deux astéroïdes, il y a près d'un million de kilomètres",
+   "text": "Au cinéma, la ceinture d'astéroïdes est un champ de cailloux serrés. En vrai, ses rochers sont plus éloignés entre eux que la Terre et la Lune.",
+   "url": "https://www.nhm.ac.uk/discover/debunking-space-myths.html",
+   "theme": "sciences",
+   "photo": "Cérès (planète naine)",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "the average distance between asteroids in the belt is nearly one million kilometres"
+   ],
+   "more": "Ceinture d'astéroïdes"
+  },
+  {
+   "id": "soleilblanc",
+   "date": "",
+   "title": "Le Soleil est blanc, pas jaune",
+   "text": "C'est l'air qui nous le fait voir jaune : l'atmosphère disperse une partie de sa lumière bleue. C'est aussi pour cela que le ciel est bleu.",
+   "url": "https://www.nhm.ac.uk/discover/debunking-space-myths.html",
+   "theme": "sciences",
+   "photo": "Ciel",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "the glowing light in our sky is actually white",
+    "results in the Sun appearing yellow"
+   ],
+   "more": "Soleil"
+  },
+  {
+   "id": "hopebaleine",
+   "date": "",
+   "title": "La baleine du musée de Londres s'est échouée en 1891",
+   "text": "Le squelette de baleine bleue pendu dans le hall du musée vient d'Irlande. L'animal, long de 25 mètres, s'était échoué sur un banc de sable.",
+   "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
+   "theme": "nature",
+   "photo": "Baleine bleue",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "On the morning of 25 March 1891",
+    "25.2-metre-long"
+   ],
+   "more": "Muséum d'histoire naturelle de Londres"
+  },
+  {
+   "id": "anning",
+   "date": "",
+   "title": "Adolescente, Mary Anning déterre un monstre marin",
+   "text": "En 1812, sur une plage d'Angleterre, elle dégage le fossile d'un ichtyosaure, un reptile marin long de cinq mètres. Elle fera ensuite carrière dans les fossiles.",
+   "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html",
+   "theme": "histoire",
+   "photo": "Temnodontosaurus",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "About a year later, in 1812",
+    "five-metre-long ancient marine reptile"
+   ],
+   "more": "Temnodontosaurus"
+  },
+  {
+   "id": "eris",
+   "date": "",
+   "title": "La planète naine Éris s'est d'abord appelée Xena",
+   "text": "Ses découvreurs l'avaient surnommée comme la guerrière de la télévision. Sa découverte a coûté à Pluton son titre de planète, en 2006.",
+   "url": "https://science.nasa.gov/dwarf-planets/eris/",
+   "theme": "sciences",
+   "photo": "(136199) Éris",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "They nickname the tiny world Xena after a fictional television character",
+    "the demotion of Pluto from planet to dwarf planet"
+   ],
+   "more": "(136199) Éris"
+  },
+  {
+   "id": "japet",
+   "date": "",
+   "title": "Japet, une lune de Saturne noire d'un côté, claire de l'autre",
+   "text": "Une face de Japet est sombre comme du charbon, l'autre bien plus brillante. Cassini l'avait déjà remarqué en 1671.",
+   "url": "https://science.nasa.gov/saturn/moons/iapetus/",
+   "theme": "sciences",
+   "photo": "Japet (lune)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "as dark as coal",
+    "when he discovered Iapetus in 1671"
+   ],
+   "more": "Japet (lune)"
+  },
+  {
+   "id": "panlune",
+   "date": "",
+   "title": "Une lune de Saturne a la forme d'une soucoupe volante",
+   "text": "Pan, minuscule lune de Saturne, porte un bourrelet tout autour de l'équateur. Elle circule dans un vide des anneaux, qu'elle garde ouvert.",
+   "url": "https://science.nasa.gov/saturn/moons/pan/",
+   "theme": "sciences",
+   "photo": "Pan (lune)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "distinctive flying saucer shape",
+    "responsible for keeping the Encke Gap open"
+   ],
+   "more": "Pan (lune)"
+  },
+  {
+   "id": "psyche",
+   "date": "",
+   "title": "Une sonde vole vers un astéroïde riche en métal",
+   "text": "Partie en 2023, la sonde Psyché va vers l'astéroïde du même nom, fait de 30 à 60 % de métal. Il pourrait nous apprendre comment est né le cœur de la Terre.",
+   "url": "https://science.nasa.gov/solar-system/asteroids/16-psyche/",
+   "theme": "sciences",
+   "photo": "(16) Psyché",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "metal composing 30% to 60% of its volume",
+    "launched on Oct. 13, 2023"
+   ],
+   "more": "(16) Psyché"
+  },
+  {
+   "id": "oort",
+   "date": "",
+   "title": "Voyager 1 n'atteindra le nuage d'Oort que dans 300 ans",
+   "text": "Ce nuage de corps glacés entourerait tout le Système solaire. La sonde mettrait ensuite peut-être 30 000 ans à le traverser.",
+   "url": "https://science.nasa.gov/solar-system/oort-cloud/facts/",
+   "theme": "sciences",
+   "photo": "Voyager 1",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "won't enter the Oort Cloud for about 300 years",
+    "30,000 years"
+   ],
+   "more": "Voyager 1"
+  },
+  {
+   "id": "sonderosetta",
+   "date": "",
+   "title": "La sonde Rosetta doit son nom à une pierre égyptienne",
+   "text": "La pierre de Rosette a permis de lire les hiéroglyphes. L'agence spatiale européenne espérait que Rosetta aide de même à comprendre les comètes.",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Frequently_asked_questions",
+   "theme": "sciences",
+   "photo": "Rosetta (sonde spatiale)",
+   "source": {
+    "name": "l'ESA, l'agence spatiale européenne",
+    "language": "en"
+   },
+   "quote": [
+    "The mission is named after the Rosetta Stone"
+   ],
+   "more": "Rosetta (sonde spatiale)"
+  },
+  {
+   "id": "eden",
+   "date": "",
+   "title": "Un tableau peint à deux par Rubens et Brueghel",
+   "text": "Dans « Le Jardin d'Éden », Rubens a peint Adam et Ève, et Brueghel les plantes et les animaux. Tous les deux ont signé.",
+   "url": "https://www.mauritshuis.nl/en/our-collection/artworks/253-the-garden-of-eden-with-the-fall-of-man/",
+   "theme": "arts",
+   "photo": "Paon bleu",
+   "source": {
+    "name": "le musée Mauritshuis de La Haye",
+    "language": "en"
+   },
+   "quote": [
+    "Rubens painted the two nudes while Brueghel executed the landscape and the animals",
+    "They both signed the work"
+   ],
+   "more": "Jan Brueghel l'Ancien"
+  },
+  {
+   "id": "bosschaert",
+   "date": "",
+   "title": "Un bouquet peint avec des fleurs de saisons différentes",
+   "text": "Vers 1618, Ambrosius Bosschaert réunit trente sortes de fleurs sur une toile. Elles ne fleurissent pas en même temps : il les avait dessinées au fil de l'année.",
+   "url": "https://www.mauritshuis.nl/en/our-collection/artworks/679-vase-of-flowers-in-a-window/",
+   "theme": "arts",
+   "photo": "Tulipe",
+   "source": {
+    "name": "le musée Mauritshuis de La Haye",
+    "language": "en"
+   },
+   "quote": [
+    "thirty types of flowers",
+    "in real life do not bloom at the same time"
+   ],
+   "more": "Ambrosius Bosschaert"
+  },
+  {
+   "id": "vanderheyden",
+   "date": "",
+   "title": "Un peintre hollandais a inventé une pompe à incendie",
+   "text": "Jan van der Heyden peignait Amsterdam brique par brique. Il a aussi conçu l'éclairage des rues de la ville et une pompe à incendie à tuyaux.",
+   "url": "https://www.mauritshuis.nl/en/our-collection/artworks/868-view-of-oudezijds-voorburgwal-with-the-oude-kerk-in-amsterdam/",
+   "theme": "arts",
+   "photo": "Camion de pompiers",
+   "source": {
+    "name": "le musée Mauritshuis de La Haye",
+    "language": "en"
+   },
+   "quote": [
+    "street lighting, which would remain in use until 1840",
+    "he designed a fire engine with hoses"
+   ],
+   "more": "Jan van der Heyden"
+  },
+  {
+   "id": "avercamp",
+   "date": "",
+   "title": "Le peintre des patineurs était surnommé « le Muet »",
+   "text": "Hendrick Avercamp a peint l'hiver hollandais au XVIIe siècle : patins, traîneaux et chutes sur la glace. Selon sa mère, il ne parlait pas.",
+   "url": "https://www.mauritshuis.nl/en/our-collection/artworks/785-ice-scene/",
+   "theme": "arts",
+   "photo": "Hendrick Avercamp",
+   "source": {
+    "name": "le musée Mauritshuis de La Haye",
+    "language": "en"
+   },
+   "quote": [
+    "The Mute of Kampen",
+    "first painter in the Northern Netherlands to specialise in winter landscapes"
+   ],
+   "more": "Hendrick Avercamp"
+  },
+  {
+   "id": "sauldavid",
+   "date": "",
+   "title": "Un tableau de Rembrandt mis en doute, puis rendu au peintre",
+   "text": "En 1969, on doute que « Saül et David » soit de Rembrandt. Après des années d'analyses, le musée de La Haye tranche : c'est bien lui.",
+   "url": "https://www.mauritshuis.nl/en/our-collection/artworks/621-saul-and-david/",
+   "theme": "arts",
+   "photo": "Saül et David (Rembrandt)",
+   "source": {
+    "name": "le musée Mauritshuis de La Haye",
+    "language": "en"
+   },
+   "quote": [
+    "until 1969, when doubts were raised",
+    "is indeed a Rembrandt"
+   ],
+   "more": "Saül et David (Rembrandt)"
+  },
+  {
+   "id": "dameechecs",
+   "date": "",
+   "title": "Aux échecs, la reine n'avançait que d'une case",
+   "text": "Au Moyen Âge, la reine était une pièce faible. Elle ne traverse l'échiquier dans tous les sens que depuis la fin du XVe siècle.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/e518d680-fb5b-4e9e-93bf-3b7c766a529f-jeu-echecs/article/3e6cfdba-79f7-40bc-9546-c967eb642ade-naissance-jeu-moderne",
+   "theme": "histoire",
+   "photo": "Échecs",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "au lieu de se déplacer d'une case en une case",
+    "seconde moitié du 15e siècle"
+   ],
+   "more": "Dame (échecs)"
+  },
+  {
+   "id": "echecscharlemagne",
+   "date": "",
+   "title": "Le jeu d'échecs de Charlemagne n'est pas à lui",
+   "text": "Ces grosses pièces en ivoire datent de la fin du XIe siècle, près de 300 ans après l'empereur. Charlemagne n'a jamais connu les échecs.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/e518d680-fb5b-4e9e-93bf-3b7c766a529f-jeu-echecs/article/9c38f303-e8c9-4d37-a2e0-304aae322b0f-jeu-echec-dit-de-charlemagne",
+   "theme": "histoire",
+   "photo": "Échecs",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "n'a pas connu le jeu d'échecs",
+    "de la fin du 11e siècle"
+   ],
+   "more": "Échiquier"
+  },
+  {
+   "id": "stlouisechecs",
+   "date": "",
+   "title": "Saint Louis a jeté un échiquier à la mer",
+   "text": "En route pour la croisade, le roi jette par-dessus bord le jeu de ses frères. On jouait alors aux échecs avec des dés, et l'Église condamnait les jeux de hasard.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/e518d680-fb5b-4e9e-93bf-3b7c766a529f-jeu-echecs/article/1282f87e-f2d9-434e-8c7b-eeff18d44717-echecs-dans-occident-medieval",
+   "theme": "histoire",
+   "photo": "Échiquier",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Saint Louis avait horreur des échecs",
+    "jeter par-dessus bord l'échiquier"
+   ],
+   "more": "Échiquier"
+  },
+  {
+   "id": "turcmecanique",
+   "date": "",
+   "title": "L'automate qui battait Napoléon aux échecs cachait un homme",
+   "text": "À la fin du XVIIIe siècle, un automate coiffé d'un turban joue aux échecs dans toute l'Europe. Un vrai joueur était caché dans le coffre.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/e518d680-fb5b-4e9e-93bf-3b7c766a529f-jeu-echecs/article/3e6cfdba-79f7-40bc-9546-c967eb642ade-naissance-jeu-moderne",
+   "theme": "histoire",
+   "photo": "Turc mécanique",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "jusqu'à battre Napoléon Ier",
+    "cacher un joueur professionnel dans le coffre"
+   ],
+   "more": "Turc mécanique"
+  },
+  {
+   "id": "atkins",
+   "date": "",
+   "title": "Le premier livre de plantes en photos est tout bleu",
+   "text": "Dès 1843, la botaniste Anna Atkins pose des algues sur un papier sensible à la lumière, sans appareil photo. Leur empreinte sort en clair sur fond bleu.",
+   "url": "https://essentiels.bnf.fr/fr/arts/photographie/a54366d7-c938-42a6-87a1-3a0c68b346fb-procedes-photographiques-hier-et-aujourd-hui/article/701567f9-7601-42fe-a2e8-83fd1913ad90-cyanotype",
+   "theme": "sciences",
+   "photo": "Cyanotype",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "premier livre de botanique illustré par des photographies",
+    "sans l’intermédiaire d’un appareil de prise de vue"
+   ],
+   "more": "Cyanotype"
+  },
+  {
+   "id": "motscolles",
+   "date": "",
+   "title": "Les livres anciens n'avaient pas d'espaces entre les mots",
+   "text": "Le lecteur devait lire à haute voix pour comprendre. Au VIIe siècle, des moines irlandais qui peinaient à lire le latin séparent enfin les mots.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/ecriture-un-code/f6a96502-1075-4004-b8fc-eef2e28683bf-ponctuation/article/301bf8d9-4734-4ddd-b592-420d85512af3-naissance-mot-et-la-phrase-dans-manuscrits-occidentaux",
+   "theme": "histoire",
+   "photo": "Scriptio continua",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "sans espace : c'est la scriptura continua",
+    "ils séparent les mots les uns des autres"
+   ],
+   "more": "Scriptio continua"
+  },
+  {
+   "id": "portee",
+   "date": "",
+   "title": "La musique s'est écrite sur une à dix-huit lignes",
+   "text": "La ligne apparaît au Xe siècle pour noter les chants d'église. On en a utilisé jusqu'à dix-huit, avant de garder les cinq d'aujourd'hui.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/ecriture-un-code/42fc6929-8931-4a63-8e6d-49e00a869376-notation-musicale/article/d3391e07-c143-4c60-8d0c-36b7625de3d2-notation-musicale-en-occident-empire-notes",
+   "theme": "arts",
+   "photo": "Neume",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "jusqu’à dix-huit lignes",
+    "Au 10e siècle, une invention d’origine technique, la ligne"
+   ],
+   "more": "Neume"
+  },
+  {
+   "id": "kabuki",
+   "date": "",
+   "title": "Le kabuki, créé par une femme, puis interdit aux femmes",
+   "text": "Ce théâtre japonais serait né au début du XVIIe siècle avec la danseuse Okuni. En 1629, le shogun chasse les femmes de la scène.",
+   "url": "https://essentiels.bnf.fr/fr/arts/arts-graphiques/b615f57e-d58c-4629-a452-0316d579ebe2-estampes-japonaises-images-monde-flottant/article/37873b70-5b0e-462b-85bb-594fb189db95-representer-theatre-et-sumo",
+   "theme": "arts",
+   "photo": "Kabuki",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "créée par une femme, Okuni",
+    "interdit la scène aux femmes en 1629"
+   ],
+   "more": "Kabuki"
+  },
+  {
+   "id": "estampe",
+   "date": "",
+   "title": "Une estampe japonaise se faisait à quatre",
+   "text": "L'éditeur commandait, l'artiste dessinait, un graveur taillait le bois et un imprimeur tirait les feuilles. Il fallait une planche par couleur.",
+   "url": "https://essentiels.bnf.fr/fr/arts/arts-graphiques/b615f57e-d58c-4629-a452-0316d579ebe2-estampes-japonaises-images-monde-flottant/article/9d2a2020-ca02-40cf-99c8-1865522b3b06-technique-estampe-japonaise",
+   "theme": "arts",
+   "photo": "La Grande Vague de Kanagawa",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Une estampe résultait de la collaboration de quatre personnes",
+    "une par couleur"
+   ],
+   "more": "La Grande Vague de Kanagawa"
+  },
+  {
+   "id": "codecesar",
+   "date": "",
+   "title": "Jules César écrivait en code secret",
+   "text": "Pour ses messages, César décalait les lettres de l'alphabet. Il suffisait de connaître la clé pour tout remettre en ordre.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/ecriture-un-code/bcbbc551-9b56-4509-9fa2-d574250ff8b1-ecritures-secretes-codes-chiffres-cryptographie/article/1a514aa0-07c9-4ca1-82b0-f9d92bab91ee-cryptographie-une-aventure-vieille-comme-monde",
+   "theme": "histoire",
+   "photo": "Jules César",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Jules César envoyait des messages chiffrés"
+   ],
+   "more": "Chiffrement par décalage"
+  },
+  {
+   "id": "tarot",
+   "date": "",
+   "title": "Les tarots viennent des cours d'Italie, au XVe siècle",
+   "text": "Le jeu est cité à Ferrare en 1442, sous le nom de « triomphes ». D'Italie, il passe en France, puis dans le reste de l'Europe.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/f111ab68-3495-41c7-9da0-0afe010a4863-cartes-et-tarots/article/f86f1ec0-a177-4347-ac89-aa77bb6019f7-jeu-princes-humanistes-tarot-dit-charles-vi",
+   "theme": "histoire",
+   "photo": "Tarot de Marseille",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "à Ferrare, en 1442",
+    "C’est de Milan que le tarot se propagea en France"
+   ],
+   "more": "Tarot de Marseille"
+  },
+  {
+   "id": "portulan",
+   "date": "",
+   "title": "Les cartes des marins étaient dessinées sur une peau entière",
+   "text": "Du XIIIe au XVIIIe siècle, les portulans décrivent les côtes et les ports. On y voit encore souvent la forme de l'animal.",
+   "url": "https://essentiels.bnf.fr/fr/sciences/la-terre-et-la-mer/a0579283-8977-4374-8ecc-50c1827b421f-cartes-marines-1/article/e825a8e9-a48a-47c1-9ece-a05f6ec7e086-qu-est-ce-qu-un-portulan",
+   "theme": "geographie",
+   "photo": "Portulan",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "une peau d’animal – dont on voit encore la forme",
+    "du 13e au 18e siècle"
+   ],
+   "more": "Portulan"
+  },
+  {
+   "id": "photocarte",
+   "date": "",
+   "title": "En 1854, le portrait en photo devient bien moins cher",
+   "text": "Le photographe Disdéri fait tenir plusieurs portraits sur une seule plaque, au format carte de visite. Celui de Napoléon III se vend par centaines à Paris.",
+   "url": "https://essentiels.bnf.fr/fr/arts/photographie/a54366d7-c938-42a6-87a1-3a0c68b346fb-procedes-photographiques-hier-et-aujourd-hui/article/83dece68-ee43-4aed-8d9d-042c39baf2f0-portrait-carte-de-visite",
+   "theme": "arts",
+   "photo": "Chambre photographique",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "dépose un brevet en 1854",
+    "aussitôt vendu par centaines dans tout Paris"
+   ],
+   "more": "Photo-carte de visite"
   }
  ]
 }
