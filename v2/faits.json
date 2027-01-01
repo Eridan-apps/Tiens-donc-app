@@ -1,5 +1,5 @@
 {
- "version": 29979914,
+ "version": 29980479,
  "facts": [
   {
    "id": "danse",
@@ -1104,7 +1104,7 @@
     "d'abord écrit des pièces",
     "le succès qu'en 1863"
    ],
-   "photo": "Nautilus (Jules Verne)"
+   "photo": "Cinq Semaines en ballon"
   },
   {
    "id": "perle",
@@ -1935,7 +1935,7 @@
     "il détient comme producteur",
     "et de nominations (59"
    ],
-   "photo": "Walt Disney Concert Hall"
+   "photo": "Steamboat Willie"
   },
   {
    "id": "hendrix",
@@ -2633,7 +2633,7 @@
     "Elle est la première",
     "de l'histoire du cinéma"
    ],
-   "photo": "Chou commun",
+   "photo": "Caméra Cinématographe",
    "milestone": true
   },
   {
@@ -3849,7 +3849,7 @@
     "au pôle Sud le",
     "précédés de quatre semaines"
    ],
-   "photo": "Base antarctique Amundsen-Scott",
+   "photo": "Expédition Terra Nova",
    "milestone": true
   },
   {
@@ -5414,7 +5414,7 @@
    "quote": [
     "mort assassiné le 22 novembre 1963"
    ],
-   "photo": "Dealey Plaza",
+   "photo": "Texas School Book Depository",
    "milestone": true
   },
   {
@@ -7830,7 +7830,7 @@
     "la seule personne à",
     "deux domaines scientifiques distincts"
    ],
-   "photo": "Radium",
+   "photo": "Médaille du prix Nobel",
    "also": {
     "name": "le site du prix Nobel",
     "url": "https://www.nobelprize.org/prizes/lists/nobel-prize-awarded-women/",
@@ -8433,7 +8433,7 @@
    "quote": [
     "dite relativité générale, en 1915"
    ],
-   "photo": "Lentille gravitationnelle",
+   "photo": "Trou noir",
    "milestone": true
   },
   {
@@ -8667,7 +8667,7 @@
     "créée par Jimmy Wales",
     "le 15 janvier 2001"
    ],
-   "photo": "Ordinateur portable",
+   "photo": "Encyclopédie",
    "milestone": true
   },
   {
@@ -9272,7 +9272,7 @@
     "a obtenu le prix",
     "de chimie en 1935"
    ],
-   "photo": "Chambre à brouillard",
+   "photo": "Médaille du prix Nobel",
    "milestone": true
   },
   {
@@ -10067,7 +10067,7 @@
     "Les concurrents les plus",
     "plus de 150 jours"
    ],
-   "photo": "Voilier"
+   "photo": "60 pieds IMOCA"
   },
   {
    "id": "tabei",
@@ -10424,7 +10424,7 @@
     "Formule 1 en 1985,",
     "1986, 1989 et 1993"
    ],
-   "photo": "McLaren MP4/2",
+   "photo": "Williams FW15C",
    "milestone": true
   },
   {
@@ -10575,7 +10575,7 @@
     "En 1990, elle est",
     "la Route du Rhum"
    ],
-   "photo": "Pointe-à-Pitre",
+   "photo": "Trimaran",
    "milestone": true
   },
   {
@@ -11327,7 +11327,7 @@
     "lancé pour la première",
     "fois en décembre 1978"
    ],
-   "photo": "Désert",
+   "photo": "Sahara",
    "milestone": true
   },
   {
@@ -11603,7 +11603,7 @@
    "text": "À la mort d'Edvard Munch, une boule de neige dégelée en révèle. Le peintre gardait beaucoup d'œuvres dehors.",
    "url": "https://www.munch.no/en/edvard-munch/10-things-you-may-not-know-about-edvard-munch/",
    "theme": "arts",
-   "photo": "Boule à neige",
+   "photo": "Le Cri",
    "source": {
     "name": "le musée Munch d'Oslo",
     "language": "en"
@@ -13088,7 +13088,7 @@
    "text": "Trois savants allemands doivent refuser. Plus tard, ils recevront le diplôme et la médaille, mais pas l'argent.",
    "url": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
    "theme": "histoire",
-   "photo": "Stockholm",
+   "photo": "Hôtel de ville de Stockholm",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -13178,7 +13178,7 @@
    "text": "Un Russe et un Américain partagent un prix d'économie, mais les médailles sont inversées. En pleine guerre froide, l'échange prend quatre ans.",
    "url": "https://www.nobelprize.org/prizes/about/the-nobel-medals-and-the-medal-for-the-prize-in-economic-sciences/",
    "theme": "histoire",
-   "photo": "Stockholm",
+   "photo": "Médaille du prix Nobel",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -14662,7 +14662,7 @@
    "text": "En 1929, un expert juge que le travail du père de la psychanalyse n'a pas de valeur scientifique prouvée.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physiology-or-medicine/",
    "theme": "sciences",
-   "photo": "Canapé",
+   "photo": "Médaille du prix Nobel",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -14716,7 +14716,7 @@
    "text": "Les noms des personnes proposées pour un prix Nobel ne sont dévoilés qu'un demi-siècle plus tard.",
    "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-prize-in-physiology-or-medicine/",
    "theme": "sciences",
-   "photo": "Stockholm",
+   "photo": "Hôtel de ville de Stockholm",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -17367,7 +17367,7 @@
    "text": "Le pilote Tony Jannus relie St. Petersburg à Tampa, en Floride, en 23 minutes. La place du tout premier passager a été vendue aux enchères.",
    "url": "https://www.nasa.gov/aeronautics/commercial-flight-opens-unlimited-opportunities/",
    "theme": "histoire",
-   "photo": "Baie de Tampa",
+   "photo": "Hydravion",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18121,7 +18121,7 @@
    "text": "Avec François Jacob, il montra que nos gènes ne travaillent pas tous en même temps : ils s'activent et s'éteignent. Prix Nobel en 1965.",
    "url": "https://www.nobelprize.org/prizes/medicine/1965/monod/facts/",
    "theme": "sciences",
-   "photo": "Gène",
+   "photo": "Escherichia coli",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -18375,7 +18375,7 @@
    "text": "Veterok et Ougoliok restent plus de 20 jours en orbite. C'est toujours le record pour des chiens.",
    "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
    "theme": "nature",
-   "photo": "Chien",
+   "photo": "Soyouz (fusée)",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18568,7 +18568,7 @@
    "text": "Ce comité devait étudier l'aviation, onze ans après le premier vol des frères Wright. La NASA l'a remplacé en 1958.",
    "url": "https://www.nasa.gov/history/110-years-ago-the-national-advisory-committee-for-aeronautics-founded/",
    "theme": "histoire",
-   "photo": "National Advisory Committee for Aeronautics",
+   "photo": "Soufflerie",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18665,7 +18665,7 @@
    "text": "En bombardant de l'uranium, il obtint du baryum, bien plus léger. Sa collègue Lise Meitner comprit que l'atome s'était coupé en deux.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1944/hahn/facts/",
    "theme": "sciences",
-   "photo": "Fission nucléaire",
+   "photo": "Uranium",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -18685,7 +18685,7 @@
    "text": "Le vaisseau soviétique emporte aussi des souris et un cochon d'Inde. C'est l'une des répétitions avant le premier vol humain.",
    "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
    "theme": "nature",
-   "photo": "Chien",
+   "photo": "Soyouz (fusée)",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18802,7 +18802,7 @@
    "text": "Son sérum sauva de nombreux malades de cette infection. En 1901, il reçut le tout premier prix Nobel de médecine.",
    "url": "https://www.nobelprize.org/prizes/medicine/1901/behring/facts/",
    "theme": "sciences",
-   "photo": "Diphtérie",
+   "photo": "Cheval",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -18822,7 +18822,7 @@
    "text": "Robert Goddard la fait décoller d'une ferme du Massachusetts. Elle marche à l'essence et à l'oxygène liquide.",
    "url": "https://www.nasa.gov/history/95-years-ago-goddards-first-liquid-fueled-rocket/",
    "theme": "sciences",
-   "photo": "Robert Goddard (physicien)",
+   "photo": "Nell (fusée)",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -18899,7 +18899,7 @@
    "text": "Vers 1980, avec Bert Sakmann, il put mesurer le courant minuscule qui passe par les petites portes de la membrane des cellules.",
    "url": "https://www.nobelprize.org/prizes/medicine/1991/neher/facts/",
    "theme": "sciences",
-   "photo": "Patch-clamp",
+   "photo": "Cellule pyramidale",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19154,7 +19154,7 @@
    "text": "John Young l'avait emporté en douce dans le vaisseau Gemini 3. L'affaire est montée jusqu'au Congrès américain.",
    "url": "https://www.nasa.gov/history/fallout-from-the-unauthorized-gemini-iii-space-sandwich/",
    "theme": "sciences",
-   "photo": "Gemini 3",
+   "photo": "Sandwich",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -19306,7 +19306,7 @@
    "text": "Avec Heinrich Matthaei, il perça la première partie du code qui dit à nos cellules quelles protéines fabriquer.",
    "url": "https://www.nobelprize.org/prizes/medicine/1968/nirenberg/facts/",
    "theme": "sciences",
-   "photo": "Code génétique",
+   "photo": "Escherichia coli",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19344,7 +19344,7 @@
    "text": "En observant des muscles de grenouille, il comprit d'où vient l'acide lactique pendant l'effort, et ce qu'il devient au repos.",
    "url": "https://www.nobelprize.org/prizes/medicine/1922/meyerhof/facts/",
    "theme": "sciences",
-   "photo": "Acide lactique",
+   "photo": "Grenouille",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19423,7 +19423,7 @@
    "text": "Fils de libraire parisien, il défendit Zola pendant l'affaire Dreyfus. Il reçut le prix Nobel de littérature en 1921.",
    "url": "https://www.nobelprize.org/prizes/literature/1921/france/facts/",
    "theme": "arts",
-   "photo": "Librairie",
+   "photo": "Affaire Dreyfus",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19598,7 +19598,7 @@
    "text": "En 1895, il envoya des signaux sans fil à plusieurs kilomètres. Il reçut le prix Nobel de physique en 1909.",
    "url": "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/",
    "theme": "sciences",
-   "photo": "Radiodiffusion",
+   "photo": "Récepteur à cristal",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19794,7 +19794,7 @@
    "text": "Son vol dure 15 minutes, 23 jours après celui de Youri Gagarine. Il monte et redescend, sans faire le tour de la Terre.",
    "url": "https://www.nasa.gov/history/mercury-seven-astronaut-biographies/",
    "theme": "sciences",
-   "photo": "PGM-11 Redstone",
+   "photo": "Programme Mercury",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -19930,7 +19930,7 @@
    "text": "Avec des rayons X, elle trouva la forme de la pénicilline, puis celle de la vitamine B12, la plus compliquée des vitamines.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/",
    "theme": "sciences",
-   "photo": "Cristallographie aux rayons X",
+   "photo": "Penicillium",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -19988,7 +19988,7 @@
    "text": "En étudiant des larves d'étoiles de mer, il comprit que les globules blancs avalent et détruisent les microbes.",
    "url": "https://www.nobelprize.org/prizes/medicine/1908/mechnikov/facts/",
    "theme": "sciences",
-   "photo": "Phagocytose",
+   "photo": "Asterias rubens",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20025,7 +20025,7 @@
    "date": "1962",
    "day": "05-17",
    "title": "Naissance de Ferenc Krausz, spécialiste des éclairs les plus courts",
-   "text": "Ses flashs de lumière durent quelques milliardièmes de milliardième de seconde. Ils permettent de suivre les électrons.",
+   "text": "Ses flashs de lumière durent moins d'un millionième de milliardième de seconde. Ils permettent de suivre les électrons.",
    "url": "https://www.nobelprize.org/prizes/physics/2023/krausz/facts/",
    "theme": "sciences",
    "photo": "Laser",
@@ -20048,7 +20048,7 @@
    "text": "En 1999, ce Néerlandais fabriqua un moteur grand comme une molécule : une petite pale qui tourne toujours dans le même sens.",
    "url": "https://www.nobelprize.org/prizes/chemistry/2016/feringa/facts/",
    "theme": "sciences",
-   "photo": "Machine moléculaire",
+   "photo": "Université de Groningue",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20088,7 +20088,7 @@
    "text": "En 1897, il montra qu'un simple jus de levure, sans levure vivante, change le sucre en alcool. Ce sont les enzymes qui font le travail.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1907/buchner/facts/",
    "theme": "sciences",
-   "photo": "Fermentation alcoolique",
+   "photo": "Bière",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20261,7 +20261,7 @@
    "text": "Il imagina dans les années 1960 ce qui donne leur masse aux particules. Le « boson de Higgs » fut trouvé en 2012 près de Genève.",
    "url": "https://www.nobelprize.org/prizes/physics/2013/higgs/facts/",
    "theme": "sciences",
-   "photo": "Boson de Higgs",
+   "photo": "Compact Muon Solenoid",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -20397,7 +20397,7 @@
    "text": "Il était fermé depuis la guerre de 1967. Le président égyptien Anouar el-Sadate rouvre le passage aux navires.",
    "url": "https://www.nasa.gov/history/45-years-ago-us-soviet-docking-one-month-away/",
    "theme": "geographie",
-   "photo": "Canal de Suez",
+   "photo": "Porte-conteneurs",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -20591,7 +20591,7 @@
    "text": "En 1981 et 1982, ce physicien français montra que deux particules de lumière peuvent rester liées, même éloignées. Prix Nobel en 2022.",
    "url": "https://www.nobelprize.org/prizes/physics/2022/aspect/facts/",
    "theme": "sciences",
-   "photo": "Intrication quantique",
+   "photo": "Photon",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21367,7 +21367,7 @@
    "text": "Elle a copié l'évolution en laboratoire pour obtenir de meilleures enzymes. Elles servent à fabriquer des médicaments et des carburants.",
    "url": "https://www.nobelprize.org/prizes/chemistry/2018/arnold/facts/",
    "theme": "sciences",
-   "photo": "Enzyme",
+   "photo": "Boîte de Petri",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21407,7 +21407,7 @@
    "text": "Ce programme d'intelligence artificielle a prédit la forme de presque toutes les protéines connues. Prix Nobel de chimie en 2024.",
    "url": "https://www.nobelprize.org/prizes/chemistry/2024/hassabis/facts/",
    "theme": "sciences",
-   "photo": "AlphaFold",
+   "photo": "Hémoglobine",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21505,7 +21505,7 @@
    "text": "Elle commence à minuit passé d'une minute, aux États-Unis. Son premier clip est « Video Killed the Radio Star ».",
    "url": "https://www.nasa.gov/history/40-years-ago-preparations-for-sts-2-columbias-return-to-space/",
    "theme": "arts",
-   "photo": "Télévision",
+   "photo": "Cassette vidéo",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21659,7 +21659,7 @@
    "text": "Dans les années 1950, il montra que les éléments qui composent la Terre ont été fabriqués au cœur des étoiles.",
    "url": "https://www.nobelprize.org/prizes/physics/1983/fowler/facts/",
    "theme": "sciences",
-   "photo": "Nébuleuse d'Orion",
+   "photo": "Nébuleuse du Crabe",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -21718,7 +21718,7 @@
    "text": "L'IBM PC fonctionne avec le système DOS de Microsoft. Beaucoup de nos ordinateurs actuels sont ses descendants.",
    "url": "https://www.nasa.gov/history/40-years-ago-preparations-for-sts-2-columbias-return-to-space/",
    "theme": "sciences",
-   "photo": "Compatible PC",
+   "photo": "IBM PC/XT",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21816,7 +21816,7 @@
    "text": "Deux étoiles à neutrons viennent de fusionner. Le télescope spatial Fermi capte l'éclair, et d'autres instruments sentent l'espace trembler.",
    "url": "https://www.nasa.gov/universe/multimessenger-links-to-nasas-fermi-mission-show-how-luck-favors-the-prepared/",
    "theme": "sciences",
-   "photo": "GW170817",
+   "photo": "Kilonova",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -21853,7 +21853,7 @@
    "text": "Elles reviennent vivantes, avec 40 souris, 2 rats et un lapin. Strelka aura ensuite six chiots, dont un offert à la famille Kennedy.",
    "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
    "theme": "nature",
-   "photo": "Belka et Strelka",
+   "photo": "Spoutnik 5",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -22202,7 +22202,7 @@
    "text": "En 1924, il prouva qu'une couche de la haute atmosphère, l'ionosphère, renvoie les ondes radio vers le sol.",
    "url": "https://www.nobelprize.org/prizes/physics/1947/appleton/facts/",
    "theme": "sciences",
-   "photo": "Ionosphère",
+   "photo": "Antenne radioélectrique",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22262,7 +22262,7 @@
    "text": "Le kuru touchait un peuple de Nouvelle-Guinée. Il comprit qu'on l'attrapait lors de rites où l'on mangeait les morts de la famille.",
    "url": "https://www.nobelprize.org/prizes/medicine/1976/gajdusek/facts/",
    "theme": "sciences",
-   "photo": "Nouvelle-Guinée",
+   "photo": "Goroka",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22279,16 +22279,13 @@
    "date": "1846",
    "day": "09-10",
    "title": "Elias Howe dépose le brevet de sa machine à coudre",
-   "text": "C'est le premier brevet américain pour une machine à coudre. La couture à la main va peu à peu quitter les ateliers.",
-   "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/",
+   "text": "D'autres y avaient déjà pensé, mais sa machine marche mieux : le trou de l'aiguille est du côté de la pointe. La couture à la main va peu à peu quitter les ateliers.",
+   "url": "https://fr.wikipedia.org/wiki/Elias_Howe",
    "theme": "histoire",
-   "photo": "Machine à coudre",
-   "source": {
-    "name": "la NASA, l'agence spatiale américaine",
-    "language": "en"
-   },
+   "photo": "Singer (entreprise)",
    "quote": [
-    "Elias Howe is awarded the first U.S. patent for a sewing machine"
+    "Howe n'était pas le premier à se pencher sur le problème",
+    "le chas étant en partie basse"
    ],
    "more": "Machine à coudre",
    "milestone": true
@@ -22665,7 +22662,7 @@
    "text": "William Morton peut ainsi lui arracher une dent sans douleur. L'anesthésie va changer la chirurgie.",
    "url": "https://www.nasa.gov/history/175-years-ago-astronomers-discover-neptune-the-eighth-planet/",
    "theme": "sciences",
-   "photo": "Dentiste",
+   "photo": "Extraction dentaire",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -22820,7 +22817,7 @@
    "text": "En 1957, il découvrit une enzyme qui fait entrer du potassium dans la cellule et en fait sortir du sodium. Nos nerfs en ont besoin.",
    "url": "https://www.nobelprize.org/prizes/chemistry/1997/skou/facts/",
    "theme": "sciences",
-   "photo": "Banane",
+   "photo": "Cellule pyramidale",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -22880,7 +22877,7 @@
    "text": "Ses livres se passent souvent dans la région bordelaise. Il soutint la Résistance pendant la guerre et reçut le prix Nobel en 1952.",
    "url": "https://www.nobelprize.org/prizes/literature/1952/mauriac/facts/",
    "theme": "arts",
-   "photo": "Bordeaux",
+   "photo": "Place de la Bourse (Bordeaux)",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23033,7 +23030,7 @@
    "text": "Ce médecin français comprit pourquoi le corps accepte ou rejette l'organe d'un autre. Prix Nobel en 1980.",
    "url": "https://www.nobelprize.org/prizes/medicine/1980/dausset/facts/",
    "theme": "sciences",
-   "photo": "Transplantation d'organe",
+   "photo": "Groupe sanguin",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23113,7 +23110,7 @@
    "text": "Ce Suisse étudia comment les noyaux des atomes réagissent à un aimant. Il fut aussi le premier directeur du CERN, à Genève.",
    "url": "https://www.nobelprize.org/prizes/physics/1952/bloch/facts/",
    "theme": "sciences",
-   "photo": "Compact Muon Solenoid",
+   "photo": "Imagerie par résonance magnétique",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23249,7 +23246,7 @@
    "text": "En 1932, il montra chez la souris que des produits appelés sulfamides soignent des infections du sang. Prix Nobel en 1939.",
    "url": "https://www.nobelprize.org/prizes/medicine/1939/domagk/facts/",
    "theme": "sciences",
-   "photo": "Sulfamide",
+   "photo": "Streptococcus pyogenes",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23346,7 +23343,7 @@
    "text": "D'innombrables tableaux, livres et sculptures sont abîmés ou détruits. Des volontaires viendront aider à sauver le reste.",
    "url": "https://www.nasa.gov/history/55-years-ago-three-months-until-apollo-1/",
    "theme": "arts",
-   "photo": "Florence",
+   "photo": "Ponte Vecchio",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -23501,7 +23498,7 @@
    "text": "Elles sont six : cinq Américaines et une Néo-Zélandaise. Des hommes y étaient arrivés 58 ans plus tôt.",
    "url": "https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/",
    "theme": "geographie",
-   "photo": "Pôle Sud",
+   "photo": "Base antarctique Amundsen-Scott",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -23539,7 +23536,7 @@
    "text": "En 1921, avec Charles Best, il réussit à l'extraire du pancréas de chiens. Elle sauve depuis la vie des diabétiques.",
    "url": "https://www.nobelprize.org/prizes/medicine/1923/banting/facts/",
    "theme": "sciences",
-   "photo": "Insuline",
+   "photo": "Pompe à insuline",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -23948,7 +23945,7 @@
    "text": "En 1927, il affirma qu'on ne peut pas connaître à la fois, avec précision, la place et la vitesse d'une particule.",
    "url": "https://www.nobelprize.org/prizes/physics/1932/heisenberg/facts/",
    "theme": "sciences",
-   "photo": "Principe d'incertitude",
+   "photo": "Fentes de Young",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -24278,7 +24275,7 @@
    "text": "Damka et Krassavka devaient aller en orbite. La fusée soviétique tombe en panne, mais leur cabine revient au sol et on les retrouve vivantes.",
    "url": "https://www.nasa.gov/history/a-brief-history-of-animals-in-space/",
    "theme": "nature",
-   "photo": "Chien",
+   "photo": "Soyouz (fusée)",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -24432,7 +24429,7 @@
    "text": "C'est la version anglaise de « Comme d'habitude », de Claude François, avec de nouvelles paroles écrites par Paul Anka.",
    "url": "https://www.nasa.gov/history/55-years-ago-seven-months-before-the-moon-landing/",
    "theme": "arts",
-   "photo": "Microphone",
+   "photo": "Studio d'enregistrement",
    "source": {
     "name": "la NASA, l'agence spatiale américaine",
     "language": "en"
@@ -24451,7 +24448,7 @@
    "text": "Général américain, il fit aider les pays détruits par la Seconde Guerre mondiale. C'est le « plan Marshall ». Nobel de la paix en 1953.",
    "url": "https://www.nobelprize.org/prizes/peace/1953/marshall/facts/",
    "theme": "histoire",
-   "photo": "Plan Marshall",
+   "photo": "Bombardement du Havre",
    "source": {
     "name": "le site du prix Nobel",
     "language": "en"
@@ -24610,7 +24607,7 @@
   {
    "id": "lepreux",
    "date": "",
-   "title": "Au Moyen Âge, on enterrait les lépreux de leur vivant",
+   "title": "Au Moyen Âge, de fausses funérailles pour les lépreux",
    "text": "C'était une cérémonie : le malade allait à l'église sur un brancard, sous un drap de mort. Il repartait avec des gants, une écuelle et une clochette.",
    "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/38b980c2-9165-4265-8377-660ba1a87c1a-societe-feodale-10e-13e-siecles/article/601c171e-509f-4129-ba1f-ab5781270e6d-famines-et-epidemies",
    "theme": "histoire",
@@ -24776,7 +24773,7 @@
    "text": "L'Espagnol Torres passe entre l'Australie et la Nouvelle-Guinée en 1606. Son rapport reste caché dans les archives de Manille jusqu'en 1762.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/f8a888d3-8cb8-4a70-ac17-93dd9c676ebb-decouverte-australie",
    "theme": "geographie",
-   "photo": "Détroit de Torres",
+   "photo": "Galion",
    "source": {
     "name": "la Bibliothèque nationale de France",
     "language": "fr"
@@ -24794,7 +24791,7 @@
    "text": "Au XVIIIe siècle, ils croient au récit de l'amiral de Fonte. Il aurait trouvé un passage du Pacifique à la baie d'Hudson, qu'ils dessinent sur leurs cartes.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/1ed0b76e-824c-4f0a-b418-b09ab3d8a6fd-derniers-mythes-geographiques",
    "theme": "geographie",
-   "photo": "Passage du Nord-Ouest",
+   "photo": "Iceberg",
    "source": {
     "name": "la Bibliothèque nationale de France",
     "language": "fr"
@@ -25046,7 +25043,7 @@
    "text": "Selon la légende, sept évêques portugais s'étaient installés au Moyen Âge sur l'île des Sept-Cités, dans l'Atlantique. Personne ne l'a trouvée.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/f9591d79-5dbc-4a7c-bf81-adb808b32779-vers-nouveaux-horizons-15e-16e-siecles/article/d43681c7-14b9-418c-bc99-2dec72d425e7-christophe-colomb-amiral-la-mer-oceane",
    "theme": "geographie",
-   "photo": "Antillia",
+   "photo": "Sete Cidades",
    "source": {
     "name": "la Bibliothèque nationale de France",
     "language": "fr"
@@ -25244,7 +25241,7 @@
    "text": "Dessinée en 1926 par E. H. Shepard, elle montre la forêt des Rêves bleus. Elle est pleine de fautes, comme si l'enfant du livre l'avait écrite.",
    "url": "https://www.guinnessworldrecords.com/news/2018/7/winnie-the-pooh-map-breaks-record-for-most-expensive-book-illustration-sold-at-au-532719",
    "theme": "arts",
-   "photo": "Forêt d'Ashdown",
+   "photo": "Ours en peluche",
    "source": {
     "name": "Guinness World Records",
     "language": "en"
@@ -25280,7 +25277,7 @@
    "text": "En décembre 2019, ils traversent le passage de Drake, l'une des mers les plus dures du monde. Il leur faut un peu plus de douze jours.",
    "url": "https://www.guinnessworldrecords.com/news/2019/12/impossible-row-team-achieve-first-ever-row-across-the-drake-passage-604720",
    "theme": "sport",
-   "photo": "Passage de Drake",
+   "photo": "Cap Horn",
    "source": {
     "name": "Guinness World Records",
     "language": "en"
@@ -25370,7 +25367,7 @@
    "text": "Il la reçoit le 13 novembre 1978, pour ses 50 ans. C'est le premier personnage imaginaire à avoir cet honneur.",
    "url": "https://www.guinnessworldrecords.com/news/2023/11/how-mickey-mouse-made-history-as-first-cartoon-on-hollywood-walk-of-fame-761235",
    "theme": "arts",
-   "photo": "Steamboat Willie",
+   "photo": "Hollywood Walk of Fame",
    "source": {
     "name": "Guinness World Records",
     "language": "en"
@@ -25478,7 +25475,7 @@
    "text": "En 1913, rien ne l'interdit. Des parents confient leur fils au facteur, avec 15 cents de timbres : il l'amène chez ses grands-parents, tout près.",
    "url": "https://www.guinnessworldrecords.com/news/2023/4/mail-order-babies-the-bizarre-history-behind-mailing-kids-744257",
    "theme": "histoire",
-   "photo": "Service postal des États-Unis",
+   "photo": "Timbre postal",
    "source": {
     "name": "Guinness World Records",
     "language": "en"
@@ -26018,7 +26015,7 @@
    "text": "L'éruption du Krakatoa, en Indonésie, envoie des cendres très haut dans l'air. Elles filtrent la lumière du Soleil, et la nuit, la Lune paraît bleue.",
    "url": "https://www.nhm.ac.uk/discover/the-1883-krakatau-eruption-a-year-of-blue-moons.html",
    "theme": "sciences",
-   "photo": "Lune",
+   "photo": "Krakatoa",
    "source": {
     "name": "le Muséum d'histoire naturelle de Londres",
     "language": "en"
@@ -26126,7 +26123,7 @@
    "text": "En 2013, sur une plage d'Angleterre, la mer découvre des traces d'adultes et d'enfants. Ce sont les plus vieilles connues hors d'Afrique.",
    "url": "https://www.nhm.ac.uk/discover/the-oldest-human-footprints-in-europe.html",
    "theme": "histoire",
-   "photo": "Homo antecessor",
+   "photo": "Happisburgh",
    "source": {
     "name": "le Muséum d'histoire naturelle de Londres",
     "language": "en"
@@ -26252,7 +26249,7 @@
    "text": "Vers 1770, les lettres d'Angleterre mettent deux semaines de trop. Les bateaux remontent le Gulf Stream ! Benjamin Franklin en fait tracer la carte.",
    "url": "https://oceanservice.noaa.gov/facts/bfranklin.html",
    "theme": "geographie",
-   "photo": "Gulf Stream",
+   "photo": "Baleinier",
    "source": {
     "name": "la NOAA, l'agence océanique américaine",
     "language": "en"
@@ -26306,7 +26303,7 @@
    "text": "Une gelée tirée d'algues rouges lui donne sa consistance. On en met aussi dans du beurre de cacahuète, pour mieux l'étaler.",
    "url": "https://oceanservice.noaa.gov/facts/peanutbutter.html",
    "theme": "sciences",
-   "photo": "Chondrus crispus",
+   "photo": "Dentifrice",
    "source": {
     "name": "la NOAA, l'agence océanique américaine",
     "language": "en"
@@ -26410,7 +26407,7 @@
   {
    "id": "prenoms",
    "date": "",
-   "title": "Les ouragans n'ont eu que des prénoms de femmes",
+   "title": "Longtemps, les ouragans n'ont porté que des noms de femmes",
    "text": "Les États-Unis commencent en 1953. Les prénoms d'hommes arrivent en 1979 dans l'Atlantique. Si un ouragan est trop meurtrier, on retire son nom.",
    "url": "https://oceanservice.noaa.gov/facts/storm-names.html",
    "theme": "geographie",
@@ -26802,6 +26799,1896 @@
     "le calendrier étant en Chine un monopole d’État"
    ],
    "more": "Xylographie"
+  },
+  {
+   "id": "iles",
+   "date": "",
+   "title": "Une île, dans un lac, sur une île, dans un lac, sur une île",
+   "text": "Au Canada, sur l'île Victoria, un long lac contient une île, qui contient un petit lac, qui contient encore une île. Elle n'a pas de nom et mesure environ 300 mètres.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/island-in-a-lake-on-an-island-in-a-lake-on-an-island-85342/",
+   "theme": "geographie",
+   "photo": "Cambridge Bay",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "The sequence unfolds as follows",
+    "seahorse-shaped island measuring just over 300 meters"
+   ],
+   "more": "Île Victoria"
+  },
+  {
+   "id": "loktak",
+   "date": "",
+   "title": "En Inde, un parc national flotte sur un lac",
+   "text": "Le lac Loktak est couvert d'îles faites de plantes et de terre, molles comme un trampoline. Un cerf menacé, le sangai, vit sur la plus grande, et une école est installée sur une autre.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-floating-islands-of-india-92090/",
+   "theme": "geographie",
+   "photo": "Lac Loktak",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "feels like a trampoline",
+    "only floating national park"
+   ],
+   "more": "Lac Loktak"
+  },
+  {
+   "id": "uyuni",
+   "date": "",
+   "title": "En Bolivie, un désert de sel se change en miroir",
+   "text": "Le salar d'Uyuni est le plus grand désert de sel du monde : 10 000 km². À la saison des pluies, une couche d'eau le recouvre en partie et le ciel s'y reflète.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/",
+   "theme": "geographie",
+   "photo": "Salar d'Uyuni",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "is the largest salt flat",
+    "mirror-like appearance"
+   ],
+   "more": "Salar d'Uyuni"
+  },
+  {
+   "id": "richat",
+   "date": "",
+   "title": "L'« œil du Sahara », un rond de 40 km vu de l'espace",
+   "text": "En Mauritanie, ces anneaux de roche se remarquent mal depuis le sol. On a cru à un cratère de météorite : c'est en fait un dôme de roche usé par l'érosion.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/eyeing-the-richat-structure/",
+   "theme": "geographie",
+   "photo": "Structure de Richat",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "40-kilometer-wide (25-mile-wide) structure was initially thought",
+    "deeply eroded geologic dome"
+   ],
+   "more": "Structure de Richat"
+  },
+  {
+   "id": "palmanova",
+   "date": "",
+   "title": "Palmanova, une ville italienne en forme d'étoile",
+   "text": "Venise a fondé en 1593 cette forteresse à neuf pointes, pour se protéger de ses ennemis. Elle n'a jamais connu de bataille : en 1797, Napoléon l'a prise sans combattre.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/palmanova-italy-6328/",
+   "theme": "geographie",
+   "photo": "Palmanova",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "fortress in the shape of a nine-pointed star",
+    "captured the city without a fight"
+   ],
+   "more": "Palmanova"
+  },
+  {
+   "id": "jakarta",
+   "date": "",
+   "title": "Jakarta s'enfonce, l'Indonésie bâtit une autre capitale",
+   "text": "Par endroits, le sol de Jakarta descend de 15 cm par an, et 40 % de la ville est sous le niveau de la mer. En 2022, le chantier de Nusantara a commencé sur l'île de Bornéo.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/nusantara-a-new-capital-city-in-the-forest-152471/",
+   "theme": "geographie",
+   "photo": "Nusantara (ville)",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "subsidence rates of up to 15 centimeters",
+    "began in July 2022"
+   ],
+   "more": "Nusantara (ville)"
+  },
+  {
+   "id": "retba",
+   "date": "",
+   "title": "Au Sénégal, un lac rose plus salé que la mer Morte",
+   "text": "Le lac Retba doit sa couleur à une algue minuscule, qui se protège ainsi du sel et du soleil. Le rose pâlit à la saison des pluies, quand l'eau devient plus douce.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/pink-lake-loses-its-rosy-hue-150419/",
+   "theme": "geographie",
+   "photo": "Lac Rose",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "surpasses the Dead Sea",
+    "The pink color fades during"
+   ],
+   "more": "Lac Rose"
+  },
+  {
+   "id": "lonar",
+   "date": "",
+   "title": "En Inde, un lac vert devient rose en quelques jours",
+   "text": "C'est arrivé au lac Lonar en juin 2020. Il remplit un cratère creusé par une météorite, il y a 35 000 à 50 000 ans.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/lonar-lake-tries-on-a-rosy-color-146859/",
+   "theme": "geographie",
+   "photo": "Cratère de Lonar",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "promptly changed from green to pink",
+    "Formed 35,000 to 50,000 years ago"
+   ],
+   "more": "Cratère de Lonar"
+  },
+  {
+   "id": "kelimutu",
+   "date": "",
+   "title": "Un volcan avec trois lacs qui changent de couleur",
+   "text": "En Indonésie, au sommet du Kelimutu, ces lacs passent du blanc au turquoise ou au rouge, sans prévenir. Selon les habitants, les âmes des morts y reposent.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/volcanic-mood-rings-92377/",
+   "theme": "geographie",
+   "photo": "Kelimutu",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "From milky white to vibrant turquoise",
+    "resting place for departed souls"
+   ],
+   "more": "Kelimutu"
+  },
+  {
+   "id": "detroit",
+   "date": "",
+   "title": "La ville de Detroit doit son nom à des Français",
+   "text": "Au XVIIe siècle, des colons français ont appelé « rivière Détroit » ce cours d'eau étroit de la région des Grands Lacs. Il sépare aujourd'hui les États-Unis du Canada.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/river-of-the-strait-92692/",
+   "theme": "geographie",
+   "photo": "Renaissance Center",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Late 17th century French settlers",
+    "international border between the United States and Canada"
+   ],
+   "more": "Détroit (Michigan)"
+  },
+  {
+   "id": "angle",
+   "date": "",
+   "title": "Une erreur de carte isole un bout des États-Unis",
+   "text": "Au XVIIIe siècle, on connaissait mal la forme d'un lac près du Canada. Résultat : les 120 habitants de l'Angle nord-ouest passent deux fois la frontière pour aller faire leurs courses.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/an-unusual-angle-91258/",
+   "theme": "geographie",
+   "photo": "Fort Saint-Charles",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "This geographic oddity is a result of bad mapping",
+    "crossing the international border twice"
+   ],
+   "more": "Lac des Bois"
+  },
+  {
+   "id": "champs",
+   "date": "",
+   "title": "Une frontière que l'on voit depuis l'espace",
+   "text": "Entre la Chine et le Kazakhstan, la ligne est nette sur les photos satellites. Côté chinois, des champs irrigués vert foncé. Côté kazakh, des terres sèches peu cultivées.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/where-china-and-kazakhstan-meet-84199/",
+   "theme": "geographie",
+   "photo": "Khorgos",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "the line between Kazakhstan and China could not be more clear",
+    "Fields are dark green"
+   ],
+   "more": "Frontière entre la Chine et le Kazakhstan"
+  },
+  {
+   "id": "deception",
+   "date": "",
+   "title": "Une île où les bateaux entrent dans un volcan actif",
+   "text": "Près de l'Antarctique, le sommet du volcan de l'île de la Déception s'est effondré il y a environ 4 000 ans. La mer a rempli le creux, et un passage étroit permet d'y naviguer.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-island-shaped-like-a-horseshoe-146164/",
+   "theme": "geographie",
+   "photo": "Île de la Déception",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "sail directly into the center of an active volcano",
+    "a narrow passage actually revealed a harbor"
+   ],
+   "more": "Île de la Déception"
+  },
+  {
+   "id": "kumani",
+   "date": "",
+   "title": "Dans la mer Caspienne, une île apparaît puis s'efface",
+   "text": "En 2023, un volcan de boue a fait surgir une île de 400 mètres de large près de l'Azerbaïdjan. Fin 2024, la mer l'avait presque effacée. Cela arrive depuis 1861.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/satellites-spot-a-ghost-island-153799/",
+   "theme": "geographie",
+   "photo": "Volcan de boue",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "after a mud volcano erupted in early 2023",
+    "first recorded eruption in 1861"
+   ],
+   "more": "Volcan de boue"
+  },
+  {
+   "id": "zalzala",
+   "date": "",
+   "title": "Au Pakistan, un séisme a fait sortir une île de la mer",
+   "text": "En septembre 2013, la secousse a réveillé un volcan de boue. L'île, haute de 20 mètres, a reçu le nom de « montagne du séisme ». Les vagues l'ont effacée en quelques années.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/the-sea-takes-back-a-baby-island-145265/",
+   "theme": "geographie",
+   "photo": "Zalzala Koh",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "7.7 magnitude earthquake shook western Pakistan in September 2013",
+    "20 meters high"
+   ],
+   "more": "Zalzala Koh"
+  },
+  {
+   "id": "badain",
+   "date": "",
+   "title": "En Chine, des dunes hautes comme un gratte-ciel",
+   "text": "Dans le désert de Badain Jaran, la plus haute atteint 460 mètres, presque autant que l'Empire State Building. Une centaine de lacs dorment entre les dunes, et on ignore d'où vient leur eau.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/megadunes-and-desert-lakes-in-china-84773/",
+   "theme": "geographie",
+   "photo": "Désert de Badain Jaran",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "The tallest measures 460 meters",
+    "approximately 100 lakes"
+   ],
+   "more": "Désert de Badain Jaran"
+  },
+  {
+   "id": "barkhanes",
+   "date": "",
+   "title": "En Namibie, les petites dunes doublent les grandes",
+   "text": "Poussées par le vent, les grandes avancent d'environ 9 mètres par an. Certaines petites filent à 83 mètres par an, car il y a moins de sable à déplacer.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/racing-dunes-in-namibia-150808/",
+   "theme": "geographie",
+   "photo": "Sossusvlei",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "moving at an average of about 9 meters per year",
+    "83 meters (272 feet) per year"
+   ],
+   "more": "Barkhane"
+  },
+  {
+   "id": "megatchad",
+   "date": "",
+   "title": "Un lac géant recouvrait une partie du Sahara",
+   "text": "Il y a environ 7 000 ans, le lac Tchad couvrait plus de 400 000 km², un peu plus que la mer Caspienne. Ses anciennes plages se voient encore dans le désert.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/remnants-of-an-ancient-lake-146304/",
+   "theme": "geographie",
+   "photo": "Lac Tchad",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "About 7,000 years ago",
+    "more than 400,000 square kilometers"
+   ],
+   "more": "Lac Tchad"
+  },
+  {
+   "id": "nordlingen",
+   "date": "",
+   "title": "Une ville allemande bâtie dans un cratère de météorite",
+   "text": "Au Moyen Âge, les fondateurs de Nördlingen ne s'en doutaient pas. Son église est en partie faite de suévite, une roche fondue par le choc.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/ries-crater-germany-8554/",
+   "theme": "geographie",
+   "photo": "Nördlingen",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "medieval Europeans who established a settlement inside it",
+    "composed primarily of blocks of suevite"
+   ],
+   "more": "Nördlingen"
+  },
+  {
+   "id": "popigai",
+   "date": "",
+   "title": "En Sibérie, une météorite a créé des diamants",
+   "text": "Il y a environ 36 millions d'années, le choc a changé en un instant le graphite des roches en diamants. Presque tous font moins de 2 millimètres.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/russias-crater-of-diamonds-148403/",
+   "theme": "geographie",
+   "photo": "Diamant",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "About 36 million years ago",
+    "instantly transformed the flakes of graphite into diamonds"
+   ],
+   "more": "Cratère d'impact"
+  },
+  {
+   "id": "niihau",
+   "date": "",
+   "title": "À Hawaï, une île privée surnommée « l'île interdite »",
+   "text": "Niihau a été achetée au royaume d'Hawaï dans les années 1860. Ses 170 habitants vivent tous dans le même village.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/niihau-146534/",
+   "theme": "geographie",
+   "photo": "Niihau",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "privately-owned isle nicknamed",
+    "purchased from the Kingdom of Hawaii in the 1860s"
+   ],
+   "more": "Niihau"
+  },
+  {
+   "id": "rinconada",
+   "date": "",
+   "title": "La ville la plus haute du monde est à 5 100 mètres",
+   "text": "À La Rinconada, au Pérou, vivent environ 50 000 personnes, presque toujours sous zéro degré. La ville vit surtout de ses mines d'or.",
+   "url": "https://www.guinnessworldrecords.com/world-records/546893-highest-altitude-permanent-human-settlement",
+   "theme": "geographie",
+   "photo": "Mine d'or",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "with an altitude of 5,100 m",
+    "unregulated gold mines"
+   ],
+   "more": "La Rinconada (Pérou)"
+  },
+  {
+   "id": "epecuen",
+   "date": "",
+   "title": "Une ville argentine noyée ressort de l'eau",
+   "text": "En 1985, un lac salé a rompu sa digue et noyé Epecuén, jusqu'à 10 mètres de profondeur. L'eau a ensuite baissé. En 2013, les ruines couvertes de sel étaient à l'air libre.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/city-lost-epecuen-argentina-81976/",
+   "theme": "geographie",
+   "photo": "Villa Epecuén",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "submerged under 10 meters (33 feet) of salt water",
+    "By 2013, the town of Epecuén had largely emerged"
+   ],
+   "more": "Villa Epecuén"
+  },
+  {
+   "id": "casiquiare",
+   "date": "",
+   "title": "Une rivière relie deux grands fleuves d'Amérique du Sud",
+   "text": "Au Venezuela, le Casiquiare emporte un quart de l'eau de l'Orénoque et ne la rend jamais. Elle finit dans l'Amazone. D'habitude, chaque fleuve garde son eau.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/when-rivers-take-a-weird-turn-154394/",
+   "theme": "geographie",
+   "photo": "Orénoque",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "both a distributary of the Orinoco and a tributary of the Amazon",
+    "about one-quarter of the Orinoco"
+   ],
+   "more": "Canal de Casiquiare"
+  },
+  {
+   "id": "wayombo",
+   "date": "",
+   "title": "Une rivière peut couler dans un sens ou dans l'autre",
+   "text": "Au Suriname, le Wayombo traverse un terrain très plat. Selon les pluies et les écluses, il part vers l'ouest ou vers l'est.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/when-rivers-take-a-weird-turn-154394/",
+   "theme": "geographie",
+   "photo": "Réserve naturelle du Suriname central",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "flat terrain and can flow either entirely west or east",
+    "including precipitation and infrastructure"
+   ],
+   "more": "Suriname"
+  },
+  {
+   "id": "diomede",
+   "date": "",
+   "title": "Deux îles voisines n'ont pas la même date",
+   "text": "La Grande Diomède est russe, la Petite Diomède est américaine. La ligne de changement de date passe entre elles, sur 3,8 km de mer : on les surnomme « île de demain » et « île d'hier ».",
+   "url": "https://science.nasa.gov/earth/earth-observatory/yesterday-and-tomorrow-islands-91638/",
+   "theme": "geographie",
+   "photo": "Îles Diomède",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "inspired the nicknames",
+    "opposite sides of the International Date Line"
+   ],
+   "more": "Îles Diomède"
+  },
+  {
+   "id": "zuiderzee",
+   "date": "",
+   "title": "Les Pays-Bas ont changé une baie de mer en lac",
+   "text": "En 1932, une digue de 32 km a coupé le Zuiderzee de la mer. L'eau est devenue douce, et une partie a été asséchée : environ 1 620 km² de terres gagnées.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/zuiderzee-works-148799/",
+   "theme": "geographie",
+   "photo": "Afsluitdijk",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "construction of the 32-kilometer",
+    "Roughly 1,620 square kilometers"
+   ],
+   "more": "Zuiderzee"
+  },
+  {
+   "id": "iya",
+   "date": "",
+   "title": "Au Nigeria, 16 000 km de remparts de terre",
+   "text": "Ces murs et ces fossés ont été creusés sans machine autour de Benin City, entre le VIIe et le XIVe siècle. Ils marquaient les limites d'un royaume puissant.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-glimpse-of-history-in-benin-city/",
+   "theme": "geographie",
+   "photo": "Benin City",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "between the 7th and 14th centuries",
+    "spanned more than 16,000 kilometers"
+   ],
+   "more": "Royaume du Bénin"
+  },
+  {
+   "id": "danakil",
+   "date": "",
+   "title": "En Éthiopie, la Terre se déchire lentement",
+   "text": "Dans la dépression du Danakil, trois plaques s'écartent et le sol s'enfonce. Un jour, l'eau la remplira : un nouvel océan ou un grand lac naîtra.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/curiosities-of-the-danakil-depression-84239/",
+   "theme": "geographie",
+   "photo": "Dépression de Danakil",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "plates are separating",
+    "will someday fill with water"
+   ],
+   "more": "Dépression de Danakil"
+  },
+  {
+   "id": "koufra",
+   "date": "",
+   "title": "En plein Sahara, des champs arrosés à l'eau fossile",
+   "text": "À Koufra, en Libye, il pleut environ un millimètre par an. Les champs, ronds comme des pièces, boivent une eau tombée il y a au moins 10 000 ans et gardée sous le sable.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/water-beneath-the-sand-152356/",
+   "theme": "geographie",
+   "photo": "Irrigation à pivot central",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "The circular fields likely use a center pivot",
+    "anywhere from 10,000 to 1,000,000 years ago"
+   ],
+   "more": "Koufra"
+  },
+  {
+   "id": "dragons",
+   "date": "",
+   "title": "« Ici sont les dragons » n'est presque jamais sur les cartes",
+   "text": "On imagine cette phrase sur toutes les cartes anciennes, aux endroits inconnus. En vrai, elle est extrêmement rare. Les monstres dessinés venaient surtout de vieux textes.",
+   "url": "https://essentiels.bnf.fr/fr/sciences/la-terre-et-la-mer/de89d363-a96b-43d7-82b2-2aeedd41ecf3-cartes-outils-geographe/article/b1cb875d-d6f4-4ec9-ac6e-15a1e579cea3-dans-imaginaire-cartes",
+   "theme": "geographie",
+   "photo": "Carta Marina",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "La célèbre mention « Hic sunt dracones »",
+    "est en réalité extrêmement rare"
+   ],
+   "more": "Hic sunt dracones"
+  },
+  {
+   "id": "terrepoire",
+   "date": "",
+   "title": "Christophe Colomb a imaginé la Terre en forme de poire",
+   "text": "En 1498, près de l'Orénoque, il croit approcher du paradis terrestre. Il le place sur la partie la plus haute de la poire, hors d'atteinte des hommes.",
+   "url": "https://essentiels.bnf.fr/fr/sciences/la-terre-et-la-mer/de89d363-a96b-43d7-82b2-2aeedd41ecf3-cartes-outils-geographe/article/b1cb875d-d6f4-4ec9-ac6e-15a1e579cea3-dans-imaginaire-cartes",
+   "theme": "geographie",
+   "photo": "Poire",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Lors de son troisième voyage en 1498",
+    "une Terre en forme de poire"
+   ],
+   "more": "Christophe Colomb"
+  },
+  {
+   "id": "pickles",
+   "date": "",
+   "title": "Football : un chien retrouve la Coupe du monde volée",
+   "text": "En mars 1966, le trophée disparaît d'une exposition à Londres. Pickles le découvre pendant sa promenade, emballé dans du papier journal. Il gagne une médaille et un an de nourriture.",
+   "url": "https://inside.fifa.com/en/news/pickles-and-the-stolen-world-cup-2771152",
+   "theme": "sport",
+   "photo": "Pickles (chien)",
+   "source": {
+    "name": "la FIFA, la fédération internationale de football",
+    "language": "en"
+   },
+   "quote": [
+    "wrapped in tightly-bound newspaper",
+    "year’s supply of dog food"
+   ],
+   "more": "Pickles (chien)"
+  },
+  {
+   "id": "feurouge",
+   "date": "",
+   "title": "Les cartons jaune et rouge viennent d'un feu tricolore",
+   "text": "Après un match très confus en 1966, l'arbitre anglais Ken Aston cherchait un signal clair pour tous. L'idée lui est venue devant un feu, à Londres. On s'en sert depuis 1970.",
+   "url": "https://inside.fifa.com/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
+   "theme": "sport",
+   "photo": "Carton rouge",
+   "source": {
+    "name": "la FIFA, la fédération internationale de football",
+    "language": "en"
+   },
+   "quote": [
+    "he saw a traffic light switch from yellow to red",
+    "introduced four years later at the 1970 World Cup"
+   ],
+   "more": "Ken Aston"
+  },
+  {
+   "id": "bichien",
+   "date": "",
+   "title": "Coupe du monde 1962 : un chien s'invite sur le terrain",
+   "text": "L'Anglais Jimmy Greaves l'attrape à quatre pattes, et le chien fait pipi sur son maillot. Le Brésilien Garrincha le gagne ensuite à une tombola et l'emmène chez lui.",
+   "url": "https://inside.fifa.com/tournaments/mens/worldcup/1962chile/news/the-pitch-invader-who-upstaged-garrincha-2812553",
+   "theme": "sport",
+   "photo": "Garrincha",
+   "source": {
+    "name": "la FIFA, la fédération internationale de football",
+    "language": "en"
+   },
+   "quote": [
+    "I got down on my hands and knees",
+    "Garrincha won the draw"
+   ],
+   "more": "Garrincha"
+  },
+  {
+   "id": "deuxballons",
+   "date": "",
+   "title": "La première finale de Coupe du monde a eu deux ballons",
+   "text": "En 1930, l'Argentine et l'Uruguay voulaient chacun jouer avec le leur. L'arbitre a tranché : un ballon par mi-temps. L'Uruguay a gagné 4 à 2.",
+   "url": "https://inside.fifa.com/news/world-first-for-uruguay-2053846",
+   "theme": "sport",
+   "photo": "Finale de la Coupe du monde de football 1930",
+   "source": {
+    "name": "la FIFA, la fédération internationale de football",
+    "language": "en"
+   },
+   "quote": [
+    "both sides turned up with one of their own",
+    "each half be played with a different ball"
+   ],
+   "more": "Finale de la Coupe du monde de football 1930"
+  },
+  {
+   "id": "chloroforme",
+   "date": "",
+   "title": "Un soigneur assommé par son propre produit en plein match",
+   "text": "En demi-finale de la Coupe du monde 1930, l'Américain Jack Coll fait tomber sa trousse et casse un flacon de chloroforme. C'est lui qu'il faut porter hors du terrain.",
+   "url": "https://inside.fifa.com/tournaments/mens/worldcup/1930uruguay/news/centenario-celebrations-set-the-tone-2803168",
+   "theme": "sport",
+   "photo": "Stade Centenario",
+   "source": {
+    "name": "la FIFA, la fédération internationale de football",
+    "language": "en"
+   },
+   "quote": [
+    "dropped his medical bag",
+    "required carrying from the field"
+   ],
+   "more": "Coupe du monde de football 1930"
+  },
+  {
+   "id": "gestido",
+   "date": "",
+   "title": "Un frère champion du monde, l'autre président du pays",
+   "text": "Álvaro Gestido gagne la Coupe du monde de football avec l'Uruguay en 1930. Son frère aîné Óscar, qui regardait le match, devient plus tard président.",
+   "url": "https://inside.fifa.com/tournaments/mens/worldcup/1930uruguay/news/uruguay-1930-in-numbers-2865046",
+   "theme": "sport",
+   "photo": "Álvaro Gestido",
+   "source": {
+    "name": "la FIFA, la fédération internationale de football",
+    "language": "en"
+   },
+   "quote": [
+    "watched his younger brother Alvaro Gestido win",
+    "became president of Uruguay"
+   ],
+   "more": "Óscar Diego Gestido"
+  },
+  {
+   "id": "wembley",
+   "date": "",
+   "title": "Un cheval sauve la première finale jouée à Wembley",
+   "text": "En 1923, la foule déborde sur la pelouse : plus de 126 000 personnes. Billie, un cheval de la police, aide à la repousser. Le match commence avec 45 minutes de retard.",
+   "url": "https://inside.fifa.com/news/london-s-football-history-wembley-stadium-2903938",
+   "theme": "sport",
+   "photo": "Finale de la Coupe d'Angleterre de football de 1923",
+   "source": {
+    "name": "la FIFA, la fédération internationale de football",
+    "language": "en"
+   },
+   "quote": [
+    "The official attendance was 126,047",
+    "45 minutes behind schedule"
+   ],
+   "more": "Finale de la Coupe d'Angleterre de football de 1923"
+  },
+  {
+   "id": "ceni",
+   "date": "",
+   "title": "Un gardien de but brésilien a marqué 129 buts",
+   "text": "Rogério Ceni a tout fait avec le même club, São Paulo, entre 1997 et 2015.",
+   "url": "https://www.guinnessworldrecords.com/world-records/most-goals-scored-by-a-goalkeeper",
+   "theme": "sport",
+   "photo": "Loi 13 du football",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "most goals scored by a goalkeeper is 129",
+    "from 15 February 1997 to 26 August 2015"
+   ],
+   "more": "Rogério Ceni"
+  },
+  {
+   "id": "degagement",
+   "date": "",
+   "title": "Football : un but marqué de 96 mètres, par le gardien",
+   "text": "En janvier 2021, l'Anglais Tom King dégage depuis ses six mètres. Le vent pousse le ballon, qui file dans le but d'en face.",
+   "url": "https://www.guinnessworldrecords.com/news/2021/1/british-goalkeeper-tom-king-breaks-record-for-longest-football-goal-646285",
+   "theme": "sport",
+   "photo": "Gardien de but (football)",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "incredible distance of 96.01 m",
+    "picked up by the wind"
+   ],
+   "more": "Gardien de but (football)"
+  },
+  {
+   "id": "carres",
+   "date": "",
+   "title": "Saint-Étienne a racheté les poteaux de sa défaite",
+   "text": "En 1976, les Verts perdent la finale européenne à Glasgow après avoir touché deux fois des poteaux carrés. En 2013, ces poteaux sont achetés pour le musée du club.",
+   "url": "https://www.asse.fr/fr/actualites/les-poteaux-etaient-carres-ac38687",
+   "theme": "sport",
+   "photo": "Stade Geoffroy-Guichard",
+   "source": {
+    "name": "l'AS Saint-Étienne",
+    "language": "fr"
+   },
+   "quote": [
+    "se heurteront à deux reprises à ces poteaux carrés",
+    "ils furent acquis par l'association"
+   ],
+   "more": "Finale de la Coupe des clubs champions européens 1975-1976"
+  },
+  {
+   "id": "panthere",
+   "date": "",
+   "title": "La panthère de Saint-Étienne vient de timbres du Mali",
+   "text": "Le club cherchait un logo pour saluer son buteur malien Salif Keïta, arrivé en 1967. Un proche a remarqué des panthères noires sur des timbres, à la télévision.",
+   "url": "https://www.asse.fr/fr/actualites/l-histoire-des-logos-de-l-as-saint-etienne-partie-1-ac31484",
+   "theme": "sport",
+   "photo": "Panthère noire (animal)",
+   "source": {
+    "name": "l'AS Saint-Étienne",
+    "language": "fr"
+   },
+   "quote": [
+    "Salif Keïta, Stéphanois jusqu’en 1972",
+    "une série de timbres venant du Mali"
+   ],
+   "more": "Salif Keita (football, 1946)"
+  },
+  {
+   "id": "royal",
+   "date": "",
+   "title": "Le Real Madrid doit son nom à un roi",
+   "text": "« Real » veut dire « royal ». En 1920, Alphonse XIII donne ce titre au club, qui peut aussi mettre une couronne sur son blason.",
+   "url": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-105-anos-desde-que-el-club-recibio-el-titulo-de-real-29-06-2025",
+   "theme": "sport",
+   "photo": "Bernabéu",
+   "source": {
+    "name": "le Real Madrid",
+    "language": "en"
+   },
+   "quote": [
+    "King Alfonso XIII granted Madrid the title of Real",
+    "bear the royal crown on its crest"
+   ],
+   "more": "Real Madrid Club de Fútbol"
+  },
+  {
+   "id": "smash",
+   "date": "",
+   "title": "Badminton : un volant frappé à 565 km/h",
+   "text": "L'Indien Satwiksairaj Rankireddy a réussi ce smash en 2023, dans un gymnase japonais. La caméra prenait 40 000 images par seconde.",
+   "url": "https://www.guinnessworldrecords.com/world-records/92507-fastest-badminton-hit-male",
+   "theme": "sport",
+   "photo": "Volant (sport)",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "is 565 km/h",
+    "capable of capturing 40,000 exposures per second"
+   ],
+   "more": "Badminton"
+  },
+  {
+   "id": "echecsposte",
+   "date": "",
+   "title": "Deux hommes jouent aux échecs par courrier pendant 53 ans",
+   "text": "Ces deux Sud-Africains ont commencé en 1946 et ne se sont rencontrés qu'en 1969. À la mort de l'un d'eux, en 1999, après 112 parties, ils étaient à égalité.",
+   "url": "https://www.guinnessworldrecords.com/world-records/longest-game-of-correspondence-chess",
+   "theme": "sport",
+   "photo": "Échecs",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "played their first game of correspondence chess in 1946",
+    "The two men eventually met in 1969"
+   ],
+   "more": "Échecs par correspondance"
+  },
+  {
+   "id": "reculons",
+   "date": "",
+   "title": "Un Français court le marathon à reculons en 3 h 25",
+   "text": "Guillaume de Lustrac a établi ce record du monde en avril 2023, dans la Drôme.",
+   "url": "https://www.guinnessworldrecords.com/world-records/fastest-marathon-running-backwards-(male)",
+   "theme": "sport",
+   "photo": "Course en arrière",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "is 3 hr 25 min 24 sec",
+    "Saint Paul Lès Romans"
+   ],
+   "more": "Course en arrière"
+  },
+  {
+   "id": "kirkpinar",
+   "date": "",
+   "title": "En Turquie, on lutte le corps couvert d'huile",
+   "text": "Le festival de Kırkpınar existerait depuis le XIVe siècle. L'huile rend les prises très difficiles. Le vainqueur reçoit une ceinture en or.",
+   "url": "https://www.guinnessworldrecords.com/world-records/73717-oldest-competition-wrestling",
+   "theme": "sport",
+   "photo": "Lutte turque",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "since the mid-14th century",
+    "combatants are covered in oil"
+   ],
+   "more": "Lutte turque"
+  },
+  {
+   "id": "nazare",
+   "date": "",
+   "title": "Surf : une vague de 26 mètres de haut au Portugal",
+   "text": "L'Allemand Sebastian Steudtner l'a surfée en octobre 2020, à Nazaré.",
+   "url": "https://www.guinnessworldrecords.com/world-records/78115-largest-wave-surfed-unlimited",
+   "theme": "sport",
+   "photo": "Surf de grosses vagues",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "is 26.21 m (86 feet)",
+    "on 29 October 2020"
+   ],
+   "more": "Surf de grosses vagues"
+  },
+  {
+   "id": "autopolo",
+   "date": "",
+   "title": "L'auto-polo : on jouait au polo en voiture",
+   "text": "Ce sport américain est né en 1902. Dans sa version des années 1910, un joueur conduisait et l'autre tapait dans la balle, avec un simple arceau pour se protéger.",
+   "url": "https://www.guinnessworldrecords.com/news/2026/9/the-rise-and-fall-of-auto-polo-americas-most-dangerous-sport",
+   "theme": "sport",
+   "photo": "Auto-polo",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "It is 9 July 1902",
+    "each vehicle was crewed by a driver"
+   ],
+   "more": "Auto-polo"
+  },
+  {
+   "id": "grimper",
+   "date": "",
+   "title": "Grimper à la corde a été une épreuve olympique",
+   "text": "Elle figurait au programme des premiers Jeux modernes, à Athènes en 1896.",
+   "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/album/e5341e52-7866-4569-b6f6-b8672db2d706-droles-sports",
+   "theme": "sport",
+   "photo": "Corde lisse",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Le grimper à la corde était un sport à part entière",
+    "aux Jeux Olympiques de 1896"
+   ],
+   "more": "Gymnastique aux Jeux olympiques de 1896"
+  },
+  {
+   "id": "plongeonvelo",
+   "date": "",
+   "title": "En 1909, un duo plonge en tandem de 20 mètres",
+   "text": "À Paris, Peyrusson et Mme Garnier se jettent dans le fleuve sur leur vélo à deux places, devant la foule. Ils s'en sortent sans blessure, mais le tandem est brisé.",
+   "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/album/532b977c-8ecf-4ce0-ba29-c564b8123515-velos-insolites",
+   "theme": "sport",
+   "photo": "Tandem",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "exécutèrent, de 20 mètres de haut, un plongeon fantastique",
+    "Le choc sur le fond du fleuve le brisa net"
+   ],
+   "more": "Tandem"
+  },
+  {
+   "id": "kilolance",
+   "date": "",
+   "title": "Un skieur français descend à 255 km/h",
+   "text": "Simon Billy a battu ce record du monde à Vars, dans les Hautes-Alpes, en 2023. Son père Philippe l'avait détenu avant lui, avec 243 km/h en 1997.",
+   "url": "https://www.guinnessworldrecords.com/world-records/63523-fastest-skiing-speed-male",
+   "theme": "sport",
+   "photo": "Ski de vitesse",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "is 255.500 km/h",
+    "had previously held the skiing speed world record"
+   ],
+   "more": "Simon Billy"
+  },
+  {
+   "id": "aspiration",
+   "date": "",
+   "title": "Une cycliste américaine roule à 296 km/h",
+   "text": "Denise Mueller-Korenek a réussi cet exploit en 2018 sur un désert de sel, derrière un véhicule qui coupait le vent. Elle a fait mieux que le record des hommes.",
+   "url": "https://www.guinnessworldrecords.com/world-records/426619-fastest-bicycle-speed-in-slipstream-female",
+   "theme": "sport",
+   "photo": "Bonneville Salt Flats",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "is 296.009 km/h",
+    "bettered the current male record"
+   ],
+   "more": "Denise Mueller-Korenek"
+  },
+  {
+   "id": "souffle",
+   "date": "",
+   "title": "Un homme reste 29 minutes sous l'eau sans respirer",
+   "text": "Le Croate Vitomir Maričić a battu ce record en juin 2025, après avoir respiré de l'oxygène en bouteille. Le plus dur, dit-il, c'était avant la vingtième minute.",
+   "url": "https://www.guinnessworldrecords.com/news/2025/9/freediver-holds-breath-underwater-for-almost-half-an-hour-to-smash-iconic-record",
+   "theme": "sport",
+   "photo": "Apnée statique",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "29 minutes 3 seconds",
+    "After the 20-minute mark, everything became easier"
+   ],
+   "more": "Apnée statique"
+  },
+  {
+   "id": "kamirita",
+   "date": "",
+   "title": "Un guide népalais est monté 32 fois sur l'Everest",
+   "text": "Kami Rita Sherpa y est allé pour la première fois en 1994, à 24 ans. Sa 32e ascension date de mai 2026, à 56 ans.",
+   "url": "https://www.guinnessworldrecords.com/world-records/63829-most-conquests-of-mt-everest",
+   "theme": "sport",
+   "photo": "Cascade de glace du Khumbu",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "is 32, by Kami Rita Sherpa",
+    "first climb of Everest on 13 May 1994"
+   ],
+   "more": "Everest"
+  },
+  {
+   "id": "chester",
+   "date": "",
+   "title": "Trop violent, un match de ballon remplacé par des chevaux",
+   "text": "À Chester, en Angleterre, l'hippodrome a remplacé une rencontre annuelle jugée trop brutale. Sa première course date de 1539. On y court encore.",
+   "url": "https://www.guinnessworldrecords.com/world-records/567844-oldest-horse-racecourse-in-operation",
+   "theme": "sport",
+   "photo": "Sport hippique",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "football match in the region was deemed too violent",
+    "first recorded race on 10 January 1539"
+   ],
+   "more": "Chester (Royaume-Uni)"
+  },
+  {
+   "id": "wilde",
+   "date": "",
+   "title": "Un boxeur gallois ne perd aucun de ses 103 premiers combats",
+   "text": "Jimmy Wilde, surnommé « l'Atome puissant », a commencé en 1911. Il a fallu attendre janvier 1915 pour le voir battu.",
+   "url": "https://www.guinnessworldrecords.com/world-records/72101-longest-time-unbeaten-in-boxing",
+   "theme": "sport",
+   "photo": "Gants de boxe",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "remained undefeated from the start of his career",
+    "for a total of 103 fights"
+   ],
+   "more": "Jimmy Wilde"
+  },
+  {
+   "id": "prolongations",
+   "date": "",
+   "title": "Un match de hockey sur glace de 217 minutes",
+   "text": "En mars 2017, en Norvège, il a fallu huit prolongations pour départager les deux équipes. Score final : 2 à 1.",
+   "url": "https://www.guinnessworldrecords.com/world-records/465331-longest-professional-ice-hockey-match",
+   "theme": "sport",
+   "photo": "Palet (sport)",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "is 217 minutes and 14 seconds",
+    "8th period of overtime"
+   ],
+   "more": "Hockey sur glace"
+  },
+  {
+   "id": "snooker",
+   "date": "",
+   "title": "Billard : une seule manche dure plus de deux heures",
+   "text": "En avril 2017, Fergal O'Brien et David Gilbert jouent la manche décisive pendant 2 h 03, à force de coups prudents. O'Brien gagne et va au Championnat du monde de snooker.",
+   "url": "https://www.guinnessworldrecords.com/world-records/91013-longest-frame-in-a-professional-snooker-match",
+   "theme": "sport",
+   "photo": "Fergal O'Brien",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "lasting 2 hours 3 minutes 41 seconds",
+    "ending a prolonged safety battle"
+   ],
+   "more": "Snooker"
+  },
+  {
+   "id": "nuxhall",
+   "date": "",
+   "title": "Il joue en ligue pro de baseball à 15 ans",
+   "text": "En juin 1944, la guerre prive les équipes américaines de joueurs. Cincinnati fait alors lancer Joe Nuxhall, qui n'a pas encore 16 ans.",
+   "url": "https://www.guinnessworldrecords.com/news/2019/3/nine-out-of-the-park-baseball-records-to-celebrate-mlbs-opening-day",
+   "theme": "sport",
+   "photo": "Crosley Field",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "aged 15 years 316 days",
+    "affected by the draft"
+   ],
+   "more": "Joe Nuxhall"
+  },
+  {
+   "id": "hoplitodromie",
+   "date": "",
+   "title": "Les Grecs faisaient la course avec casque et bouclier",
+   "text": "Dans l'Antiquité, à Athènes, des athlètes couraient équipés comme des soldats, du départ à l'arrivée.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/antiquite-1/32c6c1c7-891c-48bf-98f1-40bbffe96997-sports-antiques/album/9893f827-a8e8-4bae-bd85-49abdf95f3bb-epreuves-sportives-en-grece-antique",
+   "theme": "sport",
+   "photo": "Hoplitodromos",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "était pratiquée dans l'Antiquité, particulièrement à Athènes",
+    "d'un bouclier (hoplôn) et d'un casque"
+   ],
+   "more": "Hoplitodromos"
+  },
+  {
+   "id": "halteres",
+   "date": "",
+   "title": "Les Grecs sautaient en longueur avec des poids en main",
+   "text": "Dans l'Antiquité, ils se servaient d'haltères de pierre ou de bronze pour se projeter en avant. Ils enchaînaient plusieurs sauts, sans doute cinq.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/antiquite-1/32c6c1c7-891c-48bf-98f1-40bbffe96997-sports-antiques/album/9893f827-a8e8-4bae-bd85-49abdf95f3bb-epreuves-sportives-en-grece-antique",
+   "theme": "sport",
+   "photo": "Pentathlon antique",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Les athlètes sautent en s'aidant d'haltères de pierre",
+    "trois, ou plus probablement cinq"
+   ],
+   "more": "Saut en longueur"
+  },
+  {
+   "id": "raquettes",
+   "date": "",
+   "title": "Tennis : un échange de 51 283 coups",
+   "text": "En juin 2017, deux Italiens se renvoient la balle de 6 h 23 à 19 h, avec un sac d'eau sur le dos pour pouvoir boire.",
+   "url": "https://www.guinnessworldrecords.com/world-records/longest-tennis-rally",
+   "theme": "sport",
+   "photo": "Raquette (sport)",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "quote": [
+    "consisted of 51,283 strokes",
+    "wore backpacks with water"
+   ],
+   "more": "Tennis"
+  },
+  {
+   "id": "maillotblanc",
+   "date": "",
+   "title": "Aux Jeux de 1900, les rugbymen français jouaient en blanc",
+   "text": "On ne les appelait pas encore les Bleus. Sur leur maillot, deux cercles entrelacés : l'emblème de l'union sportive qui formait l'équipe.",
+   "url": "https://www.ffr.fr/actualites/federation/a-lorigine-le-rugby-et-les-jeux-olympiques",
+   "theme": "sport",
+   "photo": "Vélodrome Jacques-Anquetil",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "Ceux que l’on n’appelle pas encore les Bleus",
+    "entrelacés sur le maillot"
+   ],
+   "more": "Rugby à XV aux Jeux olympiques de 1900"
+  },
+  {
+   "id": "exclusion",
+   "date": "",
+   "title": "La France a été exclue du Tournoi de rugby",
+   "text": "De 1932 à 1939, elle n'a plus eu le droit de jouer contre les Britanniques et les Irlandais. On lui reprochait de payer ses joueurs, à une époque où le rugby devait rester amateur.",
+   "url": "https://www.ffr.fr/actualites/xv-de-france/le-crunch-une-rivalite-centenaire-devenue-legende",
+   "theme": "sport",
+   "photo": "Tournoi des Cinq Nations 1931",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "la France a longtemps été considérée comme une invitée",
+    "entre 1932 et 1939 pour professionnalisme"
+   ],
+   "more": "Tournoi des Six Nations"
+  },
+  {
+   "id": "dixsept",
+   "date": "",
+   "title": "La France a mis 17 matchs à battre l'Angleterre au rugby",
+   "text": "Après quinze défaites et un nul, elle y arrive enfin en 1927. Le score est minuscule : 3 à 0, grâce à un seul essai.",
+   "url": "https://www.ffr.fr/actualites/xv-de-france/france-angleterre-entrez-dans-la-legende",
+   "theme": "sport",
+   "photo": "Angleterre-France en rugby à XV",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "Depuis seize affrontements",
+    "quinze défaites, un nul"
+   ],
+   "more": "Angleterre-France en rugby à XV"
+  },
+  {
+   "id": "essaisiecle",
+   "date": "",
+   "title": "Rugby : l'« essai du siècle » n'a pas suffi pour gagner",
+   "text": "En 1991, à Londres, les Français partent de leur propre camp et Philippe Saint-André conclut. L'action devient légendaire, mais l'Angleterre gagne 21 à 19.",
+   "url": "https://www.ffr.fr/actualites/xv-de-france/france-angleterre-entrez-dans-la-legende",
+   "theme": "sport",
+   "photo": "Stade de Twickenham",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "ce que beaucoup appelleront l’“essai du siècle”",
+    "malgré la courte défaite (21-19)"
+   ],
+   "more": "Philippe Saint-André"
+  },
+  {
+   "id": "typhon",
+   "date": "",
+   "title": "Rugby : un typhon annule un match de Coupe du monde",
+   "text": "En 2019, au Japon, le typhon Hagibis empêche la France et l'Angleterre de s'affronter. Les deux équipes vont quand même en quart de finale.",
+   "url": "https://www.ffr.fr/actualites/federation/coupe-du-monde-une-histoire-francaise-2",
+   "theme": "sport",
+   "photo": "Typhon Hagibis",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "l’arrivée du typhon Hagibis sur le Japon",
+    "la rencontre entre la France et l’Angleterre"
+   ],
+   "more": "Typhon Hagibis"
+  },
+  {
+   "id": "finaleunpoint",
+   "date": "",
+   "title": "La France perd une finale mondiale de rugby d'un seul point",
+   "text": "En 2011, en Nouvelle-Zélande, les Bleus s'inclinent 8 à 7 contre les All Blacks. Ils avaient pourtant perdu deux matchs au premier tour.",
+   "url": "https://www.ffr.fr/actualites/federation/coupe-du-monde-une-histoire-francaise-2",
+   "theme": "sport",
+   "photo": "Eden Park",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "malgré un essai de Thierry Dusautoir",
+    "les Tricolores s’inclinent 7-8"
+   ],
+   "more": "Finale de la Coupe du monde de rugby à XV 2011"
+  },
+  {
+   "id": "plaquages",
+   "date": "",
+   "title": "Rugby : 38 plaquages pour un seul joueur en un match",
+   "text": "Thierry Dusautoir les réussit en 2007 contre la Nouvelle-Zélande, en quart de finale de la Coupe du monde. La France gagne 20 à 18.",
+   "url": "https://www.ffr.fr/actualites/federation/coupe-du-monde-une-histoire-francaise-2",
+   "theme": "sport",
+   "photo": "Rugby à XV",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "dans le sillage de Thierry Dusautoir",
+    "ses 38 placages"
+   ],
+   "more": "Thierry Dusautoir"
+  },
+  {
+   "id": "cardiffquart",
+   "date": "",
+   "title": "La France joue un match de son propre Mondial à l'étranger",
+   "text": "En 2007, elle accueille la Coupe du monde de rugby mais finit deuxième de sa poule. Son quart de finale a donc lieu au pays de Galles, et elle y bat les All Blacks.",
+   "url": "https://www.ffr.fr/actualites/federation/coupe-du-monde-une-histoire-francaise-2",
+   "theme": "sport",
+   "photo": "Château de Cardiff",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "les joueurs français manqueront la première place de la poule D",
+    "un quart de finale face à la Nouvelle Zélande … à Cardiff"
+   ],
+   "more": "Coupe du monde de rugby à XV 2007"
+  },
+  {
+   "id": "neufessais",
+   "date": "",
+   "title": "Il bat un record du Tournoi de rugby… qui était le sien",
+   "text": "En 2026, Louis Bielle-Biarrey marque neuf essais en cinq matchs du Tournoi des Six Nations. Il avait établi l'ancien record, huit, l'année d'avant.",
+   "url": "https://www.ffr.fr/actualites/xv-de-france/louis-bielle-biarrey-leclair-qui-a-illumine-le-tournoi",
+   "theme": "sport",
+   "photo": "Rugby à XV en France",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "Neuf essais inscrits en cinq matches",
+    "qu’il détenait déjà lui-même"
+   ],
+   "more": "Louis Bielle-Biarrey"
+  },
+  {
+   "id": "audience",
+   "date": "",
+   "title": "Une remise de coupe plus regardée que la finale",
+   "text": "Le 29 novembre 2026, 8,8 millions de personnes voient à la télé la France battre l'Afrique du Sud en finale, au rugby. Elles sont près de 9 millions pour le trophée.",
+   "url": "https://www.ffr.fr/actualites/xv-de-france/2026-le-xv-de-france-parmi-les-plus-grands-rassemblements-populaires",
+   "theme": "sport",
+   "photo": "Ballon de rugby à XV",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "la finale remportée face à l’Afrique du Sud",
+    "la remise du trophée a réuni 8,980 millions de téléspectateurs"
+   ],
+   "more": "Équipe de France de rugby à XV"
+  },
+  {
+   "id": "titre1900",
+   "date": "",
+   "title": "Un titre olympique de rugby gagné sans le savoir",
+   "text": "Aux Jeux de Paris, en 1900, les Français battent un club anglais 27 à 8. Sur le moment, personne ne sait que cette victoire leur vaudra un titre.",
+   "url": "https://www.ffr.fr/actualites/federation/a-lorigine-le-rugby-et-les-jeux-olympiques",
+   "theme": "sport",
+   "photo": "Vélodrome Jacques-Anquetil",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "La France gagne son deuxième match (27-8)",
+    "cela donnera un titre plus tard"
+   ],
+   "more": "Rugby à XV aux Jeux olympiques de 1900"
+  },
+  {
+   "id": "twickenham53",
+   "date": "",
+   "title": "Rugby : la France bat l'Angleterre 53 à 10 à Londres",
+   "text": "En 2023, au stade de Twickenham, une partie du public anglais quitte les tribunes avant même le septième essai français.",
+   "url": "https://www.ffr.fr/actualites/xv-de-france/france-angleterre-entrez-dans-la-legende",
+   "theme": "sport",
+   "photo": "Stade de Twickenham",
+   "source": {
+    "name": "la Fédération française de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "Le public anglais quitte les tribunes",
+    "Score final : 53-10"
+   ],
+   "more": "Angleterre-France en rugby à XV"
+  },
+  {
+   "id": "brennus",
+   "date": "",
+   "title": "Le bouclier de Brennus ne vient pas du chef gaulois",
+   "text": "Le trophée des champions de France de rugby porte le nom de Charles Brennus, le graveur qui l'a fabriqué, et non celui du Gaulois qui a envahi Rome.",
+   "url": "https://top14.lnr.fr/actualite/bouclier-de-brennus-histoire-origine-et-palmares-du-trophee-du-top-14",
+   "theme": "sport",
+   "photo": "Bouclier de Brennus",
+   "source": {
+    "name": "le Top 14, le championnat de France de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "le Bouclier ne doit pas son nom",
+    "au IVe siècle avant notre ère"
+   ],
+   "more": "Bouclier de Brennus"
+  },
+  {
+   "id": "scuf",
+   "date": "",
+   "title": "Le club gardien du bouclier de Brennus ne l'a jamais gagné",
+   "text": "De jeunes joueurs du SCUF, à Paris, remettent ce trophée aux champions de France de rugby. Leur club, lui, n'a jamais été champion.",
+   "url": "https://top14.lnr.fr/actualite/bouclier-de-brennus-histoire-origine-et-palmares-du-trophee-du-top-14",
+   "theme": "sport",
+   "photo": "Bouclier de Brennus",
+   "source": {
+    "name": "le Top 14, le championnat de France de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "Le SCUF, gardien historique du trophée",
+    "dans la remise du Bouclier"
+   ],
+   "more": "Sporting Club universitaire de France"
+  },
+  {
+   "id": "brennuscopie",
+   "date": "",
+   "title": "Les champions de France de rugby reçoivent une copie",
+   "text": "Le bouclier de Brennus d'origine a trop souffert pendant les fêtes des vainqueurs. Depuis le début des années 2000, on leur remet une réplique.",
+   "url": "https://top14.lnr.fr/actualite/bouclier-de-brennus-histoire-origine-et-palmares-du-trophee-du-top-14",
+   "theme": "sport",
+   "photo": "Bouclier de Brennus",
+   "source": {
+    "name": "le Top 14, le championnat de France de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "Le Bouclier original ayant subi",
+    "depuis le début des années 2000"
+   ],
+   "more": "Bouclier de Brennus"
+  },
+  {
+   "id": "fabre",
+   "date": "",
+   "title": "Un rugbyman marque 11 essais dans le même match",
+   "text": "En 1979, l'ailier Michel Fabre réussit cet exploit avec Béziers contre Montchanin. Son équipe gagne 100 à 0.",
+   "url": "https://top14.lnr.fr/actualite/records-de-matchs-dessais-de-points-marques-toutes-les-stats-a-connaitre-du-top-14",
+   "theme": "sport",
+   "photo": "Stade Raoul-Barrière",
+   "source": {
+    "name": "le Top 14, le championnat de France de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "Contre l’équipe de Montchanin",
+    "11 reprises en terre promise"
+   ],
+   "more": "Michel Fabre (rugby à XV)"
+  },
+  {
+   "id": "echegaray",
+   "date": "",
+   "title": "Rugby : un essai 10 secondes après le coup d'envoi",
+   "text": "Pendant la saison 2024-2025, le Bordelais Jon Echegaray marque contre Perpignan en 10,2 secondes, un record du championnat de France. L'ancien était de 11 secondes.",
+   "url": "https://top14.lnr.fr/actualite/records-de-matchs-dessais-de-points-marques-toutes-les-stats-a-connaitre-du-top-14",
+   "theme": "sport",
+   "photo": "Stade Chaban-Delmas",
+   "source": {
+    "name": "le Top 14, le championnat de France de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "C’est l’ailier de l’UBB Jon Echegaray",
+    "10,2 secondes après le coup d’envoi"
+   ],
+   "more": "Jon Echegaray"
+  },
+  {
+   "id": "campnou",
+   "date": "",
+   "title": "Le championnat de France de rugby s'est joué à Barcelone",
+   "text": "En 2016, Toulon et le Racing 92 disputent la finale du Top 14 au Camp Nou, le stade du Barça, devant 99 124 personnes. C'est un record pour une finale.",
+   "url": "https://top14.lnr.fr/actualite/entre-records-collectifs-et-individuels-les-chiffres-a-battre-des-finales",
+   "theme": "sport",
+   "photo": "Camp Nou",
+   "source": {
+    "name": "le Top 14, le championnat de France de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "avec 99 124 spectateurs",
+    "au Camp Nou de Barcelone"
+   ],
+   "more": "Camp Nou"
+  },
+  {
+   "id": "vaquerin",
+   "date": "",
+   "title": "Rugby : il a été dix fois champion de France",
+   "text": "Le pilier Armand Vaquerin a joué onze finales avec Béziers entre 1971 et 1984, et en a gagné dix. Aucun joueur n'a fait mieux.",
+   "url": "https://top14.lnr.fr/actualite/entre-records-collectifs-et-individuels-les-chiffres-a-battre-des-finales",
+   "theme": "sport",
+   "photo": "Bouclier de Brennus",
+   "source": {
+    "name": "le Top 14, le championnat de France de rugby",
+    "language": "fr"
+   },
+   "quote": [
+    "Avec 10 boucliers",
+    "le joueur qui a disputé le plus de finales"
+   ],
+   "more": "Armand Vaquerin"
+  },
+  {
+   "id": "cocofesse",
+   "date": "",
+   "title": "On croyait que ce coco géant poussait au fond des mers",
+   "text": "Le « coco de mer » vient en fait d'un palmier des Seychelles. C'est la plus grosse graine de toutes les plantes.",
+   "url": "https://whc.unesco.org/fr/list/261",
+   "theme": "nature",
+   "photo": "Cocotier de mer",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "dont on pensait autrefois qu'il poussait au fond des mers",
+    "la plus grosse graine du règne végétal"
+   ],
+   "more": "Cocotier de mer"
+  },
+  {
+   "id": "wouda",
+   "date": "",
+   "title": "Aux Pays-Bas, une pompe à vapeur de 1920 marche encore",
+   "text": "La station de Wouda protège la région de la Frise contre les inondations. C'est la plus grande station de pompage à vapeur jamais construite.",
+   "url": "https://whc.unesco.org/fr/list/867",
+   "theme": "sciences",
+   "photo": "Station de pompage à vapeur de D.F. Wouda",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "C'est la plus grande station de pompage à la vapeur",
+    "toujours opérationnelle"
+   ],
+   "more": "Station de pompage à vapeur de D.F. Wouda"
+  },
+  {
+   "id": "nanmadol",
+   "date": "",
+   "title": "Une cité du Pacifique bâtie sur 100 îlots artificiels",
+   "text": "À Nan Madol, en Micronésie, des palais, des temples et des tombes en pierre ont été élevés entre les années 1200 et 1500.",
+   "url": "https://whc.unesco.org/fr/list/1503",
+   "theme": "geographie",
+   "photo": "Nan Madol",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "Nan Madol est une série de plus de 100 îlots artificiels",
+    "murs de basalt et de blocs de corail"
+   ],
+   "more": "Nan Madol"
+  },
+  {
+   "id": "vizcaya",
+   "date": "",
+   "title": "Un pont où l'on traverse dans une nacelle suspendue",
+   "text": "Près de Bilbao, le pont de Biscaye transporte passagers et véhicules au-dessus de l'eau sans gêner les navires. Terminé en 1893, c'est le premier du genre au monde.",
+   "url": "https://whc.unesco.org/fr/list/1217",
+   "theme": "sciences",
+   "photo": "Pont de Biscaye",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "Il a été le premier pont au monde à nacelle",
+    "le transport des passagers et des véhicules"
+   ],
+   "more": "Pont de Biscaye"
+  },
+  {
+   "id": "grimeton",
+   "date": "",
+   "title": "En Suède, une radio des années 1920 marche encore",
+   "text": "La station de Grimeton envoyait des messages de l'autre côté de l'Atlantique. C'est la dernière grande station radio d'avant l'électronique.",
+   "url": "https://whc.unesco.org/fr/list/1134",
+   "theme": "sciences",
+   "photo": "Station radio de Grimeton",
+   "source": {
+    "name": "l'Unesco",
+    "language": "fr"
+   },
+   "quote": [
+    "c’est la seule survivante des grandes stations",
+    "l’ère de l’électronique"
+   ],
+   "more": "Station radio de Grimeton"
+  },
+  {
+   "id": "losangeles",
+   "date": "",
+   "title": "Los Angeles et San Francisco seront un jour voisines",
+   "text": "Le sol de la côte californienne glisse à peu près à la vitesse où poussent les ongles. À ce rythme, les deux villes se toucheront dans environ 15 millions d'années.",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+   "theme": "geographie",
+   "photo": "Faille de San Andreas",
+   "source": {
+    "name": "l'USGS, l'institut géologique américain",
+    "language": "en"
+   },
+   "quote": [
+    "This is about the same rate at which your fingernails grow",
+    "approximately 15 million years"
+   ],
+   "more": "Faille de San Andreas"
+  },
+  {
+   "id": "goutte",
+   "date": "",
+   "title": "Une goutte de pluie a la forme d'un pain à hamburger",
+   "text": "On la dessine comme une larme, mais c'est faux. Les petites gouttes sont rondes ; les plus grosses s'aplatissent par-dessous, à cause de l'air qui pousse.",
+   "url": "https://www.usgs.gov/water-science-school/science/are-raindrops-shaped-teardrops",
+   "theme": "sciences",
+   "photo": "Goutte (physique)",
+   "source": {
+    "name": "l'USGS, l'institut géologique américain",
+    "language": "en"
+   },
+   "quote": [
+    "The common raindrop is actually shaped",
+    "hamburger bun"
+   ],
+   "more": "Goutte (physique)"
+  },
+  {
+   "id": "osmouilles",
+   "date": "",
+   "title": "Nos os contiennent près d'un tiers d'eau",
+   "text": "Ils en ont 31 %. Le cerveau et le cœur en contiennent 73 %, et les poumons environ 83 %.",
+   "url": "https://www.usgs.gov/water-science-school/science/water-you-water-and-human-body",
+   "theme": "sciences",
+   "photo": "Os",
+   "source": {
+    "name": "l'USGS, l'institut géologique américain",
+    "language": "en"
+   },
+   "quote": [
+    "the brain and heart are composed of 73% water",
+    "even the bones are watery: 31%"
+   ],
+   "more": "Os"
+  },
+  {
+   "id": "bouledeau",
+   "date": "",
+   "title": "Toute l'eau de la Terre ferait une boule de 1 385 km",
+   "text": "Les mers, les glaces, les lacs, l'eau du sol et celle de l'air tiendraient dans une boule plus petite que la Lune.",
+   "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
+   "theme": "sciences",
+   "photo": "La Bille bleue",
+   "source": {
+    "name": "l'USGS, l'institut géologique américain",
+    "language": "en"
+   },
+   "quote": [
+    "then the diameter of that water ball",
+    "about 1,385 kilometers"
+   ],
+   "more": "Hydrosphère"
+  },
+  {
+   "id": "eaudelair",
+   "date": "",
+   "title": "Si toute l'eau de l'air tombait, il pleuvrait 2,5 cm",
+   "text": "L'atmosphère contient pourtant environ 12 900 km³ d'eau, surtout sous forme de vapeur. Étalée sur toute la Terre, la couche serait très mince.",
+   "url": "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
+   "theme": "sciences",
+   "photo": "Nuage",
+   "source": {
+    "name": "l'USGS, l'institut géologique américain",
+    "language": "en"
+   },
+   "quote": [
+    "If it all fell as precipitation at once",
+    "only about 1 inch of water"
+   ],
+   "more": "Vapeur d'eau"
+  },
+  {
+   "id": "piscine",
+   "date": "",
+   "title": "Un séisme vide une partie d'une piscine à 2 000 km de là",
+   "text": "En 1985, un fort tremblement de terre frappe le Mexique. En Arizona, l'eau de la piscine d'une université se balance et déborde.",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+   "theme": "sciences",
+   "photo": "Piscine",
+   "source": {
+    "name": "l'USGS, l'institut géologique américain",
+    "language": "en"
+   },
+   "quote": [
+    "The swimming pool at the University of Arizona",
+    "2000 km (1240 miles) away"
+   ],
+   "more": "Séisme de 1985 à Mexico"
+  },
+  {
+   "id": "faillefilm",
+   "date": "",
+   "title": "Lors d'un séisme, la faille ne s'ouvre pas pour tout avaler",
+   "text": "C'est une invention de film. Les deux côtés glissent l'un contre l'autre sans s'écarter. Le sol peut se fissurer, mais seulement en surface.",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-facts-earthquake-fantasy",
+   "theme": "sciences",
+   "photo": "Faille de San Andreas",
+   "source": {
+    "name": "l'USGS, l'institut géologique américain",
+    "language": "en"
+   },
+   "quote": [
+    "gaping faults exist only in movies and novels",
+    "they do not pull apart"
+   ],
+   "more": "Faille"
+  },
+  {
+   "id": "seismelune",
+   "date": "",
+   "title": "La Lune aussi tremble",
+   "text": "Ses séismes sont plus rares et plus faibles que les nôtres. Ils semblent liés à la distance entre la Terre et la Lune, qui change sans cesse.",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+   "theme": "sciences",
+   "photo": "Séisme lunaire",
+   "source": {
+    "name": "l'USGS, l'institut géologique américain",
+    "language": "en"
+   },
+   "quote": [
+    "do occur, but they happen less frequently",
+    "smaller magnitudes than earthquakes on the Earth"
+   ],
+   "more": "Séisme lunaire"
+  },
+  {
+   "id": "seismesan",
+   "date": "",
+   "title": "La Terre tremble environ 500 000 fois par an",
+   "text": "C'est le nombre de séismes que les appareils peuvent détecter. On en ressent 100 000, et une centaine seulement font des dégâts.",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
+   "theme": "sciences",
+   "photo": "Sismographe",
+   "source": {
+    "name": "l'USGS, l'institut géologique américain",
+    "language": "en"
+   },
+   "quote": [
+    "It is estimated that there are 500,000 detectable earthquakes",
+    "100 of them cause damage"
+   ],
+   "more": "Séisme"
+  },
+  {
+   "id": "guernicasalle",
+   "date": "",
+   "title": "La salle de « Guernica » a soigné des victimes de bombes",
+   "text": "Le musée de Madrid était un hôpital. Pendant la guerre d'Espagne, on y soignait les blessés des bombardements de l'aviation nazie, celle qui a aussi détruit Guernica.",
+   "url": "https://www.museoreinasofia.es/colecciones/sala-205010",
+   "theme": "arts",
+   "photo": "Guernica (Picasso)",
+   "source": {
+    "name": "le musée Reina Sofía de Madrid",
+    "language": "es"
+   },
+   "quote": [
+    "la sala que acoge hoy el Guernica fue",
+    "los bombardeos de la Legión Cóndor"
+   ],
+   "more": "Musée national centre d'art Reina Sofía"
+  },
+  {
+   "id": "guernicarouleau",
+   "date": "",
+   "title": "Le tableau « Guernica » a traversé l'Atlantique enroulé",
+   "text": "En 1981, cette toile de près de 8 mètres de large quitte New York pour Madrid. Elle voyage en avion, roulée dans une caisse faite exprès.",
+   "url": "https://www.museoreinasofia.es/prensa/nota-de-prensa/manana-cumplen-35-anos-llegada-guernica-espana",
+   "theme": "arts",
+   "photo": "Guernica (Picasso)",
+   "source": {
+    "name": "le musée Reina Sofía de Madrid",
+    "language": "es"
+   },
+   "quote": [
+    "previamente enrollado",
+    "en un avión de Iberia"
+   ],
+   "more": "Guernica (Picasso)"
+  },
+  {
+   "id": "hopitalinacheve",
+   "date": "",
+   "title": "Un grand musée de Madrid est un hôpital jamais terminé",
+   "text": "Le bâtiment principal du musée Reina Sofía date du XVIIIe siècle. Faute d'argent, on n'a construit qu'un tiers environ de l'immense hôpital prévu.",
+   "url": "https://www.museoreinasofia.es/museo/patrimonio-arquitectonico/construccion-hospital-general",
+   "theme": "arts",
+   "photo": "Gare de Madrid-Atocha-Almudena Grandes",
+   "source": {
+    "name": "le musée Reina Sofía de Madrid",
+    "language": "es"
+   },
+   "quote": [
+    "Solo llegó a construirse",
+    "aproximadamente un tercio"
+   ],
+   "more": "Musée national centre d'art Reina Sofía"
+  },
+  {
+   "id": "museesauve",
+   "date": "",
+   "title": "Le musée qui abrite « Guernica » a failli être démoli",
+   "text": "Dans les années 1960, l'ancien hôpital de Madrid ferme et presque tous les projets prévoient de l'abattre. Il est sauvé en 1977, en devenant monument historique.",
+   "url": "https://www.museoreinasofia.es/museo/patrimonio-arquitectonico/hospital-museo",
+   "theme": "arts",
+   "photo": "Guernica (Picasso)",
+   "source": {
+    "name": "le musée Reina Sofía de Madrid",
+    "language": "es"
+   },
+   "quote": [
+    "lejos de intentar conservarlo",
+    "encaminadas a su derribo"
+   ],
+   "more": "Musée national centre d'art Reina Sofía"
+  },
+  {
+   "id": "redsbleu",
+   "date": "",
+   "title": "Les footballeurs de Liverpool ont d'abord joué en bleu",
+   "text": "À sa création, en 1892, le club portait un maillot bleu et blanc. Il l'a gardé quatre ans avant de passer au rouge.",
+   "url": "https://www.liverpoolfc.com/news/60-years-liverpool-wear-all-red-strip-first-time",
+   "theme": "sport",
+   "photo": "Anfield",
+   "source": {
+    "name": "le club de Liverpool",
+    "language": "en"
+   },
+   "quote": [
+    "The blue and white top with navy shorts",
+    "the club's colours for four years"
+   ],
+   "more": "Liverpool Football Club"
+  },
+  {
+   "id": "toutrouge",
+   "date": "",
+   "title": "Football : Liverpool s'habille tout en rouge pour faire peur",
+   "text": "En 1964, l'entraîneur Bill Shankly ajoute le short rouge au maillot rouge. Il pense que ses joueurs auront l'air plus impressionnants. La tenue est restée.",
+   "url": "https://www.liverpoolfc.com/news/60-years-liverpool-wear-all-red-strip-first-time",
+   "theme": "sport",
+   "photo": "Bill Shankly",
+   "source": {
+    "name": "le club de Liverpool",
+    "language": "en"
+   },
+   "quote": [
+    "Shankly figured that switching to all-red",
+    "more intimidating out on the pitch"
+   ],
+   "more": "Bill Shankly"
+  },
+  {
+   "id": "pileouface",
+   "date": "",
+   "title": "Un quart de finale européen joué à pile ou face",
+   "text": "En 1965, Liverpool et Cologne font trois matchs nuls au football. On lance une pièce, mais elle se plante sur la tranche dans l'herbe ! On recommence, et Liverpool passe.",
+   "url": "https://www.liverpoolfc.com/news/three-games-and-two-coin-tosses-liverpools-epic-cologne-clash-60-years-ago",
+   "theme": "sport",
+   "photo": "Pile ou face",
+   "source": {
+    "name": "le club de Liverpool",
+    "language": "en"
+   },
+   "quote": [
+    "Liverpool captain Ron Yeats remembered calling tails",
+    "stuck on its edge in the turf"
+   ],
+   "more": "Pile ou face"
+  },
+  {
+   "id": "kop",
+   "date": "",
+   "title": "À Liverpool, une tribune porte le nom d'une bataille",
+   "text": "Le « Kop » du stade d'Anfield doit son nom à Spion Kop, une colline d'Afrique du Sud. De nombreux soldats de Liverpool y sont morts pendant la guerre des Boers.",
+   "url": "https://www.liverpoolfc.com/news/120-years-ago-today-story-anfields-famous-spion-kop-begins",
+   "theme": "sport",
+   "photo": "Bataille de Spion Kop",
+   "source": {
+    "name": "le club de Liverpool",
+    "language": "en"
+   },
+   "quote": [
+    "after a hill now located in modern-day South Africa",
+    "many soldiers from Liverpool were killed"
+   ],
+   "more": "Bataille de Spion Kop"
   }
  ]
 }
