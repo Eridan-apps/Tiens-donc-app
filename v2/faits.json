@@ -1,5 +1,5 @@
 {
- "version": 29980619,
+ "version": 29980687,
  "facts": [
   {
    "id": "danse",
@@ -17,7 +17,7 @@
    "id": "ardents",
    "date": "1393",
    "title": "Charles VI échappe au feu au bal des ardents",
-   "text": "Le roi Charles VI et cinq compagnons se déguisent en « sauvages » enduits de poix : une torche les enflamme, quatre meurent, et le roi est sauvé par la robe de sa tante.",
+   "text": "Le roi et cinq compagnons se déguisent en « sauvages ». Une torche met le feu aux costumes, et l'accident fait quatre morts. Sa tante sauve le roi en le couvrant de sa robe.",
    "url": "https://fr.wikipedia.org/wiki/Bal_des_ardents",
    "theme": "histoire",
    "quote": [
@@ -59,7 +59,7 @@
    "id": "faure",
    "date": "1899",
    "title": "Le président Félix Faure meurt à l'Élysée",
-   "text": "Félix Faure est pris d'un malaise fatal alors qu'il se trouve avec sa maîtresse, Marguerite Steinheil. Il reste le seul président de la République mort dans le palais.",
+   "text": "Félix Faure est pris d'un malaise fatal. Il reste le seul président de la République mort dans le palais.",
    "url": "https://fr.wikipedia.org/wiki/F%C3%A9lix_Faure",
    "theme": "histoire",
    "quote": [
@@ -71,8 +71,8 @@
   {
    "id": "eon",
    "date": "1810",
-   "title": "Le secret du chevalier d'Éon",
-   "text": "Cet espion français a vécu 49 ans habillé en homme, puis 32 ans en femme. À sa mort, à Londres, un chirurgien conclut devant témoins qu'il était de sexe masculin.",
+   "title": "Le chevalier d'Éon vit en homme, puis en femme",
+   "text": "Cet espion français a vécu 49 ans en homme, puis 32 ans en femme.",
    "url": "https://fr.wikipedia.org/wiki/Charles_d%27%C3%89on_de_Beaumont",
    "theme": "histoire",
    "quote": [
@@ -99,17 +99,6 @@
    }
   },
   {
-   "id": "vatel",
-   "date": "1671",
-   "title": "Vatel, mort pour du poisson en retard",
-   "text": "Vatel est maître d'hôtel d'une fête donnée pour Louis XIV à Chantilly. Croyant que le poisson n'arrivera pas, il se tue... au moment où la livraison approche du château, raconte Mme de Sévigné.",
-   "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Vatel",
-   "theme": "histoire",
-   "quote": [
-    "24 avril 1671 à Chantilly"
-   ]
-  },
-  {
    "id": "charles8",
    "date": "1498",
    "title": "Le roi Charles VIII se cogne à une porte et meurt",
@@ -127,17 +116,6 @@
    }
   },
   {
-   "id": "louis3",
-   "date": "882",
-   "title": "Louis III, victime d'une course-poursuite",
-   "text": "Selon une chronique, ce roi d'environ 18 ans poursuivait une jeune fille à cheval, pour s'amuser, quand il heurta le linteau d'une porte.",
-   "url": "https://fr.wikipedia.org/wiki/Louis_III_(roi_des_Francs)",
-   "theme": "histoire",
-   "quote": [
-    "5 août 882, âgé d'environ 18 ans"
-   ]
-  },
-  {
    "id": "taxis",
    "date": "1914",
    "title": "Les taxis de la Marne ont fait payer la course",
@@ -150,35 +128,10 @@
    ]
   },
   {
-   "id": "guillotine",
-   "date": "1977",
-   "title": "La dernière exécution en France",
-   "text": "Hamida Djandoubi, condamné pour meurtre, est guillotiné à Marseille le 10 septembre 1977. Personne n'a été exécuté sur le sol français depuis.",
-   "url": "https://fr.wikipedia.org/wiki/Hamida_Djandoubi",
-   "theme": "histoire",
-   "quote": [
-    "dernier condamné à mort",
-    "sur le sol français"
-   ],
-   "photo": "Guillotine"
-  },
-  {
-   "id": "helder",
-   "date": "1795",
-   "title": "Des cavaliers français capturent une flotte dans la glace",
-   "text": "La mer gèle au nord d'Amsterdam et immobilise les navires hollandais : les hussards français avancent sur la glace et obtiennent leur reddition.",
-   "url": "https://fr.wikipedia.org/wiki/Capture_de_la_flotte_hollandaise_au_Helder",
-   "theme": "histoire",
-   "quote": [
-    "La glace ne céda",
-    "navires hollandais se rendirent"
-   ]
-  },
-  {
    "id": "elephants",
    "date": "1870",
    "title": "Paris mange ses éléphants",
-   "text": "Pendant le siège de la ville par les Prussiens, Castor et Pollux, deux éléphants de zoo, sont abattus et vendus en boucherie. La trompe était un morceau de choix.",
+   "text": "Pendant le siège de la ville par les Prussiens, Castor et Pollux, deux éléphants de zoo, sont abattus et vendus en boucherie.",
    "url": "https://fr.wikipedia.org/wiki/Castor_et_Pollux_(%C3%A9l%C3%A9phants)",
    "theme": "histoire",
    "quote": [
@@ -214,8 +167,8 @@
   {
    "id": "truie",
    "date": "1386",
-   "title": "Une truie condamnée à mort",
-   "text": "À Falaise, en Normandie, un juge condamne une truie qui a mortellement blessé un enfant. Elle est pendue, habillée d'une veste et de gants blancs.",
+   "title": "En Normandie, un juge condamne une truie",
+   "text": "À Falaise, en Normandie, un juge condamne une truie, comme si c'était une personne. On l'habille même avec des vêtements humains.",
    "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_d%27animaux",
    "theme": "histoire",
    "quote": [
@@ -279,24 +232,6 @@
    ]
   },
   {
-   "id": "reichelt",
-   "date": "1912",
-   "title": "Le tailleur qui sauta de la tour Eiffel",
-   "text": "Franz Reichelt teste le costume-parachute qu'il a fabriqué en se jetant du premier étage. Il se tue, à 33 ans.",
-   "url": "https://fr.wikipedia.org/wiki/Franz_Reichelt",
-   "theme": "histoire",
-   "quote": [
-    "en sautant du premier",
-    "de la tour Eiffel"
-   ],
-   "also": {
-    "name": "le site de la tour Eiffel",
-    "url": "https://www.toureiffel.paris/fr/actualites/histoire-et-culture/une-tour-qui-inspire-les-plus-grands-exploits",
-    "language": "fr",
-    "read": false
-   }
-  },
-  {
    "id": "petomane",
    "date": "1890",
    "title": "Le Pétomane au Moulin-Rouge",
@@ -310,7 +245,8 @@
   },
   {
    "id": "minitel",
-   "date": "1980",
+   "date": "2012",
+   "day": "06-30",
    "title": "Le Minitel, avant Internet",
    "text": "Le Minitel, exploité dès juillet 1980, préfigure les services du futur Internet. Il ne s'éteint que le 30 juin 2012.",
    "url": "https://fr.wikipedia.org/wiki/Minitel",
@@ -420,7 +356,7 @@
    "id": "charles6",
    "date": "1392",
    "title": "Le roi Charles VI attaque ses propres hommes",
-   "text": "En traversant la forêt du Mans avec son armée, Charles VI est pris d'une première crise de démence et se jette sur sa propre troupe.",
+   "text": "En traversant la forêt du Mans avec son armée, Charles VI a une première crise de sa maladie et se jette sur sa propre troupe.",
    "url": "https://fr.wikipedia.org/wiki/Charles_VI_(roi_de_France)",
    "theme": "histoire",
    "quote": [
@@ -437,18 +373,6 @@
    "theme": "histoire",
    "quote": [
     "Il en meurt dix jours plus tard"
-   ]
-  },
-  {
-   "id": "lyon",
-   "date": "1796",
-   "title": "L'attaque du courrier de Lyon",
-   "text": "Cinq hommes attaquent la malle-poste Paris-Lyon et tuent les deux postillons. Joseph Lesurques est exécuté : on y verra longtemps une erreur judiciaire.",
-   "url": "https://fr.wikipedia.org/wiki/Affaire_du_courrier_de_Lyon",
-   "theme": "histoire",
-   "quote": [
-    "longtemps considéré comme une",
-    "l'exécution de Joseph Lesurques"
    ]
   },
   {
@@ -507,6 +431,7 @@
   {
    "id": "crue",
    "date": "1910",
+   "day": "01-28",
    "title": "Les députés vont travailler en barque",
    "text": "Paris est inondé : la Seine monte à 8,62 mètres au pont d'Austerlitz et le Zouave du pont de l'Alma a de l'eau jusqu'aux épaules.",
    "url": "https://fr.wikipedia.org/wiki/Crue_de_la_Seine_de_1910",
@@ -558,21 +483,9 @@
    }
   },
   {
-   "id": "landru",
-   "date": "1922",
-   "title": "La fin de Landru, le « Barbe-Bleue de Gambais »",
-   "text": "C'est le surnom de Landru, l'un des plus célèbres tueurs en série français. Il est décapité à Versailles.",
-   "url": "https://fr.wikipedia.org/wiki/Henri_D%C3%A9sir%C3%A9_Landru",
-   "theme": "histoire",
-   "quote": [
-    "mort décapité le 25",
-    "février 1922 à Versailles"
-   ],
-   "photo": "Gambais"
-  },
-  {
    "id": "manche",
    "date": "1785",
+   "day": "01-07",
    "title": "La Manche traversée... en ballon",
    "text": "Plus d'un siècle avant l'avion de Blériot, l'aéronaute Jean-Pierre Blanchard réussit la première traversée de la Manche en ballon.",
    "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Blanchard",
@@ -596,6 +509,7 @@
   {
    "id": "bleriot",
    "date": "1909",
+   "day": "07-25",
    "title": "Louis Blériot traverse la Manche en avion",
    "text": "Louis Blériot, constructeur de lanternes d'automobiles et d'avions, est le premier à traverser la Manche en avion.",
    "url": "https://fr.wikipedia.org/wiki/Louis_Bl%C3%A9riot",
@@ -652,18 +566,6 @@
     "construit dans le monde"
    ],
    "photo": "Musée des Arts et Métiers"
-  },
-  {
-   "id": "nesle",
-   "date": "1314",
-   "title": "Scandale chez les belles-filles du roi",
-   "text": "Les trois brus de Philippe le Bel sont accusées d'adultère par la propre fille du roi, Isabelle. Les amants sont exécutés, les princesses emprisonnées.",
-   "url": "https://fr.wikipedia.org/wiki/Affaire_de_la_tour_de_Nesle",
-   "theme": "histoire",
-   "quote": [
-    "les trois brus du",
-    "Philippe IV le Bel"
-   ]
   },
   {
    "id": "bac",
@@ -741,7 +643,7 @@
    "id": "vercin",
    "date": "46 av. J.-C.",
    "title": "La fin de Vercingétorix",
-   "text": "Prisonnier des Romains pendant cinq ans, le chef gaulois est exhibé dans les rues de Rome lors du triomphe de César, puis probablement exécuté.",
+   "text": "Le chef gaulois reste cinq ans prisonnier des Romains. César le montre ensuite à la foule pendant son défilé de victoire, à Rome.",
    "url": "https://fr.wikipedia.org/wiki/Vercing%C3%A9torix",
    "theme": "histoire",
    "quote": [
@@ -753,16 +655,18 @@
    "id": "morris",
    "date": "1930",
    "title": "Violette Morris et le procès du pantalon",
-   "text": "Championne de lancer, de football et de course automobile, Violette Morris s'habille en homme et perd ses licences. Elle attaque sa fédération... et perd.",
+   "text": "Cette championne perd ses licences, et on lui reproche son pantalon. Elle attaque sa fédération en justice, mais le tribunal lui donne tort.",
    "url": "https://fr.wikipedia.org/wiki/Violette_Morris",
    "theme": "sport",
    "quote": [
-    "le Bol d'or automobile"
+    "retentissant « procès du pantalon »",
+    "est déboutée en 1930"
    ]
   },
   {
    "id": "laroche",
    "date": "1910",
+   "day": "03-08",
    "title": "La première aviatrice brevetée au monde",
    "text": "Élisa Deroche, une actrice française connue sous le nom de baronne de Laroche, obtient son brevet de pilote le 8 mars.",
    "url": "https://fr.wikipedia.org/wiki/%C3%89lisa_Deroche",
@@ -822,6 +726,7 @@
   {
    "id": "ferry",
    "date": "1881",
+   "day": "06-16",
    "title": "L'école devient gratuite",
    "text": "C'est la première des deux lois Jules Ferry sur l'école primaire. L'année suivante, une seconde loi rend l'instruction obligatoire.",
    "url": "https://fr.wikipedia.org/wiki/Lois_Jules_Ferry",
@@ -940,7 +845,7 @@
   },
   {
    "id": "cri",
-   "date": "",
+   "date": "1893",
    "title": "Il n'y a pas un « Cri », mais cinq",
    "text": "Edvard Munch en a réalisé deux peintures, un pastel, un dessin au crayon et une lithographie, entre 1893 et 1917.",
    "url": "https://fr.wikipedia.org/wiki/Le_Cri",
@@ -1095,7 +1000,7 @@
   },
   {
    "id": "verne",
-   "date": "",
+   "date": "1863",
    "title": "Jules Verne perce dès son premier roman",
    "text": "Jules Verne écrit d'abord du théâtre. Il ne perce qu'en 1863, avec « Cinq Semaines en ballon ».",
    "url": "https://fr.wikipedia.org/wiki/Jules_Verne",
@@ -1150,7 +1055,7 @@
   },
   {
    "id": "tournesols",
-   "date": "",
+   "date": "1889",
    "title": "Van Gogh a copié ses propres Tournesols",
    "text": "Après les quatre tableaux d'août 1888, à Arles, il en peint deux copies en janvier 1889. Il les appelle « les Répétitions ».",
    "url": "https://fr.wikipedia.org/wiki/Les_Tournesols",
@@ -1243,7 +1148,7 @@
   },
   {
    "id": "radeau",
-   "date": "",
+   "date": "1816",
    "title": "Le Radeau de la Méduse raconte un vrai naufrage",
    "text": "En 1816, au moins 147 personnes s'entassent sur un radeau après l'échouage de la frégate Méduse. Géricault en tire une toile de 7 mètres de large.",
    "url": "https://fr.wikipedia.org/wiki/Le_Radeau_de_la_M%C3%A9duse",
@@ -1464,8 +1369,8 @@
   },
   {
    "id": "hugo",
-   "date": "",
-   "title": "Victor Hugo a laissé près de 4 000 dessins",
+   "date": "1885",
+   "title": "Victor Hugo laisse près de 4 000 dessins",
    "text": "L'auteur des Misérables dessinait surtout à l'encre. À sa mort, en 1885, plus de deux millions de personnes viennent lui rendre hommage.",
    "url": "https://fr.wikipedia.org/wiki/Victor_Hugo",
    "theme": "arts",
@@ -1601,7 +1506,7 @@
   },
   {
    "id": "penseur",
-   "date": "",
+   "date": "1880",
    "title": "Le Penseur s'appelait d'abord Le Poète",
    "text": "Rodin le crée en 1880 pour décorer une porte monumentale, La Porte de l'Enfer. Il devient ensuite une œuvre à part entière.",
    "url": "https://fr.wikipedia.org/wiki/Le_Penseur",
@@ -1639,14 +1544,14 @@
   },
   {
    "id": "kahlo",
-   "date": "1940",
-   "title": "Frida Kahlo épouse deux fois Diego Rivera",
-   "text": "Frida Kahlo se marie avec Diego Rivera en 1929, puis à nouveau en 1940.",
+   "date": "",
+   "title": "Frida Kahlo peint au lit, avec un miroir au-dessus d'elle",
+   "text": "Après un accident, sa mère fait installer ce miroir. La peintre se prend alors pour modèle : 55 de ses 143 tableaux sont des autoportraits.",
    "url": "https://fr.wikipedia.org/wiki/Frida_Kahlo",
    "theme": "arts",
    "quote": [
-    "avec le peintre Diego",
-    "et ré-épouse en 1940"
+    "avec un miroir pour ciel",
+    "sur 143 tableaux, 55 relèvent de ce genre"
    ],
    "photo": "Musée Frida Kahlo"
   },
@@ -1890,17 +1795,17 @@
    "id": "rondenuit",
    "date": "",
    "title": "« La Ronde de nuit » se passe en plein jour",
-   "text": "Un apprêt au bitume a assombri peu à peu le tableau de Rembrandt. Son nom vient de là.",
+   "text": "Un vernis sombre a longtemps recouvert le tableau de Rembrandt. Il a fait croire à une scène de nuit.",
    "url": "https://fr.wikipedia.org/wiki/La_Ronde_de_nuit",
    "theme": "arts",
    "quote": [
-    "s'est assombri inexorablement en",
-    "au bitume de Judée"
+    "le tableau a été recouvert d'un vernis sombre",
+    "l'impression erronée qu'il représentait une scène de nuit"
    ]
   },
   {
    "id": "chtis",
-   "date": "",
+   "date": "2008",
    "title": "« Bienvenue chez les Ch'tis » a attiré 20 millions de spectateurs",
    "text": "En 2008, « Bienvenue chez les Ch'tis » bat « La Grande Vadrouille » et devient le plus gros succès français en France.",
    "url": "https://fr.wikipedia.org/wiki/Bienvenue_chez_les_Ch%27tis",
@@ -1963,7 +1868,7 @@
   },
   {
    "id": "francegall",
-   "date": "",
+   "date": "1965",
    "title": "France Gall a gagné l'Eurovision pour le Luxembourg",
    "text": "C'était en 1965, avec « Poupée de cire, poupée de son », une chanson écrite par Serge Gainsbourg.",
    "url": "https://fr.wikipedia.org/wiki/France_Gall",
@@ -1975,7 +1880,8 @@
   },
   {
    "id": "cervantes",
-   "date": "",
+   "date": "1575",
+   "day": "09-26",
    "title": "L'auteur de Don Quichotte captif à Alger",
    "text": "Miguel de Cervantes est capturé en mer en 1575. Il tente quatre fois de s'évader, sans succès.",
    "url": "https://fr.wikipedia.org/wiki/Miguel_de_Cervantes",
@@ -1987,19 +1893,19 @@
   },
   {
    "id": "lepante",
-   "date": "",
-   "title": "L'auteur de Don Quichotte avait perdu une main au combat",
+   "date": "1571",
+   "title": "L'auteur de Don Quichotte avait une main paralysée",
    "text": "Cervantes perd l'usage de sa main gauche à la bataille de Lépante, en 1571. Il y gagne un surnom : le « Manchot ».",
    "url": "https://fr.wikipedia.org/wiki/Miguel_de_Cervantes",
    "theme": "arts",
    "quote": [
-    "participe à la bataille",
-    "de la main gauche"
+    "il perd l'usage de la main gauche",
+    "le surnom de « Manchot de Lépante »"
    ]
   },
   {
    "id": "colette",
-   "date": "",
+   "date": "1954",
    "title": "Colette, première Française honorée d'obsèques nationales",
    "text": "L'écrivaine est morte en 1954.",
    "url": "https://fr.wikipedia.org/wiki/Colette",
@@ -2050,7 +1956,7 @@
   },
   {
    "id": "candide",
-   "date": "",
+   "date": "1759",
    "title": "Dans « Candide », Voltaire se cache derrière un faux traducteur",
    "text": "« Candide » paraît en 1759 comme la traduction d'un livre du docteur Ralph. Ce docteur n'existe pas.",
    "url": "https://fr.wikipedia.org/wiki/Candide",
@@ -2062,7 +1968,8 @@
   },
   {
    "id": "fleursmal",
-   "date": "",
+   "date": "1857",
+   "day": "06-21",
    "title": "« Les Fleurs du mal » finissent au tribunal",
    "text": "Le recueil de Baudelaire fait scandale en 1857. Le procès aboutit à une amende et à la censure de six poèmes.",
    "url": "https://fr.wikipedia.org/wiki/Les_Fleurs_du_mal",
@@ -2074,7 +1981,7 @@
   },
   {
    "id": "reputation",
-   "date": "",
+   "date": "1952",
    "title": "Une chanson de Brassens interdite d'antenne",
    "text": "« La Mauvaise Réputation » sort en 1952. La radiotélévision française refuse de la passer.",
    "url": "https://fr.wikipedia.org/wiki/La_Mauvaise_R%C3%A9putation",
@@ -2099,8 +2006,8 @@
   },
   {
    "id": "samothrace",
-   "date": "",
-   "title": "La Victoire de Samothrace n'a ni tête ni bras",
+   "date": "1884",
+   "title": "La Victoire de Samothrace s'installe en haut de l'escalier du Louvre",
    "text": "La Victoire de Samothrace accueille les visiteurs du Louvre en haut du grand escalier depuis 1884.",
    "url": "https://fr.wikipedia.org/wiki/Victoire_de_Samothrace",
    "theme": "arts",
@@ -2111,7 +2018,7 @@
   },
   {
    "id": "dictateur",
-   "date": "",
+   "date": "1940",
    "title": "Le premier film parlant de Chaplin se moque de Hitler",
    "text": "« Le Dictateur » sort en 1940. C'est son plus grand succès commercial.",
    "url": "https://fr.wikipedia.org/wiki/Le_Dictateur",
@@ -2123,7 +2030,7 @@
   },
   {
    "id": "charlot",
-   "date": "",
+   "date": "1936",
    "title": "Le dernier film de Charlot",
    "text": "Dans « Les Temps modernes », en 1936, il se bat avec le travail à la chaîne. Chaplin n'incarnera plus ce personnage.",
    "url": "https://fr.wikipedia.org/wiki/Les_Temps_modernes_(film)",
@@ -2147,7 +2054,7 @@
   },
   {
    "id": "abbeyroad",
-   "date": "",
+   "date": "1969",
    "title": "Le dernier album enregistré par les Beatles n'est pas le dernier sorti",
    "text": "C'est « Abbey Road », sorti en 1969. « Let It Be » ne paraît qu'en mai 1970.",
    "url": "https://fr.wikipedia.org/wiki/Abbey_Road_(album)",
@@ -2173,8 +2080,8 @@
   {
    "id": "stephalle",
    "date": "",
-   "title": "Niki de Saint Phalle était d'abord mannequin",
-   "text": "Niki de Saint Phalle n'a jamais suivi d'école d'art. Elle a appris seule.",
+   "title": "Niki de Saint Phalle a appris l'art toute seule",
+   "text": "Cette sculptrice et peintre n'a jamais suivi d'école d'art.",
    "url": "https://fr.wikipedia.org/wiki/Niki_de_Saint_Phalle",
    "theme": "arts",
    "quote": [
@@ -2732,18 +2639,6 @@
    "photo": "Mont Vinson"
   },
   {
-   "id": "atacama",
-   "date": "",
-   "title": "Atacama, un désert parfois sans pluie pendant 400 ans",
-   "text": "Dans l'Atacama, en Amérique du Sud, certains secteurs peuvent rester plus de quatre siècles sans aucune précipitation.",
-   "url": "https://fr.wikipedia.org/wiki/D%C3%A9sert_d%27Atacama",
-   "theme": "geographie",
-   "quote": [
-    "totalement privés de précipitations",
-    "plus de 400 ans"
-   ]
-  },
-  {
    "id": "mariannes",
    "date": "1960",
    "title": "Fosse des Mariannes : deux hommes à près de 11 km sous la mer",
@@ -2947,14 +2842,20 @@
    "id": "vallee",
    "date": "1913",
    "title": "56,7 °C dans la vallée de la Mort",
-   "text": "C'est la température la plus élevée enregistrée sur Terre. Elle a été relevée à Furnace Creek, en Californie.",
-   "url": "https://fr.wikipedia.org/wiki/Vall%C3%A9e_de_la_Mort",
+   "text": "C'est le record officiel de chaleur sur Terre, relevé en 1913 en Californie. Des chercheurs pensent pourtant que la mesure est fausse.",
+   "url": "https://www.guinnessworldrecords.com/world-records/highest-recorded-temperature",
    "theme": "geographie",
    "day": "07-10",
    "quote": [
-    "température la plus élevée",
-    "Creek avec 56,7 °C"
-   ]
+    "56.7°C (134°F), which was measured on 10 July 1913",
+    "Some climatologists have also cast doubt"
+   ],
+   "photo": "Vallée de la Mort",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "more": "Vallée de la Mort"
   },
   {
    "id": "nauru",
@@ -3096,7 +2997,7 @@
   },
   {
    "id": "krakatoa",
-   "date": "",
+   "date": "1883",
    "title": "Le volcan Krakatoa a eu un « enfant »",
    "text": "Le Krakatoa explose en 1883. Au XXe siècle, une nouvelle île sort au même endroit : Anak Krakatau, « l'enfant du Krakatoa ».",
    "url": "https://fr.wikipedia.org/wiki/Krakatoa",
@@ -3120,7 +3021,7 @@
   },
   {
    "id": "bigben",
-   "date": "",
+   "date": "2012",
    "title": "Big Ben n'est pas le nom de la tour",
    "text": "C'est le surnom de sa cloche de 13,7 tonnes. La tour s'appelle officiellement Elizabeth Tower depuis 2012.",
    "url": "https://fr.wikipedia.org/wiki/Big_Ben",
@@ -3539,7 +3440,7 @@
   },
   {
    "id": "ecrins",
-   "date": "",
+   "date": "1860",
    "title": "Le mont Blanc n'a pas toujours été le toit de la France",
    "text": "Avant l'annexion de la Savoie, en 1860, le point culminant du pays était la barre des Écrins, à 4 101 mètres.",
    "url": "https://fr.wikipedia.org/wiki/Barre_des_%C3%89crins",
@@ -3624,7 +3525,7 @@
   },
   {
    "id": "canada",
-   "date": "",
+   "date": "1534",
    "title": "Le Canada doit son nom à un mot qui veut dire « village »",
    "text": "Le mot iroquoien est « kanata ». Jacques Cartier donne ce nom aux terres qu'il explore à partir de 1534.",
    "url": "https://fr.wikipedia.org/wiki/Jacques_Cartier",
@@ -3649,7 +3550,7 @@
   },
   {
    "id": "canberra",
-   "date": "",
+   "date": "1908",
    "title": "Canberra, une capitale née d'un compromis",
    "text": "Sydney et Melbourne étaient rivales. L'Australie a donc choisi un autre endroit, en 1908.",
    "url": "https://fr.wikipedia.org/wiki/Canberra",
@@ -3662,7 +3563,8 @@
   },
   {
    "id": "tordesillas",
-   "date": "",
+   "date": "1494",
+   "day": "06-07",
    "title": "L'Espagne et le Portugal se partagent le monde",
    "text": "En 1494, l'Espagne et le Portugal signent un traité à Tordesillas pour se répartir les terres à découvrir.",
    "url": "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Tordesillas",
@@ -4258,7 +4160,7 @@
   },
   {
    "id": "jessop",
-   "date": "",
+   "date": "1916",
    "title": "Violet Jessop a survécu au Titanic et au Britannic",
    "text": "Violet Jessop était à bord des deux navires quand ils ont coulé, en 1912 et en 1916. Elle a travaillé 44 ans en mer.",
    "url": "https://fr.wikipedia.org/wiki/Violet_Constance_Jessop",
@@ -4368,7 +4270,7 @@
   },
   {
    "id": "endurance",
-   "date": "",
+   "date": "2022",
    "title": "L'épave de l'« Endurance » retrouvée par 3 000 m de fond",
    "text": "L'Endurance, le navire de l'explorateur Shackleton, avait été écrasé par les glaces de l'Antarctique. On ne l'a revu qu'en 2022.",
    "url": "https://fr.wikipedia.org/wiki/Endurance_(bateau)",
@@ -4393,6 +4295,7 @@
   {
    "id": "marseillaise",
    "date": "1792",
+   "day": "04-26",
    "title": "La Marseillaise est née à Strasbourg",
    "text": "Rouget de Lisle l'écrit en une nuit, sous le titre « Chant de guerre pour l'armée du Rhin ».",
    "url": "https://fr.wikipedia.org/wiki/La_Marseillaise",
@@ -4418,18 +4321,18 @@
   {
    "id": "cleopatre",
    "date": "",
-   "title": "Cléopâtre a épousé deux de ses frères",
-   "text": "Elle règne sur l'Égypte avec Ptolémée XIII, puis Ptolémée XIV. Elle est aussi la compagne de Jules César, puis de Marc Antoine.",
+   "title": "Cléopâtre, la seule de sa dynastie à parler l'égyptien",
+   "text": "Sa famille, d'origine macédonienne, règne sur l'Égypte depuis des siècles. Elle parlait aussi plusieurs autres langues, selon Plutarque.",
    "url": "https://fr.wikipedia.org/wiki/Cl%C3%A9op%C3%A2tre_VII",
    "theme": "histoire",
    "quote": [
-    "la compagne de Jules",
-    "puis de Marc Antoine"
+    "Cléopâtre est une polyglotte",
+    "seule de sa dynastie à parler l'égyptien"
    ]
   },
   {
    "id": "wojtek",
-   "date": "",
+   "date": "1942",
    "title": "Wojtek, un ours dans l'armée polonaise",
    "text": "Wojtek, un ours brun de Syrie né en 1942, accompagne l'armée polonaise pendant la Seconde Guerre mondiale. Il meurt en 1963.",
    "url": "https://fr.wikipedia.org/wiki/Wojtek",
@@ -4478,7 +4381,7 @@
   },
   {
    "id": "centans",
-   "date": "",
+   "date": "1337",
    "title": "La guerre de Cent Ans a duré 116 ans",
    "text": "Elle va de 1337 à 1453, avec de longues trêves. Son nom ne lui a été donné qu'au XIXe siècle.",
    "url": "https://fr.wikipedia.org/wiki/Guerre_de_Cent_Ans",
@@ -4502,7 +4405,8 @@
   },
   {
    "id": "toutankh",
-   "date": "",
+   "date": "1922",
+   "day": "11-04",
    "title": "Toutânkhamon, pharaon à 9 ans",
    "text": "Toutânkhamon monte sur le trône encore enfant et meurt vers 18 ans. Il doit sa célébrité à sa tombe et à son trésor, découverts en 1922.",
    "url": "https://fr.wikipedia.org/wiki/Tout%C3%A2nkhamon",
@@ -4515,13 +4419,13 @@
   {
    "id": "phare",
    "date": "",
-   "title": "Le phare d'Alexandrie a servi pendant presque 1 700 ans",
+   "title": "Le phare d'Alexandrie a duré plus de 1 400 ans",
    "text": "Celui d'Alexandrie, en Égypte, mesurait au moins 100 mètres. Des tremblements de terre en sont venus à bout au XIVe siècle.",
    "url": "https://fr.wikipedia.org/wiki/Phare_d%27Alexandrie",
    "theme": "histoire",
    "quote": [
-    "l'édifice reste en fonction",
-    "des tremblements de terre"
+    "construit au début du IIIe siècle av. J.-C.",
+    "presque entièrement détruit en 1303"
    ]
   },
   {
@@ -4624,20 +4528,8 @@
    ]
   },
   {
-   "id": "biblio",
-   "date": "",
-   "title": "Il y avait un zoo à la bibliothèque d'Alexandrie",
-   "text": "Celle d'Alexandrie avait aussi un observatoire et des jardins. On ignore encore pourquoi elle a disparu.",
-   "url": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_d%27Alexandrie",
-   "theme": "histoire",
-   "quote": [
-    "un observatoire astronomique, des",
-    "et même un zoo"
-   ]
-  },
-  {
    "id": "atlantropa",
-   "date": "",
+   "date": "Années 1920",
    "title": "Un architecte voulait faire baisser la Méditerranée",
    "text": "Dans les années 1920, l'architecte allemand Herman Sörgel imagine des barrages géants, dont un à Gibraltar, pour créer de nouvelles terres.",
    "url": "https://fr.wikipedia.org/wiki/Atlantropa",
@@ -5655,14 +5547,20 @@
   {
    "id": "guepard",
    "date": "",
-   "title": "Le guépard court à 112 km/h, mais quelques secondes",
-   "text": "Le guépard est considéré comme l'animal terrestre le plus rapide du monde. Il ne tient sa vitesse maximale que quelques secondes.",
-   "url": "https://fr.wikipedia.org/wiki/Gu%C3%A9pard",
+   "title": "Le guépard atteint 100 km/h, mais pas longtemps",
+   "text": "C'est l'animal terrestre le plus rapide sur une courte distance. Il ne peut tenir cette vitesse que sur 500 mètres environ.",
+   "url": "https://www.guinnessworldrecords.com/world-records/70463-fastest-mammal-on-land-over-short-distances",
    "theme": "nature",
    "quote": [
-    "atteindre 112 km/h, mais",
-    "seulement pendant quelques secondes"
-   ]
+    "a peak speed of approximately 100 km/h",
+    "but only up to around 500 m"
+   ],
+   "photo": "Guépard",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "more": "Guépard"
   },
   {
    "id": "mathusalem",
@@ -6045,13 +5943,13 @@
   {
    "id": "coelacanthe",
    "date": "1938",
-   "title": "Le cœlacanthe a peu changé en 350 millions d'années",
-   "text": "Le premier cœlacanthe recensé est pêché en 1938 au large de l'Afrique. Il porte encore le vestige d'un poumon, hérité de ses ancêtres.",
+   "title": "Le cœlacanthe n'est pas un « fossile vivant »",
+   "text": "Ce poisson ressemble à ses ancêtres d'il y a 350 millions d'années. Mais à l'intérieur de son corps, il a beaucoup évolué.",
    "url": "https://fr.wikipedia.org/wiki/Coelacanthiformes",
    "theme": "nature",
    "quote": [
-    "a été pêché le",
-    "côte est-africaine en 1938"
+    "peu évolué morphologiquement depuis 350 Ma",
+    "fort sur son évolution anatomique"
    ]
   },
   {
@@ -6364,7 +6262,7 @@
   },
   {
    "id": "pigeonmigrateur",
-   "date": "",
+   "date": "1914",
    "title": "La tourte voyageuse : des milliards d'oiseaux, puis plus un seul",
    "text": "La tourte voyageuse peuplait l'Amérique du Nord. Elle est exterminée en quelques dizaines d'années, et la dernière meurt dans un zoo en 1914.",
    "url": "https://fr.wikipedia.org/wiki/Tourte_voyageuse",
@@ -6376,8 +6274,8 @@
   },
   {
    "id": "rhytine",
-   "date": "",
-   "title": "La rhytine, découverte en 1741, disparue en 1768",
+   "date": "1741",
+   "title": "La rhytine est découverte, puis disparaît en 27 ans",
    "text": "La rhytine de Steller, un grand mammifère marin, n'a survécu que vingt-sept ans à sa rencontre avec les naturalistes.",
    "url": "https://fr.wikipedia.org/wiki/Rhytine_de_Steller",
    "theme": "nature",
@@ -6388,7 +6286,7 @@
   },
   {
    "id": "bonobo",
-   "date": "",
+   "date": "1929",
    "title": "Le bonobo a été découvert dans un musée",
    "text": "En 1929, un anatomiste allemand est intrigué par un crâne trop petit pour être celui d'un chimpanzé commun.",
    "url": "https://fr.wikipedia.org/wiki/Bonobo",
@@ -6459,7 +6357,7 @@
   },
   {
    "id": "rhinonord",
-   "date": "",
+   "date": "2018",
    "title": "Il ne reste que deux rhinocéros blancs du Nord",
    "text": "Ce sont deux femelles. Le dernier mâle, Sudan, est mort en 2018.",
    "url": "https://fr.wikipedia.org/wiki/Rhinoc%C3%A9ros_blanc_du_Nord",
@@ -6591,8 +6489,8 @@
   },
   {
    "id": "wollemi",
-   "date": "",
-   "title": "Le pin de Wollemi, un arbre inconnu jusqu'en 1994",
+   "date": "1994",
+   "title": "Le pin de Wollemi, un arbre resté inconnu jusque-là",
    "text": "Le pin de Wollemi pousse dans des gorges, à 200 km de Sydney. Il y en a moins d'une centaine.",
    "url": "https://fr.wikipedia.org/wiki/Wollemia_nobilis",
    "theme": "nature",
@@ -7534,7 +7432,7 @@
    "id": "piranhas",
    "date": "",
    "title": "Le piranha n'attaque pas tout ce qui bouge",
-   "text": "Contrairement à la légende, il est attiré par le sang. Il vit d'ailleurs souvent seul.",
+   "text": "Contrairement à la légende, il n'attaque pas tout ce qu'il croise. C'est surtout le sang dans l'eau qui l'attire.",
    "url": "https://fr.wikipedia.org/wiki/Piranha",
    "theme": "nature",
    "quote": [
@@ -7568,8 +7466,8 @@
   },
   {
    "id": "crabeyeti",
-   "date": "",
-   "title": "Un « crabe yéti » découvert en 2005",
+   "date": "2005",
+   "title": "Un « crabe yéti » découvert au fond du Pacifique",
    "text": "Il a des poils sur les pattes et vit à 2 500 mètres de fond, dans le Pacifique.",
    "url": "https://fr.wikipedia.org/wiki/Kiwa_hirsuta",
    "theme": "nature",
@@ -7650,8 +7548,8 @@
   },
   {
    "id": "frelon",
-   "date": "",
-   "title": "Le frelon asiatique est arrivé en France vers 2004",
+   "date": "Vers 2004",
+   "title": "Le frelon asiatique arrive en France",
    "text": "Introduit en France, il s'est ensuite répandu dans une bonne partie de l'Europe.",
    "url": "https://fr.wikipedia.org/wiki/Vespa_velutina",
    "theme": "nature",
@@ -7721,23 +7619,24 @@
    "id": "lovelace",
    "date": "",
    "title": "Ada Lovelace, première programmeuse avant l'ordinateur",
-   "text": "Ada Lovelace, fille du poète Lord Byron, décrit au XIXe siècle le premier programme informatique publié. La machine était celle de Charles Babbage.",
+   "text": "Au XIXe siècle, Ada Lovelace décrit le premier programme informatique publié. Il était prévu pour une machine de Charles Babbage.",
    "url": "https://fr.wikipedia.org/wiki/Ada_Lovelace",
    "theme": "sciences",
    "quote": [
-    "Fille unique de Lord Byron"
+    "décrit le premier programme informatique publié",
+    "machine analytique de Charles Babbage"
    ]
   },
   {
    "id": "turing",
    "date": "",
    "title": "Alan Turing, héros secret de la guerre des codes",
-   "text": "Les machines d'Alan Turing aident à décrypter des milliers de messages allemands par jour. Le public ne l'apprend que dans les années 1970.",
+   "text": "Ses machines aident à lire les messages secrets allemands. En 1952, il est pourtant poursuivi en justice parce qu'il est homosexuel. Le gouvernement britannique le regrette en 2009.",
    "url": "https://fr.wikipedia.org/wiki/Alan_Turing",
    "theme": "sciences",
    "quote": [
-    "ne sera connu du",
-    "dans les années 1970"
+    "Poursuivi en justice en 1952 pour homosexualité",
+    "présenté des regrets au nom du gouvernement britannique"
    ],
    "photo": "Enigma (machine)"
   },
@@ -7821,7 +7720,7 @@
   },
   {
    "id": "curie",
-   "date": "",
+   "date": "1911",
    "title": "Marie Curie, seule femme aux deux prix Nobel",
    "text": "Marie Curie reçoit celui de physique en 1903, puis celui de chimie en 1911. Personne d'autre n'a été récompensé dans deux domaines scientifiques.",
    "url": "https://fr.wikipedia.org/wiki/Marie_Curie",
@@ -7853,7 +7752,7 @@
   },
   {
    "id": "postit",
-   "date": "",
+   "date": "1980",
    "title": "Le Post-it a attendu douze ans",
    "text": "Deux chimistes l'inventent en deux temps, en 1968 et en 1974. Il n'est vendu massivement qu'en 1980.",
    "url": "https://fr.wikipedia.org/wiki/Post-it",
@@ -8024,8 +7923,8 @@
   {
    "id": "aerogel",
    "date": "1931",
-   "title": "L'aérogel, un solide très léger né d'un pari",
-   "text": "Il fallait remplacer le liquide d'un gel par du gaz sans qu'il se rétracte. Steven Kistler y arrive et crée l'aérogel, un solide très léger.",
+   "title": "L'aérogel, un solide très léger né d'un pari, dit-on",
+   "text": "Selon la légende, il fallait remplacer le liquide d'un gel par du gaz sans qu'il se rétracte. Steven Kistler y arrive et crée ce solide très léger.",
    "url": "https://fr.wikipedia.org/wiki/A%C3%A9rogel",
    "theme": "sciences",
    "quote": [
@@ -8145,19 +8044,6 @@
    ]
   },
   {
-   "id": "tesla",
-   "date": "",
-   "title": "Des inventions de Tesla attribuées à Edison",
-   "text": "Nikola Tesla a déposé quelque 300 brevets, pour 125 inventions. Beaucoup seront attribuées à tort à Thomas Edison, avec qui il avait travaillé.",
-   "url": "https://fr.wikipedia.org/wiki/Nikola_Tesla",
-   "theme": "sciences",
-   "quote": [
-    "quelque 300 brevets couvrant",
-    "à tort à Edison"
-   ],
-   "photo": "Bobine Tesla"
-  },
-  {
    "id": "gamma",
    "date": "1967",
    "title": "Les sursauts gamma découverts par accident",
@@ -8171,8 +8057,8 @@
   },
   {
    "id": "iss",
-   "date": "",
-   "title": "L'espace est habité sans interruption depuis 2000",
+   "date": "2000",
+   "title": "L'espace est habité sans interruption depuis cette année-là",
    "text": "La Station spatiale internationale n'a jamais été vide depuis. Avec 109 mètres d'envergure, c'est le plus grand objet construit dans l'espace.",
    "url": "https://fr.wikipedia.org/wiki/Station_spatiale_internationale",
    "theme": "sciences",
@@ -8752,14 +8638,19 @@
    "id": "cerveau",
    "date": "",
    "title": "Le plus gros cerveau n'est pas le nôtre",
-   "text": "Celui de la baleine bleue pèse 6,92 kilos, le nôtre environ 1,5. Mais par rapport au corps, c'est nous qui avons le plus grand.",
-   "url": "https://fr.wikipedia.org/wiki/Cerveau_humain",
+   "text": "Le cachalot a un cerveau d'environ 9 kilos, six fois plus lourd que le nôtre. Mais ce n'est qu'une toute petite part de son énorme corps.",
+   "url": "https://www.guinnessworldrecords.com/world-records/78089-heaviest-brain",
    "theme": "sciences",
    "quote": [
-    "la baleine bleue a",
-    "contre environ 1,5 kg"
+    "The largest brain of any animal belongs to the sperm whale",
+    "six times heavier than a human brain"
    ],
-   "photo": "Baleine bleue"
+   "photo": "Grand cachalot",
+   "source": {
+    "name": "Guinness World Records",
+    "language": "en"
+   },
+   "more": "Grand cachalot"
   },
   {
    "id": "lasermot",
@@ -8811,8 +8702,9 @@
   },
   {
    "id": "gregorien",
-   "date": "",
-   "title": "Après le 4 octobre 1582, on passe au 15",
+   "date": "1582",
+   "day": "10-04",
+   "title": "Après le 4 octobre, on passe au 15",
    "text": "L'Espagne, le Portugal et les États du pape sautent dix jours pour adopter le nouveau calendrier.",
    "url": "https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien",
    "theme": "sciences",
@@ -8823,7 +8715,7 @@
   },
   {
    "id": "metre",
-   "date": "",
+   "date": "1795",
    "title": "Le mètre est né en mesurant la Terre",
    "text": "En 1795, on le définit comme un dix-millionième de la distance entre le pôle et l'équateur.",
    "url": "https://fr.wikipedia.org/wiki/M%C3%A8tre",
@@ -8835,7 +8727,7 @@
   },
   {
    "id": "fermat",
-   "date": "",
+   "date": "1994",
    "title": "Le théorème de Fermat, résolu après plus de trois siècles",
    "text": "Pierre de Fermat l'avait énoncé dans la marge d'un livre. Andrew Wiles en donne la preuve en 1994.",
    "url": "https://fr.wikipedia.org/wiki/Dernier_th%C3%A9or%C3%A8me_de_Fermat",
@@ -9479,7 +9371,7 @@
   },
   {
    "id": "chessboxing",
-   "date": "",
+   "date": "1992",
    "title": "Le chessboxing mélange échecs et boxe",
    "text": "Le chessboxing a d'abord été imaginé par l'auteur de BD Enki Bilal, en 1992. De vrais combats existent depuis les années 2000.",
    "url": "https://fr.wikipedia.org/wiki/Chessboxing",
@@ -10183,7 +10075,7 @@
   },
   {
    "id": "roubaix",
-   "date": "",
+   "date": "1977",
    "title": "Paris-Roubaix ne part pas de Paris",
    "text": "Depuis 1977, la course cycliste s'élance de Compiègne, dans l'Oise. Connue pour ses pavés, elle est surnommée « l'enfer du Nord ».",
    "url": "https://fr.wikipedia.org/wiki/Paris-Roubaix",
@@ -10620,7 +10512,7 @@
   },
   {
    "id": "panenkapen",
-   "date": "",
+   "date": "1976",
    "title": "La panenka, un penalty tout en douceur",
    "text": "En 1976, Antonín Panenka pique son ballon au centre du but et offre l'Euro à la Tchécoslovaquie. Le geste porte son nom.",
    "url": "https://fr.wikipedia.org/wiki/Panenka",
@@ -10633,7 +10525,7 @@
   },
   {
    "id": "huitsecondes",
-   "date": "",
+   "date": "1989",
    "title": "Un Tour de France perdu pour huit secondes",
    "text": "En 1989, Greg LeMond bat Laurent Fignon le tout dernier jour. C'est le plus petit écart de l'histoire du Tour.",
    "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1989",
@@ -10658,7 +10550,7 @@
   },
   {
    "id": "beamon",
-   "date": "",
+   "date": "1968",
    "title": "Bob Beamon saute trop loin pour l'appareil de mesure",
    "text": "En 1968, Bob Beamon saute 8,90 m. Le viseur n'est pas prévu pour ça : les officiels sortent le décamètre.",
    "url": "https://fr.wikipedia.org/wiki/Bob_Beamon",
@@ -10684,7 +10576,7 @@
   },
   {
    "id": "messner",
-   "date": "",
+   "date": "1986",
    "title": "Messner, premier à gravir les 14 plus hauts sommets",
    "text": "Tous dépassent 8 000 mètres. L'Italien Reinhold Messner termine la série en octobre 1986.",
    "url": "https://fr.wikipedia.org/wiki/Reinhold_Messner",
@@ -10697,7 +10589,8 @@
   },
   {
    "id": "baumgartner",
-   "date": "",
+   "date": "2012",
+   "day": "10-14",
    "title": "Felix Baumgartner tombe plus vite que le son",
    "text": "En 2012, Felix Baumgartner saute de près de 39 km d'altitude. Il atteint 1 357,6 km/h en chute libre.",
    "url": "https://fr.wikipedia.org/wiki/Felix_Baumgartner",
@@ -10709,7 +10602,7 @@
   },
   {
    "id": "mayol",
-   "date": "",
+   "date": "1976",
    "title": "Jacques Mayol, à 100 mètres sous l'eau sans respirer",
    "text": "Jacques Mayol est le premier à atteindre cette profondeur, en 1976. Il s'aidait d'une méditation inspirée du yoga.",
    "url": "https://fr.wikipedia.org/wiki/Jacques_Mayol",
@@ -10759,7 +10652,7 @@
   },
   {
    "id": "latynina",
-   "date": "",
+   "date": "2012",
    "title": "Larissa Latynina, un record de médailles olympiques tenu 48 ans",
    "text": "La gymnaste Larissa Latynina en a gagné 18 aux Jeux. Michael Phelps ne la dépasse qu'en 2012.",
    "url": "https://fr.wikipedia.org/wiki/Larissa_Latynina",
@@ -10770,7 +10663,7 @@
   },
   {
    "id": "dityatin",
-   "date": "",
+   "date": "1980",
    "title": "Le gymnaste Dityatin gagne huit médailles aux mêmes Jeux",
    "text": "Le gymnaste Aleksandr Dityatin réussit l'exploit à Moscou, en 1980. Seul Michael Phelps l'a égalé.",
    "url": "https://fr.wikipedia.org/wiki/Aleksandr_Dityatin",
@@ -10783,7 +10676,7 @@
   },
   {
    "id": "bubka",
-   "date": "",
+   "date": "1985",
    "title": "Le perchiste Sergueï Bubka a battu 35 records du monde",
    "text": "Sergueï Bubka est aussi le premier à franchir six mètres. C'était en 1985, à Paris.",
    "url": "https://fr.wikipedia.org/wiki/Sergue%C3%AF_Bubka",
@@ -10834,9 +10727,9 @@
   },
   {
    "id": "wimbledonage",
-   "date": "",
+   "date": "1877",
    "title": "Le plus vieux tournoi de tennis du monde",
-   "text": "On joue à Wimbledon depuis le 3 juillet 1877.",
+   "text": "On joue à Wimbledon depuis juillet 1877.",
    "url": "https://fr.wikipedia.org/wiki/Tournoi_de_Wimbledon",
    "theme": "sport",
    "quote": [
@@ -10860,7 +10753,7 @@
   },
   {
    "id": "kahanamoku",
-   "date": "",
+   "date": "1912",
    "title": "Duke Kahanamoku, champion de natation, surfeur et acteur",
    "text": "L'Hawaïen Duke Kahanamoku est champion olympique du 100 mètres nage libre en 1912, puis encore en 1920.",
    "url": "https://fr.wikipedia.org/wiki/Duke_Kahanamoku",
@@ -10922,7 +10815,7 @@
   },
   {
    "id": "quinze",
-   "date": "",
+   "date": "1977",
    "title": "Rugby : la France gagne le Tournoi sans changer un joueur",
    "text": "En 1977, les mêmes quinze Français jouent les quatre matchs du Tournoi en entier. Ils réussissent le grand chelem.",
    "url": "https://fr.wikipedia.org/wiki/Jean-Pierre_Rives",
@@ -10934,7 +10827,7 @@
   },
   {
    "id": "dakaramerique",
-   "date": "",
+   "date": "2009",
    "title": "Le Dakar ne passe plus par Dakar",
    "text": "Le rallye s'est couru en Amérique du Sud de 2009 à 2019. Depuis 2020, il se déroule en Arabie saoudite.",
    "url": "https://fr.wikipedia.org/wiki/Rallye_Dakar",
@@ -10985,7 +10878,7 @@
   },
   {
    "id": "thorpe",
-   "date": "",
+   "date": "1998",
    "title": "Ian Thorpe, champion du monde de natation à 15 ans",
    "text": "L'Australien Ian Thorpe gagne le 400 mètres nage libre en 1998. Il est alors le plus jeune champion du monde de l'histoire.",
    "url": "https://fr.wikipedia.org/wiki/Ian_Thorpe",
@@ -11022,7 +10915,7 @@
   },
   {
    "id": "natationart",
-   "date": "",
+   "date": "2017",
    "title": "La natation synchronisée a changé de nom",
    "text": "Depuis 2017, on dit officiellement « natation artistique ».",
    "url": "https://fr.wikipedia.org/wiki/Natation_synchronis%C3%A9e",
@@ -11048,7 +10941,7 @@
   },
   {
    "id": "deuxcourses",
-   "date": "",
+   "date": "1965",
    "title": "Le cycliste Anquetil finit une course et repart huit heures après",
    "text": "En 1965, Jacques Anquetil gagne le Dauphiné libéré, puis enchaîne avec Bordeaux-Paris. Il la gagne aussi.",
    "url": "https://fr.wikipedia.org/wiki/Jacques_Anquetil",
@@ -11563,8 +11456,8 @@
   {
    "id": "manteau",
    "date": "1632",
-   "title": "Rembrandt a peint un voleur de manteau pendu",
-   "text": "Dans « La Leçon d'anatomie », Rembrandt peint un vrai condamné, Aris Kindt. Il venait d'être pendu.",
+   "title": "Rembrandt a peint un vrai voleur de manteau",
+   "text": "Dans « La Leçon d'anatomie », l'homme allongé a existé : il s'appelait Aris Kindt et avait été condamné.",
    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/146-the-anatomy-lesson-of-dr-nicolaes-tulp/",
    "theme": "arts",
    "photo": "La Leçon d'anatomie du docteur Tulp",
@@ -11723,24 +11616,6 @@
    "more": "Le Cri"
   },
   {
-   "id": "foetus",
-   "date": "1896",
-   "title": "Un critique se moque du « Cri »",
-   "text": "Le tableau est exposé à Paris. Un critique propose de le rebaptiser « Fœtus errant ».",
-   "url": "https://www.munch.no/en/our-collection/a-scream-through-culture/",
-   "theme": "arts",
-   "photo": "Le Cri",
-   "source": {
-    "name": "le musée Munch d'Oslo",
-    "language": "en"
-   },
-   "quote": [
-    "when the picture was",
-    "title to ‘wandering foetus’"
-   ],
-   "more": "Le Cri"
-  },
-  {
    "id": "vampiremunch",
    "date": "1893",
    "title": "Ce « Vampire » n'en était pas un",
@@ -11864,24 +11739,6 @@
     "died three years later"
    ],
    "more": "Bibliothèque royale (Danemark)"
-  },
-  {
-   "id": "shining",
-   "date": "",
-   "title": "« Shining » : 148 prises pour une seule scène",
-   "text": "Dans « Shining », Stanley Kubrick fait rejouer la discussion entre le cuisinier et le petit Danny jusqu'à ce qu'elle soit parfaite.",
-   "url": "https://www.guinnessworldrecords.com/news/2022/4/five-movie-facts-we-bet-you-dont-know-696357",
-   "theme": "arts",
-   "photo": "Timberline Lodge",
-   "source": {
-    "name": "Guinness World Records",
-    "language": "en"
-   },
-   "quote": [
-    "the iconic scene took",
-    "less than 148 retakes"
-   ],
-   "more": "Stanley Kubrick"
   },
   {
    "id": "insomnie",
@@ -12297,7 +12154,7 @@
   {
    "id": "tombouctou",
    "date": "",
-   "title": "25 000 étudiants à Tombouctou",
+   "title": "Tombouctou, la ville des manuscrits aux portes du désert",
    "text": "Aux XVe et XVIe siècles, cette ville aux portes du Sahara est un grand centre du savoir. On y vend des manuscrits, du sel et de l'or.",
    "url": "https://whc.unesco.org/fr/list/119",
    "theme": "geographie",
@@ -12675,7 +12532,7 @@
    "id": "athos",
    "date": "",
    "title": "Une montagne interdite aux femmes",
-   "text": "Le mont Athos, en Grèce, est un territoire de monastères avec son propre statut. Environ 1 400 moines y vivent.",
+   "text": "Le mont Athos, en Grèce, est un territoire de monastères où les femmes n'ont pas le droit d'entrer. Environ 1 400 moines y vivent.",
    "url": "https://whc.unesco.org/fr/list/454",
    "theme": "geographie",
    "photo": "Mont Athos",
@@ -12852,7 +12709,7 @@
   },
   {
    "id": "tamboramorts",
-   "date": "",
+   "date": "1815",
    "title": "Tambora, l'éruption volcanique la plus meurtrière depuis 1500",
    "text": "En 1815, celle du Tambora, en Indonésie, fait 92 000 morts. La plupart meurent de faim.",
    "url": "https://www.usgs.gov/faqs/which-volcanic-eruptions-were-deadliest",
@@ -13064,24 +12921,6 @@
    "more": "Mohandas Karamchand Gandhi"
   },
   {
-   "id": "satire",
-   "date": "1939",
-   "title": "Hitler proposé pour le Nobel de la paix, par ironie",
-   "text": "Un député suédois antifasciste voulait se moquer d'un débat politique. La plaisanterie passe mal et la proposition est vite retirée.",
-   "url": "https://www.nobelprize.org/prizes/facts/facts-on-the-nobel-peace-prize/",
-   "theme": "histoire",
-   "photo": "Prix Nobel de la paix",
-   "source": {
-    "name": "le site du prix Nobel",
-    "language": "en"
-   },
-   "quote": [
-    "Adolf Hitler was nominated",
-    "of the Swedish parliament"
-   ],
-   "more": "Prix Nobel de la paix"
-  },
-  {
    "id": "interdit",
    "date": "",
    "title": "Hitler interdit à des Allemands leur prix Nobel",
@@ -13138,8 +12977,8 @@
   {
    "id": "vinci",
    "date": "",
-   "title": "Léonard de Vinci est enterré en France",
-   "text": "François Ier l'avait invité à Amboise en 1516. D'après le château, le peintre y repose toujours.",
+   "title": "Léonard de Vinci est sans doute enterré en France",
+   "text": "François Ier l'avait invité à Amboise en 1516. D'après le château, il y repose toujours, mais on n'est pas sûr que ces restes soient les siens.",
    "url": "https://www.chateau-amboise.com/en/what-you-need-to-know-about-francis-i/",
    "theme": "histoire",
    "photo": "Léonard de Vinci",
@@ -13278,23 +13117,6 @@
     "et pèse 2,3 tonnes"
    ],
    "more": "Vincenzo Coronelli"
-  },
-  {
-   "id": "moutonsparis",
-   "date": "1394",
-   "title": "Paris abat 100 000 moutons",
-   "text": "Il faut y ajouter 30 000 bœufs, 30 000 porcs et près de 20 000 veaux.",
-   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/b217893c-e8a2-46a3-ab3c-ab1a24abc28d-betes-et-animaux-medievaux/article/2561725c-65ae-48af-ad6c-1e41e1318950-animaux-et-vie-quotidienne",
-   "theme": "histoire",
-   "photo": "Mouton",
-   "source": {
-    "name": "la Bibliothèque nationale de France",
-    "language": "fr"
-   },
-   "quote": [
-    "En 1394, on a",
-    "000 moutons à Paris"
-   ]
   },
   {
    "id": "laitue",
@@ -14334,20 +14156,13 @@
   {
    "id": "stromato",
    "date": "",
-   "title": "Les stromatolites, des « cailloux » faits par des êtres vivants",
-   "text": "Les stromatolites sont des monticules bâtis par des colonies d'algues. Elles comptent parmi les plus anciennes formes de vie sur Terre.",
-   "url": "https://whc.unesco.org/fr/list/578",
+   "title": "Les stromatolites, des « cailloux » bâtis par des bactéries",
+   "text": "Ces monticules sont bâtis par des bactéries, couche après couche. Les stromatolites comptent parmi les plus anciennes traces de vie sur Terre.",
+   "url": "https://fr.wikipedia.org/wiki/Stromatolithe",
    "theme": "sciences",
-   "photo": "Stromatolithe",
-   "source": {
-    "name": "l'Unesco",
-    "language": "fr"
-   },
    "quote": [
-    "ses stromatolites, colonies d’algues",
-    "de vie sur terre"
-   ],
-   "more": "Stromatolithe"
+    "biolithogenèse par des communautés de cyanobactéries"
+   ]
   },
   {
    "id": "uranuscote",
@@ -14693,7 +14508,7 @@
   },
   {
    "id": "pauling",
-   "date": "",
+   "date": "1962",
    "title": "Linus Pauling a gagné deux prix Nobel à lui tout seul",
    "text": "Linus Pauling reçoit celui de chimie en 1954, puis celui de la paix en 1962. Personne d'autre n'en a eu deux sans partager.",
    "url": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
@@ -15066,7 +14881,7 @@
   },
   {
    "id": "gaia",
-   "date": "",
+   "date": "2014",
    "title": "Le télescope Gaia a suivi deux milliards d'astres",
    "text": "De 2014 à 2025, l'européen Gaia a dressé une carte en 3D de notre galaxie.",
    "url": "https://www.esa.int/what-we-do/explore-discover-space/our-galaxy",
@@ -15333,7 +15148,7 @@
    "id": "femme",
    "date": "",
    "title": "Le championnat du monde de porter d'épouse",
-   "text": "En Finlande, on court 253,5 m d'obstacles avec sa partenaire sur le dos. Si elle pèse moins de 49 kg, il faut ajouter un sac lesté.",
+   "text": "En Finlande, on court 253,5 m d'obstacles avec sa partenaire sur le dos.",
    "url": "https://www.guinnessworldrecords.com/world-records/68165-fastest-wife-carrying-championships",
    "theme": "sport",
    "photo": "Porter d'épouse",
@@ -15418,7 +15233,7 @@
   {
    "id": "fleche",
    "date": "1673",
-   "title": "Tir à l'arc : une flèche en argent disputée depuis 1673",
+   "title": "Tir à l'arc : on se dispute une flèche en argent",
    "text": "Elle récompense le vainqueur d'un concours anglais. L'original est au musée, le gagnant emporte une copie.",
    "url": "https://www.guinnessworldrecords.com/world-records/411356-oldest-sports-trophy",
    "theme": "sport",
@@ -15542,6 +15357,7 @@
   {
    "id": "sandygate",
    "date": "1860",
+   "day": "12-26",
    "title": "Le plus ancien terrain de football est à Sheffield",
    "text": "Sandygate, à Sheffield, est le plus ancien terrain de football du monde. Le premier match s'y est joué un 26 décembre.",
    "url": "https://www.guinnessworldrecords.com/world-records/75073-oldest-football-ground",
@@ -15613,7 +15429,7 @@
   },
   {
    "id": "neal",
-   "date": "",
+   "date": "1976",
    "title": "Le footballeur Phil Neal joue 417 matchs de suite avec Liverpool",
    "text": "Phil Neal joue tous les matchs de Liverpool d'octobre 1976 à septembre 1983.",
    "url": "https://www.liverpoolfc.com/history/liverpool-fc-records",
@@ -16772,7 +16588,7 @@
   },
   {
    "id": "piltdown",
-   "date": "",
+   "date": "1912",
    "title": "Un faux homme préhistorique a trompé les savants 40 ans",
    "text": "Présenté en 1912, l'« homme de Piltdown » devait être un ancêtre de l'homme. En 1953, on découvre un crâne humain et une mâchoire d'orang-outan.",
    "url": "https://www.nhm.ac.uk/discover/piltdown-man-hoax.html",
@@ -16790,7 +16606,7 @@
   },
   {
    "id": "momieschats",
-   "date": "",
+   "date": "1890",
    "title": "Des momies de chats égyptiens vendues comme engrais",
    "text": "En 1890, 20 tonnes de momies de chats sont expédiées à Liverpool, soit environ 180 000 animaux. Elles y sont vendues comme engrais.",
    "url": "https://www.nhm.ac.uk/discover/animal-mummies.html",
@@ -16895,8 +16711,8 @@
   },
   {
    "id": "hopebaleine",
-   "date": "",
-   "title": "La baleine du musée de Londres s'est échouée en 1891",
+   "date": "1891",
+   "title": "La baleine du musée de Londres s'échoue en Irlande",
    "text": "Le squelette de baleine bleue pendu dans le hall du musée vient d'Irlande. L'animal, long de 25 mètres, s'était échoué sur un banc de sable.",
    "url": "https://www.nhm.ac.uk/discover/hope-the-blue-whale-history.html",
    "theme": "nature",
@@ -16913,7 +16729,7 @@
   },
   {
    "id": "anning",
-   "date": "",
+   "date": "1812",
    "title": "Adolescente, Mary Anning déterre un monstre marin",
    "text": "En 1812, sur une plage d'Angleterre, elle dégage le fossile d'un ichtyosaure, un reptile marin long de cinq mètres. Elle fera ensuite carrière dans les fossiles.",
    "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html",
@@ -16931,7 +16747,7 @@
   },
   {
    "id": "eris",
-   "date": "",
+   "date": "2006",
    "title": "La planète naine Éris s'est d'abord appelée Xena",
    "text": "Ses découvreurs l'avaient surnommée comme la guerrière de la télévision. Sa découverte a coûté à Pluton son titre de planète, en 2006.",
    "url": "https://science.nasa.gov/dwarf-planets/eris/",
@@ -16949,7 +16765,7 @@
   },
   {
    "id": "japet",
-   "date": "",
+   "date": "1671",
    "title": "Japet, une lune de Saturne noire d'un côté, claire de l'autre",
    "text": "Une face de Japet est sombre comme du charbon, l'autre bien plus brillante. Cassini l'avait déjà remarqué en 1671.",
    "url": "https://science.nasa.gov/saturn/moons/iapetus/",
@@ -16985,7 +16801,7 @@
   },
   {
    "id": "psyche",
-   "date": "",
+   "date": "2023",
    "title": "Une sonde vole vers un astéroïde riche en métal",
    "text": "Partie en 2023, la sonde Psyché va vers l'astéroïde du même nom, fait de 30 à 60 % de métal. Il pourrait nous apprendre comment est né le cœur de la Terre.",
    "url": "https://science.nasa.gov/solar-system/asteroids/16-psyche/",
@@ -17056,7 +16872,7 @@
   },
   {
    "id": "bosschaert",
-   "date": "",
+   "date": "Vers 1618",
    "title": "Un bouquet peint avec des fleurs de saisons différentes",
    "text": "Vers 1618, Ambrosius Bosschaert réunit trente sortes de fleurs sur une toile. Elles ne fleurissent pas en même temps : il les avait dessinées au fil de l'année.",
    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/679-vase-of-flowers-in-a-window/",
@@ -17110,7 +16926,7 @@
   },
   {
    "id": "sauldavid",
-   "date": "",
+   "date": "1969",
    "title": "Un tableau de Rembrandt mis en doute, puis rendu au peintre",
    "text": "En 1969, on doute que « Saül et David » soit de Rembrandt. Après des années d'analyses, le musée de La Haye tranche : c'est bien lui.",
    "url": "https://www.mauritshuis.nl/en/our-collection/artworks/621-saul-and-david/",
@@ -17200,7 +17016,7 @@
   },
   {
    "id": "atkins",
-   "date": "",
+   "date": "1843",
    "title": "Le premier livre de plantes en photos est tout bleu",
    "text": "Dès 1843, la botaniste Anna Atkins pose des algues sur un papier sensible à la lumière, sans appareil photo. Leur empreinte sort en clair sur fond bleu.",
    "url": "https://essentiels.bnf.fr/fr/arts/photographie/a54366d7-c938-42a6-87a1-3a0c68b346fb-procedes-photographiques-hier-et-aujourd-hui/article/701567f9-7601-42fe-a2e8-83fd1913ad90-cyanotype",
@@ -17254,7 +17070,7 @@
   },
   {
    "id": "kabuki",
-   "date": "",
+   "date": "1629",
    "title": "Le kabuki, créé par une femme, puis interdit aux femmes",
    "text": "Ce théâtre japonais serait né au début du XVIIe siècle avec la danseuse Okuni. En 1629, le shogun chasse les femmes de la scène.",
    "url": "https://essentiels.bnf.fr/fr/arts/arts-graphiques/b615f57e-d58c-4629-a452-0316d579ebe2-estampes-japonaises-images-monde-flottant/article/37873b70-5b0e-462b-85bb-594fb189db95-representer-theatre-et-sumo",
@@ -17343,8 +17159,8 @@
   },
   {
    "id": "photocarte",
-   "date": "",
-   "title": "En 1854, le portrait en photo devient bien moins cher",
+   "date": "1854",
+   "title": "Le portrait en photo devient bien moins cher",
    "text": "Le photographe Disdéri fait tenir plusieurs portraits sur une seule plaque, au format carte de visite. Celui de Napoléon III se vend par centaines à Paris.",
    "url": "https://essentiels.bnf.fr/fr/arts/photographie/a54366d7-c938-42a6-87a1-3a0c68b346fb-procedes-photographiques-hier-et-aujourd-hui/article/83dece68-ee43-4aed-8d9d-042c39baf2f0-portrait-carte-de-visite",
    "theme": "arts",
@@ -24462,7 +24278,7 @@
   },
   {
    "id": "florins",
-   "date": "",
+   "date": "1626",
    "title": "New York : Manhattan achetée pour soixante florins",
    "text": "En 1626, les Hollandais obtiennent l'île des Amérindiens contre quelques étoffes et soixante florins. La ville s'appelle d'abord la Nouvelle-Amsterdam.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/4112b1e4-381b-48a1-93a8-9bb29465a412-echecs-hollandais-en-amerique",
@@ -24480,7 +24296,8 @@
   },
   {
    "id": "urville",
-   "date": "",
+   "date": "1842",
+   "day": "05-08",
    "title": "Il revient de l'Antarctique et meurt dans un train",
    "text": "Dumont d'Urville survit à trois longs voyages en mer. Il meurt avec sa famille à Meudon, le 8 mai 1842, dans un accident de chemin de fer.",
    "url": "https://essentiels.bnf.fr/fr/histoire/19e-siecle/c3f9f946-1d01-4ebd-bcb1-ba8b0a6f31d5-visages-et-images-exploration-19e-siecle/article/f110b253-c5fd-434d-8ecb-a35eeca0db83-jules-dumont-urville-en-oceanie",
@@ -24498,8 +24315,9 @@
   },
   {
    "id": "quilles",
-   "date": "",
-   "title": "En 1369, le roi interdit les quilles et les billes",
+   "date": "1369",
+   "day": "04-03",
+   "title": "Le roi interdit les quilles et les billes",
    "text": "Charles V veut interdire tous les jeux dans son royaume : les dés, les quilles, les palets, la soule, les billes et même le jeu de paume.",
    "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/ba641a7c-587a-435c-83f6-ed504296bc69-jeux-princes-jeux-vilains/article/1a792ec7-768d-433c-843a-86262914fdc2-jeux-et-societes-moyen-age",
    "theme": "histoire",
@@ -24516,7 +24334,7 @@
   },
   {
    "id": "onzejours",
-   "date": "",
+   "date": "1865",
    "title": "Lincoln est assassiné : Paris l'apprend onze jours après",
    "text": "En avril 1865, la nouvelle traverse l'océan en bateau. Un an plus tard, un câble télégraphique relie l'Amérique à l'Europe, et tout va bien plus vite.",
    "url": "https://essentiels.bnf.fr/fr/societe/medias/b301c6f3-73f9-4882-81c8-5b81d897a876-gazette-internet/article/8c441c75-52a7-45ae-b980-542e343d07c4-agence-havas-ancetre-afp",
@@ -24534,8 +24352,9 @@
   },
   {
    "id": "imprimerie",
-   "date": "",
-   "title": "En 1535, François Ier interdit d'imprimer des livres",
+   "date": "1535",
+   "day": "01-13",
+   "title": "François Ier interdit d'imprimer des livres",
    "text": "Le 13 janvier, après l'affaire des Placards, le roi défend d'imprimer le moindre livre. Il annule sa décision quelques jours plus tard, mais garde la censure.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/ccf48dc0-ff3c-4432-9b57-7e838f7a6721-francois-ier-entre-pouvoir-et-image/article/cdbda9aa-961a-4f62-97e3-af045f10b571-ordonnance-montpellier",
    "theme": "histoire",
@@ -24552,7 +24371,8 @@
   },
   {
    "id": "journaux",
-   "date": "",
+   "date": "1800",
+   "day": "01-17",
    "title": "D'un seul décret, Bonaparte supprime 50 journaux",
    "text": "Le 17 janvier 1800, le Premier Consul fait taire presque toute la presse de Paris. Il ne laisse vivre que 13 journaux.",
    "url": "https://essentiels.bnf.fr/fr/societe/medias/b301c6f3-73f9-4882-81c8-5b81d897a876-gazette-internet/article/04d254e3-feed-436b-8a54-0564f764be87-liberte-la-presse-travers-siecles",
@@ -24570,8 +24390,8 @@
   },
   {
    "id": "sceau",
-   "date": "",
-   "title": "En France, on signe de son nom depuis 1554",
+   "date": "1554",
+   "title": "En France, on signe désormais de son nom",
    "text": "Avant, un sceau de cire suffisait pour valider un acte. Longtemps après, des artisans signent encore d'un dessin plutôt que de leur nom.",
    "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/38b980c2-9165-4265-8377-660ba1a87c1a-societe-feodale-10e-13e-siecles/article/06455a05-2bb9-4ba9-b81b-d0502a7e0c8c-signes-identite-et-noms-famille-moyen-age",
    "theme": "histoire",
@@ -24588,7 +24408,7 @@
   },
   {
    "id": "rancon",
-   "date": "",
+   "date": "1360",
    "title": "Le franc est né pour payer la rançon d'un roi",
    "text": "Jean II le Bon est prisonnier des Anglais, qui réclament 3 millions d'écus, soit 12,5 tonnes d'or. Le franc est créé en décembre 1360, à son retour.",
    "url": "https://essentiels.bnf.fr/fr/societe/economie/b5ea6c1b-57ed-4d55-b6ea-cad52a6938a9-franc/article/a409a9a4-51a2-4d44-bbc9-f95203ae1807-naissance-franc",
@@ -24607,7 +24427,7 @@
   {
    "id": "lepreux",
    "date": "",
-   "title": "Au Moyen Âge, de fausses funérailles pour les lépreux",
+   "title": "Au Moyen Âge, parfois, de fausses funérailles de lépreux",
    "text": "C'était une cérémonie : le malade allait à l'église sur un brancard, sous un drap de mort. Il repartait avec des gants, une écuelle et une clochette.",
    "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/38b980c2-9165-4265-8377-660ba1a87c1a-societe-feodale-10e-13e-siecles/article/601c171e-509f-4129-ba1f-ab5781270e6d-famines-et-epidemies",
    "theme": "histoire",
@@ -24624,7 +24444,7 @@
   },
   {
    "id": "groslot",
-   "date": "",
+   "date": "1681",
    "title": "Louis XIV gagne le gros lot de la loterie",
    "text": "En 1681, le roi remporte 100 000 francs à la loterie de Mme de Montespan. Il les remet en jeu pour ceux qui n'ont rien gagné.",
    "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/ba641a7c-587a-435c-83f6-ed504296bc69-jeux-princes-jeux-vilains/article/c41a1fa6-e2f4-49b1-8f7c-a3aa4d80a1f7-invention-la-loterie-royale",
@@ -24678,7 +24498,7 @@
   },
   {
    "id": "ebouriffe",
-   "date": "",
+   "date": "1844",
    "title": "Ce livre pour enfants était un cadeau de Noël",
    "text": "En 1844, le médecin allemand Heinrich Hoffmann dessine un cahier pour son fils de trois ans. Publié en 1845, « Pierre l'Ébouriffé » devient un classique.",
    "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/formes-et-usages-des-livres/62fa68d3-7712-4453-af25-6f555c56ac7a-livres-pour-enfants/article/4ad246fb-bcc6-4e1f-8dfe-d9ef2a73af87-livres-pour-bebes",
@@ -24768,7 +24588,7 @@
   },
   {
    "id": "torres",
-   "date": "",
+   "date": "1606",
    "title": "Un détroit d'Australie resté secret 150 ans",
    "text": "L'Espagnol Torres passe entre l'Australie et la Nouvelle-Guinée en 1606. Son rapport reste caché dans les archives de Manille jusqu'en 1762.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/f8a888d3-8cb8-4a70-ac17-93dd9c676ebb-decouverte-australie",
@@ -24804,7 +24624,7 @@
   },
   {
    "id": "longitude",
-   "date": "",
+   "date": "1714",
    "title": "20 000 livres à qui saura où est le bateau",
    "text": "En 1714, les marins ne savent pas calculer leur longitude. L'Angleterre promet une fortune, et des horloges très précises donneront la solution.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/493044be-6f34-4246-9814-d5582d233094-ameliorations-techniques-dans-marine-18e-siecle",
@@ -24840,7 +24660,8 @@
   },
   {
    "id": "shahjahan",
-   "date": "",
+   "date": "1658",
+   "day": "06-08",
    "title": "L'empereur du Taj Mahal finit prisonnier de son fils",
    "text": "En 1658, Aurangzeb prend le fort d'Agra et y enferme son père, Shah Jahan. Le vieil empereur y reste captif jusqu'à sa mort, en 1666.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/37cc9ac6-b8d0-43fb-9b8e-b3f993442d0f-inde-moghole/article/5d287ade-b39c-42dd-9369-1cac0cde8097-jahangir-et-shah-jahan-1605-1658",
@@ -24858,7 +24679,7 @@
   },
   {
    "id": "poeme",
-   "date": "",
+   "date": "1948",
    "title": "Championne olympique grâce à un poème",
    "text": "En 1948, les Jeux ont encore des concours d'art. La Finlandaise Aale Tynni est la seule femme à y avoir gagné l'or. Ces épreuves s'arrêtent ensuite.",
    "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/article/55b1c4f6-7ac8-4fee-bc27-f3cdf1c074f7-pentathlon-muses",
@@ -24894,8 +24715,8 @@
   },
   {
    "id": "baleiniers",
-   "date": "",
-   "title": "En 1684, 264 navires hollandais chassent la baleine",
+   "date": "1684",
+   "title": "264 navires hollandais chassent la baleine",
    "text": "C'est l'année record. La graisse est fondue sur place, au Spitzberg, au Groenland et sur l'île Jan Mayen.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/a5d9a442-f6c1-458b-9070-e8006a596c27-europe-hors-europe-17e-18e-siecles/article/036cfd24-e3ca-438d-b8d5-fde27eaa3f13-marins-eaux-froides",
    "theme": "histoire",
@@ -24912,8 +24733,8 @@
   },
   {
    "id": "atlas",
-   "date": "",
-   "title": "Vers 1375, une carte du monde de trois mètres",
+   "date": "Vers 1375",
+   "title": "Une carte du monde de trois mètres",
    "text": "L'Atlas catalan est peint sur six feuilles de parchemin. En 1380, il est déjà dans la bibliothèque du roi de France, au Louvre.",
    "url": "https://essentiels.bnf.fr/fr/sciences/la-terre-et-la-mer/b5a6b0cb-a51b-43f8-972a-83d7fd296e77-representer-terre-avant-16e-siecle/article/ade6953c-716d-4ca3-b1a8-f4d7a46e678d-atlas-catalan",
    "theme": "geographie",
@@ -24930,7 +24751,7 @@
   },
   {
    "id": "urnes",
-   "date": "",
+   "date": "1907",
    "title": "Des voix enfermées cent ans sous l'Opéra de Paris",
    "text": "En 1907, des disques de grands chanteurs sont mis dans des urnes, à ouvrir un siècle plus tard. Sorti en 2008, le premier est en excellent état.",
    "url": "https://essentiels.bnf.fr/fr/arts/musique/9051e019-cb54-42d5-8acf-53b036943b8a-voix-ensevelies-l-opera/article/256d3a35-b6c6-4bc4-a68c-682fe7fe782b-1907-2008-long-sommeil-urnes-lopera",
@@ -24985,8 +24806,8 @@
   {
    "id": "quarante",
    "date": "",
-   "title": "Au tennis, 40 est un 45 raccourci",
-   "text": "Les points viennent du jeu de paume et valent chacun 15 : 15, 30, 45, puis le jeu. À force de parler vite, 45 est devenu 40.",
+   "title": "Au tennis, 40 est sans doute un 45 raccourci",
+   "text": "Les points viennent du jeu de paume et valent chacun 15 : 15, 30, 45, puis le jeu. À force de parler vite, 45 serait devenu 40.",
    "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/article/86775553-ba29-4e03-839d-4a2d5bf04739-jeu-paume-roi-jeux",
    "theme": "sport",
    "photo": "Raquette de tennis",
@@ -25020,7 +24841,7 @@
   },
   {
    "id": "cable",
-   "date": "",
+   "date": "1866",
    "title": "Le navire géant qui a relié l'Europe à l'Amérique",
    "text": "Long de près de 300 mètres, le « Great Eastern » était fait pour des voyageurs. Il a posé le câble télégraphique ouvert en 1866.",
    "url": "https://essentiels.bnf.fr/fr/societe/environnement/9fcf6cc8-5998-4ce7-9de8-7dee05f324b6-homme-et-mer/article/18012c25-d4ce-41da-99a9-6cb56a24b14b-revelation-merveilles-la-mer",
@@ -25038,8 +24859,8 @@
   },
   {
    "id": "septcites",
-   "date": "",
-   "title": "On a cherché jusqu'en 1752 une île qui n'existe pas",
+   "date": "1752",
+   "title": "On cherche encore une île qui n'existe pas",
    "text": "Selon la légende, sept évêques portugais s'étaient installés au Moyen Âge sur l'île des Sept-Cités, dans l'Atlantique. Personne ne l'a trouvée.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/f9591d79-5dbc-4a7c-bf81-adb808b32779-vers-nouveaux-horizons-15e-16e-siecles/article/d43681c7-14b9-418c-bc99-2dec72d425e7-christophe-colomb-amiral-la-mer-oceane",
    "theme": "geographie",
@@ -25074,7 +24895,7 @@
   },
   {
    "id": "devin",
-   "date": "",
+   "date": "1752",
    "title": "Le philosophe Rousseau a aussi écrit un opéra",
    "text": "« Le Devin du village » est composé en trois semaines, en 1752, et joué devant Louis XV. L'Opéra de Paris le reprend pendant soixante ans.",
    "url": "https://essentiels.bnf.fr/fr/arts/musique/0bd2a412-50c6-4e05-87e6-550036a7a88a-baroque-et-classicisme-en-musique/article/6a493ac6-278e-454d-982f-a43837690646-devin-village",
@@ -25128,8 +24949,8 @@
   },
   {
    "id": "faisan",
-   "date": "",
-   "title": "À Lille en 1454, un banquet avec des spectateurs",
+   "date": "1454",
+   "title": "À Lille, un banquet avec des spectateurs",
    "text": "Pendant le banquet du Faisan, des acteurs jouent l'histoire de Jason entre les plats. Sur les tables, il y a des villes et des châteaux en miniature.",
    "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/c801e491-2d9c-4ded-8f66-1f15f54aa7b7-vie-quotidienne-moyen-age/article/c9b376db-63c5-45a1-96ea-8c316a4b7280-festins-et-banquets",
    "theme": "histoire",
@@ -25200,7 +25021,7 @@
   },
   {
    "id": "gardes",
-   "date": "",
+   "date": "1506",
    "title": "La plus vieille armée du monde est aussi la plus petite",
    "text": "La Garde suisse protège le Vatican depuis 1506. Pour y entrer, il faut être un homme suisse et catholique, âgé de 19 à 30 ans.",
    "url": "https://www.guinnessworldrecords.com/news/2023/6/the-secrets-of-the-oldest-army-in-the-world-753619",
@@ -25218,7 +25039,8 @@
   },
   {
    "id": "bouteille",
-   "date": "",
+   "date": "1886",
+   "day": "06-12",
    "title": "Une bouteille à la mer retrouvée 132 ans après",
    "text": "Jetée d'un bateau allemand le 12 juin 1886, elle est ramassée sur une plage d'Australie. Le message demande de prévenir le consulat d'Allemagne.",
    "url": "https://www.guinnessworldrecords.com/news/2018/3/worlds-oldest-message-in-a-bottle-confirmed-132-years-after-being-thrown-overb-517329",
@@ -25272,7 +25094,7 @@
   },
   {
    "id": "drake",
-   "date": "",
+   "date": "2019",
    "title": "Six hommes rament du Chili à l'Antarctique",
    "text": "En décembre 2019, ils traversent le passage de Drake, l'une des mers les plus dures du monde. Il leur faut un peu plus de douze jours.",
    "url": "https://www.guinnessworldrecords.com/news/2019/12/impossible-row-team-achieve-first-ever-row-across-the-drake-passage-604720",
@@ -25287,24 +25109,6 @@
     "human-powered crossing"
    ],
    "more": "Passage de Drake"
-  },
-  {
-   "id": "mangetout",
-   "date": "",
-   "title": "« Monsieur Mangetout » a mangé un avion",
-   "text": "Le Français Michel Lotito met deux ans à avaler un petit Cessna, découpé en morceaux. Il a aussi mangé 18 vélos. À ne surtout pas imiter !",
-   "url": "https://www.guinnessworldrecords.com/news/2022/10/the-man-who-ate-metal-monsieur-mangetouts-strange-diet-722640",
-   "theme": "arts",
-   "photo": "Cessna 150",
-   "source": {
-    "name": "Guinness World Records",
-    "language": "en"
-   },
-   "quote": [
-    "ate an entire Cessna 150 airplane",
-    "had eaten 18 bicycles"
-   ],
-   "more": "Michel Lotito"
   },
   {
    "id": "pot",
@@ -25344,7 +25148,8 @@
   },
   {
    "id": "globetrotters",
-   "date": "",
+   "date": "1948",
+   "day": "02-19",
    "title": "Basket : les Globetrotters battent les champions blancs",
    "text": "Le 19 février 1948, les meilleures ligues sont encore interdites aux Noirs. L'équipe de Harlem bat les Lakers 61 à 59, au dernier tir.",
    "url": "https://www.guinnessworldrecords.com/news/2023/10/how-harlem-globetrotters-fought-back-against-segregation-to-become-basketball-leg-759934",
@@ -25362,7 +25167,8 @@
   },
   {
    "id": "etoilemickey",
-   "date": "",
+   "date": "1978",
+   "day": "11-13",
    "title": "Mickey a son étoile sur le trottoir d'Hollywood",
    "text": "Il la reçoit le 13 novembre 1978, pour ses 50 ans. C'est le premier personnage imaginaire à avoir cet honneur.",
    "url": "https://www.guinnessworldrecords.com/news/2023/11/how-mickey-mouse-made-history-as-first-cartoon-on-hollywood-walk-of-fame-761235",
@@ -25380,7 +25186,7 @@
   },
   {
    "id": "tournoi",
-   "date": "",
+   "date": "1179",
    "title": "3 000 chevaliers au même tournoi, près de Paris",
    "text": "Il a lieu en 1179 à Lagny-sur-Marne, en l'honneur du jeune roi Philippe Auguste. Disneyland Paris occupe aujourd'hui une partie des champs.",
    "url": "https://www.guinnessworldrecords.com/news/2023/11/the-unique-story-of-the-largest-medieval-tournament-ever-760768",
@@ -25434,7 +25240,7 @@
   },
   {
    "id": "oneill",
-   "date": "",
+   "date": "2022",
    "title": "Football : deux buts dans un match, à 109 jours d'écart",
    "text": "En décembre 2022, des supporters envahissent le terrain à Melbourne et tout s'arrête. Aiden O'Neill marque encore à la reprise, en avril.",
    "url": "https://www.guinnessworldrecords.com/news/2023/4/footballer-scores-record-breaking-goal-after-pitch-invasion-stops-match-744802",
@@ -25452,7 +25258,7 @@
   },
   {
    "id": "braqueur",
-   "date": "",
+   "date": "2003",
    "title": "États-Unis : à 91 ans, il braque une banque",
    "text": "En 2003, J. L. Rountree tend au guichet une enveloppe marquée « vol ». La caissière lui demande deux fois s'il plaisante. Il est vite arrêté.",
    "url": "https://www.guinnessworldrecords.com/news/2023/4/i-decided-i-would-get-even-the-oldest-convicted-bank-robber-was-in-his-90s-744096",
@@ -25470,7 +25276,7 @@
   },
   {
    "id": "colis",
-   "date": "",
+   "date": "1913",
    "title": "Aux États-Unis, on a envoyé des bébés par la poste",
    "text": "En 1913, rien ne l'interdit. Des parents confient leur fils au facteur, avec 15 cents de timbres : il l'amène chez ses grands-parents, tout près.",
    "url": "https://www.guinnessworldrecords.com/news/2023/4/mail-order-babies-the-bizarre-history-behind-mailing-kids-744257",
@@ -25488,9 +25294,9 @@
   },
   {
    "id": "intrus",
-   "date": "",
+   "date": "1838",
    "title": "À 14 ans, il s'introduit chez la reine Victoria",
-   "text": "Déguisé en ramoneur, Edward Jones entre au palais de Buckingham. En 1838, on l'arrête avec des sous-vêtements de la reine dans son pantalon.",
+   "text": "Déguisé en ramoneur, Edward Jones entre au palais de Buckingham. On l'arrête en 1838.",
    "url": "https://www.guinnessworldrecords.com/news/2023/5/bizarre-story-of-boy-who-broke-a-record-by-stealing-the-queens-underwear",
    "theme": "histoire",
    "photo": "Palais de Buckingham",
@@ -25506,7 +25312,7 @@
   },
   {
    "id": "heritier",
-   "date": "",
+   "date": "1952",
    "title": "Royaume-Uni : 70 ans d'attente pour devenir roi",
    "text": "Charles III devient le premier héritier du trône à trois ans, en 1952. Il attend 70 ans et 214 jours, un record dans son pays.",
    "url": "https://www.guinnessworldrecords.com/news/2023/5/no-one-in-history-has-waited-for-the-throne-longer-than-king-charles-iii-746548",
@@ -25524,7 +25330,8 @@
   },
   {
    "id": "ascenseur",
-   "date": "",
+   "date": "1945",
+   "day": "07-28",
    "title": "New York : elle survit à 75 étages de chute",
    "text": "Le 28 juillet 1945, un avion percute l'Empire State Building. L'ascenseur de Betty Lou Oliver tombe d'environ 300 mètres jusqu'au sous-sol.",
    "url": "https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670",
@@ -25542,7 +25349,7 @@
   },
   {
    "id": "tish",
-   "date": "",
+   "date": "1956",
    "title": "Un poisson rouge gagné à la foire a vécu 43 ans",
    "text": "Tish est gagné en 1956, en Angleterre. En vieillissant, ses écailles passent de l'orange à l'argenté. Il meurt en 1999.",
    "url": "https://www.guinnessworldrecords.com/news/2023/8/oldest-goldfish-ever-lived-so-long-his-scales-turned-silver-756781",
@@ -25560,8 +25367,8 @@
   },
   {
    "id": "valentino",
-   "date": "",
-   "title": "À Hollywood, un mariage qui dure 20 minutes",
+   "date": "1919",
+   "title": "À Hollywood, un couple se sépare le soir des noces",
    "text": "En 1919, l'actrice Jean Acker épouse Rudolph Valentino, regrette aussitôt et s'enferme dans la chambre. Il frappe à la porte, puis rentre chez lui.",
    "url": "https://www.guinnessworldrecords.com/news/2024/01/why-hollywoods-shortest-ever-marriage-was-doomed-to-fail-after-just-20-minutes-763763",
    "theme": "arts",
@@ -25571,15 +25378,15 @@
     "language": "en"
    },
    "quote": [
-    "she locked herself in the suite",
+    "Acker did not let him inside",
     "knocking for 20 minutes"
    ],
    "more": "Rudolph Valentino"
   },
   {
    "id": "barnum",
-   "date": "",
-   "title": "En 1855, un concours de beauté par photos",
+   "date": "1855",
+   "title": "Un concours de beauté par photos",
    "text": "Les Américaines refusent de défiler devant le public de Barnum. Il leur propose alors d'envoyer un portrait, et les visiteurs votent.",
    "url": "https://www.guinnessworldrecords.com/news/2024/05/how-barnum-convinced-victorian-women-to-enter-first-beauty-pageant-with-instagra-769226",
    "theme": "histoire",
@@ -25596,7 +25403,7 @@
   },
   {
    "id": "fer",
-   "date": "",
+   "date": "1971",
    "title": "Un astronaute a joué au golf sur la Lune",
    "text": "En 1971, Alan Shepard fixe une tête de club sur un outil pour ramasser le sol. D'après les images, sa balle n'a fait qu'environ 36 mètres.",
    "url": "https://www.guinnessworldrecords.com/news/2024/11/how-oldest-person-to-walk-on-the-moon-sparked-50-year-mystery-with-famous-golf-swing",
@@ -25614,7 +25421,7 @@
   },
   {
    "id": "javelot",
-   "date": "",
+   "date": "1984",
    "title": "Un lancer trop long a fait changer le javelot",
    "text": "En 1984, l'Allemand Uwe Hohn le lance à 104,8 mètres. Deux ans après, le javelot est modifié pour voler moins loin et protéger le public.",
    "url": "https://www.guinnessworldrecords.com/news/2024/8/why-jan-zeleznys-javelin-world-record-remains-unbroken-nearly-30-years-on",
@@ -25632,7 +25439,7 @@
   },
   {
    "id": "fangio",
-   "date": "",
+   "date": "Années 1950",
    "title": "Formule 1 : Fangio battait des pilotes bien plus jeunes",
    "text": "Ses rivaux, qui auraient pu être ses fils, l'appelaient « le Vieux ». Il est pourtant cinq fois champion du monde dans les années 1950.",
    "url": "https://www.guinnessworldrecords.com/news/2015/8/60/1957-oldest-ever-f1-world-champion-393024",
@@ -25668,7 +25475,7 @@
   },
   {
    "id": "aquarium",
-   "date": "",
+   "date": "Années 1830",
    "title": "L'aquarium en verre a été inventé pour une pieuvre",
    "text": "Dans les années 1830, Jeanne Villepreux-Power étudie l'argonaute, une pieuvre qui fabrique sa coquille. Il lui faut un bac pour l'observer.",
    "url": "https://www.nhm.ac.uk/discover/argonauts-worlds-weirdest-octopuses.html",
@@ -25704,7 +25511,7 @@
   },
   {
    "id": "pouce",
-   "date": "",
+   "date": "1878",
    "title": "La corne de ce dinosaure était en fait son pouce",
    "text": "En 1854, à Londres, l'iguanodon est sculpté avec une pointe sur le nez. En 1878, des squelettes trouvés en Belgique la remettent sur la main.",
    "url": "https://www.nhm.ac.uk/discover/crystal-palace-dinosaurs.html",
@@ -25740,7 +25547,7 @@
   },
   {
    "id": "nopcsa",
-   "date": "",
+   "date": "Vers 1900",
    "title": "Des dinosaures nains vivaient en Transylvanie",
    "text": "Vers 1900, le baron Nopcsa comprend que leurs petits os sont ceux d'adultes. Sur une île, ces géants étaient devenus plus petits.",
    "url": "https://www.nhm.ac.uk/discover/franz-nopcsa-the-dashing-baron-who-discovered-dwarf-dinosaurs.html",
@@ -25758,7 +25565,7 @@
   },
   {
    "id": "tunnel",
-   "date": "",
+   "date": "1881",
    "title": "En Californie, on passait en voiture dans un arbre",
    "text": "Un tunnel est creusé en 1881 dans un séquoia géant de Yosemite, pour les touristes. L'arbre tombe sous la neige en 1969.",
    "url": "https://www.nhm.ac.uk/discover/giant-sequoia-sequoiadendron-giganteum-worlds-biggest-tree.html",
@@ -25794,8 +25601,8 @@
   },
   {
    "id": "terrible",
-   "date": "",
-   "title": "Le mot « dinosaure » n'existe que depuis 1842",
+   "date": "1842",
+   "title": "Le mot « dinosaure » est inventé",
    "text": "C'est l'Anglais Richard Owen qui l'invente. On avait déjà trouvé plusieurs fossiles, sans savoir qu'ils étaient de la même famille.",
    "url": "https://www.nhm.ac.uk/discover/how-dinosaurs-got-their-name.html",
    "theme": "sciences",
@@ -25956,7 +25763,8 @@
   },
   {
    "id": "barwell",
-   "date": "",
+   "date": "1965",
+   "day": "12-24",
    "title": "Une météorite tombe sur un village la veille de Noël",
    "text": "Le 24 décembre 1965, à Barwell, en Angleterre, elle éclate au-dessus des maisons. Elle avait la taille d'une dinde et 4,5 milliards d'années.",
    "url": "https://www.nhm.ac.uk/discover/mystery-of-the-barwell-meteorite.html",
@@ -25974,7 +25782,7 @@
   },
   {
    "id": "rosace",
-   "date": "",
+   "date": "1995",
    "title": "Qui dessinait ces cercles au fond de la mer du Japon ?",
    "text": "Découvertes en 1995, ces rosaces de sable de deux mètres sont restées un mystère jusqu'en 2011. C'est un petit poisson-globe qui les fait.",
    "url": "https://www.nhm.ac.uk/discover/pufferfish-underwater-balloon-of-death.html",
@@ -26010,8 +25818,8 @@
   },
   {
    "id": "lunebleue",
-   "date": "",
-   "title": "En 1883, un volcan a rendu la Lune bleue",
+   "date": "1883",
+   "title": "Un volcan rend la Lune bleue",
    "text": "L'éruption du Krakatoa, en Indonésie, envoie des cendres très haut dans l'air. Elles filtrent la lumière du Soleil, et la nuit, la Lune paraît bleue.",
    "url": "https://www.nhm.ac.uk/discover/the-1883-krakatau-eruption-a-year-of-blue-moons.html",
    "theme": "sciences",
@@ -26048,7 +25856,7 @@
    "id": "tenrec",
    "date": "",
    "title": "Ce « hérisson » est plutôt cousin de l'éléphant",
-   "text": "À Madagascar, le tenrec a des piquants comme un hérisson. Pourtant, leurs familles se sont séparées il y a 160 millions d'années.",
+   "text": "À Madagascar, le tenrec a des piquants comme un hérisson. Pourtant, il est plus proche des éléphants que des hérissons.",
    "url": "https://www.nhm.ac.uk/discover/the-weird-world-of-tenrecs.html",
    "theme": "nature",
    "photo": "Echinops telfairi",
@@ -26057,8 +25865,7 @@
     "language": "en"
    },
    "quote": [
-    "some 160 million years ago",
-    "more closely related to elephants"
+    "tenrecs are more closely related to elephants than they are to hedgehogs"
    ],
    "more": "Tenrecidae"
   },
@@ -26118,7 +25925,7 @@
   },
   {
    "id": "plage",
-   "date": "",
+   "date": "2013",
    "title": "Une tempête révèle des pas de 900 000 ans",
    "text": "En 2013, sur une plage d'Angleterre, la mer découvre des traces d'adultes et d'enfants. Ce sont les plus vieilles connues hors d'Afrique.",
    "url": "https://www.nhm.ac.uk/discover/the-oldest-human-footprints-in-europe.html",
@@ -26244,7 +26051,7 @@
   },
   {
    "id": "courrier",
-   "date": "",
+   "date": "Vers 1770",
    "title": "Des baleiniers expliquent pourquoi le courrier traîne",
    "text": "Vers 1770, les lettres d'Angleterre mettent deux semaines de trop. Les bateaux remontent le Gulf Stream ! Benjamin Franklin en fait tracer la carte.",
    "url": "https://oceanservice.noaa.gov/facts/bfranklin.html",
@@ -26262,7 +26069,7 @@
   },
   {
    "id": "mocha",
-   "date": "",
+   "date": "1839",
    "title": "Moby Dick a eu un vrai modèle : Mocha Dick",
    "text": "Ce cachalot blanc attaquait les baleiniers près de l'île Mocha, au Chili. L'écrivain Herman Melville avait lu son histoire en 1839.",
    "url": "https://oceanservice.noaa.gov/facts/mobydick.html",
@@ -26334,7 +26141,7 @@
   },
   {
    "id": "ligne",
-   "date": "",
+   "date": "1876",
    "title": "Une ligne sur la coque sauve des marins",
    "text": "Des bateaux trop chargés coulaient souvent. En 1876, l'Anglais Samuel Plimsoll obtient une loi : si la ligne passe sous l'eau, c'est trop lourd.",
    "url": "https://oceanservice.noaa.gov/facts/plimsoll-line.html",
@@ -26352,7 +26159,7 @@
   },
   {
    "id": "seaspeak",
-   "date": "",
+   "date": "1983",
    "title": "Les marins ont une langue à eux pour la radio",
    "text": "Créé en 1983, le « Seaspeak » est un anglais très simple, avec peu de mots. Un marin y dit « trois trois », et jamais « trente-trois ».",
    "url": "https://oceanservice.noaa.gov/facts/seaspeak.html",
@@ -26388,7 +26195,7 @@
   },
   {
    "id": "coquillages",
-   "date": "",
+   "date": "Vers 1695",
    "title": "En Floride, un fort en coquillages avale les boulets",
    "text": "Le Castillo de San Marcos, bâti vers 1695, est fait d'une roche de coquillages pleine de bulles. Les boulets s'y enfonçaient sans la casser.",
    "url": "https://oceanservice.noaa.gov/facts/coquina-tabby.html",
@@ -26406,7 +26213,7 @@
   },
   {
    "id": "prenoms",
-   "date": "",
+   "date": "1953",
    "title": "Longtemps, les ouragans n'ont porté que des noms de femmes",
    "text": "Les États-Unis commencent en 1953. Les prénoms d'hommes arrivent en 1979 dans l'Atlantique. Si un ouragan est trop meurtrier, on retire son nom.",
    "url": "https://oceanservice.noaa.gov/facts/storm-names.html",
@@ -26496,7 +26303,7 @@
   },
   {
    "id": "reviser",
-   "date": "",
+   "date": "1644",
    "title": "Enfant, Louis XIV apprend l'histoire avec des cartes",
    "text": "En 1644, Mazarin fait dessiner pour lui des jeux de cartes sur les rois de France, les reines, les fables et la géographie.",
    "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/ba641a7c-587a-435c-83f6-ed504296bc69-jeux-princes-jeux-vilains/article/dd133747-9f64-489b-bb07-74d7328e4f37-jeux-pedagogiques-la-periode-moderne",
@@ -26514,7 +26321,8 @@
   },
   {
    "id": "fauxscoop",
-   "date": "",
+   "date": "1927",
+   "day": "05-10",
    "title": "Un journal raconte un exploit qui n'a jamais eu lieu",
    "text": "Le 10 mai 1927, « La Presse » décrit l'arrivée de Nungesser et Coli à New York. Leur avion avait disparu. Le journal ne s'en remettra pas.",
    "url": "https://essentiels.bnf.fr/fr/societe/medias/2976bcba-5115-409a-8191-d1e925cfea5a-genres-presse-presses-genre/article/6aec2f2d-0cca-438f-aeab-becfe3b43963-sport-dans-presse",
@@ -26532,8 +26340,8 @@
   },
   {
    "id": "bille",
-   "date": "",
-   "title": "À l'école, le stylo à bille n'est permis qu'en 1965",
+   "date": "1965",
+   "title": "Le stylo à bille est enfin permis à l'école",
    "text": "Avant, les élèves français devaient écrire à la plume et à l'encre. En 1972, le stylo à bille devient même conseillé.",
    "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/ecriture-un-code/8b5b74fe-0bc3-4909-af7c-0531a75d8821-apprendre-et-transmettre-ecriture/article/217225cb-ee58-41f0-ab84-d26e0cdd7daf-apprendre-lecture-et-ecriture-dans-histoire",
    "theme": "histoire",
@@ -26550,7 +26358,7 @@
   },
   {
    "id": "poireroi",
-   "date": "",
+   "date": "1834",
    "title": "Un journal imprime sa condamnation en forme de poire",
    "text": "En 1834, la justice punit le dessinateur Philipon, qui avait changé la tête du roi Louis-Philippe en poire. Il se moque encore en publiant le jugement.",
    "url": "https://essentiels.bnf.fr/fr/societe/medias/00b6e921-4288-469f-a4f1-1739f0f1d72e-image-dans-presse-dessins-photos-caricatures/article/ca9ce6b7-70cd-4a23-bc5f-8f9b5b02fe31-une-rapide-histoire-la-caricature",
@@ -26586,7 +26394,7 @@
   },
   {
    "id": "moluques",
-   "date": "",
+   "date": "1529",
    "title": "Le Portugal paie des îles qui étaient déjà à lui",
    "text": "En 1529, il donne 350 000 ducats à l'Espagne pour les Moluques, riches en épices. Personne ne savait prouver de quel côté de la ligne elles étaient.",
    "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/f9591d79-5dbc-4a7c-bf81-adb808b32779-vers-nouveaux-horizons-15e-16e-siecles/article/7d9c265b-2988-4cdf-995b-32f890dd21da-partages-monde",
@@ -26622,8 +26430,8 @@
   },
   {
    "id": "filigrane",
-   "date": "",
-   "title": "Le plus vieux filigrane connu date de 1282",
+   "date": "1282",
+   "title": "Le plus vieux filigrane connu",
    "text": "Ce dessin se voit en regardant le papier à la lumière. C'était la marque du fabricant. Il aide aussi à deviner l'âge d'un livre.",
    "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/formes-et-usages-des-livres/74c24a4a-ad1c-415e-918b-c8d336b4f3a6-supports-ecrit/article/702570fd-d2e6-4b26-a723-f9c04c2311ec-fabrication-manuelle-papier-occident-2",
    "theme": "arts",
@@ -26640,7 +26448,7 @@
   },
   {
    "id": "papes",
-   "date": "",
+   "date": "1409",
    "title": "Il y a eu trois papes en même temps",
    "text": "En 1409, il y a un pape à Rome et un autre venu d'Avignon. On en élit un troisième pour régler le problème, en vain. Tout s'arrange en 1417.",
    "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/0ca78c4f-42f0-4b81-866f-247b8f0d57a9-derniers-feux-moyen-age-14e-15e-siecles/article/3b2c4f13-3a5f-4264-a387-1c2620ffdac1-grand-schisme",
@@ -26658,7 +26466,8 @@
   },
   {
    "id": "veille",
-   "date": "",
+   "date": "1914",
+   "day": "08-02",
    "title": "Un soldat français meurt la veille de la guerre",
    "text": "Le caporal Peugeot est tué à Joncherey le 2 août 1914. L'Allemagne ne déclare la guerre à la France que le lendemain.",
    "url": "https://essentiels.bnf.fr/fr/histoire/20e-siecle/23183553-a0a4-44d8-b7f0-e6d6aec91db8-grande-guerre/article/70887dbe-008b-4bf1-b19d-59df2c08d5dd-gerer-morts",
@@ -26730,7 +26539,7 @@
   },
   {
    "id": "abonnes",
-   "date": "",
+   "date": "1844",
    "title": "Un roman à suivre fait gagner 20 000 abonnés",
    "text": "En 1844, un journal français n'en a que 3 600. Il publie « Le Juif errant » d'Eugène Sue, un morceau par jour, et le succès est énorme.",
    "url": "https://essentiels.bnf.fr/fr/societe/medias/2976bcba-5115-409a-8191-d1e925cfea5a-genres-presse-presses-genre/article/b155df10-bed2-4028-9338-643caad66f93-roman-feuilleton-fait-divers",
@@ -26766,7 +26575,7 @@
   },
   {
    "id": "voltairefiche",
-   "date": "",
+   "date": "Vers 1750",
    "title": "La police avait une fiche sur Voltaire",
    "text": "Vers 1750, un inspecteur de Paris surveille les écrivains. Il remplit 501 fiches, où il note même à quoi ils ressemblent.",
    "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/histoire-du-livre-occidental/efbeed25-e194-437d-ac46-ee9254f2d014-livre-epoque-moderne-16e-18e-siecles/article/3fb67167-0300-400d-81c0-3dce8cff24d6-censure-livres-et-son-contournement-18e-siecle",
@@ -26874,7 +26683,7 @@
   },
   {
    "id": "palmanova",
-   "date": "",
+   "date": "1593",
    "title": "Palmanova, une ville italienne en forme d'étoile",
    "text": "Venise a fondé en 1593 cette forteresse à neuf pointes, pour se protéger de ses ennemis. Elle n'a jamais connu de bataille : en 1797, Napoléon l'a prise sans combattre.",
    "url": "https://science.nasa.gov/earth/earth-observatory/palmanova-italy-6328/",
@@ -26892,7 +26701,7 @@
   },
   {
    "id": "jakarta",
-   "date": "",
+   "date": "2022",
    "title": "Jakarta s'enfonce, l'Indonésie bâtit une autre capitale",
    "text": "Par endroits, le sol de Jakarta descend de 15 cm par an, et 40 % de la ville est sous le niveau de la mer. En 2022, le chantier de Nusantara a commencé sur l'île de Bornéo.",
    "url": "https://science.nasa.gov/earth/earth-observatory/nusantara-a-new-capital-city-in-the-forest-152471/",
@@ -26928,7 +26737,7 @@
   },
   {
    "id": "lonar",
-   "date": "",
+   "date": "2020",
    "title": "En Inde, un lac vert devient rose en quelques jours",
    "text": "C'est arrivé au lac Lonar en juin 2020. Il remplit un cratère creusé par une météorite, il y a 35 000 à 50 000 ans.",
    "url": "https://science.nasa.gov/earth/earth-observatory/lonar-lake-tries-on-a-rosy-color-146859/",
@@ -27036,7 +26845,7 @@
   },
   {
    "id": "kumani",
-   "date": "",
+   "date": "2023",
    "title": "Dans la mer Caspienne, une île apparaît puis s'efface",
    "text": "En 2023, un volcan de boue a fait surgir une île de 400 mètres de large près de l'Azerbaïdjan. Fin 2024, la mer l'avait presque effacée. Cela arrive depuis 1861.",
    "url": "https://science.nasa.gov/earth/earth-observatory/satellites-spot-a-ghost-island-153799/",
@@ -27054,7 +26863,7 @@
   },
   {
    "id": "zalzala",
-   "date": "",
+   "date": "2013",
    "title": "Au Pakistan, un séisme a fait sortir une île de la mer",
    "text": "En septembre 2013, la secousse a réveillé un volcan de boue. L'île, haute de 20 mètres, a reçu le nom de « montagne du séisme ». Les vagues l'ont effacée en quelques années.",
    "url": "https://science.nasa.gov/earth/earth-observatory/the-sea-takes-back-a-baby-island-145265/",
@@ -27198,7 +27007,7 @@
   },
   {
    "id": "epecuen",
-   "date": "",
+   "date": "1985",
    "title": "Une ville argentine noyée ressort de l'eau",
    "text": "En 1985, un lac salé a rompu sa digue et noyé Epecuén, jusqu'à 10 mètres de profondeur. L'eau a ensuite baissé. En 2013, les ruines couvertes de sel étaient à l'air libre.",
    "url": "https://science.nasa.gov/earth/earth-observatory/city-lost-epecuen-argentina-81976/",
@@ -27270,7 +27079,7 @@
   },
   {
    "id": "zuiderzee",
-   "date": "",
+   "date": "1932",
    "title": "Les Pays-Bas ont changé une baie de mer en lac",
    "text": "En 1932, une digue de 32 km a coupé le Zuiderzee de la mer. L'eau est devenue douce, et une partie a été asséchée : environ 1 620 km² de terres gagnées.",
    "url": "https://science.nasa.gov/earth/earth-observatory/zuiderzee-works-148799/",
@@ -27360,7 +27169,7 @@
   },
   {
    "id": "terrepoire",
-   "date": "",
+   "date": "1498",
    "title": "Christophe Colomb a imaginé la Terre en forme de poire",
    "text": "En 1498, près de l'Orénoque, il croit approcher du paradis terrestre. Il le place sur la partie la plus haute de la poire, hors d'atteinte des hommes.",
    "url": "https://essentiels.bnf.fr/fr/sciences/la-terre-et-la-mer/de89d363-a96b-43d7-82b2-2aeedd41ecf3-cartes-outils-geographe/article/b1cb875d-d6f4-4ec9-ac6e-15a1e579cea3-dans-imaginaire-cartes",
@@ -27378,7 +27187,7 @@
   },
   {
    "id": "pickles",
-   "date": "",
+   "date": "1966",
    "title": "Football : un chien retrouve la Coupe du monde volée",
    "text": "En mars 1966, le trophée disparaît d'une exposition à Londres. Pickles le découvre pendant sa promenade, emballé dans du papier journal. Il gagne une médaille et un an de nourriture.",
    "url": "https://inside.fifa.com/en/news/pickles-and-the-stolen-world-cup-2771152",
@@ -27396,7 +27205,7 @@
   },
   {
    "id": "feurouge",
-   "date": "",
+   "date": "1966",
    "title": "Les cartons jaune et rouge viennent d'un feu tricolore",
    "text": "Après un match très confus en 1966, l'arbitre anglais Ken Aston cherchait un signal clair pour tous. L'idée lui est venue devant un feu, à Londres. On s'en sert depuis 1970.",
    "url": "https://inside.fifa.com/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820",
@@ -27414,8 +27223,8 @@
   },
   {
    "id": "bichien",
-   "date": "",
-   "title": "Coupe du monde 1962 : un chien s'invite sur le terrain",
+   "date": "1962",
+   "title": "Coupe du monde : un chien s'invite sur le terrain",
    "text": "L'Anglais Jimmy Greaves l'attrape à quatre pattes, et le chien fait pipi sur son maillot. Le Brésilien Garrincha le gagne ensuite à une tombola et l'emmène chez lui.",
    "url": "https://inside.fifa.com/tournaments/mens/worldcup/1962chile/news/the-pitch-invader-who-upstaged-garrincha-2812553",
    "theme": "sport",
@@ -27432,7 +27241,7 @@
   },
   {
    "id": "deuxballons",
-   "date": "",
+   "date": "1930",
    "title": "La première finale de Coupe du monde a eu deux ballons",
    "text": "En 1930, l'Argentine et l'Uruguay voulaient chacun jouer avec le leur. L'arbitre a tranché : un ballon par mi-temps. L'Uruguay a gagné 4 à 2.",
    "url": "https://inside.fifa.com/news/world-first-for-uruguay-2053846",
@@ -27449,26 +27258,8 @@
    "more": "Finale de la Coupe du monde de football 1930"
   },
   {
-   "id": "chloroforme",
-   "date": "",
-   "title": "Un soigneur assommé par son propre produit en plein match",
-   "text": "En demi-finale de la Coupe du monde 1930, l'Américain Jack Coll fait tomber sa trousse et casse un flacon de chloroforme. C'est lui qu'il faut porter hors du terrain.",
-   "url": "https://inside.fifa.com/tournaments/mens/worldcup/1930uruguay/news/centenario-celebrations-set-the-tone-2803168",
-   "theme": "sport",
-   "photo": "Stade Centenario",
-   "source": {
-    "name": "la FIFA, la fédération internationale de football",
-    "language": "en"
-   },
-   "quote": [
-    "dropped his medical bag",
-    "required carrying from the field"
-   ],
-   "more": "Coupe du monde de football 1930"
-  },
-  {
    "id": "gestido",
-   "date": "",
+   "date": "1930",
    "title": "Un frère champion du monde, l'autre président du pays",
    "text": "Álvaro Gestido gagne la Coupe du monde de football avec l'Uruguay en 1930. Son frère aîné Óscar, qui regardait le match, devient plus tard président.",
    "url": "https://inside.fifa.com/tournaments/mens/worldcup/1930uruguay/news/uruguay-1930-in-numbers-2865046",
@@ -27486,7 +27277,7 @@
   },
   {
    "id": "wembley",
-   "date": "",
+   "date": "1923",
    "title": "Un cheval sauve la première finale jouée à Wembley",
    "text": "En 1923, la foule déborde sur la pelouse : plus de 126 000 personnes. Billie, un cheval de la police, aide à la repousser. Le match commence avec 45 minutes de retard.",
    "url": "https://inside.fifa.com/news/london-s-football-history-wembley-stadium-2903938",
@@ -27522,7 +27313,7 @@
   },
   {
    "id": "degagement",
-   "date": "",
+   "date": "2021",
    "title": "Football : un but marqué de 96 mètres, par le gardien",
    "text": "En janvier 2021, l'Anglais Tom King dégage depuis ses six mètres. Le vent pousse le ballon, qui file dans le but d'en face.",
    "url": "https://www.guinnessworldrecords.com/news/2021/1/british-goalkeeper-tom-king-breaks-record-for-longest-football-goal-646285",
@@ -27540,7 +27331,7 @@
   },
   {
    "id": "carres",
-   "date": "",
+   "date": "1976",
    "title": "Saint-Étienne a racheté les poteaux de sa défaite",
    "text": "En 1976, les Verts perdent la finale européenne à Glasgow après avoir touché deux fois des poteaux carrés. En 2013, ces poteaux sont achetés pour le musée du club.",
    "url": "https://www.asse.fr/fr/actualites/les-poteaux-etaient-carres-ac38687",
@@ -27558,7 +27349,7 @@
   },
   {
    "id": "panthere",
-   "date": "",
+   "date": "1967",
    "title": "La panthère de Saint-Étienne vient de timbres du Mali",
    "text": "Le club cherchait un logo pour saluer son buteur malien Salif Keïta, arrivé en 1967. Un proche a remarqué des panthères noires sur des timbres, à la télévision.",
    "url": "https://www.asse.fr/fr/actualites/l-histoire-des-logos-de-l-as-saint-etienne-partie-1-ac31484",
@@ -27576,7 +27367,7 @@
   },
   {
    "id": "royal",
-   "date": "",
+   "date": "1920",
    "title": "Le Real Madrid doit son nom à un roi",
    "text": "« Real » veut dire « royal ». En 1920, Alphonse XIII donne ce titre au club, qui peut aussi mettre une couronne sur son blason.",
    "url": "https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-105-anos-desde-que-el-club-recibio-el-titulo-de-real-29-06-2025",
@@ -27594,7 +27385,7 @@
   },
   {
    "id": "smash",
-   "date": "",
+   "date": "2023",
    "title": "Badminton : un volant frappé à 565 km/h",
    "text": "L'Indien Satwiksairaj Rankireddy a réussi ce smash en 2023, dans un gymnase japonais. La caméra prenait 40 000 images par seconde.",
    "url": "https://www.guinnessworldrecords.com/world-records/92507-fastest-badminton-hit-male",
@@ -27612,7 +27403,7 @@
   },
   {
    "id": "echecsposte",
-   "date": "",
+   "date": "1946",
    "title": "Deux hommes jouent aux échecs par courrier pendant 53 ans",
    "text": "Ces deux Sud-Africains ont commencé en 1946 et ne se sont rencontrés qu'en 1969. À la mort de l'un d'eux, en 1999, après 112 parties, ils étaient à égalité.",
    "url": "https://www.guinnessworldrecords.com/world-records/longest-game-of-correspondence-chess",
@@ -27630,7 +27421,7 @@
   },
   {
    "id": "reculons",
-   "date": "",
+   "date": "2023",
    "title": "Un Français court le marathon à reculons en 3 h 25",
    "text": "Guillaume de Lustrac a établi ce record du monde en avril 2023, dans la Drôme.",
    "url": "https://www.guinnessworldrecords.com/world-records/fastest-marathon-running-backwards-(male)",
@@ -27666,7 +27457,7 @@
   },
   {
    "id": "nazare",
-   "date": "",
+   "date": "2020",
    "title": "Surf : une vague de 26 mètres de haut au Portugal",
    "text": "L'Allemand Sebastian Steudtner l'a surfée en octobre 2020, à Nazaré.",
    "url": "https://www.guinnessworldrecords.com/world-records/78115-largest-wave-surfed-unlimited",
@@ -27684,7 +27475,7 @@
   },
   {
    "id": "autopolo",
-   "date": "",
+   "date": "1902",
    "title": "L'auto-polo : on jouait au polo en voiture",
    "text": "Ce sport américain est né en 1902. Dans sa version des années 1910, un joueur conduisait et l'autre tapait dans la balle, avec un simple arceau pour se protéger.",
    "url": "https://www.guinnessworldrecords.com/news/2026/9/the-rise-and-fall-of-auto-polo-americas-most-dangerous-sport",
@@ -27702,7 +27493,7 @@
   },
   {
    "id": "grimper",
-   "date": "",
+   "date": "1896",
    "title": "Grimper à la corde a été une épreuve olympique",
    "text": "Elle figurait au programme des premiers Jeux modernes, à Athènes en 1896.",
    "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/album/e5341e52-7866-4569-b6f6-b8672db2d706-droles-sports",
@@ -27720,8 +27511,8 @@
   },
   {
    "id": "plongeonvelo",
-   "date": "",
-   "title": "En 1909, un duo plonge en tandem de 20 mètres",
+   "date": "1909",
+   "title": "Un duo plonge en tandem de 20 mètres",
    "text": "À Paris, Peyrusson et Mme Garnier se jettent dans le fleuve sur leur vélo à deux places, devant la foule. Ils s'en sortent sans blessure, mais le tandem est brisé.",
    "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/album/532b977c-8ecf-4ce0-ba29-c564b8123515-velos-insolites",
    "theme": "sport",
@@ -27738,7 +27529,7 @@
   },
   {
    "id": "kilolance",
-   "date": "",
+   "date": "2023",
    "title": "Un skieur français descend à 255 km/h",
    "text": "Simon Billy a battu ce record du monde à Vars, dans les Hautes-Alpes, en 2023. Son père Philippe l'avait détenu avant lui, avec 243 km/h en 1997.",
    "url": "https://www.guinnessworldrecords.com/world-records/63523-fastest-skiing-speed-male",
@@ -27756,7 +27547,7 @@
   },
   {
    "id": "aspiration",
-   "date": "",
+   "date": "2018",
    "title": "Une cycliste américaine roule à 296 km/h",
    "text": "Denise Mueller-Korenek a réussi cet exploit en 2018 sur un désert de sel, derrière un véhicule qui coupait le vent. Elle a fait mieux que le record des hommes.",
    "url": "https://www.guinnessworldrecords.com/world-records/426619-fastest-bicycle-speed-in-slipstream-female",
@@ -27774,9 +27565,9 @@
   },
   {
    "id": "souffle",
-   "date": "",
+   "date": "2025",
    "title": "Un homme reste 29 minutes sous l'eau sans respirer",
-   "text": "Le Croate Vitomir Maričić a battu ce record en juin 2025, après avoir respiré de l'oxygène en bouteille. Le plus dur, dit-il, c'était avant la vingtième minute.",
+   "text": "Le Croate Vitomir Maričić a battu ce record en juin 2025, après avoir respiré de l'oxygène en bouteille. Ne jamais essayer : même un champion peut s'évanouir sous l'eau.",
    "url": "https://www.guinnessworldrecords.com/news/2025/9/freediver-holds-breath-underwater-for-almost-half-an-hour-to-smash-iconic-record",
    "theme": "sport",
    "photo": "Apnée statique",
@@ -27792,7 +27583,7 @@
   },
   {
    "id": "kamirita",
-   "date": "",
+   "date": "2026",
    "title": "Un guide népalais est monté 32 fois sur l'Everest",
    "text": "Kami Rita Sherpa y est allé pour la première fois en 1994, à 24 ans. Sa 32e ascension date de mai 2026, à 56 ans.",
    "url": "https://www.guinnessworldrecords.com/world-records/63829-most-conquests-of-mt-everest",
@@ -27810,7 +27601,7 @@
   },
   {
    "id": "chester",
-   "date": "",
+   "date": "1539",
    "title": "Trop violent, un match de ballon remplacé par des chevaux",
    "text": "À Chester, en Angleterre, l'hippodrome a remplacé une rencontre annuelle jugée trop brutale. Sa première course date de 1539. On y court encore.",
    "url": "https://www.guinnessworldrecords.com/world-records/567844-oldest-horse-racecourse-in-operation",
@@ -27828,7 +27619,7 @@
   },
   {
    "id": "wilde",
-   "date": "",
+   "date": "1911",
    "title": "Un boxeur gallois ne perd aucun de ses 103 premiers combats",
    "text": "Jimmy Wilde, surnommé « l'Atome puissant », a commencé en 1911. Il a fallu attendre janvier 1915 pour le voir battu.",
    "url": "https://www.guinnessworldrecords.com/world-records/72101-longest-time-unbeaten-in-boxing",
@@ -27846,7 +27637,7 @@
   },
   {
    "id": "prolongations",
-   "date": "",
+   "date": "2017",
    "title": "Un match de hockey sur glace de 217 minutes",
    "text": "En mars 2017, en Norvège, il a fallu huit prolongations pour départager les deux équipes. Score final : 2 à 1.",
    "url": "https://www.guinnessworldrecords.com/world-records/465331-longest-professional-ice-hockey-match",
@@ -27864,7 +27655,7 @@
   },
   {
    "id": "snooker",
-   "date": "",
+   "date": "2017",
    "title": "Billard : une seule manche dure plus de deux heures",
    "text": "En avril 2017, Fergal O'Brien et David Gilbert jouent la manche décisive pendant 2 h 03, à force de coups prudents. O'Brien gagne et va au Championnat du monde de snooker.",
    "url": "https://www.guinnessworldrecords.com/world-records/91013-longest-frame-in-a-professional-snooker-match",
@@ -27882,7 +27673,7 @@
   },
   {
    "id": "nuxhall",
-   "date": "",
+   "date": "1944",
    "title": "Il joue en ligue pro de baseball à 15 ans",
    "text": "En juin 1944, la guerre prive les équipes américaines de joueurs. Cincinnati fait alors lancer Joe Nuxhall, qui n'a pas encore 16 ans.",
    "url": "https://www.guinnessworldrecords.com/news/2019/3/nine-out-of-the-park-baseball-records-to-celebrate-mlbs-opening-day",
@@ -27936,7 +27727,7 @@
   },
   {
    "id": "raquettes",
-   "date": "",
+   "date": "2017",
    "title": "Tennis : un échange de 51 283 coups",
    "text": "En juin 2017, deux Italiens se renvoient la balle de 6 h 23 à 19 h, avec un sac d'eau sur le dos pour pouvoir boire.",
    "url": "https://www.guinnessworldrecords.com/world-records/longest-tennis-rally",
@@ -27954,8 +27745,8 @@
   },
   {
    "id": "maillotblanc",
-   "date": "",
-   "title": "Aux Jeux de 1900, les rugbymen français jouaient en blanc",
+   "date": "1900",
+   "title": "Aux Jeux de Paris, les rugbymen français jouent en blanc",
    "text": "On ne les appelait pas encore les Bleus. Sur leur maillot, deux cercles entrelacés : l'emblème de l'union sportive qui formait l'équipe.",
    "url": "https://www.ffr.fr/actualites/federation/a-lorigine-le-rugby-et-les-jeux-olympiques",
    "theme": "sport",
@@ -27972,7 +27763,7 @@
   },
   {
    "id": "exclusion",
-   "date": "",
+   "date": "1932",
    "title": "La France a été exclue du Tournoi de rugby",
    "text": "De 1932 à 1939, elle n'a plus eu le droit de jouer contre les Britanniques et les Irlandais. On lui reprochait de payer ses joueurs, à une époque où le rugby devait rester amateur.",
    "url": "https://www.ffr.fr/actualites/xv-de-france/le-crunch-une-rivalite-centenaire-devenue-legende",
@@ -27990,7 +27781,7 @@
   },
   {
    "id": "dixsept",
-   "date": "",
+   "date": "1927",
    "title": "La France a mis 17 matchs à battre l'Angleterre au rugby",
    "text": "Après quinze défaites et un nul, elle y arrive enfin en 1927. Le score est minuscule : 3 à 0, grâce à un seul essai.",
    "url": "https://www.ffr.fr/actualites/xv-de-france/france-angleterre-entrez-dans-la-legende",
@@ -28008,7 +27799,7 @@
   },
   {
    "id": "essaisiecle",
-   "date": "",
+   "date": "1991",
    "title": "Rugby : l'« essai du siècle » n'a pas suffi pour gagner",
    "text": "En 1991, à Londres, les Français partent de leur propre camp et Philippe Saint-André conclut. L'action devient légendaire, mais l'Angleterre gagne 21 à 19.",
    "url": "https://www.ffr.fr/actualites/xv-de-france/france-angleterre-entrez-dans-la-legende",
@@ -28026,7 +27817,7 @@
   },
   {
    "id": "typhon",
-   "date": "",
+   "date": "2019",
    "title": "Rugby : un typhon annule un match de Coupe du monde",
    "text": "En 2019, au Japon, le typhon Hagibis empêche la France et l'Angleterre de s'affronter. Les deux équipes vont quand même en quart de finale.",
    "url": "https://www.ffr.fr/actualites/federation/coupe-du-monde-une-histoire-francaise-2",
@@ -28044,7 +27835,7 @@
   },
   {
    "id": "finaleunpoint",
-   "date": "",
+   "date": "2011",
    "title": "La France perd une finale mondiale de rugby d'un seul point",
    "text": "En 2011, en Nouvelle-Zélande, les Bleus s'inclinent 8 à 7 contre les All Blacks. Ils avaient pourtant perdu deux matchs au premier tour.",
    "url": "https://www.ffr.fr/actualites/federation/coupe-du-monde-une-histoire-francaise-2",
@@ -28062,7 +27853,7 @@
   },
   {
    "id": "plaquages",
-   "date": "",
+   "date": "2007",
    "title": "Rugby : 38 plaquages pour un seul joueur en un match",
    "text": "Thierry Dusautoir les réussit en 2007 contre la Nouvelle-Zélande, en quart de finale de la Coupe du monde. La France gagne 20 à 18.",
    "url": "https://www.ffr.fr/actualites/federation/coupe-du-monde-une-histoire-francaise-2",
@@ -28080,7 +27871,7 @@
   },
   {
    "id": "cardiffquart",
-   "date": "",
+   "date": "2007",
    "title": "La France joue un match de son propre Mondial à l'étranger",
    "text": "En 2007, elle accueille la Coupe du monde de rugby mais finit deuxième de sa poule. Son quart de finale a donc lieu au pays de Galles, et elle y bat les All Blacks.",
    "url": "https://www.ffr.fr/actualites/federation/coupe-du-monde-une-histoire-francaise-2",
@@ -28098,7 +27889,7 @@
   },
   {
    "id": "neufessais",
-   "date": "",
+   "date": "2026",
    "title": "Il bat un record du Tournoi de rugby… qui était le sien",
    "text": "En 2026, Louis Bielle-Biarrey marque neuf essais en cinq matchs du Tournoi des Six Nations. Il avait établi l'ancien record, huit, l'année d'avant.",
    "url": "https://www.ffr.fr/actualites/xv-de-france/louis-bielle-biarrey-leclair-qui-a-illumine-le-tournoi",
@@ -28115,26 +27906,8 @@
    "more": "Louis Bielle-Biarrey"
   },
   {
-   "id": "audience",
-   "date": "",
-   "title": "Une remise de coupe plus regardée que la finale",
-   "text": "Le 29 novembre 2026, 8,8 millions de personnes voient à la télé la France battre l'Afrique du Sud en finale, au rugby. Elles sont près de 9 millions pour le trophée.",
-   "url": "https://www.ffr.fr/actualites/xv-de-france/2026-le-xv-de-france-parmi-les-plus-grands-rassemblements-populaires",
-   "theme": "sport",
-   "photo": "Ballon de rugby à XV",
-   "source": {
-    "name": "la Fédération française de rugby",
-    "language": "fr"
-   },
-   "quote": [
-    "la finale remportée face à l’Afrique du Sud",
-    "la remise du trophée a réuni 8,980 millions de téléspectateurs"
-   ],
-   "more": "Équipe de France de rugby à XV"
-  },
-  {
    "id": "titre1900",
-   "date": "",
+   "date": "1900",
    "title": "Un titre olympique de rugby gagné sans le savoir",
    "text": "Aux Jeux de Paris, en 1900, les Français battent un club anglais 27 à 8. Sur le moment, personne ne sait que cette victoire leur vaudra un titre.",
    "url": "https://www.ffr.fr/actualites/federation/a-lorigine-le-rugby-et-les-jeux-olympiques",
@@ -28152,7 +27925,7 @@
   },
   {
    "id": "twickenham53",
-   "date": "",
+   "date": "2023",
    "title": "Rugby : la France bat l'Angleterre 53 à 10 à Londres",
    "text": "En 2023, au stade de Twickenham, une partie du public anglais quitte les tribunes avant même le septième essai français.",
    "url": "https://www.ffr.fr/actualites/xv-de-france/france-angleterre-entrez-dans-la-legende",
@@ -28224,7 +27997,7 @@
   },
   {
    "id": "fabre",
-   "date": "",
+   "date": "1979",
    "title": "Un rugbyman marque 11 essais dans le même match",
    "text": "En 1979, l'ailier Michel Fabre réussit cet exploit avec Béziers contre Montchanin. Son équipe gagne 100 à 0.",
    "url": "https://top14.lnr.fr/actualite/records-de-matchs-dessais-de-points-marques-toutes-les-stats-a-connaitre-du-top-14",
@@ -28242,7 +28015,7 @@
   },
   {
    "id": "echegaray",
-   "date": "",
+   "date": "2024",
    "title": "Rugby : un essai 10 secondes après le coup d'envoi",
    "text": "Pendant la saison 2024-2025, le Bordelais Jon Echegaray marque contre Perpignan en 10,2 secondes, un record du championnat de France. L'ancien était de 11 secondes.",
    "url": "https://top14.lnr.fr/actualite/records-de-matchs-dessais-de-points-marques-toutes-les-stats-a-connaitre-du-top-14",
@@ -28260,7 +28033,7 @@
   },
   {
    "id": "campnou",
-   "date": "",
+   "date": "2016",
    "title": "Le championnat de France de rugby s'est joué à Barcelone",
    "text": "En 2016, Toulon et le Racing 92 disputent la finale du Top 14 au Camp Nou, le stade du Barça, devant 99 124 personnes. C'est un record pour une finale.",
    "url": "https://top14.lnr.fr/actualite/entre-records-collectifs-et-individuels-les-chiffres-a-battre-des-finales",
@@ -28278,7 +28051,7 @@
   },
   {
    "id": "vaquerin",
-   "date": "",
+   "date": "1984",
    "title": "Rugby : il a été dix fois champion de France",
    "text": "Le pilier Armand Vaquerin a joué onze finales avec Béziers entre 1971 et 1984, et en a gagné dix. Aucun joueur n'a fait mieux.",
    "url": "https://top14.lnr.fr/actualite/entre-records-collectifs-et-individuels-les-chiffres-a-battre-des-finales",
@@ -28314,8 +28087,8 @@
   },
   {
    "id": "wouda",
-   "date": "",
-   "title": "Aux Pays-Bas, une pompe à vapeur de 1920 marche encore",
+   "date": "1920",
+   "title": "Une pompe à vapeur démarre aux Pays-Bas, et elle marche encore",
    "text": "La station de Wouda protège la région de la Frise contre les inondations. C'est la plus grande station de pompage à vapeur jamais construite.",
    "url": "https://whc.unesco.org/fr/list/867",
    "theme": "sciences",
@@ -28350,7 +28123,7 @@
   },
   {
    "id": "vizcaya",
-   "date": "",
+   "date": "1893",
    "title": "Un pont où l'on traverse dans une nacelle suspendue",
    "text": "Près de Bilbao, le pont de Biscaye transporte passagers et véhicules au-dessus de l'eau sans gêner les navires. Terminé en 1893, c'est le premier du genre au monde.",
    "url": "https://whc.unesco.org/fr/list/1217",
@@ -28368,8 +28141,8 @@
   },
   {
    "id": "grimeton",
-   "date": "",
-   "title": "En Suède, une radio des années 1920 marche encore",
+   "date": "Années 1920",
+   "title": "En Suède, une station radio qui marche encore",
    "text": "La station de Grimeton envoyait des messages de l'autre côté de l'Atlantique. C'est la dernière grande station radio d'avant l'électronique.",
    "url": "https://whc.unesco.org/fr/list/1134",
    "theme": "sciences",
@@ -28476,7 +28249,7 @@
   },
   {
    "id": "piscine",
-   "date": "",
+   "date": "1985",
    "title": "Un séisme vide une partie d'une piscine à 2 000 km de là",
    "text": "En 1985, un fort tremblement de terre frappe le Mexique. En Arizona, l'eau de la piscine d'une université se balance et déborde.",
    "url": "https://www.usgs.gov/programs/earthquake-hazards/cool-earthquake-facts",
@@ -28566,7 +28339,7 @@
   },
   {
    "id": "guernicarouleau",
-   "date": "",
+   "date": "1981",
    "title": "Le tableau « Guernica » a traversé l'Atlantique enroulé",
    "text": "En 1981, cette toile de près de 8 mètres de large quitte New York pour Madrid. Elle voyage en avion, roulée dans une caisse faite exprès.",
    "url": "https://www.museoreinasofia.es/prensa/nota-de-prensa/manana-cumplen-35-anos-llegada-guernica-espana",
@@ -28602,7 +28375,7 @@
   },
   {
    "id": "museesauve",
-   "date": "",
+   "date": "1977",
    "title": "Le musée qui abrite « Guernica » a failli être démoli",
    "text": "Dans les années 1960, l'ancien hôpital de Madrid ferme et presque tous les projets prévoient de l'abattre. Il est sauvé en 1977, en devenant monument historique.",
    "url": "https://www.museoreinasofia.es/museo/patrimonio-arquitectonico/hospital-museo",
@@ -28620,7 +28393,7 @@
   },
   {
    "id": "redsbleu",
-   "date": "",
+   "date": "1892",
    "title": "Les footballeurs de Liverpool ont d'abord joué en bleu",
    "text": "À sa création, en 1892, le club portait un maillot bleu et blanc. Il l'a gardé quatre ans avant de passer au rouge.",
    "url": "https://www.liverpoolfc.com/news/60-years-liverpool-wear-all-red-strip-first-time",
@@ -28638,7 +28411,7 @@
   },
   {
    "id": "toutrouge",
-   "date": "",
+   "date": "1964",
    "title": "Football : Liverpool s'habille tout en rouge pour faire peur",
    "text": "En 1964, l'entraîneur Bill Shankly ajoute le short rouge au maillot rouge. Il pense que ses joueurs auront l'air plus impressionnants. La tenue est restée.",
    "url": "https://www.liverpoolfc.com/news/60-years-liverpool-wear-all-red-strip-first-time",
@@ -28656,7 +28429,7 @@
   },
   {
    "id": "pileouface",
-   "date": "",
+   "date": "1965",
    "title": "Un quart de finale européen joué à pile ou face",
    "text": "En 1965, Liverpool et Cologne font trois matchs nuls au football. On lance une pièce, mais elle se plante sur la tranche dans l'herbe ! On recommence, et Liverpool passe.",
    "url": "https://www.liverpoolfc.com/news/three-games-and-two-coin-tosses-liverpools-epic-cologne-clash-60-years-ago",
@@ -28689,6 +28462,832 @@
     "many soldiers from Liverpool were killed"
    ],
    "more": "Bataille de Spion Kop"
+  },
+  {
+   "id": "curieoubli",
+   "date": "",
+   "title": "Marie Curie a failli être oubliée pour son premier Nobel",
+   "text": "En 1903, des savants français ne proposent que Becquerel et Pierre Curie. Un Suédois prévient Pierre, qui écrit pour que Marie soit associée au prix. Elle le reçoit avec eux.",
+   "url": "https://www.nobelprize.org/prizes/themes/marie-and-pierre-curie-and-the-discovery-of-polonium-and-radium/",
+   "theme": "sciences",
+   "photo": "Fichier:Pierre and Marie Curie.jpg",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "Marie’s name was not mentioned",
+    "to be considered together with Madame Curie"
+   ],
+   "more": "Marie Curie",
+   "story": "La lettre qui propose les noms vient de membres de l'Académie des sciences, à Paris. Elle parle d'Henri Becquerel et de Pierre Curie, pas de Marie.\n\nUn mathématicien de Stockholm, Gösta Mittag-Leffler, écrit alors à Pierre. Le 6 août 1903, Pierre répond que, si l'on pense à lui, il veut être considéré avec Marie pour leurs recherches.\n\nLe prix est finalement partagé entre Becquerel et les deux Curie. En 1911, Marie en recevra un deuxième, celui de chimie, pour elle seule."
+  },
+  {
+   "id": "cahiers",
+   "date": "",
+   "title": "Les cahiers des Curie gardent encore des traces radioactives",
+   "text": "Les pages ont été tournées avec des mains pleines de poudre de minerai. À la Bibliothèque nationale, on ne peut les consulter que pour des demandes très particulières.",
+   "url": "https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs",
+   "theme": "sciences",
+   "photo": "Uraninite",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "présentent donc des traces de contamination",
+    "dans le cadre de demandes très particulières"
+   ],
+   "more": "Marie Curie",
+   "story": "Marie et Pierre Curie notent leurs expériences dans ces cahiers. À l'époque, on ne sait pas que la radioactivité est dangereuse. Les poudres laissent des traces partout : sur les tables, les vêtements et le papier.\n\nCertains cahiers sont protégés par du plastique. D'autres ont été montrés dans le musée de la Bibliothèque, après un contrôle.\n\nEt le public ? En restant dix minutes devant la vitrine, on reçoit 5 000 fois moins de rayons que ce que la nature nous envoie en une journée."
+  },
+  {
+   "id": "mayer",
+   "date": "",
+   "title": "De la physique « pour le plaisir », puis le prix Nobel",
+   "text": "Dans les années 1930, aucune université américaine ne veut embaucher Maria Goeppert Mayer, car son mari est professeur. Elle continue quand même et gagne le Nobel en 1963.",
+   "url": "https://www.nobelprize.org/prizes/physics/1963/mayer/biographical/",
+   "theme": "sciences",
+   "photo": "Fichier:Maria Goeppert-Mayer (3321963421).jpg",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "no university would think of employing",
+    "just for the fun of doing physics"
+   ],
+   "more": "Maria Goeppert-Mayer",
+   "story": "En 1930, Maria Goeppert Mayer arrive à Baltimore avec son mari, professeur à l'université. C'est la crise, et personne n'imagine donner un poste à la femme d'un professeur.\n\nElle continue ses recherches, « juste pour le plaisir de faire de la physique ».\n\nSes travaux expliquent ensuite pourquoi certains noyaux d'atomes sont très stables : leurs particules se rangent en couches. C'est ce qui lui vaut le prix Nobel."
+  },
+  {
+   "id": "cori",
+   "date": "",
+   "title": "Elle ne devient professeure que l'année de son prix Nobel",
+   "text": "Gerty Cori fait ses recherches avec son mari, mais elle est bien moins bien traitée que lui. Elle est nommée professeure en 1947, l'année où ils reçoivent le Nobel.",
+   "url": "https://www.nobelprize.org/prizes/medicine/1947/cori-gt/facts/",
+   "theme": "sciences",
+   "photo": "Fichier:Gerty Theresa Radnitz Cori (1896-1957) and Carl Ferdinand Cori - restoration1.jpg",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "employed on much less favorable terms",
+    "first became a professor of biochemistry in 1947"
+   ],
+   "more": "Gerty Theresa Cori",
+   "story": "Gerty et Carl Cori se rencontrent pendant leurs études de médecine à Prague. Ils se marient en 1920 et partent travailler aux États-Unis.\n\nEnsemble, ils découvrent comment le corps utilise et range son énergie. Quand nos muscles travaillent, ils fabriquent de l'acide lactique, que le foie transforme pour pouvoir s'en resservir. On appelle cela le cycle de Cori.\n\nIls ont fait le travail à deux, mais comme elle était une femme, elle a eu de moins bonnes conditions que son mari."
+  },
+  {
+   "id": "montalcini",
+   "date": "",
+   "title": "Une savante installe son laboratoire dans sa chambre",
+   "text": "En 1940, une loi raciste interdit à l'Italienne Rita Levi-Montalcini de faire carrière. Elle étudie des embryons de poulet chez elle. Elle aura le prix Nobel en 1986.",
+   "url": "https://www.nobelprize.org/prizes/medicine/1986/levi-montalcini/biographical/",
+   "theme": "sciences",
+   "photo": "Neurone",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "build a small research unit at home",
+    "installed it in my bedroom"
+   ],
+   "more": "Rita Levi-Montalcini",
+   "story": "Rita Levi-Montalcini est juive. Dans l'Italie de Mussolini, des lois ferment les métiers de la science aux Juifs.\n\nPlutôt que de quitter le pays, elle monte un petit laboratoire dans sa chambre, à Turin. Son ancien professeur, Giuseppe Levi, la rejoint et devient son assistant.\n\nAprès la guerre, elle découvre une substance qui fait pousser les nerfs. Elle reçoit le prix Nobel et vit jusqu'à 103 ans."
+  },
+  {
+   "id": "youyou",
+   "date": "",
+   "title": "Un très vieux livre chinois l'aide à soigner le paludisme",
+   "text": "Tu Youyou lit une recette à base de plante : la presser dans l'eau, sans la faire bouillir. C'est la clé d'un remède qui a sauvé des millions de malades.",
+   "url": "https://www.nobelprize.org/prizes/medicine/2015/tu/biographical/",
+   "theme": "sciences",
+   "photo": "Fichier:Artemisia annua.jpeg",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "A handful of Qinghao immersed",
+    "might need to be avoided"
+   ],
+   "more": "Tu Youyou",
+   "story": "D'habitude, on fait bouillir les plantes médicinales. Mais dans un livre de Ge Hong, Tu Youyou remarque une phrase différente : tremper une poignée de qinghao dans l'eau, presser, et boire le jus.\n\nElle se dit que la chaleur abîme peut-être le produit utile. Elle recommence ses essais à basse température.\n\nLe remède tiré de cette plante, l'artémisinine, combat le paludisme. Tu Youyou reçoit le prix Nobel en 2015."
+  },
+  {
+   "id": "pulsar",
+   "date": "1967",
+   "day": "11-28",
+   "title": "Elle capte un signal de l'espace, son professeur a le Nobel",
+   "text": "Jocelyn Bell, étudiante, repère un signal très régulier. Pour rire, on le surnomme « petits hommes verts ». C'était un pulsar. En 1974, le Nobel va à Antony Hewish et Martin Ryle.",
+   "url": "https://www.cam.ac.uk/stories/journeysofdiscovery-pulsars",
+   "theme": "sciences",
+   "photo": "Fichier:Chart Showing Radio Signal of First Identified Pulsar.jpg",
+   "source": {
+    "name": "l'université de Cambridge",
+    "language": "en"
+   },
+   "quote": [
+    "a string of pulses one-and-a third seconds apart",
+    "This was not the work of Little Green Men"
+   ],
+   "more": "Jocelyn Bell",
+   "story": "Le 28 novembre 1967, à Cambridge, Jocelyn Bell voit arriver des impulsions, une toutes les 1,3 seconde environ. Rien de connu ne fait cela.\n\nPour plaisanter, le signal est noté LGM, comme « Little Green Men », les petits hommes verts. Il vient en fait d'un pulsar, une étoile qui tourne et envoie un signal régulier.\n\nLe prix Nobel de 1974 ne la cite pas. En 2018, elle reçoit un autre grand prix de physique et donne l'argent pour aider des étudiants peu représentés dans ce métier."
+  },
+  {
+   "id": "payne",
+   "date": "",
+   "title": "Elle découvre de quoi sont faites les étoiles, on en doute",
+   "text": "En 1925, Cecilia Payne montre que les étoiles sont surtout faites d'hydrogène et d'hélium. Un grand astronome la contredit. D'autres études lui donneront raison.",
+   "url": "https://www.sciencehistory.org/education/scientific-biographies/cecilia-payne-gaposchkin/",
+   "theme": "sciences",
+   "photo": "Fichier:Milky Way Night Sky Black Rock Desert Nevada.jpg",
+   "source": {
+    "name": "l'Institut d'histoire des sciences de Philadelphie",
+    "language": "en"
+   },
+   "quote": [
+    "almost certainly not real",
+    "subsequent studies would corroborate"
+   ],
+   "more": "Cecilia Payne-Gaposchkin",
+   "story": "À l'époque, on pense que les étoiles ont à peu près la même composition que la Terre. La thèse de Cecilia Payne dit le contraire.\n\nL'astronome Henry Norris Russell n'y croit pas. Elle ajoute alors dans son texte que ses chiffres ne sont « presque certainement pas réels ».\n\nIls étaient pourtant justes, et d'autres études l'ont confirmé. En 1956, elle devient la première femme nommée professeure à Harvard par promotion."
+  },
+  {
+   "id": "gautier",
+   "date": "",
+   "title": "Trisomie 21 : la chercheuse restée dans l'ombre",
+   "text": "En 1958, Marthe Gautier participe à la découverte du chromosome en trop. C'est Jérôme Lejeune qui en reçoit tout le mérite. La part de chacun est encore discutée.",
+   "url": "https://news.cnrs.fr/articles/a-supernumerary-discoverer",
+   "theme": "sciences",
+   "photo": "Fichier:21 trisomy - Down syndrome.png",
+   "source": {
+    "name": "le CNRS",
+    "language": "en"
+   },
+   "quote": [
+    "Lejeune then received sole credit",
+    "the invisibilisation of women’s scientific accomplishments"
+   ],
+   "more": "Marthe Gautier",
+   "story": "Nos cellules ont d'habitude 46 chromosomes. Les personnes qui ont une trisomie 21 en ont 47.\n\nMarthe Gautier, médecin pour enfants, compte ces chromosomes au laboratoire. Jérôme Lejeune propose de faire les photos dans un endroit mieux équipé. C'est lui qui annonce la découverte, sans la prévenir.\n\nEn 2014, des spécialistes de la génétique lui donnent un grand prix. Mais sa présentation est annulée, car les organisateurs craignent des ennuis avec la justice. On appelle « effet Matilda » le fait d'oublier le travail des femmes de science."
+  },
+  {
+   "id": "tharp",
+   "date": "",
+   "title": "Elle voit une fente au fond de l'océan, il n'y croit pas",
+   "text": "En 1952, Marie Tharp repère une vallée au milieu de l'Atlantique. Son collègue parle de « bavardage de filles ». Elle avait raison : les continents se déplacent.",
+   "url": "https://oceanservice.noaa.gov/news/womens-history-month/",
+   "theme": "geographie",
+   "photo": "Fichier:(Manuscript painting of Heezen-Tharp World ocean floor map by Berann).jpg",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "discovering and mapping a rift valley",
+    "I discounted it as girl talk"
+   ],
+   "more": "Marie Tharp",
+   "story": "Marie Tharp dessine le fond de l'océan à partir des mesures faites par des bateaux. Sur trois trajets, elle voit la même entaille, au milieu d'une chaîne de montagnes sous-marine.\n\nSon collègue Bruce Heezen ne la croit pas pendant un an. Puis on compare avec une carte des tremblements de terre : tout tombe au même endroit.\n\nCette fente aide à prouver une idée alors discutée : les continents étaient autrefois réunis, et ils se sont éloignés."
+  },
+  {
+   "id": "mitchell",
+   "date": "1847",
+   "day": "10-01",
+   "title": "Une Américaine trouve une comète et reçoit l'or du roi",
+   "text": "Maria Mitchell est la première astronome américaine à découvrir une comète. Le roi du Danemark lui donne une médaille d'or.",
+   "url": "https://oceanservice.noaa.gov/news/womens-history-month/",
+   "theme": "sciences",
+   "photo": "Fichier:Mitchell Maria telescope.jpg",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "first American astronomer to discover a comet",
+    "awarded her a gold medal"
+   ],
+   "more": "Maria Mitchell",
+   "story": "La comète reçoit le surnom de « comète de Miss Mitchell », et la jeune femme devient célèbre dans le monde entier.\n\nSur sa médaille, une phrase en latin dit : « Ce n'est pas en vain que nous observons le coucher et le lever des étoiles. »\n\nMaria Mitchell avait appris l'astronomie avec son père. Elle a aussi travaillé à mesurer les côtes américaines, pour le service qui a précédé l'agence de l'océan d'aujourd'hui."
+  },
+  {
+   "id": "merian",
+   "date": "",
+   "title": "À 52 ans, elle traverse l'océan pour dessiner des insectes",
+   "text": "En 1699, Maria Sibylla Merian vend ses tableaux et part au Suriname avec sa fille. Elle montre comment une chenille devient papillon.",
+   "url": "https://www.nhm.ac.uk/discover/maria-sibylla-merian-metamorphosis-art-and-science.html",
+   "theme": "nature",
+   "photo": "Fichier:Merian Metamorphosis XXIII.jpg",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "In 1699, aged 52",
+    "Merian sold her paintings"
+   ],
+   "more": "Maria Sibylla Merian",
+   "story": "À l'époque, beaucoup de gens croient que les insectes naissent tout seuls dans la boue. Maria Sibylla Merian, elle, élève des chenilles depuis l'enfance et les regarde se transformer.\n\nLe voyage en bateau dure deux mois. Sur place, elle dessine chaque insecte avec la plante dont il se nourrit.\n\nElle tombe malade et rentre au bout de deux ans. Dans ses notes, elle raconte aussi la souffrance des personnes esclaves, qui l'ont aidée avec leurs connaissances."
+  },
+  {
+   "id": "plesiosaure",
+   "date": "",
+   "title": "Un grand savant croit que son fossile est un faux",
+   "text": "En 1823, Mary Anning trouve un plésiosaure entier, un reptile marin. Georges Cuvier pense à un trucage. Une réunion a lieu à Londres, sans elle. Le fossile est vrai.",
+   "url": "https://www.nhm.ac.uk/discover/mary-anning-unsung-hero.html",
+   "theme": "sciences",
+   "photo": "Fichier:Plesiosaurus dolichodeirus NHM.jpg",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "first to discover the complete skeleton",
+    "though Mary was not invited"
+   ],
+   "more": "Mary Anning",
+   "story": "L'animal paraît si bizarre que des rumeurs circulent vite : ce serait un faux, ou les os de deux bêtes mis ensemble.\n\nLes savants de la Société géologique de Londres se réunissent pour en parler. Mary Anning n'est pas invitée : la société n'accepte pas de femmes avant 1908.\n\nSes fossiles sont aujourd'hui au Muséum de Londres. En 2022, elle a enfin eu sa statue, après la campagne d'une fille de 11 ans, Evie Swire."
+  },
+  {
+   "id": "roman",
+   "date": "",
+   "title": "Hubble, un télescope pour le prix d'une place de cinéma",
+   "text": "C'est l'argument de Nancy Grace Roman pour convaincre le Congrès américain. On la surnomme la « mère de Hubble ».",
+   "url": "https://science.nasa.gov/people/nancy-roman/",
+   "theme": "sciences",
+   "photo": "Fichier:Nancy Roman Control Console.jpg",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "nicknamed the “Mother of Hubble,”",
+    "for the price of one night at the movies"
+   ],
+   "more": "Nancy Roman",
+   "story": "Au lycée, sa conseillère se moque d'elle quand elle préfère les maths au latin. Nancy Grace Roman devient pourtant la première femme à un poste de direction à la NASA.\n\nPendant vingt ans, elle défend l'idée d'un grand télescope dans l'espace. Son calcul : pour le prix d'une soirée au cinéma, chaque Américain aurait quinze ans de découvertes.\n\nElle a reconnu plus tard que son calcul était un peu trop beau. Mais Hubble, lui, a tenu ses promesses pendant plus de trente ans."
+  },
+  {
+   "id": "glenn",
+   "date": "",
+   "title": "Un astronaute attend ses calculs avant de décoller",
+   "text": "En 1962, John Glenn se méfie des ordinateurs. Il demande que Katherine Johnson refasse les calculs. Si elle dit que c'est bon, il est prêt à partir.",
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+   "theme": "sciences",
+   "photo": "Fichier:Katherine Johnson at NASA, in 1966.jpg",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "run the same numbers through the same equations",
+    "then I’m ready to go"
+   ],
+   "more": "Katherine Johnson",
+   "story": "John Glenn doit faire le tour de la Terre dans une capsule. Des ordinateurs ont calculé son trajet, mais ils tombent souvent en panne.\n\nAvant le départ, il demande à Katherine Johnson de refaire les mêmes calculs sur sa machine de bureau. Elle les vérifie, et le vol réussit.\n\nCette mathématicienne a travaillé 33 ans au même endroit. En 2015, à 97 ans, elle a reçu une grande médaille du président des États-Unis."
+  },
+  {
+   "id": "jackson",
+   "date": "",
+   "title": "Future ingénieure, elle doit demander le droit d'étudier",
+   "text": "Les cours ont lieu dans un lycée réservé aux Blancs. Mary Jackson obtient une autorisation de la ville et devient en 1958 la première ingénieure noire de la NASA.",
+   "url": "https://www.nasa.gov/people/mary-w-jackson-biography/",
+   "theme": "sciences",
+   "photo": "Fichier:Mary Jackson in a wind tunnel with a model at NASA Langley.jpg",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Mary needed special permission from the City",
+    "NASA’s first black female engineer"
+   ],
+   "story": "Mary Jackson fait des calculs pour des ingénieurs, près d'une soufflerie qui crée des vents très rapides. L'un d'eux lui conseille de devenir ingénieure à son tour.\n\nIl lui faut suivre des cours du soir. Mais à cette époque, dans cette ville, des lois racistes séparent les Noirs et les Blancs à l'école. Elle doit demander une autorisation spéciale.\n\nElle réussit ses cours et devient ingénieure. Le siège de la NASA à Washington porte aujourd'hui son nom."
+  },
+  {
+   "id": "pantalon",
+   "date": "",
+   "title": "À la NASA, deux femmes osent venir en pantalon",
+   "text": "Annie Easley et sa cheffe se mettent d'accord pour le faire le même jour. Une collègue avoue qu'elle attendait que quelqu'un commence.",
+   "url": "https://www.nasa.gov/people/annie-easley/",
+   "theme": "sciences",
+   "photo": "Fichier:Annie Easley at Glenn.jpg",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "made a pact to wear pantsuits",
+    "waiting for the first one to wear pants"
+   ],
+   "more": "Annie Easley",
+   "story": "Annie Easley est entrée dans ce laboratoire en 1955. Elle y faisait des calculs à la main, puis elle a appris à programmer les ordinateurs.\n\nUn jour, avec la responsable de sa salle, elle décide de venir en pantalon le lendemain. « Ça a fait pas mal de bruit », a-t-elle raconté.\n\nPour elle, l'important n'était pas ce qu'on porte, mais le travail qu'on fait. Ses programmes ont servi à étudier des batteries et une fusée."
+  },
+  {
+   "id": "sullivan",
+   "date": "2020",
+   "day": "06-07",
+   "title": "Après l'espace, elle descend au plus profond de l'océan",
+   "text": "En 1984, Kathryn Sullivan est la première Américaine à marcher dans l'espace. En 2020, elle plonge au fond de la fosse des Mariannes.",
+   "url": "https://www.nasa.gov/former-astronaut-kathryn-d-sullivan/",
+   "theme": "sciences",
+   "photo": "Fichier:STS-41-G Sullivan checks SIR-B antenna latch.jpg",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "first American woman to perform a spacewalk",
+    "first woman to dive to lowest point on Earth"
+   ],
+   "more": "Kathryn D. Sullivan",
+   "story": "En 1978, son frère insiste pour qu'elle se présente à la NASA, qui accepte enfin les femmes. Elle est choisie avec cinq autres.\n\nKathryn Sullivan vole trois fois dans la navette. Elle fait partie de l'équipage qui met le télescope Hubble en orbite.\n\nElle est géologue de formation. Son autre grand voyage l'emmène vers le bas : elle est la première femme à atteindre l'endroit le plus profond de la Terre."
+  },
+  {
+   "id": "bugpapillon",
+   "date": "1947",
+   "day": "09-09",
+   "title": "Un papillon de nuit bloque un ordinateur à Harvard",
+   "text": "On raconte souvent que Grace Hopper l'a trouvé et a inventé le mot « bug ». C'est faux : son équipe l'a trouvé, et Edison parlait déjà de « bugs » dans les années 1870.",
+   "url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+   "theme": "sciences",
+   "photo": "Fichier:First Computer Bug, 1947.jpg",
+   "source": {
+    "name": "la Smithsonian, les musées nationaux américains",
+    "language": "en"
+   },
+   "quote": [
+    "found a moth stuck in one of the components",
+    "talked about bugs in electrical circuits in the 1870s"
+   ],
+   "more": "Grace Hopper",
+   "story": "L'ordinateur Mark II, à l'université Harvard, ne marche plus. Les ingénieurs l'ouvrent et découvrent un papillon de nuit coincé à l'intérieur.\n\nIls collent l'insecte dans leur cahier et écrivent à côté : « premier vrai cas de bug trouvé ». C'est une blague, car « bug » veut dire « insecte » en anglais, et le mot servait déjà pour les pannes.\n\nGrace Hopper, grande informaticienne, a raconté l'histoire dans ses conférences. C'est comme ça qu'elle est devenue célèbre."
+  },
+  {
+   "id": "monopoly",
+   "date": "1904",
+   "day": "01-05",
+   "title": "Le Monopoly vient d'un jeu inventé par une femme",
+   "text": "Lizzie Magie fait breveter son « Landlord's Game » en 1904. Trente ans plus tard, Charles Darrow devient célèbre avec le Monopoly. Elle dit n'avoir touché que 500 dollars.",
+   "url": "https://www.womenshistory.org/stories/articles/monopolys-lost-female-inventor",
+   "theme": "histoire",
+   "photo": "Fichier:BoardGamePatentMagie.png",
+   "source": {
+    "name": "le Musée national d'histoire des femmes des États-Unis",
+    "language": "en"
+   },
+   "quote": [
+    "filed a legal claim for her Landlord’s Game in 1903",
+    "she received $500 for her invention"
+   ],
+   "more": "Elizabeth Magie",
+   "story": "Dans le « jeu du propriétaire », on achète des terrains et on fait payer un loyer. Lizzie Magie l'invente alors qu'elle gagne sa vie comme sténographe.\n\nEn 1935, Charles Darrow obtient un brevet pour le Monopoly. Le jeu se vend partout, et on oublie son ancêtre. En 1936, elle proteste dans un journal.\n\nSon rôle a été retrouvé en 1973, quand un professeur a cherché l'origine du jeu pour un long procès."
+  },
+  {
+   "id": "lavevaisselle",
+   "date": "1886",
+   "day": "12-28",
+   "title": "Elle invente un lave-vaisselle pour protéger ses assiettes",
+   "text": "Josephine Cochran en a assez de voir sa belle porcelaine abîmée au lavage. Elle obtient un brevet, puis ouvre sa propre usine.",
+   "url": "https://www.uspto.gov/learning-and-resources/journeys-innovation/historical-stories/ill-do-it-myself",
+   "theme": "histoire",
+   "photo": "Fichier:1914 model dish washing machine.png",
+   "source": {
+    "name": "l'office américain des brevets",
+    "language": "en"
+   },
+   "quote": [
+    "her fine china and avoid having to hand-wash"
+   ],
+   "more": "Josephine Cochrane",
+   "story": "Des domestiques ébrèchent sa vaisselle fine, et Josephine Cochran n'a pas envie de la laver elle-même. Elle dessine donc une machine.\n\nElle dépose sa demande de brevet le soir du Nouvel An, en 1885, et le reçoit juste après Noël, en 1886. En 1893, sa machine reçoit la plus haute récompense à l'Exposition de Chicago.\n\nElle n'a pas inventé la toute première machine de ce genre, mais la sienne a vraiment marché. Une autre entreprise a racheté la société en 1926."
+  },
+  {
+   "id": "marbacka",
+   "date": "",
+   "title": "Avec son prix Nobel, elle rachète la maison de son enfance",
+   "text": "Son père n'avait plus d'argent, et la maison avait été vendue. Selma Lagerlöf, l'autrice de « Nils Holgersson », la récupère et y vit jusqu'à sa mort.",
+   "url": "https://www.nobelprize.org/prizes/literature/1909/lagerlof/facts/",
+   "theme": "arts",
+   "photo": "Fichier:Mårbacka autumn.jpg",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "father was declared insolvent",
+    "opportunity to buy back her family home"
+   ],
+   "more": "Selma Lagerlöf",
+   "story": "Selma Lagerlöf grandit à Mårbacka, un domaine de la campagne suédoise. Elle devient institutrice et écrit à côté de son travail.\n\nEn 1909, elle est la première femme à recevoir le prix Nobel de littérature. L'argent du prix lui permet de racheter Mårbacka.\n\nSon livre le plus connu, « Le Merveilleux Voyage de Nils Holgersson », devait au départ servir de livre de lecture dans les écoles."
+  },
+  {
+   "id": "sachs",
+   "date": "",
+   "title": "Une lettre d'admiratrice lui sauvera la vie",
+   "text": "Jeune, Nelly Sachs écrit à la romancière suédoise Selma Lagerlöf. En 1940, celle-ci l'aide à fuir l'Allemagne nazie avec sa mère. Elle aussi aura le prix Nobel.",
+   "url": "https://www.nobelprize.org/prizes/literature/1966/sachs/facts/",
+   "theme": "arts",
+   "photo": "Hôtel de ville de Stockholm",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "corresponded with Lagerlöf by letter",
+    "flee from Nazi Germany to Sweden in 1940"
+   ],
+   "more": "Nelly Sachs",
+   "story": "Nelly Sachs, une jeune Allemande juive, adore les livres de Selma Lagerlöf. Elle lui écrit, et les deux femmes échangent des lettres.\n\nQuand les nazis persécutent les Juifs, la romancière l'aide à partir pour la Suède avec sa mère. Plusieurs personnes de sa famille seront tuées.\n\nNelly Sachs reste à Stockholm et consacre ses poèmes à la mémoire du peuple juif. Elle reçoit le prix Nobel de littérature en 1966."
+  },
+  {
+   "id": "deledda",
+   "date": "",
+   "title": "Quatre ans d'école, puis le prix Nobel de littérature",
+   "text": "En Sardaigne, on jugeait que cela suffisait pour une fille. Grazia Deledda publie pourtant sa première histoire à l'adolescence.",
+   "url": "https://www.nobelprize.org/prizes/literature/1926/deledda/facts/",
+   "theme": "arts",
+   "photo": "Nuoro",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "attended school for just four years",
+    "Deledda's first story was published"
+   ],
+   "more": "Grazia Deledda",
+   "story": "Le soir, des amis de la famille se retrouvent dans la cuisine et racontent des histoires. La petite Grazia, timide, écoute tout.\n\nAprès l'école, elle prend des leçons d'italien. Son professeur la pousse à envoyer un texte à un journal, qui le publie.\n\nElle écrit ensuite des romans sur la vie dans son île. Le prix Nobel de littérature 1926 récompense ces livres."
+  },
+  {
+   "id": "mistral",
+   "date": "",
+   "title": "Maîtresse d'école à 15 ans, prix Nobel de littérature à 56",
+   "text": "La Chilienne Gabriela Mistral s'appelait en réalité Lucila Godoy Alcayaga. C'est la première personne d'Amérique latine à recevoir ce prix, en 1945.",
+   "url": "https://www.nobelprize.org/prizes/literature/1945/mistral/facts/",
+   "theme": "arts",
+   "photo": "Fichier:Tumba de Gabriela Mistral.jpg",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "at the age of just 15",
+    "borrowed the pseudonym, Gabriela Mistral"
+   ],
+   "more": "Gabriela Mistral",
+   "story": "Lucila grandit dans un petit village du Chili. À 15 ans, elle fait déjà la classe, et l'école restera très importante dans sa vie.\n\nPour signer ses poèmes, elle choisit un autre nom. Selon le site du prix Nobel, il vient de deux poètes qu'elle aimait, Gabriele D'Annunzio et Frédéric Mistral.\n\nSes poèmes la rendent célèbre. Elle représente aussi son pays à l'étranger, comme consule."
+  },
+  {
+   "id": "yourcenar",
+   "date": "1980",
+   "day": "03-06",
+   "title": "L'Académie française élit enfin une femme",
+   "text": "Fondée au XVIIe siècle, elle n'avait encore jamais élu de femme. Marguerite Yourcenar l'est au premier tour, avec 20 voix sur 36.",
+   "url": "https://www.academie-francaise.fr/linstitution-lhistoire/les-grandes-dates",
+   "theme": "arts",
+   "photo": "Fichier:French Institute, Paris 2014 002.jpg",
+   "source": {
+    "name": "l'Académie française",
+    "language": "fr"
+   },
+   "quote": [
+    "Pour la première fois une femme, Marguerite Yourcenar"
+   ],
+   "more": "Marguerite Yourcenar",
+   "story": "L'Académie française réunit des écrivains, des savants et d'autres personnalités. Ils travaillent sur la langue française et sur un dictionnaire.\n\nLe 6 mars 1980, ils votent pour remplacer Roger Caillois. Marguerite Yourcenar, l'autrice des « Mémoires d'Hadrien », est choisie au premier tour.\n\nElle entre officiellement à l'Académie le 22 janvier 1981. C'est l'écrivain Jean d'Ormesson qui l'accueille avec un discours."
+  },
+  {
+   "id": "enheduanna",
+   "date": "",
+   "title": "Le premier auteur connu de l'histoire est une femme",
+   "text": "Enheduanna était prêtresse à Ur, dans l'Irak actuel, il y a plus de 4 000 ans. Dans deux de ses poèmes, elle écrit son propre nom.",
+   "url": "https://themorgan.org/node/1172516",
+   "theme": "arts",
+   "photo": "Fichier:Disk of Enheduanna (2).jpg",
+   "source": {
+    "name": "la Morgan Library de New York",
+    "language": "en"
+   },
+   "quote": [
+    "the first author known by name in history",
+    "introduced herself by name in two of her poems"
+   ],
+   "more": "Enheduanna",
+   "story": "Des gens écrivaient déjà avant elle, mais on ne sait pas qui. Enheduanna est la première à se présenter dans un texte littéraire.\n\nElle est la fille du roi Sargon et s'occupe du temple du dieu de la Lune. Ses poèmes parlent surtout d'Inanna, une déesse très puissante.\n\nLes tablettes que l'on possède ont été copiées des siècles après sa mort. C'est le signe qu'on la lisait encore longtemps après."
+  },
+  {
+   "id": "leyster",
+   "date": "",
+   "title": "Ses tableaux étaient pris pour ceux d'un homme",
+   "text": "Après sa mort, on oublie la peintre Judith Leyster. En 1893, un historien reconnaît sa signature sur sept tableaux.",
+   "url": "https://www.mauritshuis.nl/en/our-collection/our-masters/judith-leyster",
+   "theme": "arts",
+   "photo": "Fichier:Self-portrait by Judith Leyster.jpg",
+   "source": {
+    "name": "le musée Mauritshuis de La Haye",
+    "language": "en"
+   },
+   "quote": [
+    "After her death Leyster was forgotten",
+    "He recognised her monogram on seven paintings"
+   ],
+   "more": "Judith Leyster",
+   "story": "Au XVIIe siècle, aux Pays-Bas, Judith Leyster est une peintre connue. Ses tableaux ressemblent parfois à ceux de Frans Hals, et on les confond déjà de son vivant.\n\nPuis son nom disparaît pendant près de deux siècles. En 1893, l'historien de l'art Cornelis Hofstede de Groot retrouve ses initiales sur plusieurs toiles.\n\nOn a longtemps cru qu'elle avait été l'élève de Hals. Le musée de La Haye précise qu'il n'y en a aucune preuve."
+  },
+  {
+   "id": "bonheur",
+   "date": "",
+   "title": "Il lui fallait un permis pour porter un pantalon",
+   "text": "Au XIXe siècle, à Paris, une femme doit demander l'autorisation à la police. La peintre Rosa Bonheur a ce permis.",
+   "url": "https://www.culture.gouv.fr/thematiques/musees/Les-musees-en-France/les-collections-des-musees-de-france/decouvrir-les-collections/les-femmes-artistes-sortent-de-leur-reserve/icones/Bonheur-Rosa",
+   "theme": "arts",
+   "photo": "Fichier:Permission de travestissement Rosa Bonheur.jpg",
+   "source": {
+    "name": "le ministère de la Culture",
+    "language": "fr"
+   },
+   "quote": [
+    "bénéficie d’un permis de travestissement"
+   ],
+   "more": "Rosa Bonheur",
+   "story": "Rosa Bonheur peint surtout des animaux : des chevaux, des bœufs, des lions. Elle en élève toute une ménagerie et garde même deux lionceaux dans son atelier.\n\nÀ son époque, une femme n'a pas le droit de porter un pantalon comme elle veut. Rosa Bonheur a un permis officiel.\n\nSes tableaux ont beaucoup de succès. En 1865, l'impératrice Eugénie lui remet la Légion d'honneur."
+  },
+  {
+   "id": "ederle",
+   "date": "1926",
+   "day": "08-06",
+   "title": "Elle traverse la Manche à la nage plus vite que les hommes",
+   "text": "L'Américaine Gertrude Ederle met environ 14 h 30. Elle est la première femme à réussir, et elle bat le record des hommes de près de deux heures.",
+   "url": "https://fr.wikipedia.org/wiki/Gertrude_Ederle",
+   "theme": "sport",
+   "photo": "Fichier:Gertrude Ederle parade NYWTS.jpg",
+   "quote": [
+    "la première femme à traverser la Manche à la nage",
+    "bat le record détenu par Sebastian Tiraboschi"
+   ],
+   "story": "Gertrude Ederle a 20 ans. L'année d'avant, elle a déjà essayé, mais elle a dû arrêter après plus de huit heures dans une mer agitée.\n\nLe 6 août 1926, elle part du cap Gris-Nez, près de Calais. Beaucoup de gens parient qu'elle va échouer.\n\nElle nage le crawl, que l'on croyait réservé aux courtes distances. Son record féminin tient près de 25 ans. Elle entendait mal depuis une maladie de son enfance."
+  },
+  {
+   "id": "londonderry",
+   "date": "",
+   "title": "Son tour du monde à vélo est payé par une eau minérale",
+   "text": "En 1894, Annie Kopchovsky change de nom pour 100 dollars : elle devient Annie Londonderry, comme la marque écrite sur son vélo.",
+   "url": "https://fr.wikipedia.org/wiki/Annie_Londonderry",
+   "theme": "sport",
+   "photo": "Fichier:Annie Londonderry vers 1896.jpg",
+   "quote": [
+    "Londonderry Lithia Spring Water Company",
+    "de prendre un nom d'emprunt"
+   ],
+   "story": "Avant de partir de Boston, Annie n'a presque jamais fait de vélo. Elle commence en robe longue, sur une bicyclette de 20 kilos, puis choisit un pantalon bouffant et un vélo plus léger.\n\nElle passe par Paris, Marseille, Alexandrie et Singapour. Elle fait une bonne partie du voyage en bateau, puis pédale à terre.\n\nElle rentre au bout de quinze mois. Elle voulait prouver qu'une femme pouvait le faire aussi."
+  },
+  {
+   "id": "strada",
+   "date": "",
+   "title": "Elle finit le Tour d'Italie 1924 au milieu des hommes",
+   "text": "Hors délai après la huitième étape, Alfonsina Strada n'est plus classée. L'organisateur la laisse repartir, et elle va jusqu'au bout.",
+   "url": "https://fr.wikipedia.org/wiki/Alfonsina_Strada",
+   "theme": "sport",
+   "photo": "Fichier:Alfonsina Morini.jpg",
+   "quote": [
+    "Elle arrive hors délai lors de la huitième étape",
+    "Elle est ainsi la seule femme à avoir terminé l'un des trois grands tours masculins"
+   ],
+   "story": "En 1924, les meilleurs coureurs boudent le Tour d'Italie. L'organisateur, Emilio Colombo, accepte alors Alfonsina Strada, en espérant vendre plus de journaux.\n\nDans la huitième étape, sous la pluie, elle tombe et son guidon casse. Elle le répare avec un bout de manche à balai et arrive à Pérouse trop tard pour rester classée.\n\nElle repart quand même. Sur 90 participants, seuls 30 sont classés à l'arrivée. Elle a aussi gagné 37 courses devant des hommes."
+  },
+  {
+   "id": "hartel",
+   "date": "",
+   "title": "Paralysée sous les genoux, elle gagne l'argent à cheval",
+   "text": "En 1952, la Danoise Lis Hartel est deuxième en dressage aux Jeux d'Helsinki, face à des hommes. Il faut l'aider à monter et à descendre de cheval.",
+   "url": "https://olympics.com/it/atleti/lis-hartel",
+   "theme": "sport",
+   "photo": "Fichier:1952OG-Lis Hartel-Jubilee.jpg",
+   "source": {
+    "name": "le site des Jeux olympiques",
+    "language": "en"
+   },
+   "quote": [
+    "Gradually she reactivated most of her muscles",
+    "she had to be helped on and off her horse"
+   ],
+   "more": "Lis Hartel",
+   "story": "En 1944, à 23 ans et enceinte, Lis Hartel attrape la polio, une maladie qui paralyse. Elle réapprend peu à peu à bouger.\n\nElle ne retrouve jamais ses muscles sous les genoux. Elle remonte pourtant à cheval et guide l'animal autrement.\n\nEn dressage, le cheval et la cavalière font des figures très précises. Elle gagne une médaille d'argent en 1952, puis une autre en 1956."
+  },
+  {
+   "id": "dickkerr",
+   "date": "1920",
+   "day": "12-26",
+   "title": "46 000 personnes pour un match de football de femmes",
+   "text": "Les Dick, Kerr Ladies jouent à Liverpool devant une foule immense. Un an plus tard, la fédération anglaise interdit ses terrains aux femmes.",
+   "url": "https://nationalfootballmuseum.com/stories/12-games-1920/",
+   "theme": "sport",
+   "photo": "Fichier:Dick, Kerr's Ladies kiss.jpg",
+   "source": {
+    "name": "le musée national du football de Manchester",
+    "language": "en"
+   },
+   "quote": [
+    "the ladies at Goodison Park gave us all much pleasure",
+    "quite unsuitable for females"
+   ],
+   "story": "L'équipe est née dans une usine de Preston, en Angleterre. Le 26 décembre 1920, elle affronte celle de St Helens sur le terrain d'Everton. Alice Kell marque trois buts.\n\nEn décembre 1921, la fédération écrit que le football ne convient pas aux femmes. Ses clubs n'ont plus le droit de leur prêter un terrain.\n\nL'interdiction dure près de cinquante ans. Le record de public pour un match de femmes au Royaume-Uni a tenu jusqu'aux Jeux de 2012."
+  },
+  {
+   "id": "addams",
+   "date": "",
+   "title": "Inspectrice des poubelles, puis prix Nobel de la paix",
+   "text": "À Chicago, Jane Addams accepte le poste officiel de contrôleuse des ordures de son quartier. En 1931, elle reçoit le prix Nobel.",
+   "url": "https://www.nobelprize.org/prizes/peace/1931/addams/biographical/",
+   "theme": "histoire",
+   "photo": "Fichier:The Hull House, Chicago (front).tif",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "official post of garbage inspector",
+    "annual salary of a thousand dollars"
+   ],
+   "more": "Jane Addams",
+   "story": "Jane Addams a fondé Hull-House, une maison ouverte aux habitants d'un quartier pauvre. On y trouve une crèche, des cours du soir, un gymnase et une bibliothèque.\n\nDans les rues, les déchets s'entassent et rendent les gens malades. Elle prend donc elle-même le poste d'inspectrice, pour mille dollars par an.\n\nPlus tard, elle crée une grande association de femmes contre la guerre. C'est pour cela qu'elle reçoit le prix Nobel de la paix."
+  },
+  {
+   "id": "suttner",
+   "date": "",
+   "title": "Une amie de Nobel a sans doute inspiré le prix de la paix",
+   "text": "Bertha von Suttner écrit pendant des années à Alfred Nobel, l'inventeur de la dynamite. Elle reçoit elle-même le prix en 1905.",
+   "url": "https://www.nobelprize.org/prizes/peace/1905/suttner/facts/",
+   "theme": "histoire",
+   "photo": "Fichier:Bertha von Suttner, Briefmarke, Deutschland 2005.jpg",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "friendship with Alfred Nobel had an impact",
+    "then I will do something great for the movement"
+   ],
+   "more": "Bertha von Suttner",
+   "story": "En 1876, Bertha travaille très peu de temps à Paris pour Alfred Nobel. Ils restent amis et s'écrivent souvent au sujet de la paix.\n\nEn 1889, elle publie « Bas les armes ! », un roman contre la guerre qui fait beaucoup parler. Nobel lui dit : « Informez-moi, convainquez-moi, et je ferai quelque chose de grand pour ce mouvement. »\n\nDans son testament, il crée un prix pour la paix. Elle est la première femme à le recevoir."
+  },
+  {
+   "id": "balch",
+   "date": "",
+   "title": "Prix Nobel de la paix, mais pas félicitée par son pays",
+   "text": "En 1946, l'Américaine Emily Balch est récompensée pour son travail contre la guerre. Son gouvernement la jugeait dangereuse et ne lui écrit pas.",
+   "url": "https://www.nobelprize.org/prizes/peace/1946/balch/facts/",
+   "theme": "histoire",
+   "photo": "Hôtel de ville d'Oslo",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "no congratulations from the US government",
+    "regarded her as a dangerous radical"
+   ],
+   "more": "Emily Greene Balch",
+   "story": "Emily Balch enseigne l'économie à l'université. Pendant la Première Guerre mondiale, elle milite pour la paix, et cela lui coûte son poste.\n\nElle passe ensuite sa vie à défendre le désarmement, avec la même association de femmes que Jane Addams, autre prix Nobel de la paix.\n\nEn 1946, le monde entier apprend qu'elle est récompensée. Mais aux États-Unis, le gouvernement se méfie d'elle depuis longtemps et ne la félicite pas."
+  },
+  {
+   "id": "maathai",
+   "date": "",
+   "title": "Son mouvement a fait planter plus de 30 millions d'arbres",
+   "text": "En 1977, la Kényane Wangari Maathai encourage des femmes à planter des arbres près de chez elles. En 2004, elle reçoit le prix Nobel de la paix.",
+   "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/facts/",
+   "theme": "nature",
+   "photo": "Mont Kenya",
+   "source": {
+    "name": "le site du prix Nobel",
+    "language": "en"
+   },
+   "quote": [
+    "encouraged women to plant trees",
+    "planting of over thirty million trees"
+   ],
+   "more": "Wangari Maathai",
+   "story": "Au Kenya, on coupe trop d'arbres, et les familles de paysans ont de plus en plus de mal à vivre de leurs terres.\n\nWangari Maathai, biologiste, lance alors le « mouvement de la ceinture verte ». Chaque groupe de femmes plante des arbres autour de chez lui. L'idée gagne d'autres pays d'Afrique.\n\nElle a aussi défendu la démocratie dans son pays. C'est la première Africaine à recevoir le prix Nobel de la paix."
+  },
+  {
+   "id": "colvin",
+   "date": "1955",
+   "day": "03-02",
+   "title": "À 15 ans, elle refuse de céder sa place avant Rosa Parks",
+   "text": "Claudette Colvin est arrêtée dans un bus de Montgomery, aux États-Unis, neuf mois avant Rosa Parks. On l'a longtemps oubliée.",
+   "url": "https://www.womenshistory.org/stories/articles/the-girl-who-acted-before-rosa-parks",
+   "theme": "histoire",
+   "photo": "Boycott des bus de Montgomery",
+   "source": {
+    "name": "le Musée national d'histoire des femmes des États-Unis",
+    "language": "en"
+   },
+   "quote": [
+    "I could not move because history had me glued",
+    "She was the first person to be arrested"
+   ],
+   "more": "Claudette Colvin",
+   "story": "À cette époque, dans le sud des États-Unis, une loi raciste oblige les Noirs à laisser leur place aux Blancs dans le bus. Claudette Colvin, lycéenne, refuse de se lever.\n\n« Je ne pouvais pas bouger, car l'histoire me tenait collée au siège », a-t-elle raconté. Neuf mois plus tard, Rosa Parks fait le même geste et devient célèbre.\n\nClaudette Colvin témoigne ensuite au procès qui met fin à cette loi dans les bus de la ville."
+  },
+  {
+   "id": "rankin",
+   "date": "1917",
+   "day": "04-02",
+   "title": "Élue au Congrès avant que toutes les Américaines votent",
+   "text": "Jeannette Rankin entre à la Chambre des représentants en 1917. Le droit de vote des femmes dans tout le pays n'arrive qu'en 1920.",
+   "url": "https://blogs.loc.gov/loc/2017/03/womens-history-month-first-woman-sworn-into-congress-100-years-ago/",
+   "theme": "histoire",
+   "photo": "Fichier:Miss Jeannette Rankin, of Montana, speaking from the balcony of the National American Woman Suffrage Association, Monday, April 2, 1917. LOC.jpg",
+   "source": {
+    "name": "la Bibliothèque du Congrès des États-Unis",
+    "language": "en"
+   },
+   "quote": [
+    "on April 2, 1917—Jeannette Rankin was sworn into the 65th Congress",
+    "She took her seat more than two years before Congress passed the 19th Amendment"
+   ],
+   "more": "Jeannette Rankin",
+   "story": "Comment être élue sans que toutes les femmes votent ? Chaque État avait ses règles. Le Montana, celui de Jeannette Rankin, avait donné le droit de vote aux femmes en 1914.\n\nElle est élue en 1916. Quatre jours après son entrée au Congrès, elle doit déjà voter pour ou contre l'entrée en guerre.\n\nEn 1920, un changement de la Constitution ouvre enfin le vote à la plupart des Américaines."
+  },
+  {
+   "id": "nouvellezelande",
+   "date": "1893",
+   "day": "09-19",
+   "title": "Les Néo-Zélandaises gagnent le droit de vote",
+   "text": "Près de 32 000 femmes avaient signé une pétition. La loi passe de justesse, à 20 voix contre 18.",
+   "url": "https://nzhistory.govt.nz/politics/womens-suffrage/brief-history",
+   "theme": "histoire",
+   "photo": "Fichier:Tribute to the Suffragettes, Christchurch, NZ - cropped.jpg",
+   "source": {
+    "name": "le site officiel d'histoire de la Nouvelle-Zélande",
+    "language": "en"
+   },
+   "quote": [
+    "new hope and life to all women struggling for emancipation"
+   ],
+   "more": "Kate Sheppard",
+   "story": "En 1893, près d'un quart des femmes adultes d'origine européenne du pays signent la même pétition. Elles demandent le droit de voter.\n\nLe 8 septembre, la loi est adoptée avec deux voix d'avance. Le gouverneur la signe le 19. Les femmes māories votent aussi.\n\nCertaines restent pourtant exclues, comme les Chinoises, car il faut être sujet britannique. En France, les femmes votent pour la première fois en 1945."
+  },
+  {
+   "id": "islandegreve",
+   "date": "1975",
+   "day": "10-24",
+   "title": "Le jour où 9 Islandaises sur 10 ont cessé de travailler",
+   "text": "Elles quittent leur emploi, la cuisine et les enfants pour montrer tout ce qu'elles font. Des pères emmènent leurs enfants au travail.",
+   "url": "https://blogs.loc.gov/law/2022/03/kvennafridagurinn-the-day-icelandic-women-went-on-strike/",
+   "theme": "histoire",
+   "photo": "Fichier:Kvinnostrejk i Reykjavik (5).jpg",
+   "source": {
+    "name": "la Bibliothèque du Congrès des États-Unis",
+    "language": "en"
+   },
+   "quote": [
+    "ran out of hot dogs"
+   ],
+   "story": "Les organisatrices ne parlent pas de grève, mais de « jour de congé ». L'idée plaît, et 25 000 femmes se rassemblent à Reykjavik, la capitale.\n\nCe jour-là, à la radio, on entend des enfants derrière les présentateurs : leurs pères ont dû les emmener. Des magasins n'ont plus une seule saucisse à vendre.\n\nL'année suivante, une loi interdit de traiter différemment les femmes et les hommes. En 1980, l'Islande élit une présidente, Vigdís Finnbogadóttir."
+  },
+  {
+   "id": "dodocache",
+   "date": "",
+   "title": "Un musée veut cacher son dodo par peur des suffragettes",
+   "text": "Vers 1913, des femmes se battent pour le droit de vote, et certaines cassent des vitres. Le Muséum fait la liste des animaux rares à mettre à l'abri.",
+   "url": "https://www.nhm.ac.uk/discover/hide-the-dodo-suffragettes-are-coming.html",
+   "theme": "histoire",
+   "photo": "Fichier:Dodo.jpg",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "Objects considered prime targets included",
+    "remove the great auk, dodo, solitaire"
+   ],
+   "more": "Suffragette",
+   "story": "Les suffragettes veulent le droit de vote pour les femmes. Comme on ne les écoute pas, certaines choisissent des actions violentes contre des bâtiments, pas contre des gens.\n\nEn 1912, la police prévient les musées. Au Muséum, on fouille les sacs, et les visiteuses doivent laisser leur parapluie à l'entrée.\n\nDans une lettre, un responsable conseille de retirer le dodo, le grand pingouin et un bel ambre. Le musée dit aujourd'hui que le dodo est toujours derrière sa vitre."
+  },
+  {
+   "id": "hamilton",
+   "date": "",
+   "title": "Elle dirigeait l'équipe du logiciel qui a guidé Apollo",
+   "text": "Margaret Hamilton et son équipe ont écrit les programmes des vaisseaux partis vers la Lune. Elle a aidé à faire connaître le mot « génie logiciel ».",
+   "url": "https://science.nasa.gov/people/margaret-hamilton/",
+   "theme": "sciences",
+   "photo": "Fichier:Margaret Hamilton 1995.jpg",
+   "source": {
+    "name": "la NASA, l'agence spatiale américaine",
+    "language": "en"
+   },
+   "quote": [
+    "led the Software Engineering Division",
+    "popularizing the concept of software engineering"
+   ],
+   "more": "Margaret Hamilton (scientifique)",
+   "story": "En 1969, une photo la montre debout à côté de gros classeurs de papier. Ce sont les programmes de son équipe, imprimés.\n\nÀ l'époque, l'informatique est si nouvelle que les chefs ne savent pas comment ça marche. « Ils nous laissaient une liberté totale », a-t-elle raconté.\n\nIls étaient nombreux à travailler sur ces programmes, et beaucoup avaient moins de trente ans. Il n'y avait pas de deuxième chance, et ils le savaient."
   }
  ]
 }
