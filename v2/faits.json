@@ -1,5 +1,5 @@
 {
- "version": 29979020,
+ "version": 29979914,
  "facts": [
   {
    "id": "danse",
@@ -25650,6 +25650,1158 @@
     "The Old Man"
    ],
    "more": "Juan Manuel Fangio"
+  },
+  {
+   "id": "homardage",
+   "date": "",
+   "title": "Non, le homard n'est pas immortel",
+   "text": "En Europe, un mâle vit environ 31 ans et une femelle 54. Le plus lourd jamais pêché pesait plus de 20 kilos, au Canada, en 1977.",
+   "url": "https://www.nhm.ac.uk/discover/are-lobsters-immortal.html",
+   "theme": "nature",
+   "photo": "Homard américain",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "The idea that lobsters live forever is a myth",
+    "weighed in at 20.14 kilogrammes"
+   ],
+   "more": "Homard européen"
+  },
+  {
+   "id": "aquarium",
+   "date": "",
+   "title": "L'aquarium en verre a été inventé pour une pieuvre",
+   "text": "Dans les années 1830, Jeanne Villepreux-Power étudie l'argonaute, une pieuvre qui fabrique sa coquille. Il lui faut un bac pour l'observer.",
+   "url": "https://www.nhm.ac.uk/discover/argonauts-worlds-weirdest-octopuses.html",
+   "theme": "sciences",
+   "photo": "Argonaute (mollusque)",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "To help her more easily study her water-dwelling subjects",
+    "first glass aquarium"
+   ],
+   "more": "Jeanne Villepreux-Power"
+  },
+  {
+   "id": "nonnes",
+   "date": "",
+   "title": "Au Mexique, des religieuses sauvent une salamandre",
+   "text": "Depuis 150 ans, elles élèvent au couvent une cousine rare de l'axolotl, pour faire un sirop contre la toux. Elles aident maintenant à repeupler le lac.",
+   "url": "https://www.nhm.ac.uk/discover/axolotls-amphibians-that-never-grow-up.html",
+   "theme": "nature",
+   "photo": "Ambystoma dumerilii",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "Local nuns have used it in a traditional cough medicine",
+    "raised the salamanders in captivity for 150 years"
+   ],
+   "more": "Ambystoma dumerilii"
+  },
+  {
+   "id": "pouce",
+   "date": "",
+   "title": "La corne de ce dinosaure était en fait son pouce",
+   "text": "En 1854, à Londres, l'iguanodon est sculpté avec une pointe sur le nez. En 1878, des squelettes trouvés en Belgique la remettent sur la main.",
+   "url": "https://www.nhm.ac.uk/discover/crystal-palace-dinosaurs.html",
+   "theme": "sciences",
+   "photo": "Dinosaures du Crystal Palace",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "stuck it on the end of the nose",
+    "a bit like a rhinoceros"
+   ],
+   "more": "Iguanodon"
+  },
+  {
+   "id": "cracheur",
+   "date": "",
+   "title": "Ce cobra crache son venin à deux ou trois mètres",
+   "text": "Les cobras cracheurs peuvent mordre, mais aussi projeter leur venin de loin pour se défendre.",
+   "url": "https://www.nhm.ac.uk/discover/face-to-face-with-spitting-cobras.html",
+   "theme": "nature",
+   "photo": "Cobra cracheur",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "they can also spit their toxins",
+    "a distance of two or three metres"
+   ],
+   "more": "Cobra cracheur"
+  },
+  {
+   "id": "nopcsa",
+   "date": "",
+   "title": "Des dinosaures nains vivaient en Transylvanie",
+   "text": "Vers 1900, le baron Nopcsa comprend que leurs petits os sont ceux d'adultes. Sur une île, ces géants étaient devenus plus petits.",
+   "url": "https://www.nhm.ac.uk/discover/franz-nopcsa-the-dashing-baron-who-discovered-dwarf-dinosaurs.html",
+   "theme": "sciences",
+   "photo": "Magyarosaurus",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "the first to identify dwarfism in dinosaurs",
+    "At the turn of the twentieth century"
+   ],
+   "more": "Magyarosaurus"
+  },
+  {
+   "id": "tunnel",
+   "date": "",
+   "title": "En Californie, on passait en voiture dans un arbre",
+   "text": "Un tunnel est creusé en 1881 dans un séquoia géant de Yosemite, pour les touristes. L'arbre tombe sous la neige en 1969.",
+   "url": "https://www.nhm.ac.uk/discover/giant-sequoia-sequoiadendron-giganteum-worlds-biggest-tree.html",
+   "theme": "geographie",
+   "photo": "Wawona Tree",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "cars were allowed to drive through a tunnel",
+    "as a tourist attraction in 1881"
+   ],
+   "more": "Wawona Tree"
+  },
+  {
+   "id": "fiente",
+   "date": "",
+   "title": "Au XIXe siècle, la fiente d'oiseau valait une fortune",
+   "text": "Le guano servait d'engrais. Sur des îles du Pérou, la couche atteignait 60 mètres. Il a aussi servi à fabriquer de la poudre à canon.",
+   "url": "https://www.nhm.ac.uk/discover/guano-mining-a-deadly-obsession.html",
+   "theme": "histoire",
+   "photo": "Cormoran des Bougainville",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "often called The Guano Age",
+    "up to 60 metres thick"
+   ],
+   "more": "Guano"
+  },
+  {
+   "id": "terrible",
+   "date": "",
+   "title": "Le mot « dinosaure » n'existe que depuis 1842",
+   "text": "C'est l'Anglais Richard Owen qui l'invente. On avait déjà trouvé plusieurs fossiles, sans savoir qu'ils étaient de la même famille.",
+   "url": "https://www.nhm.ac.uk/discover/how-dinosaurs-got-their-name.html",
+   "theme": "sciences",
+   "photo": "Megalosaurus",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "Until 1842, no one had heard of the word",
+    "The term Dinosauria was first used by Owen"
+   ],
+   "more": "Richard Owen"
+  },
+  {
+   "id": "chameausoif",
+   "date": "",
+   "title": "Le chameau survit en perdant 30 % de son poids en eau",
+   "text": "La plupart des mammifères en mourraient. Quand il trouve un point d'eau, il boit vite et beaucoup, mais ne fait pas de réserve.",
+   "url": "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+   "theme": "nature",
+   "photo": "Chameau de Bactriane",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "Camels can withstand a loss of up to 30%",
+    "more than most other mammals could survive"
+   ],
+   "more": "Camelus"
+  },
+  {
+   "id": "voltage",
+   "date": "",
+   "title": "Un poisson qui envoie des décharges de 860 volts",
+   "text": "L'anguille électrique vit en Amazonie. En l'étudiant, l'Italien Volta a eu l'idée de la première pile, en 1800.",
+   "url": "https://www.nhm.ac.uk/discover/how-do-electric-eels-work.html",
+   "theme": "nature",
+   "photo": "Anguille électrique",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "They can generate up to 860 volts of electricity",
+    "the first battery in 1800"
+   ],
+   "more": "Anguille électrique"
+  },
+  {
+   "id": "myxine",
+   "date": "",
+   "title": "La myxine noie ses ennemis dans la morve",
+   "text": "Attaqué, ce poisson sans mâchoire lâche de minuscules pelotes de fil. Elles grandissent 10 000 fois et changent l'eau en gelée.",
+   "url": "https://www.nhm.ac.uk/discover/how-much-slime-can-a-hagfish-make.html",
+   "theme": "nature",
+   "photo": "Myxiniformes",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "A 0.015-centimetre bundle can expand",
+    "10,000 times their original size"
+   ],
+   "more": "Myxiniformes"
+  },
+  {
+   "id": "rajeunir",
+   "date": "",
+   "title": "Une méduse sait redevenir jeune",
+   "text": "Turritopsis ne mesure que 4,5 millimètres. Blessée ou affamée, elle revient à l'âge de polype, puis recommence sa vie.",
+   "url": "https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html",
+   "theme": "nature",
+   "photo": "Turritopsis dohrnii",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "an animal about 4.5 millimetres wide",
+    "can actually reverse its life cycle"
+   ],
+   "more": "Turritopsis dohrnii"
+  },
+  {
+   "id": "bruyant",
+   "date": "",
+   "title": "Un insecte de la mare aussi bruyant qu'un train",
+   "text": "La petite punaise d'eau mâle fait 99 décibels pour attirer une femelle. Pour sa taille, c'est l'animal le plus bruyant du monde.",
+   "url": "https://www.nhm.ac.uk/discover/insect-sounds.html",
+   "theme": "nature",
+   "photo": "Micronecta scholtzi",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "The male lesser water boatman",
+    "a staggering 99.2 decibels"
+   ],
+   "more": "Micronecta scholtzi"
+  },
+  {
+   "id": "pourpre",
+   "date": "",
+   "title": "À Rome, la couleur des puissants venait d'un coquillage",
+   "text": "Il fallait des milliers de murex pour obtenir un peu de teinture pourpre. Seuls les plus hauts personnages avaient le droit d'en porter.",
+   "url": "https://www.nhm.ac.uk/discover/interesting-shells.html",
+   "theme": "histoire",
+   "photo": "Bolinus brandaris",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "a fabric dye called Tyrian purple",
+    "only those of the highest ranks"
+   ],
+   "more": "Pourpre de Tyr"
+  },
+  {
+   "id": "boxeuse",
+   "date": "",
+   "title": "La crevette-mante donne un coup de poing éclair",
+   "text": "Elle frappe à 23 mètres par seconde, environ 50 fois plus vite qu'un clignement d'œil. De quoi casser la coquille d'un escargot ou d'un crabe.",
+   "url": "https://www.nhm.ac.uk/discover/mantis-shrimps.html",
+   "theme": "nature",
+   "photo": "Squille multicolore",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "around 23 metres per second",
+    "50 times faster than you blink"
+   ],
+   "more": "Stomatopoda"
+  },
+  {
+   "id": "pouletmontagne",
+   "date": "",
+   "title": "Aux Antilles, le « poulet des montagnes » est une grenouille",
+   "text": "Elle pèse jusqu'à un kilo et on la mangeait à la Dominique. Une maladie l'a presque fait disparaître à partir de 2002.",
+   "url": "https://www.nhm.ac.uk/discover/mountain-chicken-how-we-almost-lost-the-caribbeans-largest-frog.html",
+   "theme": "nature",
+   "photo": "Leptodactylus fallax",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "one of the world's largest species of frog",
+    "an unofficial national dish in Dominica"
+   ],
+   "more": "Leptodactylus fallax"
+  },
+  {
+   "id": "barwell",
+   "date": "",
+   "title": "Une météorite tombe sur un village la veille de Noël",
+   "text": "Le 24 décembre 1965, à Barwell, en Angleterre, elle éclate au-dessus des maisons. Elle avait la taille d'une dinde et 4,5 milliards d'années.",
+   "url": "https://www.nhm.ac.uk/discover/mystery-of-the-barwell-meteorite.html",
+   "theme": "sciences",
+   "photo": "Chondrite ordinaire",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "On Christmas Eve 1965",
+    "the size of a Christmas turkey"
+   ],
+   "more": "Météorite"
+  },
+  {
+   "id": "rosace",
+   "date": "",
+   "title": "Qui dessinait ces cercles au fond de la mer du Japon ?",
+   "text": "Découvertes en 1995, ces rosaces de sable de deux mètres sont restées un mystère jusqu'en 2011. C'est un petit poisson-globe qui les fait.",
+   "url": "https://www.nhm.ac.uk/discover/pufferfish-underwater-balloon-of-death.html",
+   "theme": "nature",
+   "photo": "Torquigener albomaculosus",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "In 1995, divers off the coast of Japan",
+    "The riddle was solved in 2011"
+   ],
+   "more": "Torquigener albomaculosus"
+  },
+  {
+   "id": "serpents",
+   "date": "",
+   "title": "En Angleterre, on prenait ces fossiles pour des serpents",
+   "text": "D'après la légende, sainte Hilda avait changé en pierre les serpents de Whitby. Ce sont des ammonites, des cousines des calmars.",
+   "url": "https://www.nhm.ac.uk/discover/snakestones-ammonites-myth-magic-science.html",
+   "theme": "histoire",
+   "photo": "Ammonoidea",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "the legend of snakestones dates to the seventh century",
+    "threw them from the cliff tops"
+   ],
+   "more": "Ammonoidea"
+  },
+  {
+   "id": "lunebleue",
+   "date": "",
+   "title": "En 1883, un volcan a rendu la Lune bleue",
+   "text": "L'éruption du Krakatoa, en Indonésie, envoie des cendres très haut dans l'air. Elles filtrent la lumière du Soleil, et la nuit, la Lune paraît bleue.",
+   "url": "https://www.nhm.ac.uk/discover/the-1883-krakatau-eruption-a-year-of-blue-moons.html",
+   "theme": "sciences",
+   "photo": "Lune",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "Its effects were felt all over the globe",
+    "making the Moon appear blue at night"
+   ],
+   "more": "Éruption du Krakatoa en 1883"
+  },
+  {
+   "id": "salive",
+   "date": "",
+   "title": "Un médicament vient de la bave d'un lézard",
+   "text": "Le monstre de Gila, un lézard venimeux d'Amérique, a mis les chercheurs sur la piste d'un traitement du diabète de type 2, utilisé depuis 2005.",
+   "url": "https://www.nhm.ac.uk/discover/the-monster-whose-bite-saves-lives.html",
+   "theme": "sciences",
+   "photo": "Monstre de Gila",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "has also been saving lives since 2005",
+    "to treat type 2 diabetes"
+   ],
+   "more": "Monstre de Gila"
+  },
+  {
+   "id": "tenrec",
+   "date": "",
+   "title": "Ce « hérisson » est plutôt cousin de l'éléphant",
+   "text": "À Madagascar, le tenrec a des piquants comme un hérisson. Pourtant, leurs familles se sont séparées il y a 160 millions d'années.",
+   "url": "https://www.nhm.ac.uk/discover/the-weird-world-of-tenrecs.html",
+   "theme": "nature",
+   "photo": "Echinops telfairi",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "some 160 million years ago",
+    "more closely related to elephants"
+   ],
+   "more": "Tenrecidae"
+  },
+  {
+   "id": "soie",
+   "date": "",
+   "title": "La soie la plus solide vient d'une araignée malgache",
+   "text": "Elle résiste environ dix fois mieux que le Kevlar des gilets pare-balles. L'araignée tend sa toile au-dessus des rivières, sur plus de deux mètres.",
+   "url": "https://www.nhm.ac.uk/discover/the-worlds-most-extreme-spiders.html",
+   "theme": "nature",
+   "photo": "Caerostris darwini",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "10 times tougher than Kevlar",
+    "span more than two metres"
+   ],
+   "more": "Caerostris darwini"
+  },
+  {
+   "id": "farwest",
+   "date": "",
+   "title": "La boule d'herbe des westerns vient d'Eurasie",
+   "text": "Cette plante est arrivée par accident en Amérique dans les années 1870. En séchant, elle se détache et roule, et sème jusqu'à 250 000 graines.",
+   "url": "https://www.nhm.ac.uk/discover/tumbleweeds-fastest-plant-invasion-in-usa-history.html",
+   "theme": "nature",
+   "photo": "Virevoltant",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "Tumbleweeds are native to Europe and Central Asia",
+    "introduced into North America in the 1870s"
+   ],
+   "more": "Virevoltant"
+  },
+  {
+   "id": "chevre",
+   "date": "",
+   "title": "L'ancêtre des baleines marchait à quatre pattes",
+   "text": "Il y a 50 millions d'années, Pakicetus avait la taille d'une chèvre et vivait sur la terre ferme.",
+   "url": "https://www.nhm.ac.uk/discover/when-whales-walked-on-four-legs.html",
+   "theme": "nature",
+   "photo": "Pakicetus",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "these marine mammals once walked on four legs",
+    "a goat-sized, four-legged creature"
+   ],
+   "more": "Pakicetus"
+  },
+  {
+   "id": "plage",
+   "date": "",
+   "title": "Une tempête révèle des pas de 900 000 ans",
+   "text": "En 2013, sur une plage d'Angleterre, la mer découvre des traces d'adultes et d'enfants. Ce sont les plus vieilles connues hors d'Afrique.",
+   "url": "https://www.nhm.ac.uk/discover/the-oldest-human-footprints-in-europe.html",
+   "theme": "histoire",
+   "photo": "Homo antecessor",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "around 900,000 years old",
+    "the oldest human footprints outside Africa"
+   ],
+   "more": "Happisburgh"
+  },
+  {
+   "id": "geantefleur",
+   "date": "",
+   "title": "La plus grande fleur du monde fait un mètre",
+   "text": "La rafflésie pèse jusqu'à 11 kilos. Elle vit en parasite, cachée dans une autre plante, et n'en sort que pour fleurir.",
+   "url": "https://www.nhm.ac.uk/discover/parasitic-plants.html",
+   "theme": "nature",
+   "photo": "Rafflesia arnoldii",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "world’s largest flower",
+    "weighs up to 11 kilogrammes"
+   ],
+   "more": "Rafflesia arnoldii"
+  },
+  {
+   "id": "longuetrompe",
+   "date": "",
+   "title": "Darwin devine l'existence d'un papillon jamais vu",
+   "text": "Une orchidée de Madagascar cache son nectar tout au fond. Il lui faut donc un papillon à très longue trompe. On le trouve en 1903, après la mort de Darwin.",
+   "url": "https://www.nhm.ac.uk/discover/record-breaking-butterflies.html",
+   "theme": "sciences",
+   "photo": "Xanthopan morganii",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "Charles Darwin predicted the existence",
+    "not discovered until 1903"
+   ],
+   "more": "Angraecum sesquipedale"
+  },
+  {
+   "id": "belledame",
+   "date": "",
+   "title": "Un papillon voyage d'Afrique au cercle arctique",
+   "text": "La belle-dame fait plus de 14 000 kilomètres. Elle détient le record de migration des papillons, devant le monarque.",
+   "url": "https://www.nhm.ac.uk/discover/record-breaking-butterflies.html",
+   "theme": "nature",
+   "photo": "Belle-Dame (papillon)",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "9,000 mile (14,480 kilometre) journey",
+    "from tropical Africa to the Arctic Circle"
+   ],
+   "more": "Belle-Dame (papillon)"
+  },
+  {
+   "id": "raccourcit",
+   "date": "",
+   "title": "Aux Galápagos, un iguane rétrécit quand il a faim",
+   "text": "L'iguane marin se nourrit d'algues. Quand elles manquent, son corps peut raccourcir de 20 %. Les plus petits survivent mieux.",
+   "url": "https://www.nhm.ac.uk/discover/shrinking-galapagos-marine-iguanas.html",
+   "theme": "nature",
+   "photo": "Iguane marin des Galapagos",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "not just in weight but in total body length",
+    "can become as much as 20% shorter"
+   ],
+   "more": "Iguane marin des Galapagos"
+  },
+  {
+   "id": "planeur",
+   "date": "",
+   "title": "Un poisson volant peut planer sur 400 mètres",
+   "text": "Il prend son élan sous l'eau à 60 km/h, puis bat la surface avec sa queue pour repartir. C'est sa façon d'échapper aux prédateurs.",
+   "url": "https://www.nhm.ac.uk/discover/fantastic-flyers-animals-that-fly-in-surprising-ways.html",
+   "theme": "nature",
+   "photo": "Exocoetidae",
+   "source": {
+    "name": "le Muséum d'histoire naturelle de Londres",
+    "language": "en"
+   },
+   "quote": [
+    "reach speeds of 60 kilometres per hour",
+    "glides spanning up to 400 metres"
+   ],
+   "more": "Exocoetidae"
+  },
+  {
+   "id": "chimborazo",
+   "date": "",
+   "title": "Un volcan est plus loin du centre de la Terre que l'Everest",
+   "text": "La Terre est renflée à l'équateur. Le sommet du Chimborazo, en Équateur, dépasse donc celui de l'Everest de plus de 2 000 mètres.",
+   "url": "https://oceanservice.noaa.gov/facts/highestpoint.html",
+   "theme": "geographie",
+   "photo": "Chimborazo (volcan)",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "The top of Mount Chimborazo is farther",
+    "center than Mount Everest"
+   ],
+   "more": "Chimborazo (volcan)"
+  },
+  {
+   "id": "courrier",
+   "date": "",
+   "title": "Des baleiniers expliquent pourquoi le courrier traîne",
+   "text": "Vers 1770, les lettres d'Angleterre mettent deux semaines de trop. Les bateaux remontent le Gulf Stream ! Benjamin Franklin en fait tracer la carte.",
+   "url": "https://oceanservice.noaa.gov/facts/bfranklin.html",
+   "theme": "geographie",
+   "photo": "Gulf Stream",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "took two weeks longer to arrive",
+    "mark the location of the Gulf Stream"
+   ],
+   "more": "Gulf Stream"
+  },
+  {
+   "id": "mocha",
+   "date": "",
+   "title": "Moby Dick a eu un vrai modèle : Mocha Dick",
+   "text": "Ce cachalot blanc attaquait les baleiniers près de l'île Mocha, au Chili. L'écrivain Herman Melville avait lu son histoire en 1839.",
+   "url": "https://oceanservice.noaa.gov/facts/mobydick.html",
+   "theme": "arts",
+   "photo": "Mocha Dick",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "In 1839, Melville read a story",
+    "was called Mocha Dick"
+   ],
+   "more": "Mocha Dick"
+  },
+  {
+   "id": "vieilletruie",
+   "date": "",
+   "title": "Entre Canada et États-Unis, un tourbillon qui grogne",
+   "text": "On l'appelle « la vieille truie », à cause de son bruit. Large de plus de 75 mètres, c'est le plus grand tourbillon du continent américain.",
+   "url": "https://oceanservice.noaa.gov/facts/old-sow.html",
+   "theme": "geographie",
+   "photo": "Maelstrom",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "measured at more than 250 feet in diameter",
+    "the name refers to the"
+   ],
+   "more": "Baie de Fundy"
+  },
+  {
+   "id": "tartine",
+   "date": "",
+   "title": "Il y a des algues dans le dentifrice",
+   "text": "Une gelée tirée d'algues rouges lui donne sa consistance. On en met aussi dans du beurre de cacahuète, pour mieux l'étaler.",
+   "url": "https://oceanservice.noaa.gov/facts/peanutbutter.html",
+   "theme": "sciences",
+   "photo": "Chondrus crispus",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "peanut butter and toothpaste both contain carrageenan",
+    "species of red algae"
+   ],
+   "more": "Carraghénane"
+  },
+  {
+   "id": "bec",
+   "date": "",
+   "title": "L'ornithorynque sent l'électricité de ses proies",
+   "text": "Leurs muscles font un petit courant quand ils bougent, et son bec le détecte. Il chasse ainsi sous l'eau, jusqu'à deux minutes.",
+   "url": "https://oceanservice.noaa.gov/facts/platypus.html",
+   "theme": "nature",
+   "photo": "Ornithorynque",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "stay submerged for up to two minutes",
+    "detect tiny electrical currents"
+   ],
+   "more": "Ornithorynque"
+  },
+  {
+   "id": "ligne",
+   "date": "",
+   "title": "Une ligne sur la coque sauve des marins",
+   "text": "Des bateaux trop chargés coulaient souvent. En 1876, l'Anglais Samuel Plimsoll obtient une loi : si la ligne passe sous l'eau, c'est trop lourd.",
+   "url": "https://oceanservice.noaa.gov/facts/plimsoll-line.html",
+   "theme": "histoire",
+   "photo": "Marque de franc-bord",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "In 1876, he persuaded Parliament",
+    "if the ship was overloaded"
+   ],
+   "more": "Marque de franc-bord"
+  },
+  {
+   "id": "seaspeak",
+   "date": "",
+   "title": "Les marins ont une langue à eux pour la radio",
+   "text": "Créé en 1983, le « Seaspeak » est un anglais très simple, avec peu de mots. Un marin y dit « trois trois », et jamais « trente-trois ».",
+   "url": "https://oceanservice.noaa.gov/facts/seaspeak.html",
+   "theme": "geographie",
+   "photo": "Porte-conteneurs",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "in 1983 a group of linguists",
+    "the number 33 is spoken as"
+   ],
+   "more": "Marine marchande"
+  },
+  {
+   "id": "rugissants",
+   "date": "",
+   "title": "Au sud du globe, des vents hurlent et rugissent",
+   "text": "Les marins parlent des quarantièmes rugissants, puis des cinquantièmes hurlants. Plus près du pôle, la tempête est encore pire.",
+   "url": "https://oceanservice.noaa.gov/facts/roaring-forties.html",
+   "theme": "geographie",
+   "photo": "Cap Horn",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "Sailors call the latitudes between 40 and 50 degrees",
+    "called the Furious Fifties"
+   ],
+   "more": "Quarantièmes rugissants"
+  },
+  {
+   "id": "coquillages",
+   "date": "",
+   "title": "En Floride, un fort en coquillages avale les boulets",
+   "text": "Le Castillo de San Marcos, bâti vers 1695, est fait d'une roche de coquillages pleine de bulles. Les boulets s'y enfonçaient sans la casser.",
+   "url": "https://oceanservice.noaa.gov/facts/coquina-tabby.html",
+   "theme": "geographie",
+   "photo": "Monument national de Castillo de San Marcos",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "cannon balls fired at the Castillo",
+    "simply lodged in its walls"
+   ],
+   "more": "Monument national de Castillo de San Marcos"
+  },
+  {
+   "id": "prenoms",
+   "date": "",
+   "title": "Les ouragans n'ont eu que des prénoms de femmes",
+   "text": "Les États-Unis commencent en 1953. Les prénoms d'hommes arrivent en 1979 dans l'Atlantique. Si un ouragan est trop meurtrier, on retire son nom.",
+   "url": "https://oceanservice.noaa.gov/facts/storm-names.html",
+   "theme": "geographie",
+   "photo": "Cyclone tropical",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "In 1953, the United States began using female names",
+    "adopted in 1979 for storms in the Atlantic basin"
+   ],
+   "more": "Cyclone tropical"
+  },
+  {
+   "id": "colonie",
+   "date": "",
+   "title": "La galère portugaise est toute une colonie",
+   "text": "Elle ressemble à une méduse, mais ce sont plusieurs petits êtres attachés. L'un flotte, d'autres pêchent, d'autres digèrent.",
+   "url": "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html",
+   "theme": "nature",
+   "photo": "Physalia physalis",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "comprised of a colony of specialized",
+    "all working together as one"
+   ],
+   "more": "Physalia physalis"
+  },
+  {
+   "id": "corailcerveau",
+   "date": "",
+   "title": "Un corail en forme de cerveau vit jusqu'à 900 ans",
+   "text": "Il peut mesurer près de deux mètres de haut. Et il n'a pas de cerveau !",
+   "url": "https://oceanservice.noaa.gov/facts/brain-coral.html",
+   "theme": "nature",
+   "photo": "Faviidae",
+   "source": {
+    "name": "la NOAA, l'agence océanique américaine",
+    "language": "en"
+   },
+   "quote": [
+    "brain corals do not have brains",
+    "live for up to 900 years"
+   ],
+   "more": "Faviidae"
+  },
+  {
+   "id": "innocents",
+   "date": "",
+   "title": "Au Moyen Âge, on faisait son marché au cimetière",
+   "text": "À Paris, on se donnait rendez-vous au cimetière des Innocents pour discuter ou acheter. L'Église l'interdisait, sans succès.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/99f01b1e-76a4-42f6-bfd0-1700e9ebbf99-ville-moyen-age/article/de037567-f2a9-4128-82c2-5b2de59f0a4c-paris-une-ville-toujours-en-mouvement",
+   "theme": "histoire",
+   "photo": "Cimetière des Innocents",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "les cimetières comme celui des Innocents",
+    "ils servaient ainsi de marchés"
+   ],
+   "more": "Cimetière des Innocents"
+  },
+  {
+   "id": "maigre",
+   "date": "",
+   "title": "Au Moyen Âge, pas de viande un jour sur trois",
+   "text": "L'Église interdisait d'en manger entre 100 et 200 jours par an. Les pauvres se contentaient souvent de harengs très salés.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/c801e491-2d9c-4ded-8f66-1f15f54aa7b7-vie-quotidienne-moyen-age/article/939aaf12-3a88-4d21-9697-938ad60ccf56-manger-en-chretien",
+   "theme": "histoire",
+   "photo": "Hareng saur",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "entre 100 et 200 jours par an",
+    "entre le quart et la moitié de l’année"
+   ],
+   "more": "Carême"
+  },
+  {
+   "id": "reviser",
+   "date": "",
+   "title": "Enfant, Louis XIV apprend l'histoire avec des cartes",
+   "text": "En 1644, Mazarin fait dessiner pour lui des jeux de cartes sur les rois de France, les reines, les fables et la géographie.",
+   "url": "https://essentiels.bnf.fr/fr/societe/jeux-et-divertissements/ba641a7c-587a-435c-83f6-ed504296bc69-jeux-princes-jeux-vilains/article/dd133747-9f64-489b-bb07-74d7328e4f37-jeux-pedagogiques-la-periode-moderne",
+   "theme": "histoire",
+   "photo": "Carte à jouer",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "les premiers jeux de cartes pédagogiques français",
+    "fables au jeune Louis XIV"
+   ],
+   "more": "Stefano Della Bella"
+  },
+  {
+   "id": "fauxscoop",
+   "date": "",
+   "title": "Un journal raconte un exploit qui n'a jamais eu lieu",
+   "text": "Le 10 mai 1927, « La Presse » décrit l'arrivée de Nungesser et Coli à New York. Leur avion avait disparu. Le journal ne s'en remettra pas.",
+   "url": "https://essentiels.bnf.fr/fr/societe/medias/2976bcba-5115-409a-8191-d1e925cfea5a-genres-presse-presses-genre/article/6aec2f2d-0cca-438f-aeab-becfe3b43963-sport-dans-presse",
+   "theme": "histoire",
+   "photo": "L'Oiseau blanc",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "La Presse fait paraître le 10 mai 1927",
+    "Ce faux scoop"
+   ],
+   "more": "L'Oiseau blanc"
+  },
+  {
+   "id": "bille",
+   "date": "",
+   "title": "À l'école, le stylo à bille n'est permis qu'en 1965",
+   "text": "Avant, les élèves français devaient écrire à la plume et à l'encre. En 1972, le stylo à bille devient même conseillé.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/ecriture-un-code/8b5b74fe-0bc3-4909-af7c-0531a75d8821-apprendre-et-transmettre-ecriture/article/217225cb-ee58-41f0-ab84-d26e0cdd7daf-apprendre-lecture-et-ecriture-dans-histoire",
+   "theme": "histoire",
+   "photo": "Bic Cristal",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Autorisé en 1965",
+    "difficultés de la plume à bec"
+   ],
+   "more": "Stylo à bille"
+  },
+  {
+   "id": "poireroi",
+   "date": "",
+   "title": "Un journal imprime sa condamnation en forme de poire",
+   "text": "En 1834, la justice punit le dessinateur Philipon, qui avait changé la tête du roi Louis-Philippe en poire. Il se moque encore en publiant le jugement.",
+   "url": "https://essentiels.bnf.fr/fr/societe/medias/00b6e921-4288-469f-a4f1-1739f0f1d72e-image-dans-presse-dessins-photos-caricatures/article/ca9ce6b7-70cd-4a23-bc5f-8f9b5b02fe31-une-rapide-histoire-la-caricature",
+   "theme": "arts",
+   "photo": "Le Charivari",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "métamorphoses du visage de Louis Philippe en poire",
+    "composé en forme de poire"
+   ],
+   "more": "Le Charivari"
+  },
+  {
+   "id": "fauvel",
+   "date": "",
+   "title": "L'âne Fauvel cachait six défauts dans son nom",
+   "text": "Flatterie, avarice, vilenie, variété, envie, lâcheté : ce roman du Moyen Âge se moque ainsi du roi Philippe le Bel. Le U s'écrivait comme un V.",
+   "url": "https://essentiels.bnf.fr/fr/societe/medias/00b6e921-4288-469f-a4f1-1739f0f1d72e-image-dans-presse-dessins-photos-caricatures/article/ca9ce6b7-70cd-4a23-bc5f-8f9b5b02fe31-une-rapide-histoire-la-caricature",
+   "theme": "arts",
+   "photo": "Roman de Fauvel",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "les six lettres du nom, Fauvel",
+    "Variété (Velléité), Envie, Lâcheté"
+   ],
+   "more": "Roman de Fauvel"
+  },
+  {
+   "id": "moluques",
+   "date": "",
+   "title": "Le Portugal paie des îles qui étaient déjà à lui",
+   "text": "En 1529, il donne 350 000 ducats à l'Espagne pour les Moluques, riches en épices. Personne ne savait prouver de quel côté de la ligne elles étaient.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/f9591d79-5dbc-4a7c-bf81-adb808b32779-vers-nouveaux-horizons-15e-16e-siecles/article/7d9c265b-2988-4cdf-995b-32f890dd21da-partages-monde",
+   "theme": "geographie",
+   "photo": "Giroflier",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "bien que dans son droit",
+    "traité de Saragosse d’avril 1529"
+   ],
+   "more": "Moluques"
+  },
+  {
+   "id": "violoncelle",
+   "date": "",
+   "title": "Au temps de Casanova, une femme cache son violoncelle",
+   "text": "Henriette en joue très bien, mais n'ose pas le dire. La façon de tenir l'instrument choquait, pour une femme. Casanova le découvre à un concert.",
+   "url": "https://essentiels.bnf.fr/fr/arts/musique/0bd2a412-50c6-4e05-87e6-550036a7a88a-baroque-et-classicisme-en-musique/article/eb7667a1-057b-43a5-a98d-98c94fab8255-musique-dans-memoires-casanova",
+   "theme": "arts",
+   "photo": "Violoncelle",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "ses dons de joueuse de violoncelle",
+    "la position incongrue exigée par l’instrument"
+   ],
+   "more": "Violoncelle"
+  },
+  {
+   "id": "filigrane",
+   "date": "",
+   "title": "Le plus vieux filigrane connu date de 1282",
+   "text": "Ce dessin se voit en regardant le papier à la lumière. C'était la marque du fabricant. Il aide aussi à deviner l'âge d'un livre.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/formes-et-usages-des-livres/74c24a4a-ad1c-415e-918b-c8d336b4f3a6-supports-ecrit/article/702570fd-d2e6-4b26-a723-f9c04c2311ec-fabrication-manuelle-papier-occident-2",
+   "theme": "arts",
+   "photo": "Filigrane",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "Le plus ancien filigrane connu",
+    "fabriqué en 1282 à Bologne"
+   ],
+   "more": "Filigrane"
+  },
+  {
+   "id": "papes",
+   "date": "",
+   "title": "Il y a eu trois papes en même temps",
+   "text": "En 1409, il y a un pape à Rome et un autre venu d'Avignon. On en élit un troisième pour régler le problème, en vain. Tout s'arrange en 1417.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/0ca78c4f-42f0-4b81-866f-247b8f0d57a9-derniers-feux-moyen-age-14e-15e-siecles/article/3b2c4f13-3a5f-4264-a387-1c2620ffdac1-grand-schisme",
+   "theme": "histoire",
+   "photo": "Palais des papes d'Avignon",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "En 1409, un troisième pape",
+    "mettant ainsi fin au Grand Schisme"
+   ],
+   "more": "Grand schisme d'Occident"
+  },
+  {
+   "id": "veille",
+   "date": "",
+   "title": "Un soldat français meurt la veille de la guerre",
+   "text": "Le caporal Peugeot est tué à Joncherey le 2 août 1914. L'Allemagne ne déclare la guerre à la France que le lendemain.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/20e-siecle/23183553-a0a4-44d8-b7f0-e6d6aec91db8-grande-guerre/article/70887dbe-008b-4bf1-b19d-59df2c08d5dd-gerer-morts",
+   "theme": "histoire",
+   "photo": "Joncherey",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "considéré comme le premier mort militaire français",
+    "ne débute officiellement que le lendemain"
+   ],
+   "more": "Jules André Peugeot"
+  },
+  {
+   "id": "patate",
+   "date": "",
+   "title": "La pomme de terre a traversé l'océan deux fois",
+   "text": "Elle vient des Andes, en Amérique du Sud. Elle arrive pourtant en Amérique du Nord en passant par l'Europe, au XVIIe siècle.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/temps-modernes/f9591d79-5dbc-4a7c-bf81-adb808b32779-vers-nouveaux-horizons-15e-16e-siecles/article/9c8bf93f-04da-4ea4-9f37-ec2b3d77478f-visions-nouveau-monde",
+   "theme": "geographie",
+   "photo": "Pomme de terre",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "La pomme de terre andine",
+    "via l’Europe au 17e siècle"
+   ],
+   "more": "Pomme de terre"
+  },
+  {
+   "id": "palme",
+   "date": "",
+   "title": "En Inde, on écrivait sans voir ses lettres",
+   "text": "On gravait le texte avec une pointe sur une feuille de palmier. Il fallait ensuite la noircir avec de la suie pour pouvoir lire.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/histoire-des-livres-extra-occidentaux/c8577de4-eafa-4217-b2cb-59ff9c3a3497-livre-dans-monde-indianise/article/16e36756-0322-47b9-b9be-d4e86aaccfbf-manuscrits-sur-oles-ou-feuilles-latanier-1",
+   "theme": "arts",
+   "photo": "Manuscrits sur ôles",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "passer du noir de fumée sur les pages",
+    "le copiste voit ce qu’il a écrit"
+   ],
+   "more": "Manuscrits sur ôles"
+  },
+  {
+   "id": "villages",
+   "date": "",
+   "title": "Au football d'autrefois, le but était à des kilomètres",
+   "text": "Dans l'ancêtre anglais du football et du rugby, il fallait y amener le ballon par tous les moyens. Le ballon lui-même était bricolé.",
+   "url": "https://essentiels.bnf.fr/fr/societe/sports/5739e721-229c-41e7-ae28-76bd02109340-frontieres-sport/article/3493dd12-7a0f-42af-87b5-2aea418120be-quest-ce-que-sport",
+   "theme": "sport",
+   "photo": "Football médiéval",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "jeux folkloriques et populaires appelés",
+    "plusieurs kilomètres du point de départ du jeu"
+   ],
+   "more": "Football médiéval"
+  },
+  {
+   "id": "abonnes",
+   "date": "",
+   "title": "Un roman à suivre fait gagner 20 000 abonnés",
+   "text": "En 1844, un journal français n'en a que 3 600. Il publie « Le Juif errant » d'Eugène Sue, un morceau par jour, et le succès est énorme.",
+   "url": "https://essentiels.bnf.fr/fr/societe/medias/2976bcba-5115-409a-8191-d1e925cfea5a-genres-presse-presses-genre/article/b155df10-bed2-4028-9338-643caad66f93-roman-feuilleton-fait-divers",
+   "theme": "arts",
+   "photo": "Le Juif errant",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "incite 20 000 nouveaux lecteurs",
+    "n’en comptait que 3 600"
+   ],
+   "more": "Le Juif errant"
+  },
+  {
+   "id": "noces",
+   "date": "",
+   "title": "À la fin du Moyen Âge, on se mariait vers 28 ans",
+   "text": "C'était l'âge moyen des hommes, entre 27 et 30 ans. Les femmes avaient plutôt 17 à 19 ans. Seuls les grands nobles se mariaient très jeunes.",
+   "url": "https://essentiels.bnf.fr/fr/histoire/moyen-age/ec30294b-fa8d-4bb4-b74e-0475b6dcbc20-enfant-moyen-age/article/343873fd-f979-463c-886b-d012e96e6804-etapes-enfance",
+   "theme": "histoire",
+   "photo": "Les Époux Arnolfini",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "l’âge au mariage oscille plutôt",
+    "17 et 19 ans pour les filles"
+   ],
+   "more": "Mariage"
+  },
+  {
+   "id": "voltairefiche",
+   "date": "",
+   "title": "La police avait une fiche sur Voltaire",
+   "text": "Vers 1750, un inspecteur de Paris surveille les écrivains. Il remplit 501 fiches, où il note même à quoi ils ressemblent.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/histoire-du-livre-occidental/efbeed25-e194-437d-ac46-ee9254f2d014-livre-epoque-moderne-16e-18e-siecles/article/3fb67167-0300-400d-81c0-3dce8cff24d6-censure-livres-et-son-contournement-18e-siecle",
+   "theme": "arts",
+   "photo": "Bastille",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "501 rapports sur les gens de lettres",
+    "comme ici celle de Voltaire"
+   ],
+   "more": "Joseph d'Hémery"
+  },
+  {
+   "id": "almanach",
+   "date": "",
+   "title": "En Chine, on ne pouvait pas imprimer un calendrier",
+   "text": "En 835, un texte l'interdit : seul l'État a le droit de faire les calendriers. C'est la plus vieille trace écrite de l'imprimerie.",
+   "url": "https://essentiels.bnf.fr/fr/livres-et-ecritures/histoire-des-livres-extra-occidentaux/1209dcef-c5f0-4b53-9323-7660ba2c4034-livre-en-extreme-orient/article/c3f70b38-8ac8-4ae7-9297-bed02522a9af-dunhuang-premieres-impressions-chinoises",
+   "theme": "histoire",
+   "photo": "Xylographie",
+   "source": {
+    "name": "la Bibliothèque nationale de France",
+    "language": "fr"
+   },
+   "quote": [
+    "un édit de 835 promulgué",
+    "le calendrier étant en Chine un monopole d’État"
+   ],
+   "more": "Xylographie"
   }
  ]
 }
